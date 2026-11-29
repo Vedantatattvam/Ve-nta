@@ -9,6 +9,8 @@ import { getMandukyopanisadAnandagiriTika } from "./mandukyopanisadAnandagiriDat
 import { getTaittiriyopanisadAnandagiriTika } from "./taittiriyopanisadAnandagiriData";
 import { getTaittiriyopanisadVartika } from "./taittiriyopanisadVartikaData";
 import { getTaittiriyopanisadVanamalaTika } from "./taittiriyopanisadVanamalaData";
+import { getAitareyopanisadAnandagiriTika } from "./aitareyopanisadAnandagiriData";
+import { getChandogyopanisadAnandagiriTika } from "./chandogyopanisadAnandagiriData";
 
 /**
  * Curated classical Bhāṣyas (Commentaries) and Ṭīkās (Sub-Commentaries)
@@ -880,8 +882,13 @@ export function getBhashyasForVerse(
     return CURATED_MULTI_BHASHYAS[cleanId];
   }
 
-  // Check by number / title matching (e.g., 1.1.1, 1.1.2)
-  if (verse.number) {
+  const isBrahmasutra =
+    granthaId === "brahmasutra" ||
+    (verse.id && verse.id.startsWith("bs-")) ||
+    (verse.title && verse.title.toLowerCase().includes("sūtra"));
+
+  // Check by number / title matching (e.g., 1.1.1, 1.1.2) only for Brahmasutra
+  if (isBrahmasutra && verse.number) {
     const numMatch = verse.number.match(/(\d+\.\d+\.\d+)/);
     if (numMatch) {
       const key = `bs-${numMatch[1].replace(/\./g, "-")}`;
@@ -893,10 +900,6 @@ export function getBhashyasForVerse(
 
   // 3. Fallback: Synthesize the primary Bhāṣya from verse.bhashyaExtract with its canonical Ṭīkās,
   // accompanied by standard Vedānta tradition perspectives so the user can ALWAYS compare multiple Bhāṣyas & Ṭīkās!
-  const isBrahmasutra =
-    granthaId === "brahmasutra" ||
-    (verse.id && verse.id.startsWith("bs-")) ||
-    (verse.title && verse.title.toLowerCase().includes("sūtra"));
 
   const isGita =
     granthaId === "bhagavadgita" ||
@@ -939,6 +942,14 @@ export function getBhashyasForVerse(
   const isTaittiriyopanisad =
     granthaId === "taittiriyopanisad" ||
     (verse.id && verse.id.toLowerCase().startsWith("tait-"));
+
+  const isAitareyopanisad =
+    granthaId === "aitareyopanisad" ||
+    (verse.id && verse.id.toLowerCase().startsWith("ait-"));
+
+  const isChandogyopanisad =
+    granthaId === "chandogyopanisad" ||
+    (verse.id && verse.id.toLowerCase().startsWith("ch-"));
 
   const isopanisadAnandagiriTika = isIsopanisad
     ? getIsopanisadAnandagiriTika(verse.id)
@@ -985,6 +996,14 @@ export function getBhashyasForVerse(
     ...(taittiriyopanisadAnandagiriTika ? [taittiriyopanisadAnandagiriTika] : []),
     ...(taittiriyopanisadVanamalaTika ? [taittiriyopanisadVanamalaTika] : []),
   ];
+
+  const aitareyopanisadAnandagiriTika = isAitareyopanisad
+    ? getAitareyopanisadAnandagiriTika(verse.id)
+    : undefined;
+
+  const chandogyopanisadAnandagiriTika = isChandogyopanisad
+    ? getChandogyopanisadAnandagiriTika(verse.id)
+    : undefined;
 
   const primaryTikas: TikaEntry[] = isBrahmasutra
     ? [
@@ -1033,6 +1052,10 @@ export function getBhashyasForVerse(
     ? [mandukyopanisadAnandagiriTika]
     : taittiriyopanisadTikas.length > 0
     ? taittiriyopanisadTikas
+    : aitareyopanisadAnandagiriTika
+    ? [aitareyopanisadAnandagiriTika]
+    : chandogyopanisadAnandagiriTika
+    ? [chandogyopanisadAnandagiriTika]
     : [
         {
           id: `tika-vyakhyana-${verse.id}`,
