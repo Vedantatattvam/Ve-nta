@@ -32,7 +32,34 @@
       ]
     },
     {
-      "source": "/(logo|favicon)\\.(png|svg)",
+      "source": "/logo.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/logo.svg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/favicon.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/favicon.svg",
       "headers": [
         {
           "key": "Cache-Control",
@@ -60,7 +87,7 @@
       "destination": "/api?route=$1"
     },
     {
-      "source": "/((?!api/|assets/|logo\\.png|logo\\.svg|favicon\\.png|favicon\\.svg|site\\.webmanifest|.*\\..*).*)",
+      "source": "/((?!api/|assets/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]
