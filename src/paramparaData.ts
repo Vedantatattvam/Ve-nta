@@ -94,7 +94,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     badgeColor: "bg-amber-100 text-amber-900 border-amber-300",
     borderColor: "border-amber-500",
     accentBg: "from-amber-500/10 via-orange-500/5 to-transparent",
-    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
+    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "jivanmuktiviveka", "drgdrsyaviveka", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
     subPrasthānas: [
       {
         id: "sankara_kritis_prakarana",

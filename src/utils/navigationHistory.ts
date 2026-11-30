@@ -50,6 +50,7 @@ const GRANTHA_NAMES: Record<string, string> = {
   dasasloki: "Daśaślokī",
   vedantasara: "Vedāntasāraḥ",
   jivanmuktiviveka: "Jīvanmuktivivekaḥ",
+  drgdrsyaviveka: "Dṛgdṛśyavivekaḥ",
   vedantaparibhasa: "Vedānta-Paribhāṣā",
   advaitasiddhi: "Advaitasiddhiḥ",
   taptacakrankanavidhvamsanam: "Taptacakrāṅkanavidhvaṁsanam",

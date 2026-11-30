@@ -14,6 +14,7 @@ import { BRAHMASUTRA_GRANTHA } from "./brahmasutraniData";
 import { BHAGAVADGITA_GRANTHA } from "./bhagavadgitaData";
 import { VEDANTASARA_GRANTHA } from "./vedantasaraData";
 import { JIVANMUKTIVIVEKA_GRANTHA } from "./jivanmuktivivekaData";
+import { DRGDRSYAVIVEKA_GRANTHA } from "./drgdrsyavivekaData";
 import { VEDANTAPARIBHASA_GRANTHA } from "./vedantaparibhasaData";
 import { ADVAITASIDDHI_GRANTHA } from "./advaitasiddhiData";
 import { ADVAITAMAKARANDA_GRANTHA } from "./advaitamakarandaData";
@@ -155,6 +156,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   DASASLOKISTUTI_GRANTHA,
   VEDANTASARA_GRANTHA,
   JIVANMUKTIVIVEKA_GRANTHA,
+  DRGDRSYAVIVEKA_GRANTHA,
   VEDANTAPARIBHASA_GRANTHA,
   ADVAITASIDDHI_GRANTHA,
   TAPTACAKRANKANA_GRANTHA,

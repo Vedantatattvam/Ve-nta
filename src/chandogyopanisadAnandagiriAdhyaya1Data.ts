@@ -1,5 +1,7 @@
 import { TikaEntry } from "./types";
 
+const CHANDOGYA_1_11_6_7_TIKA = "यथा प्रशब्दसामान्यात्प्राणः प्रस्तावदेवतेत्युक्तं तथाऽऽदित्योद्गीथयोरुच्छब्दसामान्यादुद्गीथदेवताऽऽदित्य इत्याह –\nउच्छब्देति ।\nउक्तसामान्यपरामर्शार्थोऽतः शब्दः ॥ ६ - ७ ॥";
+
 export const CHANDOGYA_ADHYAYA_1_ANANDAGIRI_TIKAS: Record<string, TikaEntry> = {
   "ch-1-1-1": {
       "id": "tika-anandagiri-ch-1-1-1",
@@ -220,5 +222,585 @@ export const CHANDOGYA_ADHYAYA_1_ANANDAGIRI_TIKAS: Record<string, TikaEntry> = {
       "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
       "mulaExtract": "आत्मानं स्वं रूपं गोत्रादिभिरुपसृत्योद्गाता स्तुवीतेति सम्बन्धः । नामादिभिरित्यादिशब्देन वर्णाश्रमादिग्रहणम् । अन्तत इत्यस्यार्थमाह –\nसामादीनिति ।\nपूर्वोक्तान्सामादीन्सर्वानुक्तेन क्रमेण ध्यात्वा तदवसाने स्वात्मानमपि सञ्चिन्त्यापेक्षितफलमनुसन्दधानः स्वरादिभ्यः प्रमादमकुर्वन्नुद्गाता स्तुवीतेति योजना । यत्र कर्मण्ययमुद्गाता यथोक्तरीत्या स्तोता भवति तत्र क्षिप्रमेवास्मै स कामः समृद्धिं गच्छेद्यत्कामः सन्यः स्तुवीतेत्यन्वयः । इतिशब्दः प्रासङ्गिकोपासनसमाप्त्यर्थः ॥ १२ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य तृतीयः खण्डः ॥",
       "englishExplanation": "Summarizes the culminating step: having meditated sequentially on Sāman, Ṛk, Ṛṣi, Deity, Meter, Stoma, and Direction, the Udgātṛ finally contemplates his own self (gotra, name, varṇa-āśrama) and the desired end without negligence in accents or consonants, ensuring swift fulfilment."
+  },
+  "ch-1-4-1": {
+      "id": "tika-anandagiri-ch-1-4-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.4.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.४.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: चतुर्थः खण्डः\n\nप्रासङ्गिकं हित्वा प्रकृतमनुसन्धत्ते –\nओमित्येतदित्यादीति ।\n\nपुनरुपादानस्य तात्पर्यमाह –\nउद्गीथेति ।\nआदिशब्देन पूर्वोक्तान्युपसरणानि गृह्यन्ते । उद्गीथस्य तैर्व्यवहितत्वात्प्रकरणविच्छेदशङ्कायां ततोऽन्यस्मिन्नर्थे प्रसङ्गः स्यात्स मा भूदित्येवमर्थं पुनरुपादानमित्यर्थः ।\n\nदेवा वै मृत्योरित्यादेस्तात्पर्यमाह –\nप्रकृतस्येति ।\n\nअक्षरव्याख्यानप्राप्तावनुवादभागं प्रत्याह –\nओमित्यादीति ।\nदेवासुरा ह वै यत्रेत्यत व्याख्याता देवा मारकादासुरात्पाप्मनः सकाशादिति यावत् ॥ १ ॥",
+      "englishExplanation": "Returning from the incidental meditation back to the main Praṇava subject (lest the intervening upasaraṇas obscure the topic), Ānandagiri explains why 'Om ity etad akṣaram udgītham upāsīta' is reiterated and glosses 'death' (mṛtyu) as demonic sin (āsura pāpmā) that destroys beings."
+  },
+  "ch-1-4-2": {
+      "id": "tika-anandagiri-ch-1-4-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.4.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.४.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कोऽयं कर्मणि प्रवेशो नाम तत्राऽह –\nवैदिकमिति ।\nतदिति वैदिकं कर्मोच्यते ।\n\nते छन्दोभिरित्यादि व्याचष्टे –\nकिञ्चेति ।\nन हि सर्वे मन्त्राः सर्वत्र विनियुज्यन्ते । तथा चैकस्मिन्कर्मण्यनुष्ठीयमाने विनियुक्तान्मन्त्रान्हित्वा कर्मान्तरेष्ववशिष्टैर्जपादि कुर्वन्तः स्वात्मानं देवाश्छादितवन्तः । तस्मान्न मृत्युवश्यता तेषामित्यर्थः ।\n\nतेषां छन्दोभिश्छादितत्वे छन्दसां छन्दस्त्वप्रसिद्धिप्रकारमभिनयति –\nतत्तस्मादिति ॥ २ ॥",
+      "englishExplanation": "Clarifying how the gods 'entered Vedic ritual action' (karma) and veiled themselves with Vedic meters (chandas), Ānandagiri explains that while performing one rite they protected themselves by reciting unengaged mantras from other rites—giving the meters their celebrated name 'chandas' from covering (√chad)."
+  },
+  "ch-1-4-3": {
+      "id": "tika-anandagiri-ch-1-4-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.4.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.४.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कर्मानुतिष्ठतां देवानां मृत्युवश्यता न व्यावृत्तेत्याह –\nतानिति ।\nतत्रेति वैदिककर्मप्रारम्भोक्तिः । उशब्दोऽप्यर्थः । यथोक्तकर्मपरानपि तान्मृत्युः पर्यपश्यदिति सम्बन्धः ।\n\nकर्मणां मृत्युपदगोचरत्वं दृष्टान्तेनाऽऽह –\nयथेति ।\n\nदार्ष्टान्तिकभागस्य विवक्षितमर्थं सङ्गृह्णाति –\nमृत्युरिति ।\n\nदार्ष्टान्तिके क्षुद्रोदकस्थानीयं किं स्यादिति प्रश्नपूर्वकं दर्शयति –\nक्वासावित्यादिना ।\n\nऋगादीनां नित्यत्वेन क्षयाभावान्न क्षुद्रोदकस्थानीयतेत्याशङ्क्य विवक्षितमर्थमाह –\nऋगिति ।\nकर्मणश्च कृतकत्वेन फलतः स्वरूपतश्च क्षयिता प्रसिद्धेति भावः ।\n\nमृत्युपरिहारोपायमुपदिशति –\nते नु देवा इत्यादिना ।\nकर्मभ्यः सकाशादूर्ध्वा व्यावृत्ता इत्यर्थः । सर्वकर्मसङ्ग्रहार्थं कर्मभ्य इति बहुवचनम् ।\n\nअवैदिककर्मत्यागस्य कर्मिष्वपि सिद्धत्वाद्वैदिककर्मत्यागार्थं विशिनष्टि –\nऋच इति ।\n\nकर्मत्यागमात्रात्कृतकृत्यताशङ्कां वारयति –\nतेनेति ।\n\nकिं तदक्षरं तदाह –\nओङ्कारेति ॥ ३ ॥",
+      "englishExplanation": "Exposing why Vedic works alone could not shield the gods from death (citing Śaṅkara's simile of the fisherman spotting a fish in shallow water), Ānandagiri explains that while the Vedic Ṛks themselves are eternal, the ritual actions—being produced—are perishable and thus remain within death's domain; hence the gods ascended above all three Vedas and entered the imperishable syllable OM."
+  },
+  "ch-1-4-4": {
+      "id": "tika-anandagiri-ch-1-4-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.4.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.४.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "उदात्तादिरूपत्वाभावादक्षरस्य न स्वरशब्दत्वमित्याशङ्क्य परिहरति –\nकथमित्यादिना ।\nऋचमाप्नोत्यध्ययनेन स्वाधीनां करोतीत्यर्थः । अतिस्वरत्यतिशयेनाऽऽदरधियोच्चारयतीति यावत् । ऋग्यजुःसाम्नां प्रत्येकमोङ्कारोच्चारणद्वारेणैवाऽऽप्तिदर्शनादित्यतिशब्दार्थः । उशब्दोऽपिपर्यायः । सम्प्रतिपन्नस्वरवदिति दृष्टान्तार्थः । अमृतमभयं तथाविधब्रह्मप्रतीकत्वादित्यर्थः । तत्प्रविश्य ब्रह्मबुद्ध्या तद्ध्यानं कृत्वेत्यर्थः ॥ ४ ॥",
+      "englishExplanation": "Resolving why the syllable OM is termed 'svara' even though it is not an accent like udātta, Ānandagiri explains the etymology: 'svarati' (one utters it reverently) and 'amṛta-abhaya' (immortal and fearless) because Praṇava serves as the supreme symbol (pratīka) of immortal Brahman."
+  },
+  "ch-1-4-5": {
+      "id": "tika-anandagiri-ch-1-4-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.4.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.४.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "भवतु देवानामेवमस्माकं तु किमायातमित्याशङ्क्याऽऽह –\nस योऽन्योऽपीति ।\n\nराजगृहं प्रविष्टस्य विशेषदर्शनादक्षरं प्रविष्टस्यापि फले विशेषः स्यादित्याशङ्क्याऽऽह –\nतत्प्रविश्येति ।\nअमृतत्वेन विशिष्टा इति शेषः ॥ ५ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य चतुर्थः खण्डः ॥",
+      "englishExplanation": "Applying the narrative to any human aspirant ('sa yo'nyo'pi'), Ānandagiri notes that unlike entering a royal palace where rewards vary by rank, all who enter the imperishable syllable OM through Brahman-contemplation attain the uniform distinction of immortality."
+  },
+  "ch-1-5-1": {
+      "id": "tika-anandagiri-ch-1-5-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.5.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.५.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: पञ्चमः खण्डः\n\nखण्डान्तरस्य तात्पर्यमाह –\nप्राणादित्येति ।\nप्रणवस्योद्गीथस्य चैकत्वं कृत्वा तस्मिन्सत्यध्यात्मं प्राणदृष्ट्याऽधिदैवतमादित्यदृष्ट्या च विशिष्टस्योद्गीथस्य यदुपासनमुक्तं तदेवानूद्य निन्दित्वा प्राणानां रश्मीनां च भेद एव गुणस्तद्विशिष्टदृष्ट्या तस्यैवोद्गीथावयवस्याक्षरस्यानेकपुत्रफलमुपासनमनेन ग्रन्थेन वक्तव्यमित्युत्तरो ग्रन्थः सम्प्रति प्रस्तूयत इत्यर्थः । अमृताभयगुणकाक्षरोपासनानन्तर्यमथशब्दार्थः ।\n\nप्रणवोद्गीथयोरेकत्वे वैदिकप्रसिद्धिप्रदर्शनार्थं खल्वित्युक्तम् । तयोरेकत्वमुक्त्वाऽऽदित्यदृष्ट्योद्गीथोपास्तिमुक्तामनुवदति –\nअसाविति ।\n\nउद्गीथादित्ययोरेकत्वं प्रश्नपूर्वकमुपपादयति –\nउद्गीथ इत्यादिना ।\nउच्चारयन्नेतीति सम्बन्धः ।\n\nस्वरतेर्गत्यर्थत्वात्कथमुच्चारयन्नित्युच्यते तत्राऽऽह –\nअनेकार्थत्वादिति ।\n\nगच्छन्सविता प्राणिनां प्रवृत्त्यर्थमोमित्यनुज्ञा कुर्वन्निव गच्छति तस्मादोङ्कारत्वं सवितुरित्याह –\nअथवेत्यादिना ॥ १ ॥",
+      "englishExplanation": "Introducing Khaṇḍa 5 after the immortality-meditation on OM, Ānandagiri states its goal: unifying Praṇava and Udgītha and criticizing single-ray/single-breath meditation in favor of contemplating the plurality of solar rays and vital breaths (yielding many sons). He clarifies how 'svarati' (multi-meaning root) justifies 'sun chanting OM as assent' as he rises."
+  },
+  "ch-1-5-2": {
+      "id": "tika-anandagiri-ch-1-5-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.5.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.५.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आदित्यदृष्ट्योद्गीथमुपदिष्टमनूद्य निन्दति –\nतमेतमिति ।\n\nनिन्दाफलं दर्शयति –\nअत इति ।\n\nपर्यावर्तयादिति प्रथमपुरुषे श्रूयमाणे किमिति मध्यमपुरुषो व्याख्यायते तत्राऽऽह –\nत्वंयोगादिति ।\nयुष्मद्युपपदे मध्यमपुरुषविधानादित्यर्थः ।\n\nरश्मिभेदगुणदृष्टिविशिष्टोद्गीथोपासनस्य फलं कथयति –\nएवमिति ।\n\nवक्ष्यमाणेऽध्यात्मे बुद्धिसमाधानार्थमुक्तं देवताविषयं दर्शनमुपसंहरति –\nइत्यधिदैवतमिति ॥ २ ॥",
+      "englishExplanation": "Explicating Kauṣītaki's censure of single-ray contemplation ('ekaputra'), Ānandagiri justifies Śaṅkara's rendering of third-person 'paryāvartayāt' as second-person via 'tvaṁ'-yoga, and concludes the adhidaivata meditation on the manifold rays of Āditya yielding numerous offspring."
+  },
+  "ch-1-5-3": {
+      "id": "tika-anandagiri-ch-1-5-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.5.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.५.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "अध्यात्मप्राणदृष्ट्योद्गीथोपास्तिमुक्तामनुवदति –\nअथेत्यादिना ।\n\nकथं प्राणोद्गीथयोरेकत्वमित्याशङ्क्याऽऽह –\nतथेति ।\nयथा प्राणिनां प्रवृत्त्यर्थमोमित्यनुज्ञां कुर्वन्निवाऽऽदित्यो गच्छतीत्युक्तं तद्वदिति यावत् ।\n\nउक्तमेव व्यतिरेकद्वारा स्फोरयति –\nन हीति ।\nमुमूर्षुसमीपवर्तिनो बन्धवो मरणकाले प्राणस्य वागादिप्रवृत्त्यर्थमनुज्ञाकरणं नैव जानन्ति । तथा च जीवदवस्थायामोमिति तदनुज्ञावशादेव वागादीनां प्रवृत्तिरालक्ष्यते । तस्मात्प्राणस्यानुज्ञामात्रमोङ्करणमित्यर्थः ।\n\nप्राणादित्ययोरध्यात्माधिदैवतयोरुद्गीथत्वाविशेषात्प्राणवदादित्येऽप्यनुज्ञामात्रमोङ्करणमवधेयमित्याह –\nएतत्सामान्यादिति ॥ ३ ॥",
+      "englishExplanation": "Turning to the parallel ādhyātmika meditation on Prāṇa, Ānandagiri explains how Prāṇa acts like Praṇava by silently granting 'OM' assent to speech and all sense faculties—proven negatively by the fact that relatives around a dying person never witness such audible consent once Prāṇa departs."
+  },
+  "ch-1-5-4": {
+      "id": "tika-anandagiri-ch-1-5-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.5.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.५.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "प्राणदृष्ट्योक्तामुद्गीथोपास्तिं निन्दित्वा विवक्षितामुपास्तिमुपन्यस्यति –\nएतमु एवेति ।\nभूमानं बहुत्वोपेतमिति यावत् ।\n\nमध्यमपुरुषे तातङादेशस्य वैकल्पिकत्वेऽपि प्रथमपुरुषशङ्क्या दुरन्वयं व्यावर्तयति –\nपूर्ववदिति ।\n\nएकत्वदृष्टिनिन्दाद्वारा प्रधानोपासनं सफलमुपसंहरति –\nप्राणेत्यादिना ॥ ४ ॥",
+      "englishExplanation": "Censuring meditation on Prāṇa as solitary ('ekaputra') and praising contemplation of its manifold faculties ('bhūmānam'), Ānandagiri reiterates the grammatical construal of 'tataṅ' imperative forms and summarizes the fruit of plural contemplation."
+  },
+  "ch-1-5-5": {
+      "id": "tika-anandagiri-ch-1-5-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.5.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.५.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "पूर्वोत्तरयोर्ग्रन्थयोरसङ्गतिमाशङ्क्य तात्पर्यप्रदर्शनपूर्वकमुत्तरग्रन्थमवतार्य व्याकरोति –\nअथेत्यादिना ।\n\nननु यथाश्रुतं स्थानमेव होतृषदनं किं नेष्यते तत्राऽऽह –\nनहीति ।\n\nहौत्रात्कर्मणो यत्फलमाद्रियते तत्प्रश्नपूर्वकमशेषतो दर्शयति –\nकिं तदित्यादिना ।\nनिपातद्वयमवधारणातिशयफलकं क्रियापदेन सम्बध्यते । अपिशब्दस्तु निष्ठानन्तरभावितया नेतव्यः ।\n\nदुष्टमुद्गानमेव स्पष्टयति –\nउद्गात्रेति ।\n\nकथमन्यनिष्ठात्कर्मणोऽन्यत्र फलमाहर्तुं शक्यमित्याशङ्क्याऽऽह –\nचिकित्सयेति ।\nउद्गाता प्रणवोद्गीथैकत्वविज्ञानमाहात्म्यात्प्रामादिकं स्वकर्मणि प्राप्तं क्षतं हौत्रात्कर्मणः सम्यक्प्रयुक्तात्प्रणवात्प्रतिसन्दधातीत्यर्थः ॥ ५ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य पञ्चमः खण्डः ॥",
+      "englishExplanation": "Connecting the closing verse ('atha khalu ya udgīthaḥ sa praṇavaḥ') to the main section, Ānandagiri explains that 'hotṛṣadanāt' signifies not mere physical seating but the Hotṛ's well-performed Vedic rite, which—through knowing the identity of Udgītha and Praṇava—medically restores any flaw in the Udgātṛ's chant just like balanced humors restore health."
+  },
+  "ch-1-6-1": {
+      "id": "tika-anandagiri-ch-1-6-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: षष्ठः खण्डः\n\nइयमेवेत्यादिसन्दर्भस्य तात्पर्यमाह –\nअथेति ।\nपुत्राद्यैश्वर्यैकदेशविषयोपासनोपदेशानन्तरमवसरे प्राप्ते ज्योतिष्टोमादावधिकृतस्य समग्रैश्वर्यप्राप्त्यर्थप्राप्त्यर्थमधिदैवाध्यात्मविभागेनोद्गीथविषयमेवापूर्वमुपासनमस्मिन्ग्रन्थे विधातुमिष्टमित्यर्थः ।\n\nतत्र तदङ्गभूतमुपासनमादौ विदधाति –\nइयमेवेति ।\n\nपृथिव्यामृग्दृष्टिरत्र नेष्टा कर्माङ्गस्य संस्कर्तव्यत्वादित्यभिप्रेत्याऽऽह –\nऋचीति ।\n\nऋचि यथा पृथिवीदृष्टिरनन्तरवाक्ये विहिता तथाग्निः सामेत्यत्राग्निदृष्टिः साम्नि विधीयते पूर्ववदित्याह –\nतथेति ।\n\nऋक्त्वं पृथिव्याः सामत्वं चाग्नेरप्रसिद्धमिति शङ्कते –\nकथमिति ।\n\nऋक्सामत्वसिद्धावित्युत्तरमाह –\nउच्यत इति ।\n\nतयोराधाराधेयभावे गमकं दर्शयति –\nतस्मादिति ।\n\nऋचि पृथिवीदृष्टिः साम्नि चाग्निदृष्टिरित्यत्र हेत्वन्तरमाह –\nयथा चेति ।\n\nपृथिव्यग्न्योरत्यन्तभेदाभावं प्रश्नपूर्वकं प्रकटयति –\nकथमित्यादिना ।\nकर्माङ्गयोः सह प्रयोगादृक्सामयोरन्योन्यमव्यभिचारान्नात्यन्तभेदस्तथा पृथिव्यग्न्योरप्येकशब्दवाच्यत्वान्नात्यन्तं भिन्नतेत्यर्थः ।\n\nतयोरत्यन्तभेदाभावे फलितमाह –\nतस्माच्चेति ।\nपृथिवी साशब्दवाच्या स्त्रीत्वादग्निरमः पुंस्त्वादिति द्रष्टव्यम् ।\n\nपक्षान्तरमुत्थाप्याङ्गीकरोति –\nसामाक्षरयोरिति ॥ १ ॥",
+      "englishExplanation": "Introducing the new Udgītha meditation aimed at complete sovereignty (samagra-aiśvarya) for one qualified for Jyotiṣṭoma, Ānandagiri clarifies why Earth-vision is imposed upon Ṛk (and Fire-vision upon Sāman)—because ritual auxiliaries are to be sanctified—and glosses the etymological fusion 'Sā' (feminine Earth) + 'Ama' (masculine Fire) = 'Sāma', noting the alternative view tying 'Sā-Ama' to the syllables of Sāman."
+  },
+  "ch-1-6-3-4": {
+      "id": "tika-anandagiri-ch-1-6-3-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.3–1.6.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.३-४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कथं पुनर्नक्षत्रपर्याये तदेतदेतस्यामित्यादिवाक्यं न हि नक्षत्रेषु चन्द्रमसः स्थितिरत आह –\nनक्षत्राणामिति ।\nनक्षत्राधिपत्यात्तदुपरिभावेन चन्द्रमसः स्थितेरित्यतःशब्दार्थः । नक्षत्रसहितं चन्द्रमसं पराम्रष्टुं सशब्दः ॥ ४ ॥",
+      "englishExplanation": "On 1.6.4, Ānandagiri explains why the Moon is declared Sāman mounted upon the Ṛk of the stars (nakṣatras): not through physical residence inside stars, but because the Moon presides over the asterisms as their overlord ('tad-uparibhāvena')."
+  },
+  "ch-1-6-5": {
+      "id": "tika-anandagiri-ch-1-6-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "अङ्गोपासनानि कानिचिदुक्त्वा तादृगेवोपासनान्तरमाह –\nअथेति ।\nआदित्यस्य मण्डलात्मनो यद्रूपं शुक्लं दृश्यते ऋचि तद्दृष्टिः कर्तव्येत्यर्थः ।\n\nतदेव रूपं विशिनष्टि –\nभा इति ।\n\nतामेव व्याचष्टे –\nशुक्ला दीप्तिरिति ।\n\nऋचि यथा पूर्वोक्तरूपदृष्टिस्तथा साम्नि वक्ष्यमाणरूपदृष्टिरनुष्ठेयेत्याह –\nअथेति ।\n\nनन्वादित्ये शौक्ल्यवदनतिशयं कार्ष्ण्यं नास्माभिरनुभूयते तत्राऽऽह –\nतद्धीति ।\nएकान्तेन समाहिता शास्त्रसंस्कृता यस्य दृष्टिस्तस्यादित्ये निरतिशयं कार्ष्ण्यं दृश्यते तथा च तद्दृष्टिः साम्नि श्लिष्टेत्यर्थः ॥ ५ ॥",
+      "englishExplanation": "Clarifying the contemplative vision of the solar orb in 1.6.5, Ānandagiri distinguishes its brilliant white exterior lustre (Ṛk) from the extraordinarily deep blue-black core (Sāman), stressing that the latter is perceived only by one whose vision is one-pointedly concentrated and purified by scripture."
+  },
+  "ch-1-6-6": {
+      "id": "tika-anandagiri-ch-1-6-6",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.6 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.६)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "अथ यदेवैतदित्यादेस्तात्पर्यमाह –\nते एवेति ।\n\nअङ्गोपासनानि समाप्यानन्तरमाधिदैविकीं प्रधानोपासनां विवक्षुरुपास्यस्वरूपमुपन्यस्यति –\nअथेत्यादिना ।\n\nकिमिति हिरण्मयपदमुपमार्थं व्याख्यायते हिरण्यविकारत्वमेवात्र विवक्षितं किं न स्यादित्याशङ्क्याऽऽह –\nन हीति ।\n\nअपहतपाप्मत्वासम्भवं साधयति –\nन हीत्यादिना ।\nपाप्मादीत्यादिपदं तत्कार्यसङ्ग्रहार्थम् ।\n\nकिञ्च चक्षुष्युपास्ये पुरुषे सुवर्णविकारत्वस्याग्रहणाद्गौणमेव हिरण्मयपदमित्याह –\nचाक्षुषे चेति ।\n\nन च तत्राप्यातिदेशिकं तद्ग्रहणमृक्सामगेष्णत्वादिना तादृशेन विरोधात्तस्माद्गौणमेव हिरण्मयपदमित्युपसंहरति –\nअत इति ।\n\nहिरण्यश्मश्रुरित्यादिविशेषणेष्वपि तुल्यं गौणत्वमित्याह –\nउत्तरेष्वपीति ।\n\nनन्वादित्यादिमण्डले पुरुषो नास्माभिर्दृश्यते तत्राऽऽह –\nनिवृत्तचक्षुर्भिरिति ।\n\nविशिष्टाधिकारिणामादित्यपुरुषदर्शनमुपपादयति –\nब्रह्मचर्यादीति ॥ ६ ॥",
+      "englishExplanation": "Transitioning to the principal adhidaivata meditation on the Golden Person within the Sun (Hiraṇmaya Puruṣa), Ānandagiri refutes literal metallic gold—since an inert golden idol cannot have sinless transcendence negated of it or be identified with the ocular Puruṣa—proving 'hiraṇmaya' is a compressed simile (luptopamā) meaning 'all-effulgent' (jyotirmaya), visible to restrained, brahmacarya-purified sages."
+  },
+  "ch-1-6-7": {
+      "id": "tika-anandagiri-ch-1-6-7",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.7 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.७)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "सर्वं एव सुवर्णं इति विशेषणादक्ष्णोरपि सुवर्णत्वे प्राप्ते प्रत्याह –\nतस्येति ।\n\nविशेषमेव प्रश्नपूर्वकं विशदयति –\nकथमित्यादिना ।\nयथा कप्यासवद्व्यवस्थितं पुण्डरीकं तथा तस्याक्षिणी इति योजना ।\n\nआसशब्दनिष्पत्तिप्रकारं सूचयति –\nआसेरिति ।\n\nघञन्तस्य शब्दस्य विवक्षितमर्थं कथयति –\nकपीति ।\n\nतस्य करणत्वं स्फुटयति –\nयेनेति ।\nकपिः स कपिपृष्ठान्तः कप्यास इति शेषः ।\n\nपदार्थमुक्त्वा वाक्यार्थमाह –\nकप्यास इवेति ।\n\nनिहीनोपमया देवस्य चक्षुषी व्यपदिशता तयोरपि निहीनत्वं व्यपदिष्टं स्यादित्याशङ्क्याऽऽह –\nउपमितेति ।\nकप्यासेनोपमितं पुण्डरीकं तेनोपमानेनोपमितत्वाच्चक्षुषोर्न निहीनोपमानप्रयुक्तं निहीनत्वमित्यर्थः ।\n\nयथोक्तस्याऽऽदित्यपुरुषस्य क्षेत्रज्ञत्वशङ्कां व्यावर्तयितुं नाम व्यपदिशति –\nतस्येति ।\n\nनाम्नो गौणत्वं शङ्काद्वारा व्युत्पादयति –\nकथमित्यादिना ।\n\nन तस्य सर्वपाप्मोदयस्तत्कार्यभाक्त्वादित्याशङ्क्याऽऽह –\nपाप्मनेति ।\n\nआदित्यक्षेत्रज्ञेऽपि सर्वपाप्मोदयः सम्भवति, “न ह वै देवान्पापं गच्छति”(बृ.उ. १ । ५ । २०) इति श्रुतेरित्याशङ्क्य परमात्मविषयवाक्यशेषमुदाहरति –\nय आत्मेति ।\nउक्तार्थयोगोऽतःशब्दार्थः ।\n\nउपास्यं परमात्मानमुपन्यस्य तदुपासनमिदानीं सफलमुपन्यस्यति –\nतमेवंगुणसम्पन्नमिति ।\nयथोक्तेन प्रकारेणोन्नामानमिति सम्बन्धः ॥ ७ ॥",
+      "englishExplanation": "Expounding Śaṅkara's famous etymology of 'kapyāsam puṇḍarīkam' (via √ās with karaṇa-ghaṅ suffix), Ānandagiri defends the comparison against any imputation of lowliness by noting it is a double-removed simile (the eyes resemble a lotus, which itself resembles the vivid hue), and explains the secondary name 'Ut' (risen above all sin and its effects) proving this Puruṣa is Paramātman rather than an individual jīva."
+  },
+  "ch-1-6-8": {
+      "id": "tika-anandagiri-ch-1-6-8",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.6.8 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.६.८)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कथं परस्योपासनमित्यपेक्षायामुद्गीथे सम्पाद्येति दर्शयति –\nतस्येत्यादिना ।\nयथाऽऽदित्यादीनामुद्गीथेसम्पाद्योपासनमत्र विवक्ष्यते तथा परमात्मनोऽपि तत्र सम्पाद्योपासनं विवक्षित्वा सर्वर्क्सामात्मत्वमाह तस्येत्यादिवाक्यमित्यर्थः ।\n\nमण्डलावच्छिन्नस्य पुरुषस्य कथमृगादिगेष्णत्वमित्याशङ्क्याऽऽह –\nसर्वात्मेति ।\nपरस्य स्वारस्येन सर्वात्मत्वादाध्यानार्थं मण्डलावच्छेदादुपपन्नमृगादिगेष्णत्वमित्यर्थः ।\n\nतत्रैव हेत्वन्तरमाह –\nपरापरेति ।\n\nसर्वात्मत्वं साधयति –\nसर्वयोनित्वादिति ।\nसर्वकारणत्वेन सर्वात्मत्वादृगादिगेष्णत्वं युक्तमेवेत्यर्थः ।\n\nतस्मादुद्गीथ इति वाक्यं योजयति –\nयत इति ।\nप्राप्ते सति तस्मादुद्गीथ इत्यनेन वाक्येनोद्गीथत्वं परोक्षेण नाम्ना देवस्योच्यत इति योजना ।\n\nकिमिति परोक्षनाम्ना देवो व्यपदिश्यत इत्याशङ्क्य परोक्षप्रिया इव हि देवाः प्रत्यक्षद्विष इति श्रुत्यन्तरमाश्रित्याऽऽह –\nपरोक्षप्रियत्वादिति ।\n\nउन्नामत्वे देवस्योद्गातुरुद्गातृत्वप्रसिद्धिं प्रमाणयति –\nतस्मादिति ।\n\nतच्छब्दार्थं स्फुटयति –\nयस्मादिति ।\nप्रकृतस्योन्नाम्नो देवस्याऽऽगानादित्यतःशब्दार्थः । उद्गातुरुद्गातेति नामप्रसिद्धिरिति युक्तेति योजना ।\n\nसर्वपाप्मोदयलिङ्गात्तस्य चान्यत्रासम्भवादादित्यान्तर्गतो देवः परमात्मेत्युक्तं तत्रैव हेत्वन्तरमाह –\nस एष इति ।\nदेवकामानामादित्यादुपरितनलोकेष्वधिष्ठातारो ये देवास्तेषां कामाः काम्यमानफलविशेषास्तेषामिति यावत् । न हि निरङ्कुशं लोककामेशितृत्वं परस्मादन्यत्र सम्भवति । “एष सर्वेश्वर”(बृ.उ. ४ । ४ । २२) इति श्रुतेरिति भावः ॥ ८ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य षष्ठः खण्डः ॥",
+      "englishExplanation": "Summarizing the Cosmic Golden Puruṣa's meditation as Udgītha, Ānandagiri explains why Ṛk and Sāman are His joints (being the Cosmic Self and source of all), why He is indirectly termed 'Udgītha' (since gods love the indirect, 'parokṣa-priyāḥ'), why the chanter is named 'Udgātṛ', and why His sovereignty over all supernal worlds and divine desires proves His identity with the Supreme Lord (quoting Bṛhadāraṇyaka 4.4.22)."
+  },
+  "ch-1-7-1": {
+      "id": "tika-anandagiri-ch-1-7-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: सप्तमः खण्डः\n\nआधिदैविकोपास्त्यानन्तर्यमथशब्दार्थः । ऋचि वाग्दृष्टिः साम्नि प्राणदृष्टिश्च कर्तव्येत्यत्र हेतुमाह –\nअधरेति ।\n\nकथमृक्सामयोरिव वाक्प्राणयोरधरोपरिस्थानत्वं तत्राऽऽह –\nप्राण इति ।\n\nस्थानमात्रत्वं व्यावर्तयति –\nसहेति ॥ १ ॥",
+      "englishExplanation": "Shifting from the adhidaivata (cosmic/solar) to the ādhyātmika (microcosmic/bodily) meditation, Ānandagiri justifies viewing Speech as Ṛk and Prāṇa as Sāman via their lower-and-upper positional relation and inseparable vital conjunction."
+  },
+  "ch-1-7-2": {
+      "id": "tika-anandagiri-ch-1-7-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "भोक्तारं व्यावर्तयति –\nआत्मेति ।\n\nछायात्मनः सामत्वे हेतुमाह –\nतत्स्थत्वादिति ।\nचक्षुषि च्छायात्मनः स्थितत्वादृचि सामवदित्यर्थः ॥ २ ॥",
+      "englishExplanation": "Clarifying 1.7.2, Ānandagiri distinguishes the true Puruṣa from the reflected eye-image ('chāyātmā' as Sāman mounted upon the eye as Ṛk) and excludes the empirical enjoyer from this preliminary limb-meditation."
+  },
+  "ch-1-7-4": {
+      "id": "tika-anandagiri-ch-1-7-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आध्यात्मिकानि कानिचिदङ्गोपासनान्युक्त्वाऽनन्तरं प्रकारान्तरेणाङ्गोपासनमेव किञ्चिदुपदिशति –\nअथेति ।\nअक्ष्णो यदेतद्रूपं शुक्लं दृश्यते ऋचि तद्दृष्टिः कर्तव्येत्यर्थः ।\n\nतदेव रूपं विशिनष्टि –\nभा इति ।\n\nऋचि पूर्वोक्तरूपदृष्टिवद्वक्ष्यमाणरूपदृष्टिरपि साम्नि कर्तव्येत्याह –\nअथेति ।\nयथाऽऽदित्यमण्डले समधिगम्यमतिकृष्णं रूपमुक्तं तथा चक्षुष्यपि दृक्शक्तेरधिष्ठानं तादृग्रूपमुपलभ्यते तद्दृष्टिः साम्नि कर्तव्येत्यर्थः ॥ ४ ॥",
+      "englishExplanation": "Explaining 1.7.4, Ānandagiri aligns the eye's visible white lustre (Ṛk) and the ultra-black pupil-support of visual power (Sāman) with the preceding solar white-and-black structure."
+  },
+  "ch-1-7-5": {
+      "id": "tika-anandagiri-ch-1-7-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आध्यात्मिकप्रधानोपासनशेषत्वेनाङ्गोपासनान्युक्त्वाऽनन्तरं प्रधानोपासनाविषयं दर्शयति –\nअथेति ।\n\nदृश्यत इति प्रयोगाच्छायात्माऽयमित्याशङ्क्याऽऽह –\nपूर्ववदिति ।\nयथा पूर्वस्मिन्नाधिदैविके वाक्ये समाहितचेतोभिरादित्यपुरुषस्य दृश्यत्वमुक्तं तथा चाक्षुषपुरुषस्यापि विशिष्टाधिकारिभिरेव दृश्यत्वमेष्टव्यमित्यर्थः ।\n\nछायात्मपक्षे वाक्यशेषविरोधमभिप्रेत्याऽऽह –\nसैवेति ।\nयेयमृग्यथा व्याख्याता सा सर्वा स एव पुरुष इत्यर्थः ।\n\nऋच्युक्तं न्यायं साम्न्यतिदिशति –\nतथेति ।\nयत्किञ्चित्साम तत्सर्वं स एव पुरुष इत्यर्थः ।\n\nऋक्सामशब्दयोरर्थान्तरमाह –\nउक्थेति ।\nऋक्साम यद्वदिति दृष्टान्तस्तथाशब्दार्थः ।\n\nकथमृगाद्यात्मत्वं परस्येत्याशङ्क्याऽऽह –\nसर्वात्मकत्वादिति ।\nब्रह्मशब्दस्य परमात्मविषयत्वं व्यावर्तयन्प्रकरणादित्युक्तन्यायेन त्रयो वेदाः स एव पुरुष इत्युपसंहारः ।\n\nछायात्मनो जडस्य व्यावृत्त्यर्थं रूपातिदेशं दर्शयति –\nतस्येति ।\n\nकिं तदादित्यपुरुषस्य रूपमित्यपेक्षायामाह –\nहिरण्मय इत्यादीति ।\n\nइतश्च नायं छायात्मेत्याह –\nयावमुष्येति ।\n\nनामातिदेशोऽप्येतमर्थमुपोद्बलयतीत्याह –\nयच्चेति ।\n\nआदित्यचाक्षुषयोरुपास्ययोर्भेदादुपासनाऽपि भिन्नेति शङ्कते –\nस्थानेति ।\nआदित्यमण्डलं चक्षुश्चेति स्थाने भिद्येते रूपं हिरण्मयो हिरण्यश्मश्रुरित्यादि ऋगादिगेष्णत्वादिर्गुण उदित्यादि नाम तेषामतिदेशस्तस्यैतस्य तदेव रूपमित्यादिः । ये चामुष्मात्पराञ्चो लोकास्तेषां चेष्टे देवकामानां चेत्यधिदैवतम् । ये चैतस्मादर्वाञ्चो लोकास्तेषां चेष्टे मनुष्यकामानां चेत्यध्यात्मम् इत्ययमीशितृत्वविषयो भेदव्यपदेशः । अतश्चैतयोर्भेदादुपासनमपि भिन्नमेवेत्यर्थः ।\n\nनोपास्यभेदादुपासनाभेदोऽस्तीति दूषयति –\nनेति ।\nउपासकस्तावदमुनाऽऽदित्यात्मना पराचो लोकान्देवकामांश्चाऽऽप्नोति । स एवानेन चाक्षुषरूपेणार्वाचीनलोकान्मनुष्यकामांश्चाऽऽप्नोतीति श्रूयते । न चैकस्य वस्तुतो भिन्नोभयरूपत्वप्राप्तिरुपपद्यते । तस्माद्भेदकल्पना न युक्तेत्यर्थः ।\n\nउभयात्मकत्वमेकस्यापि विद्यामाहात्म्याद्वेद्यभावोपगमादुपपन्नमिति शङ्कते –\nद्विधेति ।\n\nएकस्य विद्यावशादनेकरूपत्वे वाक्यशेषं प्रमाणयति –\nवक्ष्यति हीति ।\n\nएकस्यानेकशरीरपरिग्रहेपि न स्वरूपभेदोपपत्तिरिति परिहरति –\nन चेतनस्येति ।\nएकत्वसाधकसद्भावस्तच्छब्दार्थः ।\n\nपरोक्तं भेदकमनुवदति –\nयस्त्विति ।\nभेदकारणमित्यस्मादुपरिष्टादितिशब्दो द्रष्टव्यः ।\n\nदूषयति –\nन तदित्यादिना ।\nतदित्यतिदिश्यमानं रूपाद्युक्तम् ॥ ५ ॥",
+      "englishExplanation": "Expounding the Person seen in the eye (Cākṣuṣa Puruṣa) in 1.7.5, Ānandagiri refutes identifying Him with the physical reflection (chāyātmā) by citing His identity with Ṛk, Sāman, Uktha, Yajus, and Brahman (the three Vedas) and His shared form and name ('Ut') with the Solar Puruṣa. He then refutes a dialectician's claim that spatial and lordship differences divide the two meditations, proving that a single non-dual Lord manifests both cosmic and human spheres without intrinsic division."
+  },
+  "ch-1-7-6": {
+      "id": "tika-anandagiri-ch-1-7-6",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.6 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.६)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आधिदैविकपुरुषवदाध्यात्मिकेऽपि पुरुषे निरतिशयैश्वर्यश्रवणाच्च तयोरैक्यमित्याह –\nस एष इति ।\n\nतयोर्भेदाभावे हेत्वन्तरमाह –\nतत्तस्मादिति ।\nईश्वरस्यैव प्रागुक्तहेतोर्गानविषयत्वयोग्यत्वादित्यर्थः ।\n\nतच्छब्दार्थं स्फुटयति –\nयस्मादिति ॥ ६ ॥",
+      "englishExplanation": "Adding a further reason for the absolute unity of the Solar and Ocular Persons in 1.7.6, Ānandagiri notes that both possess supreme lordship ('niratiśayaiśvarya') and thus the Supreme Lord alone is worthy of being the object of the Udgītha chant."
+  },
+  "ch-1-7-7": {
+      "id": "tika-anandagiri-ch-1-7-7",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.7 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.७)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "स्थानभेदेन यथोक्तोपासन्नवतः फलोक्त्यर्थं पातनिकां करोति –\nअथेति ।\nएतत्सामेति सम्बन्धः ।\n\nएवं विद्वानित्येतदेव विभजते –\nयथोक्तमिति ।\nविद्वानित्यस्मादुपरिष्टादथशब्दः सम्बध्यते । सोऽमुनैव लोकान्कामांश्चाऽऽप्नोतीति सम्बन्धः ।\n\nआप्तिप्रकारं विवृणोति –\nस एष इति ।\n\nउपास्यवदुपासकस्यापि कुतो निरतिशयमैश्वर्यं न हि द्वयोर्निरङ्कुशमैश्वर्यं युक्तमित्याशङ्क्याऽऽह –\nआदित्येति ।\nअमुनैवाऽऽदित्येनेत्युक्तमेवात्र व्यक्तीकृतम् ॥ ७ ॥",
+      "englishExplanation": "Unpacking the fruit of the meditative knowledge in 1.7.7, Ānandagiri explains how the knower gains sovereignty over both the supernal solar worlds and the human worlds below—resolving how two sovereigns do not conflict since the enlightened meditator attains unity with Āditya Himself."
+  },
+  "ch-1-7-8-9": {
+      "id": "tika-anandagiri-ch-1-7-8-9",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.7.8–1.7.9 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.७.८-९)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "अथशब्दस्तथापर्यायः । चाक्षुषो भूत्वाऽनेनैव चाक्षुषेणैवेति सम्बन्धः । उक्तफ्लस्य याजमानत्वं दर्शयति –\nतस्मादिति ।\n\nतच्छब्दार्थमेव कथयति –\nएष हीति ।\n\nउद्गातारं विशिनष्टि –\nकोऽसाविति ।\n\nउद्गीथे परस्य सम्पाद्योपासनं विभागेनोक्तमुपसंहरति –\nद्विरुक्तिरिति ॥ ८ - ९ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य सप्तमः खण्डः ॥",
+      "englishExplanation": "Concluding Khaṇḍa 7 (1.7.8–9), Ānandagiri explains that 'atha' means 'likewise' (linking the solar fruit to the ocular form), clarifies that the ritual reward of the Udgātṛ's meditation accrues to the Yajamāna, and notes that the closing repetition marks the end of the twofold (adhidaivata-ādhyātmika) Udgītha meditation on the Supreme."
+  },
+  "ch-1-8-1": {
+      "id": "tika-anandagiri-ch-1-8-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: अष्टमः खण्डः\n\nअध्यात्माधिदैवतस्थानभेदावच्छिन्नपरमात्मदृष्ट्योद्गीथोपासनमखिलपाप्मापगमफलमुक्तम् । सम्प्रति स्थानभेदावच्छेदं हित्वा परोवरीयस्त्वगुणकपरमात्मदृष्ट्योद्गीथोपासनं परोवरीयस्त्वप्राप्तिफलकमानीतवानाम्नाय इति प्रकरणतात्पर्यमाह –\nअनेकधेति ।\n\nतर्हि विवक्षितमुपासनमेवोच्यतां किमाख्यायिकयेत्याशङ्क्याऽऽह –\nइतिहासस्त्विति ।\nइतिहासः पूर्ववृत्तम् । इतिह(स्य)भाव ऐतिह्यम् । समेतानामिति निर्धारणे षष्ठी ।\n\nननु सर्वस्मिञ्जगति त्रयाणामेवोद्गीथादिझाने कौशलमिति किं नोच्यते किमिति तेषां मध्ये त्रयाणामेव तन्नैपुण्यं प्रतिज्ञायते तत्राऽऽह –\nन हीति ।\nअमुष्य प्रसिद्धस्यापत्यमामुष्यायणो द्वयोरामुष्यायणो द्व्यामुष्यायणः । तव मम चायमिति परिभाषया धर्मतः परिगृहीत इति यावत् ।\n\nकिमर्थो वादारम्भ इत्यत आह –\nतथा चेति ।\nप्रवृत्ते वादे तस्मिन्विवक्षितेऽर्थे विद्या येषां तैः सह सम्वादे दृष्टमेव फलमित्यर्थः । इतिशब्दस्य प्रयोजनमित्यनेन सम्बन्धः ।\n\nवादारम्भस्य दृष्टफलत्वे फलितमाह –\nअत इति ।\nइतिहासस्तु सुखावबोधार्थं इत्युक्तेन समुच्चयार्थश्चकारः ।\n\nकथं यथोक्तं फलं दृष्टमित्याशङ्क्याऽऽह –\nदृश्यते हीति ।\nशीलकादीनां तद्विद्ययोगे विपरीतधीध्वंसादिकं फलमिति शेषः ॥ १ ॥",
+      "englishExplanation": "Introducing Khaṇḍa 8, Ānandagiri explains the transition from location-delimited (solar/ocular) Udgītha meditations to the higher, delimitation-free meditation on the Udgītha as 'Parovarīyas' (ever greater and superior). He justifies the dialogue narrative among Śilaka Śālāvatya, Caikitāyana Dālbhya, and Pravāhaṇa Jaivali (explaining 'dvyāmuṣyāyaṇa' dual-adoption lineage) as producing both ease of understanding and visible removal of misconceptions through scholarly debate."
+  },
+  "ch-1-8-2": {
+      "id": "tika-anandagiri-ch-1-8-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "तत्रेति निर्धारणार्था सप्तमी । राज्ञः प्रागल्भ्योपपत्तेरित्युक्तं तस्य राजत्वे हेत्वभावादित्याशङ्क्याऽऽह –\nब्राह्मणयोरितीति ।\n\nपक्षान्तरं विशेषणसामर्थ्यादुत्थाप्याङ्गीकरोति –\nअर्थेति ॥ २ ॥",
+      "englishExplanation": "Clarifying the locative 'tatra' and defending why King Pravāhaṇa Jaivali speaks with bold authority first before the two Brāhmaṇas, Ānandagiri notes the two senses of 'rājanya-prāgalbhya' and the secondary construal permitted by the qualifiers."
+  },
+  "ch-1-8-3": {
+      "id": "tika-anandagiri-ch-1-8-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "राज्ञा यथोक्तेन प्रकारेणोक्तयोर्ब्राह्मणयोर्मध्ये शालावत्यो दाल्भ्यं प्रत्युवाचेति सम्बन्धः ॥ ३ ॥",
+      "englishExplanation": "Briefly clarifies the syntactic relationship in 1.8.3: between the two Brāhmaṇas addressed by the King, Śilaka Śālāvatya invited Dālbhya to speak first."
+  },
+  "ch-1-8-4": {
+      "id": "tika-anandagiri-ch-1-8-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "साम्नो गतिरित्यन्वयः । सामशब्दार्थमाह –\nप्रकृतत्वादिति ।\n\nतस्य पूर्वोत्तरग्रन्थयोः प्रकृतत्वं प्रकटयति –\nउद्गीथो हीति ।\n\nगतिशब्दस्य क्रियाविषयत्वं व्यावर्तयति –\nआश्रय इति ।\n\nऔपचारिकमाश्रयं निरस्यति –\nपरायणमित्येतदिति ।\n\nस्वरो ध्वनिभेदः कथमुद्गीथस्य गतिरित्याशङ्क्याऽऽह –\nस्वरात्मकत्वादिति ।\nतद्व्यञ्जकतया तदाश्रयत्वेन तत्तादात्म्याद्भवति स्वरस्तस्य गतिरित्यर्थः ।\n\nसाम्नः स्वरात्मकत्वेऽपि कतं तद्गतित्वमित्याशङ्क्य दृष्टान्तेन परिहरति –\nयो यदात्मक इति ।\n\nप्राणस्यान्नावष्टम्भत्वे वाजसनेयश्रुतिं प्रमाणयति –\nशुष्यतीति ।\nवत्सस्थानीयस्य प्राणस्यान्नं दाम बन्धनमिति च श्रुतेरित्यर्थः । ता अन्नमसृजन्तेति श्रुतेरन्नस्याप्सम्भवत्वं द्रष्टव्यम् ॥ ४ ॥",
+      "englishExplanation": "In 1.8.4, Ānandagiri defines 'sāman' as the Udgītha under discussion and 'gati' as essential support (āśraya) rather than mere movement, explaining how melodic tone (svara) is the support of Udgītha via shared acoustic identity, and citing Vājasaneya Śruti on food as the tether ('dāma') binding the calf-like Prāṇa and water as food's origin."
+  },
+  "ch-1-8-5": {
+      "id": "tika-anandagiri-ch-1-8-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कथमपामसौ लोको गतिस्तत्राऽऽह –\nअमुष्मादिति ।\nइति पृष्टो दाल्भ्य उवाच हेति सम्बन्धः ।\n\nतत्र च्छन्दसि कालनियमाभावमभिप्रेत्य क्रियापदं व्याकरोति –\nआहेति ।\n\nयद्यपि परो नास्याऽऽश्रयान्तरं प्रतिपद्यते तथाऽपि त्वया तद्वाच्यमेवेत्याशङ्क्याऽऽह –\nअत इति ।\n\nअतःशब्दार्थमेव स्फोरयति –\nस्वर्गेति ।\nतस्मात्स्वर्गलोकप्रतिष्ठं सामेति पूर्वेण सम्बन्धः ।\n\nस्वर्गसंस्तावं सामेत्यत्र प्रमाणमाह –\nस्वर्ग इति ॥ ५ ॥",
+      "englishExplanation": "Tracing the regression from water to the heavenly world ('asau lokaḥ') in 1.8.5, Ānandagiri explains the timeless Vedic tense of 'āha' and cites the scriptural praise identifying Sāman with Svargaloka."
+  },
+  "ch-1-8-6": {
+      "id": "tika-anandagiri-ch-1-8-6",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.6 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.६)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "उपदेशपारम्पर्यमागमः । यत्कृतकं तदनित्यमिति स्वर्गस्यान्तवत्त्वान्न परायणत्वं सम्भवतीत्याशयेनाऽऽह –\nकिलेति चेति ।\nयथोक्तं न्यायं सूचयतीति शेषः ।\n\nन्यायागमाभ्यामप्रतिष्ठितं ते सामेत्युपसंहरति –\nदाल्भ्येति ।\n\nस्वर्गप्रतिष्ठितं सामेति ज्ञाने दोषं दर्शयति –\nयस्त्विति ।\nअसहिष्णुर्मिथ्यावचनमसहमानः सन्निति यावत् । एतस्मिन्काले मिथ्यावचनावस्थायामित्यर्थः । विपरीतं विज्ञानं यस्य स तथोक्तस्तं प्रतीति विग्रहः ।\n\nतदेव विपरीतज्ञानभिनयति –\nअप्रतिष्ठितमिति ।\nसामाप्रतिष्ठितं प्रतिष्ठितमिति विपरीतज्ञानं प्रति कश्चिद्ब्रूयादिति सम्बन्धः ।\n\nतदीयवचनमेव दर्शयति –\nएवमिति ।\n\nस तथा कथयतु मम तु किं स्यादित्याशङ्क्याऽऽह –\nएवमुक्तस्येति ।\nतथैव विदुषः शापवाक्यानुसारेणेति यावत् । तदिति शिरोनिरुक्तिः ।\n\nशापदानाय प्रवृत्तस्त्वयमिति शङ्कां वारयति –\nनत्विति ।\n\nमूर्धपातोपन्यासानर्थक्यमाशङ्कते –\nनन्विति ।\n\nअपराधाभावेऽपि परोक्तिवशान्मूर्धपाते दोषमाह –\nअन्यथेति ।\n\nसति चापराधे परोक्तिवैधुर्यान्मूर्धपाताभावे दोषं कथयति –\nकृतेति ।\n\nअपराधस्य मूर्धपातहेतोरपि सहकार्यपेक्षत्वादभिव्याहरणं नानर्थकमित्युत्तरमाह –\nनैष दोष इति ।\n\nकर्मणः शुभादेराचरितस्य निमित्तापेक्षया फलहेतुत्वेऽपि प्रकृतेऽपराधिनि कुतो व्याहरणापेक्षेत्याशङ्क्याऽऽह –\nतत्रेति ।\nतत्र शुभादौ कर्मण्येव निमित्तापेक्षया फलप्रदे सतीत्यर्थः । इति पराभिव्याहरणमर्थवदिति शेषः ॥ ६ ॥",
+      "englishExplanation": "Expounding Śilaka's critique of Dālbhya in 1.8.6, Ānandagiri supplies the Nyāya premise ('whatever is produced is non-eternal', hence Svarga cannot be the final foundation), clarifies the grammar of 'viparīta-vijñānam prati', and resolves the puzzle of the falling head (mūrdhapāta): the curse does not act capriciously without fault, nor does fault operate without the challenger's utterance—both concur as cause and accessory condition."
+  },
+  "ch-1-8-7": {
+      "id": "tika-anandagiri-ch-1-8-7",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.7 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.७)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "हन्तेत्यादि व्याकरोति –\nएवमिति ।\n\nकथमनुष्य लोकस्यैतल्लोकप्रतिष्ठत्वं तदाह –\nअयं लोक इति ।\nआदिशब्दः श्राद्धादिसङ्ग्रहार्थः ।\n\nतत्रैव श्रुतिं प्रमाणयति –\nइतीति ।\nअस्माल्लोकात्प्रदीयमानं चरुपुरोडाशाद्यग्निद्वारोपजीवन्ति देवा इति श्रौती प्रसिद्धिरित्यर्थः ।\n\nभवतु परं लोकं प्रति प्रतिष्ठात्वमस्य लोकस्य तथाऽपि कथमयं लोकः साम्नः प्रतिष्ठेत्याशङ्क्याऽऽह –\nप्रत्यक्षं हीति ।\n\nपृथिव्याः सर्वाणि भूतानि प्रति प्रतिष्ठात्वे फलितमाह –\nअत इति ।\nसाम्नोऽपि सर्वान्तर्भावादित्यर्थः ।\n\nतथाऽपि प्रतिष्ठान्तरं त्वया वाच्यमित्याशङ्क्याऽऽह –\nअतो वयमिति ।\nयस्मादेतल्लोकप्रतिष्ठात्वेन संस्तुतं साम तस्मादिदं साम प्रत्येतमेव लोकं प्रतिष्ठां जानीम इति योजना ।\n\nकथं प्रतिष्ठात्वेन सामत्वाविशेषात्पृथिव्या साम संस्तुतमित्याशङ्क्याऽऽह –\nइयमिति ।\nइयं वै रथन्तरमिति रथन्तरशब्दवाच्यस्य सामविशेषस्य पृथिवीत्वेन स्तुतत्वादुद्गीथस्यापि सामत्वविशेषात्पृथिव्यात्मत्वं सम्भाव्यत इत्यर्थः ॥ ७ ॥",
+      "englishExplanation": "Explaining Dālbhya's inquiry and Śilaka's reply in 1.8.7 that this Earth is the foundation of heaven (because offerings, śrāddha, etc., from here sustain the gods above), Ānandagiri explains why Śilaka then deems this Earth the final limit of Sāman (citing 'iyaṁ vai rathantaram' praising Rathantara Sāman as Earth)."
+  },
+  "ch-1-8-8": {
+      "id": "tika-anandagiri-ch-1-8-8",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.8.8 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.८.८)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "हन्ताहमेतदित्यत्रानन्तं सामैतदित्युच्यते ॥ ८ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्याष्टमः खण्डः ॥",
+      "englishExplanation": "In the brief concluding gloss on 1.8.8, Ānandagiri notes that Pravāhaṇa Jaivali's statement 'antavat vai kila te sāma' introduces the finite nature of Śilaka's earth-bound Sāman before revealing Infinite Ākāśa in the next Khaṇḍa."
+  },
+  "ch-1-9-1": {
+      "id": "tika-anandagiri-ch-1-9-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.9.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.९.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: नवमः खण्डः\n\nआकाशशब्दस्य भूताकाशविषयत्वं व्यावर्त्यं परमात्मविषयत्वं वाक्यशेषवशाद्दर्शयति –\nआकाश इति चेति ।\n\nकिञ्च परस्याऽऽत्मनः सर्वभूतोत्पादकत्वं कर्मेति वेदान्तमर्यादा, तदिहाऽऽकाशे श्रुतं तथा च परमात्मैवाऽऽकाशशब्द इत्याह –\nतस्य हीति ।\n\nकिञ्च परस्मिन्नेव भूतानां प्रलयः स चात्राऽऽकाशे श्रुतस्तस्मात्पर एवाऽऽत्माऽऽकाश इत्याह –\nतस्मिन्नेवेति ।\n\nसर्वोत्पादकत्वं परस्य कर्मेत्यत्र मानमाह –\nतत्तेजोऽसृजतेति ।\n\nपरस्मिन्नेव लयो भूतानामित्यत्रापि मानमाह –\nतेज इति ।\n\nभवतु परस्याऽऽत्मनः सर्वोत्पादकत्वं कर्म तथाऽपि किमायातमाकाशस्येति चेत्तत्राऽऽह –\nसर्वाणीति ।\nकथमयं क्रमो लभ्यते ।\n\nअविशेषेण हि ततः सर्वोत्पत्तिः श्रुतेत्याशङ्क्याऽऽह –\nसामर्थ्यादिति ।\nआत्मन आकाशः सम्भूतस्तत्तेजोऽसृजतेत्यादिश्रुतिबलादित्यर्थः ।\n\nतथाऽपि कथमाकाशे सर्वभूतलयस्तत्राऽऽह –\nआकाशं प्रतीति ।\n\nविपर्ययेण तु क्रमोऽत इति न्यायेनाऽऽह –\nविपरीतेति ।\n\nआकाशस्य परमात्मत्वे हेत्वन्तरमाह –\nयस्मादिति ।\n\nपरायणत्वमपि तत्रैव लिङ्गमित्याह –\nअत इति ॥ १ ॥",
+      "englishExplanation": "In 1.9.1 (the Vedāntic locus for Brahmasūtra 1.1.22 'Ākāśas talliṅgāt'), Ānandagiri systematically proves that 'Ākāśa' here denotes Supreme Brahman rather than elemental ether: the complementary passage (Chāndogya 8.14.1) and the causal marks of universal origination ('tat tejo'sṛjata'), progressive dissolution in reverse order ('tejaḥ parasyām devatāyām'), unsurpassable greatness, and ultimate refuge belong exclusively to Paramātman."
+  },
+  "ch-1-9-2": {
+      "id": "tika-anandagiri-ch-1-9-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.9.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.९.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आकाशस्तल्लिङ्गादिति न्यायेनाऽऽकाशस्य परमात्मत्वमुक्तमिदानीं तस्योद्गीथे सम्पादितस्य परोवरीयस्त्वं गुणमुपदिशति –\nयस्मादिति ।\nउत्तरमुत्तरं श्रेष्ठादपि श्रेष्ठोऽयमित्येतत् ।\n\nसाममात्रस्य कथमयं गुणः स्यादित्याशङ्क्याऽऽह –\nपरमात्मेति ।\n\nआकाशस्य परमात्मत्वे लिङ्गान्तरमाह –\nअत एवेति ।\nपरमात्मसम्पन्नत्वादिति यावत् । आकाशो हि प्रकृतोद्गीथे सम्पादितोऽनन्तः श्रुतः । न चाऽऽनन्त्यं ब्रह्मणोऽन्यत्र युक्तम् । सत्यं ज्ञानमनन्तं ब्रह्मेति श्रुतेः । तस्मादाकाशो ब्रह्मेत्यर्थः ।\n\nसंप्रत्याकाशशब्दितस्य परस्योद्गीथे सम्पादितस्य परोवरीयस्त्वगुणविशिष्टस्योपास्तिं विदधाति –\nतमेतमिति ।\nपरं परमुपर्युपरीति यावत् । तस्मादेवमुपासीतेति भावः ॥ २ ॥",
+      "englishExplanation": "Commenting on 1.9.2, Ānandagiri explains the epithet 'parovarīyān' ('higher than the highest') as applying to Udgītha solely insofar as it is contemplated as identical with Paramātman, and notes that 'ananta' (infinite) is an additional scriptural mark of Brahman ('satyaṁ jñānam anantaṁ brahma'), establishing the meditation on the infinite, ever-higher Udgītha."
+  },
+  "ch-1-9-3": {
+      "id": "tika-anandagiri-ch-1-9-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.9.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.९.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "विधिशेषमर्थवादं दर्शयति –\nकिञ्चेति ।\nइतश्चात्र विधिरस्तीत्येतत् । तेभ्यस्तत्सन्ततिजा ये यथोक्तोद्गीथवेदितारस्तदर्थमित्यर्थः ॥ ३ ॥",
+      "englishExplanation": "In 1.9.3, Ānandagiri clarifies that the lineage transmission from Atidhanvā Śaunaka to Udaraśāṇḍilya functions as a commendatory arthavāda confirming the injunction to meditate, promising ever-more-exalted worldly life for all descendants who know this Udgītha."
+  },
+  "ch-1-9-4": {
+      "id": "tika-anandagiri-ch-1-9-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.9.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.९.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "तथा दृष्टविशिष्टतरजीवनवदित्यर्थः । अदृष्टेऽपीति च्छेदः । स य एतमित्याद्युत्तरं वाक्यं शङ्कोत्तरत्वेनोत्थ्याप्य व्याचष्टे –\nस्यादित्यादिना ।\nअस्मिन्युगे भवन्तीत्यैदंयुगीनास्तेषामैदंयुगीनानां लोकः परोवरीयानिति शेषः । पुनरुक्तिरुद्गीथोपास्तिसमाप्त्यर्था ॥ ४ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्य नवमः खण्डः ॥",
+      "englishExplanation": "Concluding Khaṇḍa 9 on 1.9.4, Ānandagiri glosses the unseen fruit ('adṛṣṭe'pi') and frames 'sa ya etam...' as an objection-and-reply removing any doubt that such exalted results were restricted to ancient sages—confirming they hold equally for practitioners in this present age ('aidaṁyugīnānām'), with the final repetition marking the close of the Udgītha-upāsanā."
+  },
+  "ch-1-10-1": {
+      "id": "tika-anandagiri-ch-1-10-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: दशमः खण्डः\n\nअथोद्गीथाक्षरोपासनस्यानेकधोक्तत्वाद्वक्तव्यानवशेषात्प्रपाठकपरिसमाप्तिरेव युक्तेत्याशङ्क्याऽऽह –\nउद्गीथेति ।\n\nइदमा खण्डान्तरं परामृश्यते । प्रस्तावाद्युपासनं विवक्षितं चेत्तदेवोच्यतां किमनया कथयेत्याशङ्क्याऽऽह –\nआख्यायिका त्विति ।\nमटच्यो मर्दनहेतवोऽशनयः पाषाणवृष्टयो वा । ततः सस्यनाशादित्येतत् । सर्वतः स्वैरसञ्चारेऽपि न व्यभिचारशङ्केति दर्शयितुमाटिक्येति विशेषणम् । प्रद्राणकपदस्य क्रियापदेन सम्बन्धः । कुत्सितगतिप्राप्तौ हेतुरन्नालाभादिति ।\n\nप्रद्राणकशब्दार्थं धातूपन्यासद्वारा कथयति –\nद्रा कुत्सायामिति ॥ १ ॥",
+      "englishExplanation": "Opening Khaṇḍa 10 (1.10.1), Ānandagiri anticipates the objection that the chapter might end after the Udgītha-syllable meditations, explaining that meditations on the Prastāva and Pratihāra remain to be taught via the illustrative narrative of Ūṣasti Cākrāyaṇa—glossing 'maṭacī' (hailstones/crop-destroying locusts), the modesty implied in 'āṭikī', and the root 'drā kutsāyām' in 'pradrāṇaka'."
+  },
+  "ch-1-10-2": {
+      "id": "tika-anandagiri-ch-1-10-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "यदृच्छया सहसेत्यर्थः । नेत इति वाक्योपादानं तद्व्याकरोति –\nअस्मादिति ।\nयदित्यव्ययं बहुवचनान्तम् । उपनिहिताः कुल्माषा इति शेषः । एतेषां खल्विमे भाजने प्रक्षिप्ता इति योजना ॥ २ ॥",
+      "englishExplanation": "In 1.10.2, Ānandagiri clarifies the syntax of the elephant-driver's reply: 'netaḥ' introduces the negative scope ('none other than these remnant beans left in my bowl'), construing 'yat' as plural and 'kulmāṣāḥ' as understood."
+  },
+  "ch-1-10-3": {
+      "id": "tika-anandagiri-ch-1-10-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "हन्त – कुल्माषा भक्षिताश्चेदित्यर्थः ॥ ३ ॥",
+      "englishExplanation": "Briefly glossing 1.10.3, Ānandagiri clarifies the particle 'hanta' as indicating acceptance once the beans were eaten and water offered."
+  },
+  "ch-1-10-4": {
+      "id": "tika-anandagiri-ch-1-10-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "किं प्रत्युवाचेत्याकाङ्क्षापूर्वकमाह –\nकिमित्यादिना ।\n\nअनुपानाभावेऽपि तुल्यं जीवनराहित्यमित्याशङ्क्याऽऽह –\nकाम इति ।\n\nअन्योच्छिष्टकुल्माषभक्षणमृषेर्वदन्त्याः श्रुतेस्तात्पर्यमाह –\nअतश्चेति ।\nचाक्रायणस्य विदुषोऽभक्ष्यभक्षणदर्शनादिति यावत् । एतामवस्थां प्राप्तस्य जीवितसन्देहमापन्नस्येत्यर्थः । विद्याधर्मयशोवतो ज्ञानादिप्रयुक्तख्यातिं प्रपन्नस्येत्येतत् । स्वात्मोपकारे परोपकारे च सामर्थ्यं निग्रहानुग्रहशक्तिमत्त्वम् । एतत्कर्म जीवनमात्रकारणं कुत्सितं चेष्टितमित्यर्थः ।\n\nउच्छिष्टोदकपानप्रतिषेधश्रुतेरभिप्रायमाह –\nतस्यापीति ।\nएतत्कर्मेत्यभक्ष्यभक्षणोक्तिः ।\n\nननु ज्ञानिनो यथेष्टचेष्टाऽत्रानुज्ञायते । मैवम् । सर्वान्नानुमतिश्चेत्यादिन्यायविरोधादित्याह –\nज्ञानेति ।\n\nतस्मिन्नभिप्राये लिङ्गं दर्शयति –\nप्रद्राणकेति ।\nचाक्रायणे प्रद्राणकशब्दप्रयोगात्परमापदमापन्नः सन्कुल्माषानुच्छिष्टान्भक्षितवानिति प्रतिभाति । तथा च ज्ञानिनो यथेष्टाचारे प्रमाणाभावादनेकप्रमाणविरोधाच्च नासावत्र विवक्षित इत्यर्थः ॥ ४ ॥",
+      "englishExplanation": "Expounding 1.10.4 (the basis for Brahmasūtra 3.4.28), Ānandagiri carefully guards against antinomian misreading: Ūṣasti ate polluted remnant food solely under mortal peril ('jīvita-sandeham āpannasya') to preserve a life dedicated to knowledge, dharma, and helping others—refusing remnant water where clean water remained available, and proving from the word 'pradrāṇaka' that unbridled license for a knower is never sanctioned."
+  },
+  "ch-1-10-5": {
+      "id": "tika-anandagiri-ch-1-10-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "स्त्रीस्वाभाव्यं पत्युराज्ञाकरणम् , सङ्ग्रहशीलत्वं वा । अत एवाग्रे दृश्यते ते ॥ ५ ॥",
+      "englishExplanation": "In 1.10.5, Ānandagiri notes the virtuous wifely deference and provident thrifty nature shown by Ūṣasti's wife in respectfully storing the remaining beans rather than discarding them."
+  },
+  "ch-1-10-6": {
+      "id": "tika-anandagiri-ch-1-10-6",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.6 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.६)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "तस्याः कर्म कुल्माषाणां परिरक्षणम् , यक्ष्यतीति कस्मान्नोक्तं तत्राऽऽह –\nयजमानत्वादिति ।\nराज्ञो यजमानत्वद्यागफलस्याऽऽत्मगामित्वाद्यक्ष्यत इत्यात्मनेपदं प्रयुक्तमित्यर्थः ।\n\nअन्येषामुपद्रष्टृत्वसम्भवे कुतस्त्वामेव राजा मानयिष्यतीत्याशङ्क्याऽऽह –\nस चेति ॥ ६ ॥",
+      "englishExplanation": "On 1.10.6, Ānandagiri explains the grammatical Ātmanepada 'yakṣyate' (used because the sacrificial fruit accrues to the king as Yajamāna) and clarifies how Ūṣasti expects the king to honor him with all priestly offices."
+  },
+  "ch-1-10-7": {
+      "id": "tika-anandagiri-ch-1-10-7",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.7 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.७)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "हन्तेत्यन्नलेशलाभश्चेदेवं धनलब्धिद्वारा जीवनहेतुरित्यर्थः ॥ ७ ॥",
+      "englishExplanation": "Briefly glossing 1.10.7, Ānandagiri notes that taking the little leftover portion of beans gave Ūṣasti the physical strength needed to reach the sacrifice and win wealth for sustenance."
+  },
+  "ch-1-10-8": {
+      "id": "tika-anandagiri-ch-1-10-8",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.8 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.८)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "राज्ञो यज्ञस्तत्रेत्युच्यते । उद्गातुरेकत्वे कुतो बहूक्तिरित्याशङ्क्याऽऽह –\nउद्गातृपुरुषानिति ।\nस्तुवन्त्यस्मिन्निति सप्तम्या सम्वाददेशो वा निर्दिश्यते ॥ ८ ॥",
+      "englishExplanation": "In 1.10.8, Ānandagiri clarifies why plural 'udgātṝn' is used despite there being one principal Udgātṛ (referring to all the Sāman priests—Prastotṛ, Udgātṛ, Pratihartṛ) and parses 'āstāva' as the sacrificial enclosure where praise is sung."
+  },
+  "ch-1-10-9": {
+      "id": "tika-anandagiri-ch-1-10-9",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.9 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.९)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "किमर्थमामन्त्रणं तदाह –\nअभिमुखीकरणायेति ।\nविदुषः समीपे देवतामविद्वान्प्रस्तोष्यसि चेन्मूर्धा ते विपतिष्यतीत्यग्रे सम्बन्धः ।\n\nनन्वविद्वान्निन्दाया विवक्षितत्वाद्विद्वत्समीपवचनमकिञ्चित्करमिति चेन्नात्याह –\nतत्परोक्षेऽपीति ।\nतस्येत्यवद्वान्प्रस्तोतोच्यते ।\n\nमा भूत्कर्ममात्रविदां कर्मण्यधिकार इति चेन्नेत्याह –\nतच्चेति ।\nतेनोभौ कुरुत इत्यादिश्रुताविति शेषः ।\n\nअविदुषामपि कर्माधिकारे हेत्वन्तरमाह –\nदक्षिणेति ।\n\nतदेव व्यतिरेकद्वारा स्फोरयति –\nअनधिकारे चेति ।\nतस्यैव समुच्चयफलत्वादित्यर्थः ।\n\nननु दक्षिणमार्गस्य वापीकूपतटाकादिस्मार्तकर्मप्रयुक्तत्वाद्वैदिके कर्मणि विद्वानेवाधिक्रियते नेत्याह –\nन चेति ।\n\nयज्ञेन दानेन लोकाञ्जयन्तीति वैदिककर्मनिष्ठानामज्ञानामेव दक्षिणमार्गश्रवणादिति हेतुमाह –\nयज्ञेनेति ।\n\nइतश्चाविदुषां विद्वत्समीपे कर्माधिकारो नास्तीत्याह –\nतथोक्तस्येति ।\nदेवताविज्ञानशून्यस्य ते मूर्धा विपतिष्यतीत्यनेन प्रकारेण मयोक्तस्य मूर्धा व्यपतिष्यदिति विशेषश्रवणाद्विद्वत्समीपे तदनुज्ञामन्तरेण कर्म कुर्वतोऽपराधित्वात्तस्य कर्मण्यनधिकार एवेत्यर्थः ।\n\nविद्वदसमीपे पुनरविदुषोऽपि कर्मण्यधिकारोऽस्तीत्याह –\nन सर्वत्रेति ।\nअग्निहोत्रादौ श्रौते कर्मणि स्मार्तेषु च वापीकूपतटाकादिकर्मस्वध्ययनजपादिषु च विद्वत्सन्निधिमन्तरेणापि सर्वस्मिन्काले कर्ममात्रविदो नाधिकारोऽस्तीत्यशक्यं वक्तुमित्यर्थः ।\n\nतत्र हेतुमाह –\nअनुज्ञेति ।\nभगवन्तं वा अहं विविदिषाणीत्यादिना राज्ञा स्वकीयकर्मनिर्वर्तने प्रार्थनादर्शनादेत एव मया समतिसृष्टाः स्तुवतामिति चानुज्ञोपलम्भादस्त्येवाविदुषामपि कर्मण्यधिकार इत्यर्थः ।\n\nउक्तमर्थमुपसंहरति –\nकर्ममात्रेति ।\nविद्वत्समीपे तदनुज्ञामलब्ध्वा नास्ति कर्मानुष्ठानमित्येतन्निगमयितुमितिशब्दः ।\n\nमूर्धा ते विपतिष्यतीत्येतदन्तं प्रस्तोतृविषयं वाक्यं व्याख्यातमित्यनुवदति –\nमूर्धेति ॥ ९ ॥",
+      "englishExplanation": "Unpacking 1.10.9 in detail, Ānandagiri resolves a crucial Mīmāṁsā-Vedānta question: does ignorance of the presiding deity disqualify ordinary ritualists everywhere? Citing Pitṛyāna texts ('yajñena dānena') and 'tathoktasya mayā', he proves that ritualists who know only the rite retain competence in general Śrauta/Smārta duties and even in presence of a knower when duly permitted by him."
+  },
+  "ch-1-10-10-11": {
+      "id": "tika-anandagiri-ch-1-10-10-11",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.10.10–11 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१०.१०–११)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "तृष्णीमित्यस्यार्थमाह –\nअन्यच्चेति ।\n\nतत्र हेतुमाह –\nअर्थित्वादिति ।\nतत्तद्देवताविषयविज्ञानार्थित्वेन कर्मान्तरमकुर्वन्तश्चाक्रायणाभिमुखाः स्थिता इत्यर्थः ॥ १० – ११ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्ययस्य दशमः खण्डः ॥",
+      "englishExplanation": "Glosses the silent pause of the three priests in 1.10.10–11: 'tūṣṇīm' means refraining from every other act out of earnest desire to learn the true presiding deities from Ūṣasti Cākrāyaṇa."
+  },
+  "ch-1-11-1": {
+      "id": "tika-anandagiri-ch-1-11-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: एकादशः खण्डः\n\nअथ हैनमित्यादि व्याकरोति –\nअथेति ।\nप्रस्तोतृप्रभृतीनां तूष्णीम्भावादिति शेषः ॥ १ ॥",
+      "englishExplanation": "Opening Khaṇḍa 11 (1.11.1), Ānandagiri links 'atha' to the sudden silence of the Prastotṛ and fellow priests, prompting the royal patron to approach Ūṣasti respectfully."
+  },
+  "ch-1-11-2": {
+      "id": "tika-anandagiri-ch-1-11-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "चाक्रायणस्य वचनमङ्गीकरोति –\nसत्यमिति ।\n\nअङ्गीकारमेव स्फोरयति –\nएवमिति ।\nआर्त्विज्यैरित्यस्य व्याख्यानमृत्विक्कर्मभिरिति । तदर्थमिति यावत् ।\n\nयदि मामार्त्विज्यार्थमनुसंहितवानसि किमितीमानन्यान्वृतवानित्याशङ्क्याऽऽह –\nअन्विष्येति ॥ २ ॥",
+      "englishExplanation": "In 1.11.2, Ānandagiri clarifies the king's candid acknowledgment of Ūṣasti's eminence, glossing 'ārtvijyaiḥ' as 'for the sake of priestly duties' and explaining that others were appointed only after searching in vain for him."
+  },
+  "ch-1-11-3": {
+      "id": "tika-anandagiri-ch-1-11-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "एवं गते किमधुना कर्तव्यमित्याशङ्क्याऽऽह –\nअद्यापीति ।\n\nचाक्रायणानुमतिं श्रुत्वा किमिदमिति व्याकुलितेषु प्रस्तोतृप्रभृतीषु ब्रूते –\nकिन्त्विति ।\nउभयानुमत्यपेक्षयाऽनन्तर्यम् ।\n\nममालाभेनामीषां वृतत्वस्य निवृत्त्यवस्थायामित्याह –\nतर्हीति ।\n\nअनुज्ञाताः सन्तः प्रस्तोत्रादयः स्तुतिं कुर्वतामित्याह –\nस्तुवतामिति ।\n\nअस्त्वेवं त्वदर्थं पुनर्मया किं विधेयमित्याशङ्क्याऽऽह –\nत्वया त्विति ॥ ३ ॥",
+      "englishExplanation": "On 1.11.3, Ānandagiri traces the magnanimous compromise: to calm the already-chosen priests' agitation while securing both parties' consent, Ūṣasti permits them to chant with his blessing, stipulating only equal honorarium from the king."
+  },
+  "ch-1-11-4": {
+      "id": "tika-anandagiri-ch-1-11-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "यजमानं प्रत्युषस्तिप्रोक्तं वचः श्रुत्वाऽनन्तरमेनमुषस्ति प्रस्तोता त्यक्तव्याकुलत्वः शिष्यत्वेनोपसन्नवानित्याह –\nअथेति ।\n\nउपगतिप्रकारमभिनयति –\nप्रस्तोतरिति ॥ ४ ॥",
+      "englishExplanation": "In 1.11.4, Ānandagiri notes the Prastotṛ's relieved transition from anxiety to humble discipleship as he approaches Ūṣasti with his verbatim warning on his lips."
+  },
+  "ch-1-11-5": {
+      "id": "tika-anandagiri-ch-1-11-5",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.5 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.५)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "प्रतिवचनमादाय प्रशब्दसामान्यं गृहीत्वा तात्पर्यमाह –\nपृष्ट इति ।\n\nकथमिह प्राणशब्दार्थो निश्चीयतामित्याशङ्क्य ’अत एव प्राण’ इति न्यायेनाऽऽह –\nकथमिति ।\nप्राणात्मनैव संविशन्तीति पूर्वेण सम्बन्धः । प्राणशब्दार्थस्य परमात्मत्वेन निर्णीतत्वमतःशब्दार्थः । चेच्छब्दार्थो यदीत्युक्तः । मया तथोक्तस्य मूर्धा ते विपतिष्यतीत्येवमुक्तस्य तव तत्काले स्वापराधावस्थायां मूर्धा व्यपतिष्यदेवेति योजना । प्रमादस्य महतस्त्वया परिहृतत्वादित्यतःशब्दार्थः ॥ ५ ॥",
+      "englishExplanation": "Commenting on 1.11.5 (alluding to Brahmasūtra 1.1.23 'Ata eva prāṇaḥ'), Ānandagiri highlights the phonetic link between 'pra-' (Prastāva) and 'Prāṇa', explains that Prāṇa here signifies Paramātman—the sole source and dissolution-ground of all beings—and shows how Ūṣasti confirms that his timely warning averted fatal error."
+  },
+  "ch-1-11-6": {
+      "id": "tika-anandagiri-ch-1-11-6",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.6 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.६)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": CHANDOGYA_1_11_6_7_TIKA,
+      "englishExplanation": "Covering 1.11.6–7 together in Ānandagiri's Ṭīkā: just as 'pra-' linked Prastāva to Prāṇa, 'ut-' ('uccaiḥ') links Udgītha to Āditya (the Sun), with 'ataḥ' recalling that same phonetic-cosmic correspondence."
+  },
+  "ch-1-11-7": {
+      "id": "tika-anandagiri-ch-1-11-7",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.7 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.७)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": CHANDOGYA_1_11_6_7_TIKA,
+      "englishExplanation": "Covering 1.11.6–7 together in Ānandagiri's Ṭīkā: just as 'pra-' linked Prastāva to Prāṇa, 'ut-' ('uccaiḥ') links Udgītha to Āditya (the Sun), with 'ataḥ' recalling that same phonetic-cosmic correspondence."
+  },
+  "ch-1-11-8": {
+      "id": "tika-anandagiri-ch-1-11-8",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.8 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.८)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "एवमेव प्रस्तोतृवद्दुगातृवच्चेत्यर्थः । ऋत्विग्भ्यां प्रस्तावोद्गीथदेवतयोर्विज्ञानानन्तर्यमथशब्दार्थः ॥ ८ ॥",
+      "englishExplanation": "In 1.11.8, Ānandagiri notes that the Pratihartṛ approaches identically to the Prastotṛ and Udgātṛ, with 'atha' marking immediate succession after the instruction on the first two deities."
+  },
+  "ch-1-11-9": {
+      "id": "tika-anandagiri-ch-1-11-9",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.11.9 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.११.९)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "कथमन्नस्य प्रतिहारत्वं तदाह –\nसर्वाणीति ।\nतां चेदविद्वानित्याद्यन्यदित्युच्यते । तथोक्तस्य ममेत्येतदन्तमिति शेषः ।\n\nकीदृगुपासनमस्मिन्प्रकरणे विवक्षितमित्याशङ्क्याऽऽह –\nप्रस्तावेति ।\n\nउपास्तित्रयस्य फलं दर्शयति –\nप्राणादीति ॥ ९ ॥\nइति श्रीमदानन्दगिरिटीकायां प्रथमाध्यायस्यैकादशः खण्डः ॥",
+      "englishExplanation": "Concluding Khaṇḍa 11 on 1.11.9, Ānandagiri explains how Food (Anna) corresponds to Pratihāra because all beings draw food unto themselves to live, summarizes the unified threefold upāsanā of Prastāva–Udgītha–Pratihāra as Prāṇa–Āditya–Anna, and states their fruit (identification with those deities or ritual enrichment)."
+  },
+  "ch-1-12-1": {
+      "id": "tika-anandagiri-ch-1-12-1",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.12.1 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१२.१)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "आनन्दगिरिटीका (छान्दोग्य)\nप्रथमोऽध्यायः: द्वादशः खण्डः\n\nपूर्वोत्तरखण्डयोः सङ्गतिं दर्शयन्नुपासनान्तरं प्रस्तौति –\nअतीत इति ।\nअन्नलाभस्यापेक्षितत्वमतःशब्दार्थः ।\n\nप्रकारान्तरेणोद्गीथोपासनमन्नकामस्य प्रस्तुत्य प्रतिपत्तिसौकर्यार्थमाख्यायिकामादत्ते –\nतत्तत्रेति ।\nन केवलं दल्भस्यापत्यं किन्तु मित्रायाश्चेति चार्थः । न च सा दल्भस्य पत्नीति युक्तम् । तथा सति मैत्रेयपदस्य वैयर्थ्यात् । पत्न्यन्तरापत्यत्वव्यावृत्त्यर्थमिति चेन्न । प्रयोजनाभावात् ।\n\nनन्वत्र वाशब्दाद्द्वावृषी विवक्षिताविति चेन्नेत्याह –\nवाशब्द इति ।\n\nकथं पुनर्दल्भ्यस्यापत्यं बकस्तदभार्याया मित्रायाश्चापत्यं भवितुमुत्सहते तत्राऽऽह –\nद्व्यामुष्यायणो हीति ।\nचैकितायनो दाल्भ्य इत्यत्रोक्तमेतदिति सूचयितुं हिशब्दः ।\n\nउदितानुदितहोमवत्केषाञ्चिद्दृष्ट्या बकोऽसावन्येषां ग्लाव इत्येकस्मिन्नपि विकल्पो भविष्यति नेत्याह –\nवस्तुविषय इति ।\n\nकथं पुनर्विना मानमेकस्यैव द्विनामत्वाद्यङ्गीक्रियते तत्राऽऽह –\nद्विनामेति ।\nइत्यादिवाक्यं स्मृतिरूपं धर्मशास्त्रे प्रसिद्धमित्यर्थः ।\n\nद्विगोत्रत्वमेकस्य लोकेऽपि प्रसिद्धमित्याह –\nदृश्यते चेति ।\n\nयतः सुतो जायते येन चायं धर्मतो गृह्यते तयोरुभयोरित्याह –\nउभय इति ।\n’उभयोरप्यसावृक्थी पिण्डदाता च धर्मतः’ इति स्मरन्तीत्यर्थः ।\n\nदाल्भ्यादन्यो मैत्रेय इत्यङ्गीकृत्याऽऽह –\nउद्गीथ इति ।\nतदुपास्तौ तात्पर्यमृषावनादरे हेतुः । तस्मादृषित्रयमृषिद्वयं वा विवक्षितमित्यर्थः । पक्षान्तरद्योतनार्थो वाशब्दः ।\n\nश्रौतो वाशब्दस्तर्हि किमर्थमित्याशङ्क्य पाठादन्यत्र तस्य फलमित्याह –\nवाशब्द इति ।\n\nमैत्रेयान्तं वाक्यं व्याख्याय स्वाध्यायमित्यादि व्याचष्टे –\nस्वाध्यायमिति ।\n\nयदुक्तमृषिरेको बकादिशब्दैरुच्यत इति तत्र लिङ्गमाह –\nउद्वव्राजेति ।\n\nशुनामुद्गीथः श्वोद्गीथस्तत्कालस्य प्रतिपालनं प्रतीक्षणमृषेर्दृश्यते तेषां चोद्गानमन्नार्थं तदृषेरपि स्वाध्यायकरणं तदर्थमित्याह –\nश्वोद्गीथेति ।\n\nयथोक्तार्थवाचिशब्दाभावेऽपि सामर्थ्यादयमर्थो भातीत्याह –\nअभिप्राय इति ॥ १ ॥",
+      "englishExplanation": "Opening Khaṇḍa 12 (1.12.1), Ānandagiri connects the hunger theme of Khaṇḍa 10–11 to the Śauva Udgītha (food-procuring chant) and meticulously establishes—against the claim that 'vā' denotes two separate sages—that Baka Dālbhya and Glāva Maitreya are two names/lineages (dvyāmuṣyāyaṇa) of a single sage who went out for Vedic study to obtain food."
+  },
+  "ch-1-12-2": {
+      "id": "tika-anandagiri-ch-1-12-2",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.12.2 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१२.२)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "तस्मा इत्यादि व्याचष्टे –\nस्वाध्यायेनेति ।\nक्षुल्लकाः क्षुद्रकाः शिशव इति यावत् । श्वेतः श्वा कश्चिदृषिर्देवता वा ।\n\nअन्ये च श्वानो देवता ऋषयो वेत्युक्तम् सम्प्रति विवक्षितं पक्षमाह –\nमुख्येति ।\nतमूचुरिति सम्बन्धः ।\n\nतानेव विशिनष्टि –\nप्राणमन्विति ।\n\nमुख्यप्राणसहितवागादिग्रहे हेतुमाह –\nस्वाध्यायेति ।\nअन्यथा वाक्यमनिर्धारितार्थं स्यादिति भावः ।\n\nकिमित्यन्नं भवद्भ्यो मया सम्पाद्यते न हि भवतामभोक्तॄणां तेन कृत्यमस्तीत्याशङ्क्य त्वन्निष्ठचेतनद्वारेणास्माकमपि भोगसिद्धेर्मैवमित्याह –\nअशनायाम वा इत्यादिना ॥ २ ॥",
+      "englishExplanation": "In 1.12.2, Ānandagiri clarifies the identity of the white dog and the smaller dogs: whether regarded as deities/sages or specifically as Mukhya Prāṇa accompanied by the sense-organs (vāgādi), they depend upon food through the conscious being and appear in canine guise out of grace for Baka's austerity."
+  },
+  "ch-1-12-3": {
+      "id": "tika-anandagiri-ch-1-12-3",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.12.3 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१२.३)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "किमिति प्रातःकालप्रतीक्षणं कृतं तत्राऽऽह –\nप्रातरिति ।\nउद्गानस्येति शेषः ।\n\nप्रातःकालप्रतीक्षणकरणे कारणान्तरमाह –\nअन्नस्येति ।\nतस्य वृष्टिद्वाराऽन्नदत्वं द्रष्टव्यम् ।\n\nतद्धेत्यादि व्याचष्टे –\nतत्तत्रेति ।\nऋषेरन्नकामत्वमितोऽवगतम् ॥ ३ ॥",
+      "englishExplanation": "On 1.12.3, Ānandagiri explains why the assembly is set for early morning—both as the proper time for morning chanting and because Savitṛ (the Sun), the bestower of food via rainfall, turns favorably at dawn—confirming Baka's desire for food."
+  },
+  "ch-1-12-4": {
+      "id": "tika-anandagiri-ch-1-12-4",
+      "name": "Ānandagiri-Ṭīkā on Chāndogya 1.12.4 Bhāṣya (आनन्दगिरिटीका)",
+      "devanagariName": "आनन्दगिरिटीका (१.१२.४)",
+      "author": "Śrīmad Ānandagiri / Ānandajñāna (श्रीमदानन्दज्ञानः)",
+      "century": "13th Century CE",
+      "tradition": "Śāṅkara-Bhāṣya-Ṭīkā (Śuddhānanda Paramparā)",
+      "mulaExtract": "ते हेत्यादि व्याकरोति –\nते श्वान इति ।\nसमक्षमाससृपुरिति सम्बन्धः । उद्गातृपुरुषा इत्यध्वर्युप्रमुखा यजमानपर्यन्ता गृहन्ते । अन्योन्यं संलग्नाः सर्पन्तीति शेषः ॥ ४ ॥",
+      "englishExplanation": "In 1.12.4, Ānandagiri clarifies the syntax 'samakṣam āsasṛpuḥ' and explains that 'udgātṛpuruṣāḥ' extends inclusively from the Adhvaryu down to the Yajamāna, gliding linked together just like priests entering the Bahiṣpavamāna chant."
   }
 };

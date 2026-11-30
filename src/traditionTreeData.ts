@@ -892,6 +892,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "prakarana",
       granthaId: "jivanmuktiviveka",
     },
+    {
+      id: "adv-drgdrsyaviveka",
+      sanskritTitle: "दृग्दृश्यविवेकः",
+      iastTitle: "Dṛgdṛśyavivekaḥ",
+      author: "Śrī Bhāratī Tīrtha Svāmī",
+      century: "14th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "prakarana",
+      granthaId: "drgdrsyaviveka",
+    },
     { id: "adv-pancadasi", sanskritTitle: "पञ्चदशी", iastTitle: "Pañcadaśī", author: "Swāmī Vidyāraṇya", century: "14th Century CE", nodeKind: "prakarana" },
     { id: "adv-naiskarmyasiddhi", sanskritTitle: "नैष्कर्म्यसिद्धिः", iastTitle: "Naiṣkarmyasiddhiḥ", author: "Sureśvarācārya", century: "8th–9th Century CE", nodeKind: "prakarana" },
     {

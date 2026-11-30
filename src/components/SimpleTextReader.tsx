@@ -245,6 +245,7 @@ export default function SimpleTextReader({
       "advaitarasamanjari",
       "vedantasara",
       "jivanmuktiviveka",
+      "drgdrsyaviveka",
       "vedantaparibhasa",
       "advaitasiddhi",
       "taptacakrankanavidhvamsanam",
