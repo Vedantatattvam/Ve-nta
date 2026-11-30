@@ -239,6 +239,9 @@ export default function SimpleTextReader({
       "kaupinapancakam",
       "jivanmuktanandalahari",
       "dasaslokistuti",
+      "dhanyastakam",
+      "nirgunamanasapuja",
+      "nirvanamanjari",
     ];
     const postSankaraPrakaranaIds = [
       "advaitamakaranda",

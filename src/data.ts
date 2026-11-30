@@ -27,6 +27,9 @@ import { ATMABODHA_GRANTHA } from "./atmabodhaData";
 import { UPADESASAHASRI_GRANTHA } from "./upadesasahasriData";
 import { KAUPINAPANCAKAM_GRANTHA } from "./kaupinapancakamData";
 import { JIVANMUKTANANDALAHARI_GRANTHA } from "./jivanmuktanandalahariData";
+import { DHANYASTAKAM_GRANTHA } from "./dhanyastakamData";
+import { NIRGUNAMANASAPUJA_GRANTHA } from "./nirgunamanasapujaData";
+import { NIRVANAMANJARI_GRANTHA } from "./nirvanamanjariData";
 import { TATTVABODHA_GRANTHA } from "./tattvabodhaData";
 import { TATTVOPADESA_GRANTHA } from "./tattvopadesaData";
 import { DASASLOKI_GRANTHA } from "./dasaslokiData";
@@ -154,6 +157,9 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   KAUPINAPANCAKAM_GRANTHA,
   JIVANMUKTANANDALAHARI_GRANTHA,
   DASASLOKISTUTI_GRANTHA,
+  DHANYASTAKAM_GRANTHA,
+  NIRGUNAMANASAPUJA_GRANTHA,
+  NIRVANAMANJARI_GRANTHA,
   VEDANTASARA_GRANTHA,
   JIVANMUKTIVIVEKA_GRANTHA,
   DRGDRSYAVIVEKA_GRANTHA,

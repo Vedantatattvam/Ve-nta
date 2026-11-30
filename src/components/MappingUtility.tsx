@@ -712,6 +712,9 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         "kaupinapancakam",
         "jivanmuktanandalahari",
         "dasaslokistuti",
+        "dhanyastakam",
+        "nirgunamanasapuja",
+        "nirvanamanjari",
       ]),
     []
   );
