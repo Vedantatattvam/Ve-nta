@@ -7,7 +7,7 @@ interface LogoEmblemProps {
   alt?: string;
 }
 
-const FALLBACK_SOURCES = [logoPng, "/logo.png", "/logo.svg"] as const;
+const FALLBACK_SOURCES = ["/logo.png", logoPng, "/logo.svg"] as const;
 
 export default function LogoEmblem({
   className = "w-20 h-20",
@@ -22,7 +22,7 @@ export default function LogoEmblem({
         viewBox="0 0 120 100"
         role="img"
         aria-label={alt}
-        className={`select-none inline-block ${className}`}
+        className={`select-none inline-block shrink-0 ${className}`}
         style={size ? { width: size, height: size } : undefined}
       >
         <g fill="none" stroke="#C59B27" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round">
@@ -52,9 +52,11 @@ export default function LogoEmblem({
     <img
       src={FALLBACK_SOURCES[sourceIndex]}
       alt={alt}
-      className={`object-contain select-none inline-block ${className}`}
+      width={size ?? 452}
+      height={size ?? 370}
+      className={`object-contain select-none inline-block shrink-0 ${className}`}
       style={size ? { width: size, height: size } : undefined}
-      referrerPolicy="no-referrer"
+      decoding="async"
       onError={() => {
         setSourceIndex((prev) => prev + 1);
       }}
