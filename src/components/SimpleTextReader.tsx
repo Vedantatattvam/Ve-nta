@@ -5,7 +5,6 @@ import { TraditionTreeNode } from "../traditionTreeData";
 import { getBhashyasForVerse } from "../bhashyaData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { useAuthProofread } from "../context/AuthProofreadContext";
-import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
 import { applyDocumentSeo, getSimpleSeoMetadata } from "../utils/seoMetadata";
 import LogoEmblem from "./LogoEmblem";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
@@ -25,8 +24,7 @@ import {
   Quote,
   ArrowRight,
   ArrowLeft,
-  GitFork,
-  ExternalLink
+  GitFork
 } from "lucide-react";
 
 interface SimpleTextReaderProps {
@@ -1380,41 +1378,15 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
         </main>
       )}
 
-      {/* Simple Mode Footer with Other Repositories */}
+      {/* Clean Minimal Simple Mode Footer */}
       <footer className="max-w-5xl mx-auto px-4 sm:px-6 pb-10 pt-6 mt-6 border-t border-[#bf953f]/30">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FAF5EC] border border-[#bf953f]/35 rounded-xl p-3 sm:p-4">
-          <div className="flex items-center gap-2">
-            <Library className="w-4 h-4 text-[#8c6011] shrink-0" />
-            <div>
-              <div className="font-serif font-bold text-xs text-[#2D2319]">
-                Other Repositories
-              </div>
-              <div className="text-[10px] font-serif text-[#8c6011]">
-                {transliterate("अन्यानि ज्ञानकोश-मञ्चानि", activeLipi)} • Sister Initiatives
-              </div>
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            {SISTER_REPOSITORIES.map((repo) => (
-              <a
-                key={repo.id}
-                href={repo.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#FFFDF9] hover:bg-[#FAF1E2] border border-[#bf953f]/40 hover:border-[#8c6011] transition text-xs"
-                title={`${repo.name} (${repo.domain}) — ${repo.subtitle}`}
-              >
-                <span className="font-serif font-bold text-[#2D2319] group-hover:text-[#8c6011]">
-                  {repo.name}
-                </span>
-                <span className="font-mono text-[10px] text-[#735013]">
-                  ({repo.domain})
-                </span>
-                <ExternalLink className="w-3 h-3 text-[#8c6011]" />
-              </a>
-            ))}
-          </div>
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#6e5842]">
+          <span className="font-serif">
+            <strong className="text-[#8c6011]">vedāntatattvaṁ</strong> • Simple Sacred Text Reader
+          </span>
+          <span className="font-mono text-[11px] text-[#735d45]">
+            © 2026 VedantaTattvam.com
+          </span>
         </div>
       </footer>
     </div>

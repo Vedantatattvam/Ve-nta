@@ -94,10 +94,12 @@ export default function App() {
   // 2. "simple" - Distraction-free version with only the text selection dropdown and pure main text
   const [siteVersion, setSiteVersion] = useState<"scholarly" | "simple">(() => {
     if (typeof window !== "undefined") {
-      const saved = localStorage.getItem("vedanta_site_version");
-      if (saved === "simple" || saved === "scholarly") return saved;
       const hash = window.location.hash || "";
       if (hash.includes("mode=simple") || hash.includes("/simple")) return "simple";
+      const isLandingHash = !hash || hash === "#" || hash === "#/" || hash === "#/home";
+      if (isLandingHash) return "scholarly";
+      const saved = localStorage.getItem("vedanta_site_version");
+      if (saved === "simple" || saved === "scholarly") return saved;
     }
     return "scholarly";
   });

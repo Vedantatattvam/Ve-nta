@@ -274,8 +274,8 @@ function buildUniformTraditionTree(spec: UniformTraditionSpec): TraditionTreeNod
 const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
   rootId: "advaita-root",
   prefix: "adv",
-  sanskritTitle: "अद्वैतशारदा (शाङ्कराद्वैतम्)",
-  iastTitle: "Advaita Śāradā (Śāṅkarādvaita Vedānta)",
+  sanskritTitle: "शाङ्कराद्वैतम्",
+  iastTitle: "Śāṅkarādvaita",
   author: "Ādi Śaṅkarācārya & Lineage",
   englishSubtitle: "Kevalādvaita Sampradāya (Vivartavāda)",
   paramparaId: "advaita",
