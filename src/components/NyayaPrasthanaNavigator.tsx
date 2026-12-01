@@ -453,7 +453,7 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
             {/* Mūla Text and Transliteration */}
             <div className="bg-[#FAF7F0] border-l-4 border-[#8c6011] p-4 rounded-r-xl space-y-2.5">
               <div 
-                className="text-lg sm:text-xl font-bold font-devanagari font-indic text-[#2D2319] tracking-wide"
+                className="text-lg sm:text-xl font-bold font-devanagari font-indic text-[#2D2319]"
                 style={{ fontFamily: activeLipi === "devanagari" ? "'Tiro Devanagari Sanskrit', serif" : undefined }}
               >
                 {transliterate(activeSutra.mulaSanskrit)}

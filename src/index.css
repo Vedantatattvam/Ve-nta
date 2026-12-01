@@ -6,48 +6,54 @@
   font-family: 'Gentium Book Plus';
   font-style: normal;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59pEg.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZFIsrstM.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @font-face {
   font-family: 'Gentium Book Plus';
   font-style: italic;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoGzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZEIsu.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoGzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZELsoqteB0w.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @font-face {
   font-family: 'EB Garamond';
   font-style: normal;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59pEg.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZFIsrstM.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @font-face {
   font-family: 'Cardo';
   font-style: normal;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59pEg.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZFIsrstM.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @font-face {
   font-family: 'Times New Roman';
   font-style: normal;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59pEg.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZFIsrstM.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @font-face {
   font-family: 'Cinzel';
   font-style: normal;
   font-weight: 100 900;
-  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59pEg.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A8E0-A8FF;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/tirodevanagarisanskrit/v7/MCoAzBbr09vVUgVBM8FWu_yZdZkhkg-I0nUlb59ZFIsrstM.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
 }
 
 @theme {
@@ -55,19 +61,26 @@
   --font-serif: "Gentium Book Plus", "EB Garamond", "Cormorant Garamond", "Tiro Devanagari Sanskrit", "Cinzel", "Cardo", "Times New Roman", "Tiro Bangla", serif;
   --font-cardo: "Cardo", "Gentium Book Plus", "EB Garamond", "Times New Roman", "Tiro Devanagari Sanskrit", serif;
   --font-times: "Times New Roman", Times, Georgia, "Tiro Devanagari Sanskrit", serif;
-  --font-devanagari: "Tiro Devanagari Sanskrit", serif;
+  --font-devanagari: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif;
   --font-bengali: "Adarsha Lipi", "AdorshoLipi", "Tiro Bangla", "Noto Serif Bengali", serif;
   --font-bangla: "Adarsha Lipi", "AdorshoLipi", "Tiro Bangla", "Noto Serif Bengali", serif;
   --font-indic: var(--font-indic-active, "Tiro Devanagari Sanskrit", "Tiro Bangla", serif);
 }
 
-/* Indic Script Global Dynamic Font Class */
+/* Indic Script Global Dynamic Font Class — preserve natural cluster shaping without positive letter-spacing */
 .font-indic,
 .indic-text,
 .sanskrit-text,
 [lang="sa"],
 [data-lipi] {
   font-family: var(--font-indic-active, "Tiro Devanagari Sanskrit", "Tiro Bangla", serif);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+:root:not([data-active-lipi="iast"]) .font-indic,
+:root:not([data-active-lipi="iast"]) .indic-text,
+:root:not([data-active-lipi="iast"]) .sanskrit-text {
+  letter-spacing: 0 !important;
 }
 
 body {
@@ -363,8 +376,10 @@ h1, h2, h3, h4, h5, h6, .font-serif, .font-title {
 [data-active-lipi="devanagari"] [class*="indic"],
 [class*="sanskrit"],
 [class*="devanagari"] {
-  font-family: 'Tiro Devanagari Sanskrit', serif !important;
-  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "akhn" 1, "rphf" 1, "blwf" 1, "half" 1, "pstf" 1, "vatu" 1, "cjct" 1;
+  font-family: 'Tiro Devanagari Sanskrit', 'Noto Serif Devanagari', serif !important;
+  /* Never force OpenType Indic tags like "half" globally — let HarfBuzz apply them only inside valid consonant clusters so word-final म् stays full with virama */
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  letter-spacing: 0 !important;
 }
 
 .font-bengali,

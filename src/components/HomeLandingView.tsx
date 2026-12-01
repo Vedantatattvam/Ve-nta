@@ -21,6 +21,7 @@ const ORDERED_PARAMPARA_IDS = [
   "sakta",
   "swaminarayan",
   "neo_vedanta",
+  "practical_vedanta",
   "all",
 ];
 
@@ -50,7 +51,7 @@ export default function HomeLandingView({
         <div className="flex items-center gap-2.5 pt-0.5">
           <span className="w-8 h-[1px] bg-gradient-to-r from-transparent to-[#bf953f]" />
           <span
-            className="font-indic text-base sm:text-lg font-bold text-[#8c6011] tracking-wider"
+            className="font-indic text-base sm:text-lg font-bold text-[#8c6011]"
             style={getTypographyStyle()}
           >
             {transliterate("वन्दे गुरुपरम्पराम्", activeLipi)}
@@ -83,7 +84,7 @@ export default function HomeLandingView({
                   {parampara.label}
                 </div>
                 <div
-                  className="font-indic text-xs text-[#8c6011] truncate mt-0.5"
+                  className="font-indic text-xs text-[#8c6011] leading-normal py-0.5 mt-0.5 break-words"
                   style={getTypographyStyle()}
                 >
                   {transliterate(parampara.sanskritLabel, activeLipi)}

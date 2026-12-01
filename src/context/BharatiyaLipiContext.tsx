@@ -235,8 +235,10 @@ export const BharatiyaLipiProvider: React.FC<{ children: React.ReactNode }> = ({
     if (lineHeight === "loose") lhVal = "2.0";
 
     let lsVal = "normal";
-    if (letterSpacing === "wide") lsVal = "0.025em";
-    if (letterSpacing === "wider") lsVal = "0.05em";
+    if (targetLipi === "iast") {
+      if (letterSpacing === "wide") lsVal = "0.025em";
+      if (letterSpacing === "wider") lsVal = "0.05em";
+    }
 
     return {
       fontFamily: fontInfo.family,

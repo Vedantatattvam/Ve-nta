@@ -16,6 +16,7 @@ import {
   Library,
 } from "lucide-react";
 import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
+import FooterSocialShare from "./FooterSocialShare";
 
 interface SideNavDrawerProps {
   isOpen: boolean;
@@ -24,6 +25,7 @@ interface SideNavDrawerProps {
   onSelectTab: (tab: TabType) => void;
   onOpenGlossary?: () => void;
   onSwitchToSimpleVersion?: () => void;
+  currentTabName?: string;
 }
 
 export default function SideNavDrawer({
@@ -33,6 +35,7 @@ export default function SideNavDrawer({
   onSelectTab,
   onOpenGlossary,
   onSwitchToSimpleVersion,
+  currentTabName,
 }: SideNavDrawerProps) {
   const { transliterate, activeLipi } = useBharatiyaLipi();
   if (!isOpen) return null;
@@ -89,7 +92,7 @@ export default function SideNavDrawer({
 
         {/* Invocation Strip */}
         <div className="px-5 py-2.5 bg-[#FAF1E2] border-b border-[#bf953f]/25 flex items-center justify-between text-xs">
-          <span className="font-serif font-bold text-[#8c6011] tracking-wider">
+          <span className="font-indic font-serif font-bold text-[#8c6011]">
             {transliterate("वन्दे गुरुपरम्पराम्", activeLipi)}
           </span>
           <span className="text-[10px] text-[#6e5842] italic font-serif">
@@ -203,7 +206,7 @@ export default function SideNavDrawer({
                     <span className="font-serif font-black text-sm text-[#2D2319] group-hover:text-[#8c6011] transition-colors">
                       {repo.name}
                     </span>
-                    <span className="text-xs font-serif font-bold text-[#8c6011]">
+                    <span className="font-indic text-xs font-serif font-bold text-[#8c6011]">
                       ({transliterate(repo.sanskritName, activeLipi)})
                     </span>
                   </div>
@@ -217,6 +220,14 @@ export default function SideNavDrawer({
                 <ExternalLink className="w-4 h-4 text-[#8c6011] shrink-0 opacity-70 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>
             ))}
+          </div>
+
+          {/* Vedānta Connect & Share (Drawer Bottom Section) */}
+          <div className="pt-2">
+            <FooterSocialShare
+              variant="drawer"
+              currentTabName={currentTabName || "VedantaTattvam Repository"}
+            />
           </div>
         </div>
 

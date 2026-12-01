@@ -24,6 +24,7 @@ import { CANONICAL_PORTAL_URL, generateQrDataUrl } from "../utils/shareUtils";
 
 interface FooterSocialShareProps {
   currentTabName?: string;
+  variant?: "default" | "drawer";
 }
 
 interface MahavakyaOption {
@@ -76,7 +77,8 @@ const MAHAVAKYAS: MahavakyaOption[] = [
 ];
 
 export default function FooterSocialShare({
-  currentTabName = "Vedānta Scholarly Portal"
+  currentTabName = "Vedānta Scholarly Portal",
+  variant = "default",
 }: FooterSocialShareProps) {
   const [selectedMahavakya, setSelectedMahavakya] = useState<MahavakyaOption>(MAHAVAKYAS[2]); // Tat Tvam Asi
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -162,10 +164,20 @@ export default function FooterSocialShare({
       {/* Sleek, Compact Social & Scholarly Share Hub */}
       <div
         id="footer-social-hub"
-        className="w-full bg-[#FAF5EC] border border-[#bf953f]/35 rounded-xl p-2.5 sm:p-3 shadow-xs relative overflow-hidden text-xs"
+        className={`w-full border border-[#bf953f]/35 shadow-xs relative overflow-hidden text-xs ${
+          variant === "drawer"
+            ? "bg-[#FFFDF9] rounded-2xl p-3"
+            : "bg-[#FAF5EC] rounded-xl p-2.5 sm:p-3"
+        }`}
       >
-        {/* Main Single-Row Compact Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-2.5">
+        {/* Main Compact Bar */}
+        <div
+          className={
+            variant === "drawer"
+              ? "flex flex-col items-start gap-2.5"
+              : "flex flex-wrap items-center justify-between gap-2.5"
+          }
+        >
           {/* Left: Compact Branding & Domain Badge */}
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#dfb76c] to-[#8c6011] text-[#FFFDF8] flex items-center justify-center shadow-xs shrink-0">
@@ -288,7 +300,11 @@ export default function FooterSocialShare({
 
         {/* Expandable Optional Drawer for Mahāvākyas & Community */}
         {isExpanded && (
-          <div className="mt-3 pt-2.5 border-t border-[#bf953f]/25 grid grid-cols-1 md:grid-cols-2 gap-3 animate-in fade-in duration-150">
+          <div
+            className={`mt-3 pt-2.5 border-t border-[#bf953f]/25 grid gap-3 animate-in fade-in duration-150 ${
+              variant === "drawer" ? "grid-cols-1" : "grid-cols-1 md:grid-cols-2"
+            }`}
+          >
             {/* Left: Quick Mahāvākya Share */}
             <div className="p-2.5 rounded-lg bg-[#FFFDF8] border border-[#bf953f]/30 space-y-2">
               <div className="flex items-center justify-between">

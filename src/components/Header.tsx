@@ -122,7 +122,7 @@ export default function Header({ onSelectSearchResult }: HeaderProps) {
           <div className="mt-2.5 flex flex-col items-center gap-1">
             <div className="flex items-center gap-2">
               <span className="w-8 h-[1px] bg-gradient-to-r from-transparent to-[#bf953f]" />
-              <span className="font-serif text-base sm:text-lg font-bold text-[#8c6011] tracking-wider">
+              <span className="font-indic font-serif text-base sm:text-lg font-bold text-[#8c6011]">
                 वन्दे गुरुपरम्पराम्
               </span>
               <span className="w-8 h-[1px] bg-gradient-to-l from-transparent to-[#bf953f]" />

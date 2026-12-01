@@ -4,7 +4,6 @@ import Header from "./components/Header";
 import HomeLandingView from "./components/HomeLandingView";
 import TopNavBar from "./components/TopNavBar";
 import { ALL_FACILITIES } from "./components/ToolsFacilitiesMenu";
-import FooterSocialShare from "./components/FooterSocialShare";
 import OcrUtility from "./components/OcrUtility";
 import TranslationUtility from "./components/TranslationUtility";
 import ComparativeCouncilFacility from "./components/ComparativeCouncilFacility";
@@ -49,11 +48,8 @@ import {
   Compass,
   Grid,
   Minimize2,
-  Eye,
-  ExternalLink,
-  Library
+  Eye
 } from "lucide-react";
-import { SISTER_REPOSITORIES } from "./utils/sisterRepositories";
 
 export default function App() {
   const { transliterate, activeLipi } = useBharatiyaLipi();
@@ -765,6 +761,7 @@ export default function App() {
           onSelectTab={handleNavigateToTab}
           onOpenGlossary={() => setIsGlossaryOpen(true)}
           onSwitchToSimpleVersion={() => handleToggleSiteVersion("simple")}
+          currentTabName={currentTabFacility?.title || "VedantaTattvam Repository"}
         />
 
         {/* Student Terminology Index / Glossary Drawer */}
@@ -777,59 +774,9 @@ export default function App() {
         <ProofreadModal onViewHistory={() => handleNavigateToTab("proofread")} />
         <ProfileRegistrationModal />
 
-        {/* Academic Footer with Social Media Sharing Option & Other Repositories (Hidden in Focused Reading Mode) */}
+        {/* Academic Footer (Hidden in Focused Reading Mode) */}
         {!isMappingFocusActive && (
-          <footer className="mt-14 pt-6 border-t border-[#bf953f]/30 space-y-6">
-            {/* Social Media Sharing Option in Footer */}
-            <FooterSocialShare currentTabName={currentTabFacility?.title || "VedantaTattvam Repository"} />
-
-            {/* Other Repositories (Sister Initiatives) */}
-            <div className="bg-[#FAF5EC] border border-[#bf953f]/35 rounded-xl p-3 sm:p-4 shadow-xs">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-[#FAF1E2] border border-[#bf953f]/40 text-[#8c6011] flex items-center justify-center shrink-0">
-                    <Library className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <div className="font-serif font-bold text-xs sm:text-sm text-[#2D2319]">
-                      Other Repositories
-                    </div>
-                    <div className="text-[11px] font-serif text-[#8c6011]">
-                      {transliterate("अन्यानि ज्ञानकोश-मञ्चानि", activeLipi)} • Our Sister Scholarly Initiatives
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-2.5">
-                  {SISTER_REPOSITORIES.map((repo) => (
-                    <a
-                      key={repo.id}
-                      href={repo.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group flex items-center gap-2 px-3 py-2 rounded-xl bg-[#FFFDF9] hover:bg-[#FAF1E2] border border-[#bf953f]/40 hover:border-[#8c6011] transition shadow-2xs"
-                      title={`${repo.name} (${repo.domain}) — ${repo.subtitle}`}
-                    >
-                      <div className="text-left">
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-serif font-bold text-xs text-[#2D2319] group-hover:text-[#8c6011] transition-colors">
-                            {repo.name}
-                          </span>
-                          <span className="text-[10px] font-serif text-[#8c6011]">
-                            ({transliterate(repo.sanskritName, activeLipi)})
-                          </span>
-                        </div>
-                        <div className="text-[10px] font-mono text-[#6e5842]">
-                          {repo.domain} • {repo.subtitle}
-                        </div>
-                      </div>
-                      <ExternalLink className="w-3.5 h-3.5 text-[#8c6011] shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </div>
-
+          <footer className="mt-14 pt-6 border-t border-[#bf953f]/30">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="flex gap-2.5 items-start max-w-3xl">
                 <Info className="w-5 h-5 text-[#8c6011] shrink-0 mt-0.5" />
