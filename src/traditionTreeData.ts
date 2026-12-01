@@ -478,10 +478,12 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
           sanskritTitle: "बृहदारण्यकोपनिषद्भाष्यम्",
           iastTitle: "Bṛhadāraṇyakopaniṣad-Bhāṣyam",
           author: "Ādi Śaṅkarācārya",
+          century: "8th Century CE",
           paramparaId: "advaita",
           nodeKind: "bhashya",
           commentaryParamparaId: "advaita",
           granthaId: "brhadaranyakopanisad",
+          readerNote: "Complete verbatim Śāṅkarabhāṣya across Adhyāya 1 (Brāhmaṇas 1–6, Upodghāta & 80 Mantras)",
           children: [
             {
               id: "adv-brh-ananda",
