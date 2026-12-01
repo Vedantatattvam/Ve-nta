@@ -1,7 +1,7 @@
 {
   "framework": "vite",
-  "installCommand": "npm install",
-  "buildCommand": "npx vite build",
+  "installCommand": "npm install --include=dev",
+  "buildCommand": "npm run build && npx esbuild server.ts --bundle --platform=node --format=cjs --packages=external --outfile=api/_server.cjs",
   "outputDirectory": "dist",
   "headers": [
     {
@@ -50,7 +50,52 @@
       ]
     },
     {
+      "source": "/favicon.ico",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/favicon.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/favicon-32x32.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/favicon-192x192.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/favicon-512x512.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/apple-touch-icon.png",
       "headers": [
         {
           "key": "Cache-Control",
@@ -87,7 +132,7 @@
       "destination": "/api?route=$1"
     },
     {
-      "source": "/((?!api/|assets/|.*\\..*).*)",
+      "source": "/((?!api/|assets/|images/|favicon|apple-touch-icon|logo\\.|site\\.webmanifest|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]

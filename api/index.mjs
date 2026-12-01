@@ -1,7 +1,10 @@
-import type { Request, Response } from "express";
-import app from "../server";
+import { createRequire } from "node:module";
 
-export default function handler(req: Request, res: Response) {
+const require = createRequire(import.meta.url);
+const serverModule = require("./_server.cjs");
+const app = serverModule.default || serverModule;
+
+export default function handler(req, res) {
   const routeParam = req.query?.route;
   if (typeof routeParam === "string" && routeParam.length > 0 && !req.url.startsWith("/api/")) {
     const cleanRoute = routeParam.replace(/^\/+/, "");

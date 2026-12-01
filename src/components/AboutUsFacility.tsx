@@ -1,6 +1,8 @@
-import React from "react";
+import React, { useState } from "react";
 import { TabType } from "../types";
 import LogoEmblem from "./LogoEmblem";
+import buddhodevPortrait from "../assets/buddhodev-ghosh.png";
+import saibalPortrait from "../assets/saibal-acharya.png";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
 import {
@@ -23,6 +25,41 @@ import {
 
 interface AboutUsFacilityProps {
   onNavigateToTab?: (tab: TabType, payload?: any) => void;
+}
+
+interface PortraitImageProps {
+  sources: readonly string[];
+  alt: string;
+  initials: string;
+}
+
+function PortraitImage({ sources, alt, initials }: PortraitImageProps) {
+  const [sourceIndex, setSourceIndex] = useState(0);
+
+  if (sourceIndex >= sources.length) {
+    return (
+      <div
+        role="img"
+        aria-label={alt}
+        className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#FAF1E2] to-[#EBD5AA] text-[#7A3E00] font-serif font-black text-lg sm:text-xl select-none"
+      >
+        {initials}
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={sources[sourceIndex]}
+      alt={alt}
+      loading="lazy"
+      decoding="async"
+      className="w-full h-full object-cover object-top"
+      onError={() => {
+        setSourceIndex((prev) => prev + 1);
+      }}
+    />
+  );
 }
 
 export default function AboutUsFacility({ onNavigateToTab }: AboutUsFacilityProps) {
@@ -270,10 +307,14 @@ export default function AboutUsFacility({ onNavigateToTab }: AboutUsFacilityProp
           <div className="p-5 rounded-2xl bg-white border border-[#bf953f]/35 space-y-3 shadow-xs">
             <div className="flex items-center gap-4">
               <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden bg-[#FAF1E2] border-2 border-[#bf953f]/50 shadow-sm shrink-0">
-                <img
-                  src="/assets/aistudio/image_4bc167c4.png"
+                <PortraitImage
+                  sources={[
+                    buddhodevPortrait,
+                    "/images/buddhodev-ghosh.png",
+                    "/assets/aistudio/image_4bc167c4.png",
+                  ]}
                   alt="Buddhodev Ghosh"
-                  className="w-full h-full object-cover object-top"
+                  initials="BG"
                 />
               </div>
               <div>
@@ -294,10 +335,14 @@ export default function AboutUsFacility({ onNavigateToTab }: AboutUsFacilityProp
           <div className="p-5 rounded-2xl bg-white border border-[#bf953f]/35 space-y-3 shadow-xs">
             <div className="flex items-center gap-4">
               <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden bg-[#FAF1E2] border-2 border-[#bf953f]/50 shadow-sm shrink-0">
-                <img
-                  src="/assets/aistudio/image_0bb7aab1.png"
+                <PortraitImage
+                  sources={[
+                    saibalPortrait,
+                    "/images/saibal-acharya.png",
+                    "/assets/aistudio/image_0bb7aab1.png",
+                  ]}
                   alt="Dr. Saibal Acharya"
-                  className="w-full h-full object-cover object-top"
+                  initials="SA"
                 />
               </div>
               <div>

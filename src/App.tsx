@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { TabType } from "./types";
 import Header from "./components/Header";
+import HomeLandingView from "./components/HomeLandingView";
 import TopNavBar from "./components/TopNavBar";
 import { ALL_FACILITIES } from "./components/ToolsFacilitiesMenu";
 import FooterSocialShare from "./components/FooterSocialShare";
@@ -58,9 +59,9 @@ export default function App() {
   const { transliterate, activeLipi } = useBharatiyaLipi();
 
   // Initial navigation state parsed from window.location.hash
-  const initialNav = typeof window !== "undefined" ? parseHash(window.location.hash) : { tab: "mapping" as TabType };
+  const initialNav = typeof window !== "undefined" ? parseHash(window.location.hash) : { tab: "home" as TabType };
 
-  const [activeTab, setActiveTab] = useState<TabType>(initialNav.tab || "mapping");
+  const [activeTab, setActiveTab] = useState<TabType>(initialNav.tab || "home");
   const [comparativeCouncilSubTab, setComparativeCouncilSubTab] = useState<"comparative" | "qa">(initialNav.subTab || "comparative");
   const [mappingViewState, setMappingViewState] = useState<{
     subView: "catalog" | "reader" | "compare" | "commentary";
@@ -81,6 +82,7 @@ export default function App() {
   });
   const [bengalScholarId, setBengalScholarId] = useState<number | null>(initialNav.scholarId || null);
   const [earlyThinkerId, setEarlyThinkerId] = useState<string | null>(initialNav.thinkerId || null);
+  const [treeParamparaId, setTreeParamparaId] = useState<string>(initialNav.paramparaId || "all");
 
   // In-memory stack to accurately track back/forward availability and titles
   const [navHistoryStack, setNavHistoryStack] = useState<AppNavState[]>([initialNav]);
@@ -149,7 +151,7 @@ export default function App() {
       const targetState: AppNavState = (e.state && e.state.tab) ? e.state : stateFromHash;
 
       // Restore activeTab
-      setActiveTab(targetState.tab || "mapping");
+      setActiveTab(targetState.tab || "home");
 
       // Restore subTab
       if (targetState.subTab) {
@@ -167,9 +169,10 @@ export default function App() {
         commentaryId: targetState.commentaryId,
       });
 
-      // Restore scholar or thinker modals/selections
+      // Restore scholar, thinker, or tree Parampara scope
       setBengalScholarId(targetState.scholarId || null);
       setEarlyThinkerId(targetState.thinkerId || null);
+      setTreeParamparaId(targetState.paramparaId || "all");
 
       // Close overlays so user returns cleanly to the view
       setIsSideNavOpen(false);
@@ -215,6 +218,7 @@ export default function App() {
       commentaryId: nextState.commentaryId,
       scholarId: nextState.scholarId,
       thinkerId: nextState.thinkerId,
+      paramparaId: nextState.paramparaId,
     };
 
     const currentHash = window.location.hash;
@@ -243,6 +247,7 @@ export default function App() {
     });
     setBengalScholarId(targetState.scholarId || null);
     setEarlyThinkerId(targetState.thinkerId || null);
+    setTreeParamparaId(targetState.paramparaId || "all");
 
     setIsToolsMenuExpanded(false);
     if (targetState.tab !== "mapping") {
@@ -309,6 +314,11 @@ export default function App() {
         chapterId: payload?.chapterId,
         verseId: payload?.verseId,
       };
+    } else if (tab === "tree") {
+      nextState = {
+        tab: "tree",
+        paramparaId: payload?.paramparaId || "all",
+      };
     } else if (tab === "bengal_vedanta" && payload?.scholarId) {
       nextState = {
         tab: "bengal_vedanta",
@@ -342,8 +352,8 @@ export default function App() {
         navigateToState(prev);
       }
     } else {
-      if (activeTab !== "mapping" || mappingViewState.subView !== "catalog") {
-        navigateToState({ tab: "mapping", subView: "catalog" });
+      if (activeTab !== "home") {
+        navigateToState({ tab: "home" });
       }
     }
   };
@@ -354,7 +364,7 @@ export default function App() {
     }
   };
 
-  const canGoBack = navIndex > 0 || (typeof window !== "undefined" && window.history.length > 1) || activeTab !== "mapping" || mappingViewState.subView !== "catalog";
+  const canGoBack = navIndex > 0 || (typeof window !== "undefined" && window.history.length > 1) || activeTab !== "home";
   const canGoForward = navIndex < navHistoryStack.length - 1;
 
   const previousPageTitle = navIndex > 0 ? getFriendlyPageTitle(navHistoryStack[navIndex - 1]) : undefined;
@@ -366,6 +376,7 @@ export default function App() {
     commentaryId: mappingViewState.commentaryId,
     scholarId: bengalScholarId || undefined,
     thinkerId: earlyThinkerId || undefined,
+    paramparaId: treeParamparaId,
   });
 
   const getActiveTabDetails = (tab: TabType) => {
@@ -465,8 +476,8 @@ export default function App() {
         />
       )}
 
-      {/* Sleek Floating Side Edge Arrow Trigger - Unobtrusive and does not hide page content (Hidden in Focused Reading Mode) */}
-      {!isMappingFocusActive && (
+      {/* Sleek Floating Side Edge Arrow Trigger - Unobtrusive and does not hide page content (Hidden on clean Home & Focused Reading Mode) */}
+      {!isMappingFocusActive && activeTab !== "home" && (
         <button
           onClick={() => setIsSideNavOpen(true)}
           type="button"
@@ -478,8 +489,10 @@ export default function App() {
         </button>
       )}
 
-      {/* Main Scholarly Header (Hidden in Focused Reading Mode) */}
-      {!isMappingFocusActive && <Header onSelectSearchResult={handleNavigateToTab} />}
+      {/* Main Scholarly Header is hidden on clean Homepage (Prarambha) and Focused Reading Mode */}
+      {!isMappingFocusActive && activeTab !== "home" && activeTab !== "tree" && (
+        <Header onSelectSearchResult={handleNavigateToTab} />
+      )}
 
       {/* Floating Distraction-Free Sticky Bar when in Focused Reading Mode */}
       {isMappingFocusActive && (
@@ -505,10 +518,14 @@ export default function App() {
       <main className={`mx-auto transition-all duration-300 ${
         isMappingFocusActive 
           ? "max-w-6xl px-2 sm:px-4 md:px-6 pt-3 space-y-4" 
+          : activeTab === "home"
+          ? "max-w-6xl px-3 sm:px-4 md:px-6 pt-4 space-y-6"
+          : activeTab === "tree"
+          ? "max-w-7xl px-3 sm:px-4 md:px-6 pt-5 space-y-6"
           : "max-w-7xl px-3 sm:px-4 md:px-6 space-y-6"
       }`}>
-        {/* 2. Active Facility Primary Banner with Quick Facility Switcher & Collapsible Tools Menu (Hidden in Focused Reading Mode) */}
-        {!isMappingFocusActive && (
+        {/* 2. Active Facility Primary Banner with Quick Facility Switcher & Collapsible Tools Menu (Hidden on Homepage, Tree & Focused Reading Mode) */}
+        {!isMappingFocusActive && activeTab !== "home" && activeTab !== "tree" && (
         <div className="bg-[#FFFDF8] rounded-2xl border border-[#bf953f]/40 shadow-[0_4px_16px_rgba(160,110,20,0.06)] overflow-hidden transition-all">
           <div className="flex flex-wrap items-center justify-between gap-3 p-3.5 sm:p-4">
             <div className="flex items-center gap-3">
@@ -628,10 +645,23 @@ export default function App() {
         {/* 4. Workspace Display Container with smooth fade-in animation on tab switch */}
         <div
           key={activeTab}
-          className="min-h-[500px] animate-in fade-in slide-in-from-bottom-1 duration-300 transition-all ease-out"
+          className={`${activeTab === "home" ? "" : "min-h-[500px]"} animate-in fade-in slide-in-from-bottom-1 duration-300 transition-all ease-out`}
         >
+          {activeTab === "home" && (
+            <HomeLandingView
+              onSelectSearchResult={handleNavigateToTab}
+              onSelectParampara={(paramparaId) =>
+                handleNavigateToTab("tree", { paramparaId })
+              }
+            />
+          )}
           {activeTab === "tree" && (
             <TreeUtility
+              initialScopeId={treeParamparaId}
+              onScopeChange={(scopeId) => {
+                setTreeParamparaId(scopeId);
+                replaceNavHistory({ tab: "tree", paramparaId: scopeId });
+              }}
               onNavigateToTab={handleNavigateToTab}
               onOpenFacilitiesDrawer={() => setIsSideNavOpen(true)}
             />

@@ -26,6 +26,8 @@ import {
 interface TraditionDendrogramTreeProps {
   onOpenGrantha: (granthaId: string, chapterId?: string) => void;
   onNavigateToTab?: (tab: TabType, payload?: any) => void;
+  initialScopeId?: string;
+  onScopeChange?: (scopeId: string) => void;
 }
 
 interface PositionedNode {
@@ -99,9 +101,48 @@ function estimateLabelWidth(
   return Math.min(360, Math.max(125, Math.max(mainLen, subLen) + 24));
 }
 
+function normalizeTreeScopeId(scopeId?: string): string {
+  if (!scopeId) return "all";
+  const aliasMap: Record<string, string> = {
+    vedic_root: "prasthanatrayi",
+    acintyabhedabheda: "acintya",
+    bhedabheda: "dvaitadvaita",
+    saktavisistadvaita: "sakta",
+    aksarapurusottama: "swaminarayan",
+  };
+  const mapped = aliasMap[scopeId] || scopeId;
+  const exists = TRADITION_BRANCH_FILTERS.some((f) => f.id === mapped);
+  return exists ? mapped : "all";
+}
+
+function buildExpandedSetForScope(scopeId: string): Set<string> {
+  if (scopeId === "all") {
+    const next = new Set<string>();
+    collectDefaultExpanded(VEDANTA_TRADITION_TREE, next);
+    return next;
+  }
+  const filter = TRADITION_BRANCH_FILTERS.find((f) => f.id === scopeId);
+  const target = filter ? findNodeById(VEDANTA_TRADITION_TREE, filter.nodeId) : null;
+  if (target) {
+    const next = new Set<string>([target.id]);
+    collectDefaultExpanded(target, next);
+    target.children?.forEach((child) => {
+      if (child.children && child.children.length > 0) {
+        next.add(child.id);
+      }
+    });
+    return next;
+  }
+  const fallback = new Set<string>();
+  collectDefaultExpanded(VEDANTA_TRADITION_TREE, fallback);
+  return fallback;
+}
+
 export default function TraditionDendrogramTree({
   onOpenGrantha,
   onNavigateToTab,
+  initialScopeId,
+  onScopeChange,
 }: TraditionDendrogramTreeProps) {
   const { transliterate, activeLipi, getTypographyStyle } = useBharatiyaLipi();
 
@@ -111,12 +152,11 @@ export default function TraditionDendrogramTree({
     return map;
   }, []);
 
-  const [selectedScopeId, setSelectedScopeId] = useState<string>("all");
-  const [expandedIds, setExpandedIds] = useState<Set<string>>(() => {
-    const initial = new Set<string>();
-    collectDefaultExpanded(VEDANTA_TRADITION_TREE, initial);
-    return initial;
-  });
+  const normalizedInitialScope = normalizeTreeScopeId(initialScopeId);
+  const [selectedScopeId, setSelectedScopeId] = useState<string>(normalizedInitialScope);
+  const [expandedIds, setExpandedIds] = useState<Set<string>>(() =>
+    buildExpandedSetForScope(normalizedInitialScope)
+  );
   const [searchQuery, setSearchQuery] = useState("");
   const [onlyAvailableOnSite, setOnlyAvailableOnSite] = useState(false);
   const [showSubtitles, setShowSubtitles] = useState(false);
@@ -142,28 +182,21 @@ export default function TraditionDendrogramTree({
     [scopedRoot, granthaMap]
   );
 
+  useEffect(() => {
+    if (initialScopeId === undefined) return;
+    const nextScope = normalizeTreeScopeId(initialScopeId);
+    setSelectedScopeId(nextScope);
+    setExpandedIds(buildExpandedSetForScope(nextScope));
+    setSelectedRefNode(null);
+  }, [initialScopeId]);
+
   // When switching tradition scope, expand its root and first level cleanly
   const handleSelectScope = (scopeId: string) => {
-    setSelectedScopeId(scopeId);
+    const nextScope = normalizeTreeScopeId(scopeId);
+    setSelectedScopeId(nextScope);
     setSelectedRefNode(null);
-    if (scopeId === "all") {
-      const next = new Set<string>();
-      collectDefaultExpanded(VEDANTA_TRADITION_TREE, next);
-      setExpandedIds(next);
-    } else {
-      const filter = TRADITION_BRANCH_FILTERS.find((f) => f.id === scopeId);
-      const target = filter ? findNodeById(VEDANTA_TRADITION_TREE, filter.nodeId) : null;
-      if (target) {
-        const next = new Set<string>([target.id]);
-        collectDefaultExpanded(target, next);
-        target.children?.forEach((child) => {
-          if (child.children && child.children.length > 0) {
-            next.add(child.id);
-          }
-        });
-        setExpandedIds(next);
-      }
-    }
+    setExpandedIds(buildExpandedSetForScope(nextScope));
+    onScopeChange?.(nextScope);
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTo({ left: 0, top: 0, behavior: "smooth" });
     }

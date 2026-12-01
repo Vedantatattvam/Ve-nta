@@ -7,7 +7,7 @@ interface LogoEmblemProps {
   alt?: string;
 }
 
-const FALLBACK_SOURCES = ["/logo.png", logoPng, "/logo.svg"] as const;
+const FALLBACK_SOURCES = [logoPng, "/logo.png", "/logo.svg"] as const;
 
 export default function LogoEmblem({
   className = "w-20 h-20",

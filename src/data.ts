@@ -38,6 +38,7 @@ import { TAPTACAKRANKANA_GRANTHA } from "./taptacakrankanaData";
 import { MAHAVAKYAM_GRANTHA } from "./mahavakyamData";
 import { SHAKTI_BHASHYA_GRANTHA } from "./shaktibhashyaData";
 import { SRIBHASHYA_GRANTHA } from "./sribhasyaData";
+import { VISNUTATTVAVINIRNAYA_GRANTHA } from "./visnutattvavinirnayaData";
 
 export const OCR_EXAMPLES = [
   {
@@ -316,6 +317,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
       }
     ]
   },
+  VISNUTATTVAVINIRNAYA_GRANTHA,
   {
     id: "nyayamrta",
     title: "Nyāyāmṛta",

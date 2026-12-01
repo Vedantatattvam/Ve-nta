@@ -62,9 +62,9 @@ export default function TopNavBar({
           {/* Left Brand Identity and Back/Forward Controls */}
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <div
-              onClick={() => onSelectTab("tree")}
+              onClick={() => onSelectTab("home")}
               className="flex items-center gap-2 sm:gap-3 cursor-pointer group"
-              title="Return to Paramparā Knowledge Tree"
+              title="Return to Prārambha (Home)"
             >
               <LogoEmblem className="w-8 h-8 sm:w-10 sm:h-10 drop-shadow-[0_2px_8px_rgba(180,130,20,0.3)] group-hover:scale-105 transition-transform" />
               <div className="hidden xs:block">

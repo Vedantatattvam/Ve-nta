@@ -556,7 +556,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     badgeColor: "bg-blue-100 text-blue-900 border-blue-300",
     borderColor: "border-blue-600",
     accentBg: "from-blue-500/10 via-sky-500/5 to-transparent",
-    canonicalGranthaIds: ["upadhikhandana", "nyayamrta", "anuvyakhyana"],
+    canonicalGranthaIds: ["upadhikhandana", "visnutattvavinirnaya", "nyayamrta", "anuvyakhyana"],
     subPrasthānas: [
       {
         id: "tikacarya_line",
@@ -601,7 +601,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
         keyWorks: [
           "Sarvamūla Granthas (37 Texts)",
           "Brahmasūtra-Bhāṣya & Anuvyākhyāna",
-          "Daśa Prakaraṇas (Upādhikhaṇḍana, Māyāvādakhaṇḍana, Tattvodyota, etc.)",
+          "Daśa Prakaraṇas (Viṣṇutattvavinirṇaya, Upādhikhaṇḍana, Māyāvādakhaṇḍana, Tattvodyota, etc.)",
           "Bhagavad Gītā Bhāṣya & Tātparya Nirṇaya",
           "Mahābhārata Tātparya Nirṇaya",
           "Dvādaśa Stotram"

@@ -12,6 +12,7 @@ export interface AppNavState {
   commentaryId?: string;
   scholarId?: number;
   thinkerId?: string;
+  paramparaId?: string;
   searchQuery?: string;
   isSideNavOpen?: boolean;
   isGlossaryOpen?: boolean;
@@ -61,6 +62,7 @@ const GRANTHA_NAMES: Record<string, string> = {
   sribhasya: "Śrībhāṣyam",
   yatindramatadipika: "Yatīndramatadīpikā",
   upadhikhandana: "Upādhikhaṇḍanam",
+  visnutattvavinirnaya: "Viṣṇutattvavinirṇayaḥ",
   nyayamrta: "Nyāyāmṛtam",
   anubhasya: "Aṇubhāṣyam",
   "vedanta-parijata-saurabha": "Vedānta-Pārijāta-Saurabham",
@@ -94,6 +96,10 @@ export function getFriendlyPageTitle(state: AppNavState): string {
       return `Commentary Exegesis: ${state.commentaryId === "shaktibhashya" ? "Śāktabhāṣyam" : (state.commentaryId || "Commentary")}`;
     }
     return "Granthasāraṇī (Canon)";
+  }
+
+  if (state.tab === "home") {
+    return "vedāntatattvaṁ";
   }
 
   if (state.tab === "tree") {
@@ -153,7 +159,7 @@ export function getFriendlyPageTitle(state: AppNavState): string {
  */
 export function stateToHash(state: AppNavState): string {
   const parts: string[] = [];
-  const tab = state.tab || "mapping";
+  const tab = state.tab || "home";
   parts.push(tab);
 
   const params = new URLSearchParams();
@@ -188,6 +194,9 @@ export function stateToHash(state: AppNavState): string {
   if (state.thinkerId) {
     params.set("thinker", state.thinkerId);
   }
+  if (state.paramparaId && state.paramparaId !== "all") {
+    params.set("parampara", state.paramparaId);
+  }
   if (state.searchQuery) {
     params.set("q", state.searchQuery);
   }
@@ -202,14 +211,15 @@ export function stateToHash(state: AppNavState): string {
 export function parseHash(hashStr: string = window.location.hash): AppNavState {
   const clean = (hashStr || "").replace(/^#\/?/, "").trim();
   if (!clean) {
-    return { tab: "mapping", subView: "catalog" };
+    return { tab: "home" };
   }
 
   const [pathPart, queryPart] = clean.split("?");
   const pathSegments = pathPart.split("/").filter(Boolean);
 
-  let tab: TabType = "mapping";
+  let tab: TabType = "home";
   const validTabs: TabType[] = [
+    "home",
     "tree",
     "mapping",
     "bengal_vedanta",
@@ -262,6 +272,7 @@ export function parseHash(hashStr: string = window.location.hash): AppNavState {
       if (!isNaN(parsed)) result.scholarId = parsed;
     }
     if (params.get("thinker")) result.thinkerId = params.get("thinker")!;
+    if (params.get("parampara")) result.paramparaId = params.get("parampara")!;
     if (params.get("q")) result.searchQuery = params.get("q")!;
   }
 
@@ -284,7 +295,7 @@ export function parseHash(hashStr: string = window.location.hash): AppNavState {
  */
 export function pushNavHistory(state: AppNavState): void {
   const newHash = stateToHash(state);
-  const currentHash = window.location.hash || "#/mapping";
+  const currentHash = window.location.hash || "#/home";
 
   if (newHash === currentHash) {
     // Replace state with updated timestamp

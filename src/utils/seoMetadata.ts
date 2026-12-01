@@ -92,6 +92,15 @@ function getGranthaDisplayTitle(granthaId?: string): string | undefined {
 export function getScholarlySeoMetadata(input: ScholarlySeoInput): PageSeoMetadata {
   const { activeTab, mappingViewState, comparativeCouncilSubTab, bengalScholarId, earlyThinkerId } = input;
 
+  if (activeTab === "home") {
+    return {
+      title: "vedāntatattvaṁ – Vedānta Texts & Philosophy Research",
+      description: formatMetaDescription(
+        "Search Vedānta scriptures and explore Advaita, Viśiṣṭādvaita, Dvaita, Śuddhādvaita, Acintya, and Śākta Paramparās visually on vedāntatattvaṁ."
+      ),
+    };
+  }
+
   if (activeTab === "mapping") {
     const subView = mappingViewState?.subView || "catalog";
 

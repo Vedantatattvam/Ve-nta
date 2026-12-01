@@ -254,7 +254,7 @@ export default function SimpleTextReader({
       "taptacakrankanavidhvamsanam",
     ];
     const bhashyaIds = [
-      "sribhasya", "anubhasya", "yatindramatadipika", "upadhikhandana", "nyayamrta",
+      "sribhasya", "anubhasya", "yatindramatadipika", "upadhikhandana", "visnutattvavinirnaya", "nyayamrta",
       "vedanta-parijata-saurabha", "siddhantaratna", "swaminarayan-brahmasutra-bhashyam",
       "swaminarayan-upanishad-bhashyam", "swaminarayan-gita-bhashyam", "swaminarayan-siddhanta-sudha", "vachanamrut"
     ];

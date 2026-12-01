@@ -31,11 +31,15 @@ import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 interface TreeUtilityProps {
   onNavigateToTab?: (tab: TabType, payload?: any) => void;
   onOpenFacilitiesDrawer?: () => void;
+  initialScopeId?: string;
+  onScopeChange?: (scopeId: string) => void;
 }
 
 export default function TreeUtility({
   onNavigateToTab,
   onOpenFacilitiesDrawer,
+  initialScopeId,
+  onScopeChange,
 }: TreeUtilityProps) {
   const { transliterate, activeLipi, getTypographyStyle } = useBharatiyaLipi();
   const [activeViewMode, setActiveViewMode] = useState<"grantha_tree" | "flowchart" | "tree" | "timeline" | "matrix">("grantha_tree");
@@ -216,6 +220,8 @@ export default function TreeUtility({
       {/* VIEW -1: INTERACTIVE HORIZONTAL DENDROGRAM GRANTHA & SAMPRADAYA TREE */}
       {activeViewMode === "grantha_tree" && (
         <TraditionDendrogramTree
+          initialScopeId={initialScopeId}
+          onScopeChange={onScopeChange}
           onOpenGrantha={(granthaId, chapterId) => {
             if (onNavigateToTab) {
               onNavigateToTab("mapping", { textId: granthaId, chapterId });
