@@ -483,7 +483,7 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
           nodeKind: "bhashya",
           commentaryParamparaId: "advaita",
           granthaId: "brhadaranyakopanisad",
-          readerNote: "Complete verbatim Śāṅkarabhāṣya across Adhyāya 1 (Brāhmaṇas 1–6, Upodghāta & 80 Mantras)",
+          readerNote: "Complete verbatim Śāṅkarabhāṣya across all 6 Adhyāyas (Madhu, Muni & Khila Kāṇḍas: all 47 Brāhmaṇas 1.1–6.5 — Upodghāta & 441 Mantras)",
           children: [
             {
               id: "adv-brh-ananda",
