@@ -490,11 +490,13 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
               sanskritTitle: "आनन्दगिरिटीका",
               iastTitle: "Ānandagiri Ṭīkā",
               author: "Ānandagiri",
+              century: "13th Century CE",
               paramparaId: "advaita",
               nodeKind: "tika",
               commentaryParamparaId: "advaita",
               tikaMatchKey: "Ānandagiri",
               granthaId: "brhadaranyakopanisad",
+              readerNote: "Verbatim Ānandagiri Ṭīkā available for Adhyāya 1 (1.1–1.4 complete: 1.1.1–1.4.17), Adhyāya 2 (Brāhmaṇa 1 complete: 2.1.1–2.1.20; Brāhmaṇas 4–6 complete: 2.4.1–2.6.3), and Adhyāya 3 (Brāhmaṇa 1 complete: 3.1.1–3.1.10)",
             },
             {
               id: "adv-brh-vartika",

@@ -11,6 +11,7 @@ import { getTaittiriyopanisadVartika } from "./taittiriyopanisadVartikaData";
 import { getTaittiriyopanisadVanamalaTika } from "./taittiriyopanisadVanamalaData";
 import { getAitareyopanisadAnandagiriTika } from "./aitareyopanisadAnandagiriData";
 import { getChandogyopanisadAnandagiriTika } from "./chandogyopanisadAnandagiriData";
+import { getBrhadaranyakopanisadAnandagiriTika } from "./brhadaranyakopanisadAnandagiriData";
 
 /**
  * Curated classical Bhāṣyas (Commentaries) and Ṭīkās (Sub-Commentaries)
@@ -951,6 +952,10 @@ export function getBhashyasForVerse(
     granthaId === "chandogyopanisad" ||
     (verse.id && verse.id.toLowerCase().startsWith("ch-"));
 
+  const isBrhadaranyakopanisad =
+    granthaId === "brhadaranyakopanisad" ||
+    (verse.id && verse.id.toLowerCase().startsWith("br-"));
+
   const isopanisadAnandagiriTika = isIsopanisad
     ? getIsopanisadAnandagiriTika(verse.id)
     : undefined;
@@ -1005,6 +1010,10 @@ export function getBhashyasForVerse(
     ? getChandogyopanisadAnandagiriTika(verse.id)
     : undefined;
 
+  const brhadaranyakopanisadAnandagiriTika = isBrhadaranyakopanisad
+    ? getBrhadaranyakopanisadAnandagiriTika(verse.id)
+    : undefined;
+
   const primaryTikas: TikaEntry[] = isBrahmasutra
     ? [
         {
@@ -1056,6 +1065,8 @@ export function getBhashyasForVerse(
     ? [aitareyopanisadAnandagiriTika]
     : chandogyopanisadAnandagiriTika
     ? [chandogyopanisadAnandagiriTika]
+    : brhadaranyakopanisadAnandagiriTika
+    ? [brhadaranyakopanisadAnandagiriTika]
     : [
         {
           id: `tika-vyakhyana-${verse.id}`,
