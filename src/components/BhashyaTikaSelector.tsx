@@ -39,7 +39,7 @@ export default function BhashyaTikaSelector({
   preferredBhashyaId,
   onAnnotate,
 }: BhashyaTikaSelectorProps) {
-  const { activeLipi, transliterate } = useBharatiyaLipi();
+  const { activeLipi, transliterate, getTypographyStyle } = useBharatiyaLipi();
 
   // All available Bhāṣyas for this verse/sūtra
   const availableBhashyas: BhashyaEntry[] = useMemo(() => {
@@ -50,19 +50,26 @@ export default function BhashyaTikaSelector({
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
+  const findPreferredMatch = (list: BhashyaEntry[], pref?: string) => {
+    if (!pref) return undefined;
+    return list.find(
+      (b) =>
+        b.id === pref ||
+        b.id.startsWith(pref) ||
+        b.paramparaId === pref ||
+        ((pref === "swaminarayan" || pref === "aksarapurusottama") &&
+          (b.paramparaId === "aksarapurusottama" || b.paramparaId === "swaminarayan")) ||
+        ((pref === "acintya" || pref === "acintyabhedabheda") &&
+          (b.paramparaId === "acintya" || b.paramparaId === "acintyabhedabheda")) ||
+        (pref === "shaktibhashya" &&
+          (b.id.includes("sakta") || b.id.includes("shakti") || b.paramparaId === "saktavisistadvaita"))
+    );
+  };
+
   // Selected Bhāṣya IDs (multi-choice)
   const [selectedBhashyaIds, setSelectedBhashyaIds] = useState<string[]>(() => {
-    if (preferredBhashyaId && availableBhashyas.length > 0) {
-      const match = availableBhashyas.find(
-        (b) =>
-          b.id === preferredBhashyaId ||
-          b.id.startsWith(preferredBhashyaId) ||
-          b.paramparaId === preferredBhashyaId ||
-          (preferredBhashyaId === "shaktibhashya" &&
-            (b.id.includes("sakta") || b.id.includes("shakti") || b.paramparaId === "saktavisistadvaita"))
-      );
-      if (match) return [match.id];
-    }
+    const match = findPreferredMatch(availableBhashyas, preferredBhashyaId);
+    if (match) return [match.id];
     // Default: select the primary (first) Bhāṣya
     if (availableBhashyas.length > 0) {
       return [availableBhashyas[0].id];
@@ -72,18 +79,9 @@ export default function BhashyaTikaSelector({
 
   // Synchronize when preferredBhashyaId changes
   useEffect(() => {
-    if (preferredBhashyaId && availableBhashyas.length > 0) {
-      const match = availableBhashyas.find(
-        (b) =>
-          b.id === preferredBhashyaId ||
-          b.id.startsWith(preferredBhashyaId) ||
-          b.paramparaId === preferredBhashyaId ||
-          (preferredBhashyaId === "shaktibhashya" &&
-            (b.id.includes("sakta") || b.id.includes("shakti") || b.paramparaId === "saktavisistadvaita"))
-      );
-      if (match) {
-        setSelectedBhashyaIds([match.id]);
-      }
+    const match = findPreferredMatch(availableBhashyas, preferredBhashyaId);
+    if (match) {
+      setSelectedBhashyaIds([match.id]);
     }
   }, [preferredBhashyaId, availableBhashyas]);
 
@@ -122,7 +120,9 @@ export default function BhashyaTikaSelector({
       // If current selection is empty or has non-matching IDs, reseed with the first available
       setSelectedBhashyaIds((prev) => {
         const valid = prev.filter((id) => availableBhashyas.some((b) => b.id === id));
-        return valid.length > 0 ? valid : [availableBhashyas[0].id];
+        if (valid.length > 0) return valid;
+        const match = findPreferredMatch(availableBhashyas, preferredBhashyaId);
+        return [match ? match.id : availableBhashyas[0].id];
       });
 
       setSelectedTikaIdsByBhashya((prev) => {
@@ -608,11 +608,21 @@ export default function BhashyaTikaSelector({
                     >
                       {bhashya.school}
                     </span>
-                    <h4 className="font-serif font-bold text-xs sm:text-sm text-[#2D2319] truncate">
-                      {bhashya.name}
+                    <h4
+                      className="font-serif font-bold text-xs sm:text-sm text-[#2D2319] truncate"
+                      style={activeLipi !== "iast" && bhashya.devanagariName ? getTypographyStyle(activeLipi) : undefined}
+                    >
+                      {activeLipi !== "iast" && bhashya.devanagariName
+                        ? transliterate(bhashya.devanagariName, activeLipi)
+                        : bhashya.name}
                     </h4>
-                    <span className="text-[11px] text-[#6d553e] font-serif hidden sm:inline">
-                      — {bhashya.author}
+                    <span
+                      className="text-[11px] text-[#6d553e] font-serif hidden sm:inline"
+                      style={activeLipi !== "iast" && bhashya.devanagariAuthor ? getTypographyStyle(activeLipi) : undefined}
+                    >
+                      — {activeLipi !== "iast" && bhashya.devanagariAuthor
+                        ? transliterate(bhashya.devanagariAuthor, activeLipi)
+                        : bhashya.author}
                     </span>
                   </div>
 
@@ -629,12 +639,16 @@ export default function BhashyaTikaSelector({
                     {/* Copy Commentary Button */}
                     <button
                       type="button"
-                      onClick={() =>
+                      onClick={() => {
+                        const renderedMula =
+                          activeLipi === "iast" && bhashya.mulaIast
+                            ? bhashya.mulaIast
+                            : transliterate(bhashya.mulaExtract, activeLipi);
                         copyToClipboard(
-                          `[${bhashya.name} by ${bhashya.author}]\n${bhashya.mulaExtract}\n\n[Translation]: ${bhashya.englishExplanation || ""}`,
+                          `[${bhashya.name} by ${bhashya.author}]\n${renderedMula}${bhashya.englishExplanation ? `\n\n[Translation]: ${bhashya.englishExplanation}` : ""}`,
                           bhashya.id
-                        )
-                      }
+                        );
+                      }}
                       className="p-1 rounded-md text-[#7a6550] hover:text-[#2D2319] hover:bg-[#FAF1E2] transition cursor-pointer"
                       title="Copy commentary text"
                     >
@@ -667,16 +681,24 @@ export default function BhashyaTikaSelector({
                     {/* Sanskrit Mūla Commentary Extract */}
                     <div className="space-y-1">
                       <div className="flex items-center justify-between text-[10px] font-mono text-[#8c6011] uppercase tracking-wide font-bold">
-                        <span>भाष्य-मूलम् (Mūla Commentary Extract):</span>
-                        <span className="text-[#7a6550] font-serif lowercase italic text-[11px]">
-                          {bhashya.author}
+                        <span>
+                          {transliterate("भाष्य-मूलम्", activeLipi)} (Mūla Commentary Extract):
+                        </span>
+                        <span
+                          className="text-[#7a6550] font-serif text-[11px] normal-case"
+                          style={activeLipi !== "iast" && bhashya.devanagariAuthor ? getTypographyStyle(activeLipi) : undefined}
+                        >
+                          {activeLipi !== "iast" && bhashya.devanagariAuthor
+                            ? transliterate(bhashya.devanagariAuthor, activeLipi)
+                            : bhashya.author}
                         </span>
                       </div>
                       <div
-                        className={`p-3 rounded-xl bg-[#FAF5ED] border border-[#bf953f]/25 font-serif text-[#2D2319] leading-relaxed select-text whitespace-pre-line ${
+                        className={`font-indic p-3 rounded-xl bg-[#FAF5ED] border border-[#bf953f]/25 font-serif text-[#2D2319] leading-relaxed select-text whitespace-pre-line ${
                           isFocused ? "text-base sm:text-lg" : "text-xs sm:text-sm"
                         }`}
                         style={{
+                          ...getTypographyStyle(activeLipi),
                           lineHeight: isFocused
                             ? focusedLineSpacing === "spacious"
                               ? 2.0
@@ -686,7 +708,9 @@ export default function BhashyaTikaSelector({
                             : undefined,
                         }}
                       >
-                        {transliterate(bhashya.mulaExtract, activeLipi)}
+                        {activeLipi === "iast" && bhashya.mulaIast
+                          ? bhashya.mulaIast
+                          : transliterate(bhashya.mulaExtract, activeLipi)}
                       </div>
                     </div>
 

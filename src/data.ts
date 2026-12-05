@@ -39,6 +39,11 @@ import { MAHAVAKYAM_GRANTHA } from "./mahavakyamData";
 import { SHAKTI_BHASHYA_GRANTHA } from "./shaktibhashyaData";
 import { SRIBHASHYA_GRANTHA } from "./sribhasyaData";
 import { VISNUTATTVAVINIRNAYA_GRANTHA } from "./visnutattvavinirnayaData";
+import { CAITANYACANDRAMRTAM_GRANTHA } from "./caitanyacandramrtamData";
+import { NIRVANASATKAM_GRANTHA } from "./nirvanasatkamData";
+import { NAISKARMYASIDDHI_GRANTHA } from "./naiskarmyasiddhiData";
+import { PANCADASI_GRANTHA } from "./pancadasiData";
+import { SWAMINARAYAN_UPANISHAD_BHASHYAM_GRANTHA } from "./swaminarayanUpanishadBhashyamData";
 
 export const OCR_EXAMPLES = [
   {
@@ -161,8 +166,11 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   DHANYASTAKAM_GRANTHA,
   NIRGUNAMANASAPUJA_GRANTHA,
   NIRVANAMANJARI_GRANTHA,
+  NIRVANASATKAM_GRANTHA,
+  NAISKARMYASIDDHI_GRANTHA,
   VEDANTASARA_GRANTHA,
   JIVANMUKTIVIVEKA_GRANTHA,
+  PANCADASI_GRANTHA,
   DRGDRSYAVIVEKA_GRANTHA,
   VEDANTAPARIBHASA_GRANTHA,
   ADVAITASIDDHI_GRANTHA,
@@ -447,6 +455,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   // ==========================================
   // ACINTYA BHEDĀBHEDA (GAUḌĪYA SAMPRADĀYA)
   // ==========================================
+  CAITANYACANDRAMRTAM_GRANTHA,
   {
     id: "siddhantaratna",
     title: "Siddhāntaratna",
@@ -789,86 +798,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
       }
     ]
   },
-  {
-    id: "swaminarayan-upanishad-bhashyam",
-    title: "Upaniṣat-Svāminārāyaṇa-Bhāṣyam",
-    transliteratedTitle: "Upaniṣat-Svāminārāyaṇa-Bhāṣyam (उपनिषत्-स्वामिनारायणभाष्यम् — श्रुतिप्रस्थानम्)",
-    author: "Mahāmahopādhyāya Bhadreśadāsa Svāmī",
-    century: "21st Century CE (Contemporary Classical Bhāṣya)",
-    school: "Svāminārāyaṇa Vedānta (Akṣara-Puruṣottama Darśana)",
-    paramparaId: "swaminarayan",
-    isNeoVedanta: false,
-    schoolTag: "Śruti Prasthāna (Daśopaniṣadaḥ)",
-    foundationalText: "The 10 Principal Upaniṣads (Īśa, Kena, Kaṭha, Praśna, Muṇḍaka, Māṇḍūkya, Taittirīya, Aitareya, Chāndogya, Bṛhadāraṇyaka)",
-    totalVersesOrSutras: "Comprehensive 10-Upanishad Sanskrit Commentaries",
-    language: "Classical Sanskrit (Vedic Philology & Pāṇinian Exegesis)",
-    scriptStyle: "Devanāgarī & Roman IAST",
-    description: "The comprehensive Sanskrit Bhāṣya on all ten principal Upaniṣads by Mahāmahopādhyāya Bhadreshdas Swami. Systematically illuminates the Śruti's clear, consistent revelations regarding the five eternal realities, emphasizing the recurring Vedic distinction between Akṣarabrahman (the all-pervasive spiritual substrate and transcendent abode) and the supreme Puruṣa / Parabrahman who transcends even Akṣara ('Akṣarāt parataḥ paraḥ').",
-    refutationsDet: "Refutes the view that the Upaniṣads teach world-falsity (Mithyātva) or that the personal Supreme Being is merely a lower phenomenal manifestation (Apara Brahman).",
-    supportsDet: "Establishes that the Upaniṣadic Brahmavidyā is the science of knowing Akṣara and attaining Parabrahman; reveals the nature of Akṣaradhāma (Param Vyoma), and expounds the manifest Satpurusha as the living embodiment of the Śruti's Brahmavidyā Guru.",
-    chapters: [
-      {
-        id: "sb-up-mundaka",
-        chapterTitle: "Muṇḍaka Upaniṣad: Akṣarāt Parataḥ Paraḥ",
-        chapterTitleSanskrit: "मुण्डकोपनिषद् — द्वितीये मुण्डके प्रथमः खण्डः (अक्षरात् परतः परः)",
-        summary: "The defining Vedic mantra proving the transcendence of Parabrahman over Akṣarabrahman.",
-        verses: [
-          {
-            id: "sb-up-mun-2-1-2",
-            number: "Muṇḍaka Upaniṣad 2.1.2",
-            title: "The Supreme Puruṣa Transcending Akṣara",
-            mulaSanskrit: "दिव्यो ह्यमूर्तः पुरुषः स बाह्याभ्यन्तरो ह्यजः ।\nअप्राणो ह्यमनाः शुभ्रो ह्यक्षरात्परतः परः ॥ २.१.२ ॥",
-            mulaIast: "divyo hy amūrtaḥ puruṣaḥ sa bāhyābhyantaro hy ajaḥ |\naprāṇo hy amanāḥ śubhro hy akṣarāt parataḥ paraḥ || 2.1.2 ||",
-            padaccheda: "दिव्यः, हि, अमूर्तः, पुरुषः, सः, बाह्य-अभ्यन्तरः, हि, अजः, अप्राणः, हि, अमनाः, शुभ्रः, हि, अक्षरात्, परतः, परः",
-            anvaya: "सः दिव्यः अमूर्तः अजः बाह्याभ्यन्तरः अप्राणः अमनाः शुभ्रः हि पुरुषः अक्षरात् परतः परः अस्ति ।",
-            bhashyaExtract: "अत्र 'अक्षरात् परतः परः' इति श्रुत्या स्पष्टतया अक्षरात्मक-ब्रह्मणोऽपि परतरत्वेन परब्रह्म पुरुषोत्तम एव प्रतिपाद्यते । अक्षरं तावत् सर्वोत्कृष्टं परमं धाम, तस्मादपि परः सर्वेश्वरः पुरुषोत्तमः स्वामिनारायणः साक्षात् ।",
-            englishTranslation: "That divine, formless (devoid of material form, having a divine transcendental form), unborn Puruṣa is both within and without; devoid of material prāṇa and mind, supremely pure, and higher even than the highest imperishable Akṣarabrahman.",
-            commentaryNotes: "This landmark Śruti mantra provides unequivocal scriptural proof that Parabrahman (the Supreme Puruṣa) is distinct from and superior to Akṣarabrahman."
-          }
-        ]
-      },
-      {
-        id: "sb-up-katha",
-        chapterTitle: "Kaṭha Upaniṣad: The Goal of Viṣṇoḥ Paramaṁ Padam",
-        chapterTitleSanskrit: "कठोपनिषद् — प्रथमाध्याये तृतीयवल्ली (विष्णोः परमं पदम्)",
-        summary: "The chariot metaphor illustrating the soul's journey to Akṣaradhāma.",
-        verses: [
-          {
-            id: "sb-up-kat-1-3-9",
-            number: "Kaṭha Upaniṣad 1.3.9",
-            title: "Reaching the Supreme Abode of Viṣṇu",
-            mulaSanskrit: "विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः ।\nसोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥ १.३.९ ॥",
-            mulaIast: "vijñāna-sārathir yas tu manaḥ-pragrahavān naraḥ |\nso'dhvanaḥ pāram āpnoti tad viṣṇoḥ paramaṁ padam || 1.3.9 ||",
-            padaccheda: "विज्ञान-सारथिः, यः, तु, मनः-प्रग्रहवान्, नरः, सः, अध्वनः, पारम्, आप्नोति, तत्, विष्णोः, परमम्, पदम्",
-            anvaya: "यः तु नरः विज्ञानसारथिः मनःप्रग्रहवान्, सः अध्वनः पारम् आप्नोति, तत् विष्णोः परमं पदम् अक्षरधाम ।",
-            bhashyaExtract: "विष्णोः सर्वव्यापिनः परब्रह्मणः पुरुषोत्तमस्य स्वामिनारायणस्य यत् 'परमं पदम्' नित्यं धाम अक्षरब्रह्माख्यं तत् स अध्वनः पारं प्राप्नोति । अक्षरब्रह्म-साधर्म्यमापन्न एव तत्र गत्वा परब्रह्म-साक्षात्कारसुखमनुभवति ।",
-            englishTranslation: "The seeker who has discriminative wisdom as their charioteer and keeps the reins of the mind firmly controlled reaches the end of the spiritual path — that supreme transcendent abode of Viṣṇu (Akṣaradhāma).",
-            commentaryNotes: "Bhadreshdas Swami identifies 'Viṣṇoḥ Paramaṁ Pada' with Akṣarabrahman, the eternal abode where liberated souls perpetually adore Parabrahman."
-          }
-        ]
-      },
-      {
-        id: "sb-up-taittiriya",
-        chapterTitle: "Taittirīya Upaniṣad: Brahmavidyā & Param Vyoma",
-        chapterTitleSanskrit: "तैत्तिरीयोपनिषद् — ब्रह्मानन्दवल्ली (ब्रह्मविदाप्नोति परम्)",
-        summary: "Knowing Brahman and attaining the Supreme Puruṣottama in the supreme divine realm.",
-        verses: [
-          {
-            id: "sb-up-tai-2-1-1",
-            number: "Taittirīya Upaniṣad 2.1.1",
-            title: "Brahmavid Āpnoti Param: Attaining the Supreme",
-            mulaSanskrit: "ब्रह्मविदाप्नोति परम् । तदेषाऽभ्युक्ता । सत्यं ज्ञानमनन्तं ब्रह्म ।\nयो वेद निहितं गुहायां परमे व्योमन् । सोऽश्नुते सर्वान् कामान् सह । ब्रह्मणा विपश्चितेति ॥ २.१.१ ॥",
-            mulaIast: "brahmavid āpnoti param | tad eṣā'bhyuktā | satyaṁ jñānam anantaṁ brahma |\nyo veda nihitaṁ guhāyāṁ parame vyoman | so'śnute sarvān kāmān saha | brahmaṇā vipaściteti || 2.1.1 ||",
-            padaccheda: "ब्रह्म-वित्, आप्नोति, परम्, तत्, एषा, अभ्युक्ता, सत्यम्, ज्ञानम्, अनन्तम्, ब्रह्म, यः, वेद, निहितम्, गुहायाम्, परमे, व्योमन्, सः, अश्नुते, सर्वान्, कामान्, सह, ब्रह्मणा, विपश्चिता, इति",
-            anvaya: "ब्रह्मवित् परम् आप्नोति । यः परमे व्योमन् गुहायां निहितं सत्यं ज्ञानम् अनन्तं ब्रह्म वेद, सः विपश्चिता ब्रह्मणा सह सर्वान् कामान् अश्नुते ।",
-            bhashyaExtract: "अत्र 'ब्रह्मवित्' अक्षरब्रह्मवित् सन् 'परम्' परब्रह्माणं पुरुषोत्तमम् आप्नोति । 'परमे व्योमन्' इति अक्षरधाम्नि परब्रह्मणा सह सर्वान् दिव्यकामान् भुङ्क्ते ।",
-            englishTranslation: "The knower of Brahman (Akṣarabrahman) attains the Supreme (Parabrahman). He who knows that Brahman which is Truth, Consciousness, and Infinite, seated in the hidden cave of the heart and in the supreme heavenly realm (Param Vyoma / Akṣaradhāma), fulfills all divine aspirations in communion with the omniscient Lord.",
-            commentaryNotes: "Demonstrates that the realization of Akṣarabrahman is the essential precursor to attaining the supreme fruit: communion with Parabrahman."
-          }
-        ]
-      }
-    ]
-  },
+  SWAMINARAYAN_UPANISHAD_BHASHYAM_GRANTHA,
   {
     id: "swaminarayan-gita-bhashyam",
     title: "Śrīmad-Bhagavad-Gītā-Svāminārāyaṇa-Bhāṣyam",

@@ -497,6 +497,27 @@ function devanagariToIndic(text: string, targetLipi: BharatiyaLipiId): string {
 
     // Standard Devanagari block 0x0900 - 0x097F
     if (code >= 0x0900 && code <= 0x097F) {
+      // Explicit Praṇava (ॐ U+0950) mapping — many Brahmic blocks leave offset +0x50 unassigned
+      if (code === 0x0950) {
+        const OM_MAP: Partial<Record<BharatiyaLipiId, string>> = {
+          tamil: "ௐ",
+          telugu: "ఓం",
+          kannada: "ಓಂ",
+          malayalam: "ഓം",
+          odia: "ଓଁ",
+          gujarati: "ૐ",
+          gurmukhi: "ੴ",
+        };
+        result += OM_MAP[targetLipi] || "ॐ";
+        continue;
+      }
+
+      // Explicit Avagraha (ऽ U+093D) fallback for scripts without an assigned Unicode avagraha
+      if (code === 0x093D && (targetLipi === "tamil" || targetLipi === "gurmukhi")) {
+        result += "'";
+        continue;
+      }
+
       const offset = code - 0x0900;
       
       // Tamil special handling for unrepresented voiced/aspirated stops in pure Tamil Unicode
@@ -820,9 +841,12 @@ export function devanagariToIast(text: string): string {
 export function iastToDevanagari(text: string): string {
   if (!text) return "";
 
+  const isIastLetter = (ch: string | undefined): boolean =>
+    Boolean(ch && /[a-zA-Zāīūṛṝḷḹṅñṭḍṇśṣḥṃṁḻ]/.test(ch));
+
   // Sort longest keys first for greedy match
   const IAST_MAP: [string, string][] = [
-    ["oṁ", "ॐ"], ["om", "ॐ"],
+    ["||", "॥"], ["|", "।"],
     ["kṣ", "क्ष्"], ["jñ", "ज्ञ्"],
     ["kh", "ख्"], ["gh", "घ्"], ["ch", "छ्"], ["jh", "झ्"],
     ["ṭh", "ठ्"], ["ḍh", "ढ्"], ["th", "थ्"], ["dh", "ध्"],
@@ -834,18 +858,13 @@ export function iastToDevanagari(text: string): string {
     ["p", "प्"], ["b", "ब्"], ["m", "म्"],
     ["y", "य्"], ["r", "र्"], ["l", "ल्"], ["v", "व्"],
     ["ś", "श्"], ["ṣ", "ष्"], ["s", "स्"], ["h", "ह्"], ["ḻ", "ळ्"],
+    ["m̐", "ँ"],
     ["ai", "ऐ"], ["au", "औ"],
     ["ā", "आ"], ["ī", "ई"], ["ū", "ऊ"],
     ["ṛ", "ऋ"], ["ṝ", "ॠ"], ["ḷ", "ऌ"], ["ḹ", "ॡ"],
     ["a", "अ"], ["i", "इ"], ["u", "उ"], ["e", "ए"], ["o", "ओ"],
-    ["ṃ", "ं"], ["ḥ", "ः"], ["m̐", "ँ"], ["'", "ऽ"]
+    ["ṃ", "ं"], ["ṁ", "ं"], ["ḥ", "ः"], ["'", "ऽ"], ["’", "ऽ"]
   ];
-
-  const MATRA_MAP: Record<string, string> = {
-    "a": "", "ā": "ा", "i": "ि", "ī": "ी", "u": "ु", "ū": "ू",
-    "ṛ": "ृ", "ṝ": "ॄ", "ḷ": "ॢ", "ḹ": "ॣ", "e": "े", "ai": "ै",
-    "o": "ो", "au": "ौ"
-  };
 
   // Process tokens with consonant + vowel coalescing
   let result = "";
@@ -853,16 +872,27 @@ export function iastToDevanagari(text: string): string {
   const len = text.length;
 
   while (i < len) {
+    // Handle standalone Praṇava (oṃ / oṁ / om) strictly at word boundaries
+    const prevChar = i > 0 ? text[i - 1] : undefined;
+    if (!isIastLetter(prevChar)) {
+      const two = text.slice(i, i + 2).toLowerCase();
+      if ((two === "oṃ" || two === "oṁ" || two === "om") && !isIastLetter(text[i + 2])) {
+        result += "ॐ";
+        i += 2;
+        continue;
+      }
+    }
+
     let matched = false;
 
     // Check consonant combinations
     for (const [iast, deva] of IAST_MAP) {
-      if (text.substr(i, iast.length).toLowerCase() === iast) {
+      if (text.slice(i, i + iast.length).toLowerCase() === iast) {
         // If it's a consonant ending with virama '्'
         if (deva.endsWith("्")) {
           const pureConsonant = deva.slice(0, -1);
           const nextIdx = i + iast.length;
-          
+
           // Check following vowel for Matra
           let vowelFound = false;
           for (const [vIast, matra] of [
@@ -871,7 +901,7 @@ export function iastToDevanagari(text: string): string {
             ["ṛ", "ृ"], ["ṝ", "ॄ"], ["ḷ", "ॢ"], ["ḹ", "ॣ"],
             ["a", ""], ["i", "ि"], ["u", "ु"], ["e", "े"], ["o", "ो"]
           ] as [string, string][]) {
-            if (text.substr(nextIdx, vIast.length).toLowerCase() === vIast) {
+            if (text.slice(nextIdx, nextIdx + vIast.length).toLowerCase() === vIast) {
               result += pureConsonant + matra;
               i = nextIdx + vIast.length;
               vowelFound = true;
@@ -901,5 +931,6 @@ export function iastToDevanagari(text: string): string {
     }
   }
 
-  return result;
+  // Classical Devanāgarī joins avagraha directly to a preceding vowel/mātrā (e.g., परोऽव्यक्ताद्)
+  return result.replace(/([\u0905-\u0914\u093E-\u094C])\s+ऽ/g, "$1ऽ");
 }

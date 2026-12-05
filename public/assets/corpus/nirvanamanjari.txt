@@ -1,0 +1,112 @@
+# Nirvāṇamañjarī
+# Title: Nirvāṇamañjarī (निर्वाणमञ्जरी — श्रीमच्छङ्करभगवत्पादकृता)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:nirvanamanjari)
+
+=== CHAPTER 1: Nirvāṇamañjarī: Twelve Stanzas of Śiva-Svarūpa Realization (Verses 1–12) ===
+## निर्वाणमञ्जरी — द्वादशश्लोकात्मिका (श्लोकाः १–१२)
+
+[1.1] योनिजातिलिङ्गातीतः प्रकृष्टप्रकाशः शिवः — Beyond Celestial, Mortal, & Gender Distinctions
+अहं नामरो नैव मर्त्यो न दैत्यो
+   न गन्धर्वयक्षः पिशाचप्रभेदः ।
+पुमान्नैव न स्त्री तथा नैव षण्डः
+   प्रकृष्टप्रकाशस्वरूपः शिवोऽहम् ॥ १ ॥
+@en: I am neither an immortal god, nor a mortal human, nor a demon; neither a Gandharva, nor a Yakṣa, nor any species of Piśāca. I am neither male, nor female, nor neuter; I am Śiva—the very essence of supreme, transcendent Light!
+[app.: Opening Bhujaṅgaprayāta / Bhārati-meter (12-syllable Mālinī/Śālinī-like daṇḍaka-bhujaṅga / Chando'nuśāsana bhujaṅgaprayāta variant; specifically 11–12 syllable Bhujaṅgaprayāta/Toṭaka-like cadence: Ya-Ya-Ya-Ya? Here: u - - | u - - | u - - | u - - = Bhujaṅgaprayāta!) stanza negating all species identifications (devādi-yoni) and bodily gender categories (puṁ-strī-napuṁsaka), establishing the Self as prakṛṣṭa-prakāśa-svarūpa Śiva.]
+
+[1.2] वयोवर्णाश्रमातीतः जगत्कारणः शिवः — Beyond Age, Varṇa, & Āśrama Duties
+अहं नैव बालो युवा नैव वृद्धो
+   न वर्णी न च ब्रह्मचारी गृहस्थः ।
+वनस्थोऽपि नाहं न संन्यस्तधर्मा
+   जगज्जन्मनाशैकहेतुः शिवोऽहम् ॥ २ ॥
+@en: I am neither child, nor youth, nor aged; I belong to no caste (varṇa), nor am I a student, a householder, a forest-dweller, nor even a renunciate bound by formal monastic rules. I am Śiva—the sole cause of the universe's origination and dissolution!
+[app.: Systematically negates temporal bodily states (bāla, yuvā, vṛddha), social varṇa, and all four āśramas—including even sannyāsa-dharma insofar as it is an empirical adjunct—affirming the Self as the non-dual Brahman-cause (jagaj-janma-nāśaika-hetuḥ, cf. Brahma Sūtra 1.1.2).]
+
+[1.3] अप्रमेयः अद्वितीयः अतीन्द्रियः शिवः — Unknowable Objectively, Non-Dual Even While Touching Three Bodies
+अहं नैव मेयस्तिरोभूतमाया
+   तथैवेक्षितुं मां पृथङ्नास्त्युपायः ।
+समाश्लिष्टकायत्रयो अप्यद्वितीयः
+   सदातीन्द्रियः सर्वरूपः शिवोऽहम् ॥ ३ ॥
+@en: I am never an object of measurement or cognition, for Māyā vanishes in Me; nor is there any separate instrument by which to perceive Me. Even though seemingly associated with the three bodies (gross, subtle, and causal), I remain utterly non-dual—ever beyond the senses, yet the essence of all forms—I am Śiva!
+[app.: Articulates core Advaita epistemology: Consciousness cannot be objectified (naiva meyaḥ, echoing Bṛhadāraṇyaka 2.4.14 and Kena 1.3–8). Even in empirical embodiment with the three śarīras (sthūla, sūkṣma, kāraṇa), its non-duality (advitīyatva) suffers no real division.]
+
+[1.4] अकर्ता अभोक्ता सर्ववृत्तिप्रदीपः शिवः — Non-Thinker, Non-Agent, Illuminator of All Mental Modes
+अहं नैव मन्ता न गन्ता न वक्ता
+   न कर्ता न भोक्ता न मुक्ताश्रमस्थः ।
+यथाहं मनोवृत्तिभेदस्वरूप-
+   स्तथा सर्ववृत्तिप्रदीपः शिवोऽहम् ॥ ४ ॥
+@en: I am neither thinker, nor goer, nor speaker; neither doer, nor experiencer, nor one confined to the state of an ascetic claiming liberation. Just as all varied modifications of the mind shine solely through My essence, so am I Śiva—the illuminating lamp of every mental modification!
+[app.: Echoes Kena Upaniṣad 1.5–9 ('yan manasā na manute') and Bṛhadāraṇyaka 4.3.7 ('vijñānamayaḥ prāṇeṣu hṛdy antarjyotiḥ'). Negates cognitive/motor agency while explaining the paradoxical dependence of all mental vṛttis on Sākṣī-light (sarva-vṛtti-pradīpaḥ).]
+
+[1.5] प्रवृत्तिनिवृत्त्योः परं तत्स्वरूपः शिवः — Beyond Worldly Impulse & Forced Renunciation
+न मे लोकयात्राप्रवाहप्रवृत्ति-
+   र्न मे बन्धबुद्ध्या दुरीहानिवृत्तिः ।
+प्रवृत्तिर्निवृत्त्यास्य चित्तस्य वृत्ति-
+   र्यतस्तन्वहं तत्स्वरूपः शिवोऽहम् ॥ ५ ॥
+@en: I have no urge for the rushing stream of worldly affairs, nor do I strive to abstain from wicked deeds out of a fearful sense of bondage; for both impulse and abstention belong purely to the workings of this mind. That Reality from which the mind derives its very animation—of that essence am I, I am Śiva!
+[app.: Transcends the ethical-psychological duality of pravṛtti (compulsive engagement) and nivṛtti (anxious avoidance born of bandha-buddhi). Both belong to citta-vṛtti, whereas the Self is their non-dual witness-essence (tat-svarūpaḥ Śivaḥ).]
+
+[1.6] अज्ञानकार्यसत्ताप्रदः आद्यन्तमध्यप्रकाशः — Substratum Giving Being to All Effects & Shining Throughout
+निदानं यदज्ञानकार्यस्य कार्यं
+   विना यस्य सत्त्वं स्वतो नैव भाति ।
+यदाद्यन्तमध्यान्तरालान्तराल-
+   प्रकाशात्मकं स्यात्तदेवाहमस्मि ॥ ६ ॥
+@en: That which is the ultimate substratum-cause of all effects of ignorance, apart from which no effect ever has independent existence or shines of itself, and which shines as unbroken Light at the beginning, middle, end, and every intervening gap—that very Reality am I!
+[app.: Shifts from the 'Śivo'ham' refrain (vv. 1–5) to 'Tad evāham asmi' (vv. 6, 8–12). Echoes Katha 2.2.15 / Muṇḍaka 2.2.10 ('tam eva bhāntam anubhāti sarvam') and Gauḍapāda's teaching on the unchanging Consciousness spanning the intervals (antarāla) of waking, dream, and deep sleep.]
+
+[1.7] हृदाकाशवर्ती गताङ्गत्रयार्तिः शिवः — Indweller of Heart-Space Free from the Threefold Afflictions
+यतोऽहं न बुद्धिर्न मे कार्यसिद्धि-
+   र्यतो नाहमङ्गं न मे लिङ्गभङ्गम् ।
+हृदाकाशवर्ती गताङ्गत्रयार्तिः
+   सदा सच्चिदानन्दमूर्तिः शिवोऽहम् ॥ ७ ॥
+@en: Since I am not the intellect, no accomplishment of actions belongs to Me; since I am not the physical body, no dissolution of the subtle body affects Me. Dwelling within the space of the heart, wholly free from the afflictions of the three bodies, I am forever Śiva—the embodiment of Existence, Consciousness, and Bliss!
+[app.: Demonstrates logical consequence (yataḥ... na me...): because the Self is neither buddhi nor sthūla-śarīra, karmic accomplishment and transmigration/dissolution of the liṅga-śarīra never touch it. Rests in the Upaniṣadic hṛd-ākāśa (Chāndogya 8.1.1) as Saccidānanda Śiva.]
+
+[1.8] अन्तःकरणचतुष्टयप्रेरकं अद्वैतं ब्रह्म — Unmodified Ground Activating Mind, Intellect, Memory, & Ego
+यदासीद्विलासाद्विकारं जगद्य-
+   द्विकाराश्रयं नाद्वितीयत्वतः स्यात् ।
+मनोबुद्धिचित्ताहमाकारवृत्ति-
+   प्रवृत्तिर्यतः स्यात्तदेवाहमस्मि ॥ ८ ॥
+@en: That from whose mere play this universe of modifications appears to arise, yet which—being utterly non-dual—is never the real substrate of any modification; that by whose light the mental modes of mind (manas), intellect (buddhi), memory-stuff (citta), and ego (ahaṅkāra) become active—that very Reality am I!
+[app.: Presents the Vivarta doctrine cleanly: cosmic vikāra appears merely through Māyā-vilāsa without ever making non-dual Brahman actually subject to transformation (na vikārāśrayam), while its mere Consciousness-presence energizes the fourfold antaḥkaraṇa.]
+
+[1.9] अन्तर्बहिर्व्यापकं प्रपञ्चप्रसूतिस्थानम् — All-Pervading Root of Bliss & Matrix of Gross and Subtle Worlds
+यदन्तर्बहिर्व्यापकं नित्यशुद्धं
+   यदेकं सदा सच्चिदानन्दकन्दम् ।
+यतः स्थूलसूक्ष्मप्रपञ्चस्य भानं
+   यतस्तत्प्रसूतिस्तदेवाहमस्मि ॥ ९ ॥
+@en: That which pervades both within and without, eternally pure, the One without a second, ever the root-bulb of Existence-Consciousness-Bliss; that from which both the gross and subtle worlds derive their appearance and emergence—that very Reality am I!
+[app.: Echoes Nārāyaṇa Sūkta ('antar bahiś ca tat sarvam') and Taittirīya 3.1 ('yato vā imāni bhūtāni jāyante'): Brahman is simultaneously immanent-transcendent purity (nitya-śuddha) and the sole luminous source (bhāna & prasūti) of the gross and subtle cosmos.]
+
+[1.10] ज्योतिषामपि ज्योतिः शक्तिभाननिदानम् — Abode of Sun, Moon, & Lightning; Source of All Power
+यदर्केन्दुविद्युत्प्रभाजालमाला-
+   विलासास्पदं यत्स्वभेदादिशून्यम् ।
+समस्तं जगद्यस्य पादात्मकं स्या-
+   द्यतः शक्तिभानं तदेवाहमस्मि ॥ १० ॥
+@en: That which is the resting-ground of the shimmering garlands of light of sun, moon, and lightning; that which is devoid of all internal or external difference; of whose glory the entire cosmos is but a single quarter (pāda), and from which all powers shine forth—that very Reality am I!
+[app.: Directly blends Kaṭha 2.2.15 / Śvetāśvatara 6.14 (sun, moon, lightning shining after Brahman), Vidyāraṇya's triad of bhedas (sajātīya-vijātīya-svagata-bheda-śūnyam), and Puruṣa Sūkta / Chāndogya 3.12.6 ('pādo'sya viśvā bhūtāni').]
+
+[1.11] कालमृत्युभयहेतुः देवतानामपि प्रकाशकः — Whom Death Itself Fears; Illuminator of Deities & Senses
+यतः कालमृत्युर्बिभेति प्रकामं
+   यतश्चित्तबुद्धीन्द्रियाणां विलासः ।
+हरिब्रह्मरुद्रेन्द्रचन्द्रादिनाम-
+   प्रकाशो यतः स्यात्तदेवाहमस्मि ॥ ११ ॥
+@en: That from fear of whom Time and Death themselves tremble exceedingly; from whom springs the vibrant play of mind, intellect, and the senses; and from whom comes the luminous manifestation of the names and powers of Hari, Brahmā, Rudra, Indra, and Candra—that very Reality am I!
+[app.: Draws directly from Taittirīya Upaniṣad 2.8.1 ('bhīṣāsmād vātaḥ pavate... mṛtyur dhāvati pañcamaḥ') and Kaṭha 2.3.3, situating even the Trimūrti and cosmic deities as conditioned manifestations illuminated by the supreme Nirguṇa Self.]
+
+[1.12] आकाशवत्सर्वगं शङ्कराख्यं परं ज्योतिः — Ether-Like, Formless Supreme Light Known Within (Colophon)
+यदाकाशवत्सर्वगं शान्तरूपं
+   परं ज्योतिराकारशून्यं वरेण्यम् ।
+यदाद्यन्तशून्यं परं शङ्कराख्यं
+   यदन्तर्विभाव्यं तदेवाहमस्मि ॥ १२ ॥
+
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य
+श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य
+श्रीमच्छ्ङ्करभगवत्पाद कृतौ
+निर्वाणमञ्जरी संपूर्णा
+@en: That which is all-pervading like space and of serene essence; the Supreme Light devoid of form and worthy of supreme adoration; that which is without beginning or end, known by the supreme name 'Śaṅkara' (Bestower of Auspicious Bliss), and to be contemplated within the heart—that very Reality am I!  Thus concludes the Nirvāṇamañjarī, composed by Śrīmat Śaṅkara Bhagavatpāda, disciple of Śrī Govinda Bhagavatpūjyapāda, the illustrious Paramahaṁsa Parivrājakācārya.
+[app.: Crowning stanza uniting Nirguṇa contemplation ('ākāśavat sarvagam... ākāraśūnyam', cf. Brahma Sūtra bhāṣya & Gāyatryāḥ vareṇyam) with the inner meditative realization ('yad antar vibhāvyam') named Śaṅkara, followed by the classical Paramahaṁsa-Parivrājakācārya colophon.]
+
+इति निर्वाणमञ्जरी — द्वादशश्लोकात्मिका (श्लोकाः १–१२) समाप्तम् ॥ 1 ॥

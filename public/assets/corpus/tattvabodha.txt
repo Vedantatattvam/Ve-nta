@@ -1,0 +1,439 @@
+# Tattvabodha
+# Title: Tattvabodhaḥ (तत्त्वबोधः — केवलद्वैतप्रकरणम्)
+# Author: Ādi Śaṅkarācārya / Vāsudevendra Yogīndra Paramparā (श्रीमच्छङ्कराचार्यविरचितः)
+# Date: 8th–14th Century CE (Classical Advaita Manual)
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:tattvabodha)
+
+=== CHAPTER 1: Section 1: Maṅgalācaraṇam & Sādhana-Catuṣṭayam (The Fourfold Qualification) ===
+## १॥० — मङ्गलाचरणं साधनचतुष्टयञ्च
+
+[1.1] मङ्गलाचरणं प्रतिज्ञा च — Invocation to Guru Vāsudevendra & Statement of Purpose
+वासुदेवेन्द्रयोगीन्द्रं नत्वा ज्ञानप्रदं गुरुम् ।
+मुमुक्षूणां हितार्थाय तत्त्वबोधोऽभिधीयते ॥
+
+साधनचतुष्टयसम्पन्नाधिकारिणां मोक्षसाधनभूतं तत्त्वविवेकप्रकारं वक्ष्यामः ।
+@en: Having bowed down to the supreme yogī and preceptor Śrī Vāsudevendra Yogīndra, the bestower of liberating knowledge, this treatise 'Tattvabodha' ('The Awakening to Truth') is expounded for the welfare of earnest seekers of liberation (Mumukṣus).  We shall now explain the method of discriminating Reality (Tattvaviveka), which is the direct means to liberation, for those qualified aspirants who are endowed with the fourfold spiritual discipline (Sādhana-Catuṣṭaya).
+[app.: Traditionally attributed to Ādi Śaṅkarācārya (or a direct preceptor in the Śaṅkara Paramparā honoring Vāsudevendra Yogīndra), this opening verse establishes the complete Anubandha-Catuṣṭaya: the qualified student (Mumukṣu endowed with Sādhana-Catuṣṭaya), the subject (Tattvaviveka), the purpose (Mokṣa), and the pedagogical relationship.]
+
+[1.2] साधनचतुष्टयम् — Enumeration of the Fourfold Means
+साधनचतुष्टयं किम् ?
+१॥१ नित्यानित्यवस्तुविवेकः ।
+१॥२ इहामुत्रार्थफलभोगविरागः ।
+१॥३ शमादिषट्कसम्पत्तिः ।
+१॥४ मुमुक्षुत्वं चेति ।
+@en: What is the fourfold spiritual discipline (Sādhana-Catuṣṭaya)? 1.1 Discrimination between the eternal and the non-eternal (Nityānitya-vastu-vivekaḥ). 1.2 Dispassion toward the enjoyment of fruits of action both here and hereafter (Ihāmutrārtha-phala-bhoga-virāgaḥ). 1.3 The sixfold treasure of inner virtues beginning with mental tranquility (Śamādi-ṣaṭka-sampattiḥ). 1.4 Ardent yearning for liberation (Mumukṣutvam).
+[app.: These four qualifications correspond directly to the prerequisites indicated by the word 'Atha' in Brahma Sūtra 1.1.1 ('Athāto Brahmajijñāsā') according to Śaṅkarācārya's Bhāṣya.]
+
+[1.3] विवेकः — Discrimination Between the Eternal and Ephemeral
+नित्यानित्यवस्तुविवेकः कः ?
+नित्यवस्त्वेकं ब्रह्म तद्व्यतिरिक्तं सर्वमनित्यम् ।
+अयमेव नित्यानित्यवस्तुविवेकः ।
+@en: What is discrimination between the eternal and the non-eternal? Brahman alone is the one eternal Reality; everything other than Brahman is non-eternal (ephemeral). This firm conviction is indeed Nityānitya-vastu-viveka.
+[app.: Viveka is not mere intellectual categorization; it is the existential recognition that whatever has a beginning and an end is mutable and cannot confer lasting fulfillment.]
+
+[1.4] वैराग्यम् — Dispassion Toward Worldly and Heavenly Enjoyments
+विरागः कः ?
+इहस्वर्गभोगेषु इच्छाराहित्यम् ।
+@en: What is dispassion (Virāga / Vairāgya)? It is the complete absence of desire for sensory enjoyments both in this world (iha) and in heavenly realms (svarga).
+[app.: Born naturally from Viveka: once one sees that both earthly pleasures and celestial rewards gained through Vedic rituals are finite, craving for them drops away.]
+
+[1.5] शमादिसाधनसम्पत्तिः — The Sixfold Inner Wealth
+शमादिसाधनसम्पत्तिः का ?
+शमो दम उपरमस्तितिक्षा श्रद्धा समाधानं च इति ।
+@en: What is the sixfold wealth of inner virtues beginning with Śama? They are: Śama (mental tranquility), Dama (restraint of outer senses), Uparama (observance of one's duty / withdrawal), Titikṣā (forbearance), Śraddhā (faith), and Samādhāna (single-pointed concentration).
+[app.: Referred to as 'Sampatti' (true spiritual wealth) because inner mastery empowers the intellect to absorb the subtle teachings of Vedānta.]
+
+[1.6] शमः — Tranquility of Mind
+शमः कः ?
+मनोनिग्रहः ।
+@en: What is Śama? It is the mastery and restraint of the mind (turning it away from restless sensory cravings).
+[app.: Control of the internal faculty (Manas) precedes effective control of external behavior.]
+
+[1.7] दमः — Restraint of External Senses
+दमः कः ?
+चक्षुरादिबाह्येन्द्रियनिग्रहः ।
+@en: What is Dama? It is the restraint of the external sense organs such as the eyes, ears, and organs of action.
+[app.: Dama prevents external sensory dissipation so that the mind remains undisturbed.]
+
+[1.8] उपरमः — Steadfast Observance of Dharma / Withdrawal
+उपरमः कः ?
+स्वधर्मानुष्ठानमेव ।
+@en: What is Uparama? It is steadfastly performing one's own prescribed duty (Svadharma) without seeking selfish rewards.
+[app.: Notice how Tattvabodha defines Uparama positively as 'Svadharmānuṣṭhāna'—fulfilling one's ethical and spiritual duties diligently without distraction by extraneous pursuits.]
+
+[1.9] तितिक्षा — Forbearance Amidst Dualities
+तितिक्षा का ?
+शीतोष्णसुखदुःखादिसहिष्णुत्वम् ।
+@en: What is Titikṣā? It is calm endurance of pairs of opposites such as heat and cold, pleasure and pain.
+[app.: Equanimity toward bodily and circumstantial fluctuations prevents emotional turbulence during inquiry.]
+
+[1.10] श्रद्धा — Trust in Guru and Vedānta
+श्रद्धा कीदृशी ?
+गुरुवेदान्तवाक्यादिषु विश्वासः श्रद्धा ।
+@en: Of what nature is Śraddhā? Śraddhā is deep, receptive trust in the teachings of the Guru and the sacred sentences of Vedānta.
+[app.: Śraddhā is not blind credulity, but the earnest intellectual openness and trust required to investigate a subtle spiritual science.]
+
+[1.11] समाधानम् — Single-Pointed Concentration
+समाधानं किम् ?
+चित्तैकाग्रता ।
+@en: What is Samādhāna? It is single-pointed focus and composure of the mind (Cittaikāgratā).
+[app.: Enables sustained contemplation on the meaning of the Upaniṣadic Mahāvākyas.]
+
+[1.12] मुमुक्षुत्वम् — Ardent Desire for Liberation
+मुमुक्षुत्वं किम् ?
+मोक्षो मे भूयाद् इति इच्छा ।
+एतत् साधनचतुष्टयम् ।
+ततस्तत्त्वविवेकस्याधिकारिणो भवन्ति ।
+@en: What is Mumukṣutva? It is the intense longing: 'May liberation be mine!' This completes the fourfold spiritual qualification (Sādhana-Catuṣṭaya). Thereafter, aspirants become fully qualified for the inquiry into Truth (Tattvaviveka).
+[app.: Concludes Section 1: only when yearning for freedom outweighs worldly ambitions does philosophical inquiry bear direct fruit.]
+
+इति १॥० — मङ्गलाचरणं साधनचतुष्टयञ्च समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Section 2: Tattva-Vivekaḥ (Discrimination of the Real Self) ===
+## २॥० — तत्त्वविवेकः
+
+[2.1] तत्त्वविवेकः कः ? — The Essence of Philosophical Discrimination
+तत्त्वविवेकः कः ?
+आत्मा सत्यं तदन्यत् सर्वं मिथ्येति ।
+@en: What is Tattvaviveka (discrimination of Truth)? It is the clear understanding that the Self (Ātman) alone is Real (Satya), and everything other than the Self is apparent/dependent (Mithyā).
+[app.: In Advaita Vedānta, 'Mithyā' does not mean non-existent (Asat); it means dependent appearance—possessing no independent reality apart from its substratum, Ātman.]
+
+[2.2] आत्मा कः ? — Definition of the Self (Ātman)
+आत्मा कः ?
+स्थूलसूक्ष्मकारणशरीराद्व्यतिरिक्तः पञ्चकोशातीतः सन् अवस्थात्रयसाक्षी सच्चिदानन्दस्वरूपः सन् यस्तिष्ठति स आत्मा ।
+@en: Who is the Self (Ātman)? That which stands distinct from the gross, subtle, and causal bodies; which transcends the five sheaths (Pañcakośas); which is the changeless Witness (Sākṣī) of the three states of experience; and whose intrinsic nature is Existence-Consciousness-Bliss (Saccidānanda)—that is Ātman.
+[app.: This foundational definition forms the structural blueprint for Sections 3 through 8: to understand Ātman, one must examine and negate identification with the three bodies, the three states, and the five sheaths.]
+
+इति २॥० — तत्त्वविवेकः समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Section 3: Śarīra-Trayam (The Three Bodies) ===
+## ३॥० — शरीरत्रयम्
+
+[3.1] स्थूलशरीरम् — The Gross Physical Body
+स्थूलशरीरं किम् ?
+पञ्चीकृतपञ्चमहाभूतैः कृतं सत्कर्मजन्यं सुखदुःखादिभोगायतनं शरीरम् अस्ति जायते वर्धते विपरिणमते अपक्षीयते विनश्यतीति षड्विकारवदेतत्स्थूलशरीरम् ।
+@en: What is the Gross Body (Sthūla-śarīra)? Formed out of the five grossified (quintuplicated) great elements, produced by past virtuous actions (karma), and serving as the abode for experiencing pleasure, pain, and the like—that body which is subject to the sixfold modification: exists, is born, grows, transforms, decays, and perishes—this is the Gross Body.
+[app.: The six transformations (Ṣaḍ-bhāva-vikāra) originally enumerated by Yāska in the Nirukta belong exclusively to the physical body, never to the immutable Ātman.]
+
+[3.2] सूक्ष्मशरीरम् — The Subtle Body (Seventeen Components)
+सूक्ष्मशरीरं किम् ?
+अपञ्चीकृतपञ्चमहाभूतैः कृतं सत्कर्मजन्यं सुखदुःखादिभोगसाधनं पञ्चज्ञानेन्द्रियाणि पञ्चकर्मेन्द्रियाणि पञ्चप्राणादयः मनश्चैकं बुद्धिश्चैका एवं सप्तदशकलाभिः सह यत्तिष्ठति तत्सूक्ष्मशरीरम् ।
+@en: What is the Subtle Body (Sūkṣma-śarīra)? Formed out of the five unquintuplicated (subtle) elements, born of past karma, and serving as the instrument for experiencing pleasure and pain—consisting of seventeen components: the five organs of knowledge, the five organs of action, the five vital airs (Prāṇas), the one mind (Manas), and the one intellect (Buddhi)—that which abides with these seventeen factors is the Subtle Body.
+[app.: While the gross body is the locus (āyatana) of experience, the subtle body is the instrument (sādhana) of perception, action, and transmigration.]
+
+[3.3] कारणशरीरम् — The Causal Body
+कारणशरीरं किम् ?
+अनिर्वाच्यानाद्यविद्यारूपं शरीरद्वयस्य कारणमात्रं सत्स्वरूपाज्ञानं निर्विकल्पकरूपं यदस्ति तत्कारणशरीरम् ।
+@en: What is the Causal Body (Kāraṇa-śarīra)? That which is of the nature of indescribable (Anirvācya), beginningless ignorance (Anādi-Avidyā), which is the sole causal seed of both the gross and subtle bodies, which consists in non-apprehension of one's own true Being (Satsvarūpājñāna), and which is undifferentiated (Nirvikalpaka)—that is the Causal Body.
+[app.: In deep sleep, the gross and subtle bodies are latent within this undifferentiated causal ignorance.]
+
+इति ३॥० — शरीरत्रयम् समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Section 4: Jñānendriyāṇi (The Five Organs of Knowledge) ===
+## ४॥० — ज्ञानेन्द्रियाणि
+
+[4.1] पञ्च ज्ञानेन्द्रियाणि — Enumeration of the Five Cognitive Senses
+श्रोत्रं त्वक् चक्षुः रसना घ्राणम् इति पञ्च ज्ञानेन्द्रियाणि ।
+@en: The ear (hearing), skin (touch), eye (sight), tongue (taste), and nose (smell)—these are the five organs of knowledge (Jñānendriyas).
+[app.: In Vedānta, an Indriya is the subtle cognitive faculty itself, distinct from its gross physical locus (Golaka).]
+
+[4.2] ज्ञानेन्द्रियदेवताः — Presiding Cosmic Deities of the Senses
+४॥१॥० ज्ञानेन्द्रियदेवताः
+४॥१॥१ श्रोत्रस्य दिग्देवता ।
+४॥१॥२ त्वचो वायुः ।
+४॥१॥३ चक्षुषः सूर्यः ।
+४॥१॥४ रसनाया वरुणः ।
+४॥१॥५ घ्राणस्य अश्विनौ ।
+इति ज्ञानेन्द्रियदेवताः ।
+@en: The presiding deities of the organs of knowledge: 4.1.1 For the ear: the Deities of Space/Directions (Digdevatā). 4.1.2 For the skin: Vāyu (Wind). 4.1.3 For the eye: Sūrya (Sun). 4.1.4 For the tongue: Varuṇa (Waters). 4.1.5 For the nose: the twin Aśvins. These are the presiding deities of the organs of knowledge.
+[app.: Illustrates the correspondence between microcosmic faculties (Adhyātma) and macrocosmic intelligent forces (Adhidaiva).]
+
+[4.3] ज्ञानेन्द्रियविषयाः — Objects of the Five Senses of Knowledge
+४॥२ ज्ञानेन्द्रियविषयाः
+४॥२॥१ श्रोत्रस्य विषयः शब्दग्रहणम् ।
+४॥२॥२ त्वचो विषयः स्पर्शग्रहणम् ।
+४॥२॥३ चक्षुषो विषयः रूपग्रहणम् ।
+४॥२॥४ रसनाया विषयः रसग्रहणम् ।
+४॥२॥५ घ्राणस्य विषयः गन्धग्रहणम् इति ।
+@en: Objects of the organs of knowledge: 4.2.1 The function of the ear is the apprehension of sound (śabda). 4.2.2 Of the skin, the apprehension of touch (sparśa). 4.2.3 Of the eye, the apprehension of form/color (rūpa). 4.2.4 Of the tongue, the apprehension of taste (rasa). 4.2.5 Of the nose, the apprehension of smell (gandha).
+[app.: The five sensory objects correspond respectively to the five elements: Ākāśa, Vāyu, Agni, Āpas, and Pṛthivī.]
+
+इति ४॥० — ज्ञानेन्द्रियाणि समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Section 5: Karmendriyāṇi (The Five Organs of Action) ===
+## ५॥० — कर्मेन्द्रियाणि
+
+[5.1] पञ्च कर्मेन्द्रियाणि — Enumeration of the Five Organs of Action
+वाक्पाणिपादपायूपस्थानीति पञ्चकर्मेन्द्रियाणि ।
+@en: Speech, hands, feet, the organ of excretion, and the organ of generation—these are the five organs of action (Karmendriyas).
+[app.: Formed from the rājasic aspect of the five subtle elements, as detailed later in Section 9.]
+
+[5.2] कर्मेन्द्रियदेवताः — Presiding Deities of the Organs of Action
+५॥१॥० कर्मेन्द्रियदेवताः
+५॥१॥१ वाचो देवता वह्निः ।
+५॥१॥२ हस्तयोरिन्द्रः ।
+५॥१॥३ पादयोर्विष्णुः ।
+५॥१॥४ पायोर्मृत्युः ।
+५॥१॥५ उपस्थस्य प्रजापतिः ।
+इति कर्मेन्द्रियदेवताः ।
+@en: The presiding deities of the organs of action: 5.1.1 Of speech: Agni (Fire). 5.1.2 Of the hands: Indra. 5.1.3 Of the feet: Viṣṇu (Trivikrama). 5.1.4 Of the organ of excretion: Mṛtyu (Yama/Death). 5.1.5 Of the organ of generation: Prajāpati. These are the presiding deities of the organs of action.
+[app.: Recognizing cosmic deities as the presiding intelligence behind every action dissolves egoistic pride of doership (Kartṛtva-abhimāna).]
+
+[5.3] कर्मेन्द्रियविषयाः — Functions of the Five Organs of Action
+५॥२ कर्मेन्द्रियविषयाः
+५॥२॥१ वाचो विषयः भाषणम् ।
+५॥२॥२ पाण्योर्विषयः वस्तुग्रहणम् ।
+५॥२॥३ पादयोर्विषयः गमनम् ।
+५॥२॥४ पायोर्विषयः मलत्यागः ।
+५॥२॥५ उपस्थस्य विषयः आनन्द इति ।
+@en: Functions of the organs of action: 5.2.1 The function of speech is speaking (bhāṣaṇa). 5.2.2 Of the hands, grasping objects (vastu-grahaṇa). 5.2.3 Of the feet, locomotion (gamana). 5.2.4 Of the excretory organ, elimination of waste (mala-tyāga). 5.2.5 Of the generative organ, procreative pleasure (ānanda).
+[app.: Completes the functional taxonomy of the body's active instruments.]
+
+इति ५॥० — कर्मेन्द्रियाणि समाप्तम् ॥ 5 ॥
+
+=== CHAPTER 6: Section 6: Avasthā-Trayam (The Three States of Experience) ===
+## ६॥० — अवस्थात्रयम्
+
+[6.1] अवस्थात्रयम् — Enumeration of the Three States
+अवस्थात्रयं किम् ?
+जाग्रत्स्वप्नसुषुप्त्यवस्थाः ।
+@en: What are the three states of experience (Avasthā-traya)? They are the Waking state (Jāgrat), the Dream state (Svapna), and the Deep Sleep state (Suṣupti).
+[app.: Avasthātraya-prakriyā (inquiry into the three states) is one of the supreme methodologies of Advaita, expounded extensively in the Māṇḍūkya Upaniṣad.]
+
+[6.2] जाग्रदवस्था विश्वश्च — The Waking State and Viśva
+६॥१॥१ जाग्रदवस्था का ?
+श्रोत्रादिज्ञानेन्द्रियैः शब्दादिविषयैश्च ज्ञायते इति यत् सा जाग्रदवस्था ।
+६॥१॥१॥१ स्थूलशरीराभिमानी आत्मा विश्व इत्युच्यते ।
+@en: 6.1.1 What is the Waking state (Jāgrad-avasthā)? That state in which objects such as sound are perceived through the senses such as the ear is the Waking state. 6.1.1.1 The Self identifying with the gross physical body is called Viśva.
+[app.: Viśva denotes the consciousness functioning outward (Bahiḥ-prajña) through the physical apparatus.]
+
+[6.3] स्वप्नावस्था तैजसश्च — The Dream State and Taijasa
+६॥१॥२ स्वप्नावस्था केति चेत् ?
+जाग्रदवस्थायां यद्दृष्टं यद् श्रुतम् तज्जनितवासनया निद्रासमये यः प्रपञ्चः प्रतीयते सा स्वप्नावस्था ।
+६॥१॥२॥१ सूक्ष्मशरीराभिमानी आत्मा तैजस इत्युच्यते ।
+@en: 6.1.2 What is the Dream state (Svapnāvasthā)? That state in which, during sleep, a world appears out of the latent impressions (Vāsanās) generated by what was seen and heard in the waking state—that is the Dream state. 6.1.2.1 The Self identifying with the subtle body is called Taijasa.
+[app.: Called Taijasa ('radiant') because in dream there is no external light; consciousness illuminates its own mental projections.]
+
+[6.4] सुषुप्त्यवस्था प्राज्ञश्च — The Deep Sleep State and Prājña
+६॥१॥३ अतः सुषुप्त्यवस्था का ?
+अहं किमपि न जानामि सुखेन मया निद्राऽनुभूयत इति सुषुप्त्यवस्था ।
+६॥१॥३॥१ कारणशरीराभिमानी आत्मा प्राज्ञ इत्युच्यते ।
+@en: 6.1.3 Now, what is the Deep Sleep state (Suṣuptyavasthā)? That state of which one later recalls, 'I knew nothing whatsoever; I slept happily'—that is Deep Sleep. 6.1.3.1 The Self identifying with the causal body is called Prājña.
+[app.: Even in deep sleep, the Witness Consciousness remains awake to register both the absence of objective thoughts and the experience of peaceful repose.]
+
+इति ६॥० — अवस्थात्रयम् समाप्तम् ॥ 6 ॥
+
+=== CHAPTER 7: Section 7: Pañca-Kośāḥ (The Five Sheaths) ===
+## ७॥० — पञ्चकोशाः
+
+[7.1] पञ्च कोशाः के ? — Enumeration of the Five Sheaths
+पञ्च कोशाः के ?
+अन्नमयः प्राणमयः मनोमयः विज्ञानमयः आनन्दमयश्चेति ।
+@en: What are the five sheaths (Pañcakośas)? They are the sheath of food (Annamaya), the sheath of vital energy (Prāṇamaya), the sheath of mind (Manomaya), the sheath of intellect (Vijñānamaya), and the sheath of bliss (Ānandamaya).
+[app.: Just as a scabbard conceals a sword, these five layers of identification obscure the pure Self.]
+
+[7.2] अन्नमयः कोशः — The Food Sheath
+अन्नमयः कः ?
+अन्नरसेनैव भूत्वा अन्नरसेनैव वृद्धिं प्राप्य अन्नरूपपृथिव्यां यद्विलीयते तदन्नमयः कोशः स्थूलशरीरम् ।
+@en: What is the Annamaya Kośa? That which comes into being from the essence of food, grows solely through the essence of food, and finally dissolves back into the earth (which itself is food)—that is the Food Sheath, the Gross Body.
+[app.: Echoes Taittirīya Upaniṣad 2.2: 'Annād vai prajāḥ prajāyante...'.]
+
+[7.3] प्राणमयः कोशः — The Vital Energy Sheath
+प्राणमयः कः ?
+प्राणाद्याः पञ्चवायवः वागादीन्द्रियपञ्चकं प्राणमयः कोशः ।
+@en: What is the Prāṇamaya Kośa? The five vital airs (Prāṇa, Apāna, Vyāna, Udāna, Samāna) together with the five organs of action (speech, hands, feet, etc.) constitute the Vital Energy Sheath.
+[app.: Represents the Kriyā-śakti (power of physiological and motor action) within the subtle body.]
+
+[7.4] मनोमयः कोशः — The Mental Sheath
+मनोमयः कोशः कः ?
+मनश्च ज्ञानेन्द्रियपञ्चकं मिलित्वा यो भवति स मनोमयः कोशः ।
+@en: What is the Manomaya Kośa? The mind (Manas) together with the five organs of knowledge constitutes the Mental Sheath.
+[app.: Represents Icchā-śakti (the power of desire, emotion, doubt, and sensory reception).]
+
+[7.5] विज्ञानमयः कोशः — The Intellectual Sheath
+विज्ञानमयः कः ?
+बुद्धिज्ञानेन्द्रियपञ्चकं मिलित्वा यो भवति स विज्ञानमयः कोशः ।
+@en: What is the Vijñānamaya Kośa? The intellect (Buddhi) together with the five organs of knowledge constitutes the Intellectual Sheath.
+[app.: Represents Jñāna-śakti (discriminative ascertainment and the sense of personal agency, Kartṛtva).]
+
+[7.6] आनन्दमयः कोशः — The Bliss Sheath
+आनन्दमयः कः ?
+एवमेव कारणशरीरभूताविद्यास्थमलिनसत्त्वं प्रियादिवृत्तिसहितं सत् आनन्दमयः कोशः ।
+एतत्कोशपञ्चकम् ।
+@en: What is the Ānandamaya Kośa? In the same way, the impure sattva (malina-sattva) abiding in Avidyā—which is the causal body—accompanied by joyful mental modifications such as Priya (pleasure in anticipation), Moda (joy in possession), and Pramoda (deep enjoyment), constitutes the Bliss Sheath. These are the five sheaths.
+[app.: Crucially, even the Ānandamaya Kośa is a reflection of bliss conditioned by Avidyā ('malina-sattva') and must not be mistaken for the unconditioned Ānanda of Ātman itself.]
+
+इति ७॥० — पञ्चकोशाः समाप्तम् ॥ 7 ॥
+
+=== CHAPTER 8: Section 8: Ātman (The True Self Beyond the Five Sheaths) ===
+## ८॥० — आत्मन् (सच्चिदानन्दस्वरूपम्)
+
+[8.1] मदीयत्व-निषेधेन अनात्मविवेकः — Anything Known as 'Mine' Is Not the Self
+मदीयं शरीरं मदीयाः प्राणाः मदीयं मनश्च मदीया बुद्धिर्मदीयं अज्ञानमिति स्वेनैव ज्ञायते तद्यथा मदीयत्वेन ज्ञातं कटककुण्डलगृहादिकं स्वस्मद्भिन्नं तथा पञ्चकोशादिकं स्वस्मद्भिन्नं मदीयत्वेन ज्ञातमात्मा न भवति ॥
+@en: One directly knows for oneself: 'My body, my vital airs, my mind, my intellect, and my ignorance.' Just as ornaments like bracelets, earrings, and houses known as 'mine' are distinct from oneself, similarly the five sheaths and all such objects known as 'mine' are distinct from the Self—whatever is known as 'mine' cannot be the Self (Ātman).
+[app.: Applies the classic Vedantic Dṛg-Dṛśya (Seer-Seen) principle: the possessor/observer ('I') can never be identical with the possessed/observed object ('mine').]
+
+[8.2] सच्चिदानन्दस्वरूपः आत्मा — The Self as Existence, Consciousness, and Bliss
+८॥१ आत्मा तर्हि कः ?
+सच्चिदानन्दस्वरूपः ।
+८॥१॥१ सत्किम् ?
+कालत्रयेऽपि तिष्ठतीति सत् ।
+८॥१॥२ चित्किम् ?
+ज्ञानस्वरूपः ।
+८॥१॥३ आनन्दः कः ?
+सुखस्वरूपः ।
+८॥२ एवं सच्चिदानन्दस्वरूपं स्वात्मानं विजानीयात् ।
+@en: 8.1 Who, then, is the Self (Ātman)? It is of the nature of Existence-Consciousness-Bliss (Saccidānanda-svarūpaḥ). 8.1.1 What is Sat (Existence)? That which abides unchanged throughout all three periods of time (past, present, and future) is Sat. 8.1.2 What is Cit (Consciousness)? That whose very essence is pure Awareness/Knowledge (Jñāna-svarūpaḥ). 8.1.3 What is Ānanda (Bliss)? That whose very essence is unconditioned Joy/Fulfillment (Sukha-svarūpaḥ). 8.2 Thus should one directly realize one's own Self as Saccidānanda.
+[app.: Sat, Cit, and Ānanda are not three properties possessed by Ātman; they are the very indivisible essence of the Self, negating non-existence (asat), insentience (jaḍa), and sorrow (duḥkha).]
+
+इति ८॥० — आत्मन् (सच्चिदानन्दस्वरूपम्) समाप्तम् ॥ 8 ॥
+
+=== CHAPTER 9: Section 9: Caturviṁśati-Tattvotpattiḥ (Evolution of the 24 Principles & Pañcīkaraṇa) ===
+## ९॥० — चतुर्विंशतितत्त्वोत्पत्तिप्रकारम्
+
+[9.1] मायातः पञ्चमहाभूतोत्पत्तिः — From Māyā to the Five Subtle Elements
+९॥० अथ चतुर्विंशतितत्त्वोत्पत्तिप्रकारं वक्ष्यामः ।
+९॥१ ब्रह्माश्रया सत्त्वरजस्तमोगुणात्मिका माया अस्ति ।
+९॥१॥१ ततः आकाशः सम्भूतः ।
+९॥१॥२ आकाशाद् वायुः ।
+९॥१॥३ वायोस्तेजः ।
+९॥१॥४ तेजस आपः ।
+९॥१॥५ अद्भ्यः पृथिवी ।
+@en: 9.0 Now we shall explain the manner of origination of the twenty-four principles (Tattvas). 9.1 Dependent upon Brahman is Māyā, constituted of the three qualities: Sattva, Rajas, and Tamas. 9.1.1 From that (Māyā), Space (Ākāśa) arose. 9.1.2 From Space arose Air (Vāyu). 9.1.3 From Air arose Fire (Tejas). 9.1.4 From Fire arose Water (Āpaḥ). 9.1.5 From Water arose Earth (Pṛthivī).
+[app.: Māyā has no independent existence ('Brahmāśrayā')—it rests upon Brahman as an apparent creative potency, unfolding sequentially into the five subtle elements (Apañcīkṛta-bhūtas).]
+
+[9.2] ज्ञानेन्द्रियसम्भूतिः — Origination of the Five Organs of Knowledge
+९॥२ ज्ञानेन्द्रियसम्बूति
+एतेषां पञ्चतत्त्वानां मध्ये
+९॥२॥१ आकाशस्य सात्विकांशात् श्रोत्रेन्द्रियं सम्भूतम् ।
+९॥२॥२ वायोः सात्विकांशात् त्वगिन्द्रियं सम्भूतम् ।
+९॥२॥३ अग्नेः सात्विकांशात् चक्षुरिन्द्रियं सम्भूतम् ।
+९॥२॥४ जलस्य सात्विकांशात् रसनेन्द्रियं सम्भूतम् ।
+९॥२॥५ पृथिव्याः सात्विकांशात् घ्राणेन्द्रियं सम्भूतम् ।
+@en: 9.2 Origination of the organs of knowledge — among these five subtle elements: 9.2.1 From the sāttvic portion of Space arose the organ of hearing (ear). 9.2.2 From the sāttvic portion of Air arose the organ of touch (skin). 9.2.3 From the sāttvic portion of Fire arose the organ of sight (eye). 9.2.4 From the sāttvic portion of Water arose the organ of taste (tongue). 9.2.5 From the sāttvic portion of Earth arose the organ of smell (nose).
+[app.: Because Sattva is luminous and revealing, the individual (vyaṣṭi) sāttvic portions of each element produce the corresponding cognitive sense.]
+
+[9.3] अन्तःकरणचतुष्टयं देवताश्च — The Fourfold Internal Organ and Its Deities
+९॥३ एतेषां पञ्चतत्त्वानां समष्टिसात्विकांशात् मनोबुद्ध्यहङ्कार चित्तान्तःकरणानि सम्भूतानि ।
+९॥३॥१ सङ्कल्पविकल्पात्मकं मनः ।
+९॥३॥२ निश्चयात्मिका बुद्धिः ।
+९॥३॥३ अहंकर्ता अहंकारः ।
+९॥३॥४ चिन्तनकर्तृ चित्तम् ।
+
+९॥४ अन्तःकरणदेवताः
+९॥४॥१ मनसो देवता चन्द्रमाः ।
+९॥४॥२ बुद्धेर्ब्रह्मा ।
+९॥४॥३ अहंकारस्य रुद्रः ।
+९॥४॥४ चित्तस्य वासुदेवः ।
+@en: 9.3 From the collective (samaṣṭi) sāttvic portion of these five elements arose the fourfold internal organ (Antaḥkaraṇa): Manas, Buddhi, Ahaṅkāra, and Citta. 9.3.1 Manas (mind) is of the nature of deliberation and doubt (saṅkalpa-vikalpa). 9.3.2 Buddhi (intellect) is of the nature of firm ascertainment (niścaya). 9.3.3 Ahaṅkāra (ego-sense) is the agent of 'I'-identification. 9.3.4 Citta (memory-faculty) is the agent of recollection and contemplation.  9.4 Presiding deities of the internal organ: 9.4.1 Of Manas: Candra (Moon). 9.4.2 Of Buddhi: Brahmā. 9.4.3 Of Ahaṅkāra: Rudra. 9.4.4 Of Citta: Vāsudeva.
+[app.: The single internal instrument (Antaḥkaraṇa) receives four designations according to its four functional modes.]
+
+[9.4] कर्मेन्द्रियप्राणसम्भूतिः — Origination of the Five Organs of Action & Five Prāṇas
+९॥५ कर्मेन्द्रितसम्भूति
+एतेषां पञ्चतत्त्वानां मध्ये
+९॥५॥१ आकाशस्य राजसांशात् वागिन्द्रियं सम्भूतम् ।
+९॥५॥२ वायोः राजसांशात् पाणीन्द्रियं सम्भूतम् ।
+९॥५॥३ वन्हे राजसांशात् पादेन्द्रियं सम्भूतम् ।
+९॥५॥४ जलस्य राजसांशात् उपस्थेन्द्रियं सम्भूतम् ।
+९॥५॥५ पृथिव्या राजसांशात् गुदेन्द्रियं सम्भूतम् ।
+९॥५॥६ एतेषां समष्टिराजसांशात् पञ्चप्राणाः सम्भूताः ।
+@en: 9.5 Origination of the organs of action — among these five elements: 9.5.1 From the rājasic portion of Space arose the organ of speech. 9.5.2 From the rājasic portion of Air arose the hands. 9.5.3 From the rājasic portion of Fire arose the feet. 9.5.4 From the rājasic portion of Water arose the generative organ. 9.5.5 From the rājasic portion of Earth arose the excretory organ. 9.5.6 From the collective (samaṣṭi) rājasic portion of all five elements arose the five vital airs (Prāṇas).
+[app.: Just as individual sāttvic parts produce Jñānendriyas and collective sāttvic parts produce Antaḥkaraṇa, individual rājasic parts produce Karmendriyas and collective rājasic parts produce the five Prāṇas.]
+
+[9.5] पञ्चीकरणं पिण्डब्रह्माण्डैक्यञ्च — Quintuplication & Unity of Microcosm and Macrocosm
+९॥६ पञ्चतत्त्वसम्भूति
+९॥६॥१ एतेषां पञ्चतत्त्वानां तामसांशात् पञ्चीकृतपञ्चतत्त्वानि भवन्ति । पञ्चीकरणं कथम् इति चेत् ।
+९॥६॥२ एतेषां पञ्चमहाभूतानां तामसांशस्वरूपम् एकमेकं भूतं द्विधा विभज्य एकमेकमर्धं पृथक् तूष्णीं व्यवस्थाप्य अपरमपरमर्धं चतुर्धां विभज्य स्वार्धमन्येषु अर्धेषु स्वभागचतुष्टयसंयोजनं कार्यम् । तदा पञ्चीकरणं भवति ।
+९॥६॥३ एतेभ्यः पञ्चीकृतपञ्चमहाभूतेभ्यः स्थूलशरीरं भवति ।
+९॥६॥४ एवं पिण्डब्रह्माण्डयोरैक्यं सम्भूतम् ।
+@en: 9.6 Origination of the five gross elements: 9.6.1 From the tāmasic portion of these five subtle elements arise the five quintuplicated gross elements. How does quintuplication (Pañcīkaraṇa) occur? 9.6.2 Dividing the tāmasic nature of each of these five great elements into two equal halves, keeping one half of each separate as it is, and dividing the other half of each into four equal parts (1/8 each), one combines each retained half with one-eighth part from each of the other four elements. Thus Pañcīkaraṇa takes place. 9.6.3 From these five quintuplicated great elements, the gross physical body is formed. 9.6.4 In this manner is established the structural unity of the microcosm (Piṇḍa) and the macrocosm (Brahmāṇḍa).
+[app.: Counting the 5 Jñānendriyas + 5 Karmendriyas + 5 Prāṇas + 4 Antaḥkaraṇa faculties (or Manas/Buddhi/Ahaṅkāra/Citta) + 5 Bhūtas yields the 24 cosmic principles (Caturviṁśati-Tattvas).]
+
+इति ९॥० — चतुर्विंशतितत्त्वोत्पत्तिप्रकारम् समाप्तम् ॥ 9 ॥
+
+=== CHAPTER 10: Section 10: Jīveśvara-Bhedabuddhiḥ (Limiting Adjuncts & Apparent Separation) ===
+## १०॥० — जीवेश्वरभेदबुद्धिः
+
+[10.1] अविद्योपाधिको जीवः मायोपाधिक ईश्वरः — Jīva and Īśvara Defined by Upādhis
+१०॥१ स्थूलशरीराभिमानी जीवनामकं ब्रह्मप्रतिबिम्बं भवति । स एव जीवः प्रकृत्या स्वस्मात् ईश्वरं भिन्नत्वेन जानाति ।
+१०॥२ अविद्योपाधिः सन् आत्मा जीव इत्युच्यते ।
+१०॥३ मायोपाधिः सन् ईश्वर इत्युच्यते ।
+@en: 10.1 The reflection of Brahman identifying with the gross body is named the individual soul (Jīva). That very Jīva, out of innate delusion (Prakṛti), regards Īśvara (God) as different from itself. 10.2 The Self conditioned by the limiting adjunct of individual ignorance (Avidyā) is called Jīva. 10.3 The Self conditioned by the limiting adjunct of cosmic Māyā is called Īśvara.
+[app.: Both Jīva and Īśvara share the exact same substratum of pure Consciousness; the apparent distinction arises solely from their limiting adjuncts (Upādhis)—tāmasic/rājasic individual Avidyā versus pure sāttvic cosmic Māyā.]
+
+[10.2] भेददृष्ट्या संसारः — Why Belief in Difference Perpetuates Saṁsāra
+१०॥४ एवं उपाधिभेदात् जीवेश्वरभेददृष्टिः यावत्पर्यन्तं तिष्ठति तावत्पर्यन्तं जन्ममरणादिरूपसंसारो न निवर्तते ।
+१०॥५ तस्मात्कारणान्न जीवेश्वरयोर्भेदबुद्धिः स्वीकार्या ।
+@en: 10.4 Thus, as long as the notion of difference between Jīva and Īśvara persists due to the difference of limiting adjuncts, so long does the cycle of birth, death, and transmigration (saṁsāra) not cease. 10.5 For that reason, the notion of ultimate difference between Jīva and Īśvara ought not to be accepted.
+[app.: Directly echoes the Kaṭha and Bṛhadāraṇyaka Upaniṣads: seeing multiplicity or separation where only One Reality exists is the root of fear and transmigration.]
+
+इति १०॥० — जीवेश्वरभेदबुद्धिः समाप्तम् ॥ 10 ॥
+
+=== CHAPTER 11: Section 11: Jīveśvaraikyam (Mahāvākya Hermeneutics of 'Tat Tvam Asi') ===
+## ११॥० — जीवेश्वरैक्यम्
+
+[11.1] महावाक्य-शङ्का — Apparent Contradiction in 'Tat Tvam Asi'
+ननु साहंकारस्य किंचिदज्ञस्य जीवस्य निरहंकारस्य सर्वज्ञस्य ईश्वरस्य तत्त्वमसीति महावाक्यात् कथमभेदबुद्धिः स्यादुभयोः विरुद्धधर्माक्रान्तत्वात् । इति चेन्न ।
+@en: Objection: How can the Great Saying 'That Thou Art' (Tat Tvam Asi) produce an understanding of non-difference between the Jīva—who is endowed with ego and limited knowledge—and Īśvara—who is free from ego and omniscient—seeing that the two are characterized by contradictory attributes? Reply: Not so (this objection does not hold).
+[app.: Raises the classic Vedantic Pūrvapakṣa regarding the incompatibility of Vācyārtha (literal meaning) in identity statements.]
+
+[11.2] लक्ष्यार्थेन ऐक्यसिद्धान्तः — Implied Meaning (Lakṣyārtha) Proving Pure Identity
+११॥१ स्थूलसूक्ष्मशरीराभिमानी त्वंपदवाच्यार्थः । उपाधिविनिर्मुक्तं समाधिदशासंपन्नं शुद्धं चैतन्यं त्वंपदलक्ष्यार्थः ।
+११॥२ एवं सर्वज्ञत्वादिविशिष्ट ईश्वरः तत्पदवाच्यार्थः । उपाधिशून्यं शुद्धचैतन्यं तत्पदलक्ष्यार्थः ।
+११॥३ एवं च जीवेश्वरयो चैतन्यरूपेणाभेदे बाधकाभावः ।
+@en: 11.1 The literal meaning (Vācyārtha) of the word 'Tvam' (Thou) is the individual identifying with the gross and subtle bodies; the implied meaning (Lakṣyārtha) of 'Tvam' is pure Consciousness free from all limiting adjuncts, realized in Samādhi. 11.2 Similarly, the literal meaning of the word 'Tat' (That) is Īśvara qualified by omniscience and the like; the implied meaning of 'Tat' is pure Consciousness devoid of all limiting adjuncts. 11.3 Thus, there is no contradiction whatsoever in the non-difference of Jīva and Īśvara in their essence as Pure Consciousness.
+[app.: This is the celebrated Jahad-ajahal-lakṣaṇā (Bhāgatyāga-lakṣaṇā): discarding the mutually contradictory limiting adjuncts while retaining the identical pure Consciousness common to both.]
+
+इति ११॥० — जीवेश्वरैक्यम् समाप्तम् ॥ 11 ॥
+
+=== CHAPTER 12: Section 12: Jīvanmuktiḥ (Liberation While Living) ===
+## १२॥० — जीवन्मुक्तिः
+
+[12.1] ब्रह्मबुद्ध्युदयः — Awakening of the Vision of Brahman in All Beings
+एवं च वेदान्तवाक्यैः सद्गुरूपदेशेन च सर्वेष्वपि भूतेषु येषां ब्रह्मबुद्धिरुत्पन्ना ते जीवन्मुक्ताः इत्यर्थः ।
+@en: Thus, those in whom the direct awareness of Brahman in all beings has arisen through the sentences of Vedānta and the instruction of an illumined Guru (Sadguru) are the liberated-while-living (Jīvanmuktas).
+[app.: Both Scripture (Vedānta-vākya) and living transmission (Sadguru-upadeśa) converge to awaken universal non-dual vision.]
+
+[12.2] जीवन्मुक्तलक्षणम् — Unshakeable Direct Realization and Freedom from Karma
+१२॥१ ननु जीवन्मुक्तः कः ?
+यथा देहोऽहं पुरुषोऽहं ब्राह्मणोऽहं शूद्रोऽहमस्मीति दृढनिश्चयस्तथा नाहं ब्राह्मणः न शूद्रः न पुरुषः किन्तु असंगः सच्चिदानन्दस्वरूपः प्रकाशरूपः सर्वान्तर्यामी चिदाकाशरूपोऽस्मीति दृढनिश्चयरूपोऽपरोक्षज्ञानवान् जीवन्मुक्तः ॥
+१२॥२ ब्रह्मैवाहमस्मीत्यपरोक्षज्ञानेन निखिलकर्मबन्धविनिर्मुक्तः स्यात् ।
+@en: 12.1 Who indeed is a Jīvanmukta? Just as an ordinary person has the unshakeable conviction 'I am the body, I am a man, I am a brāhmaṇa, I am a śūdra,' so too one who possesses direct immediate knowledge (Aparokṣa-jñāna) in the form of the unshakeable conviction: 'I am neither brāhmaṇa nor śūdra nor man; rather I am unattached (Asaṅga), of the nature of Sat-Cit-Ānanda, self-luminous light, the inner controller of all, and of the nature of the limitless space of Consciousness (Cidākāśa)'—such a knower is a Jīvanmukta. 12.2 Through the direct realization 'I am Brahman alone,' one becomes freed from all bondage of karma.
+[app.: The standard of Jīvanmukti is spontaneity of Self-awareness equal in immediacy and conviction to the ordinary person's bodily self-identification—transcending all social, bodily, and caste distinctions.]
+
+इति १२॥० — जीवन्मुक्तिः समाप्तम् ॥ 12 ॥
+
+=== CHAPTER 13: Section 13: Karmāṇi (Āgāmi, Sañcita, Prārabdha & Final Culmination) ===
+## १३॥० — कर्माणि (प्रकरणसमाप्तिश्च)
+
+[13.1] कर्मत्रैविध्यम् — The Threefold Division of Karma
+कर्माणि कतिविधानि सन्तीति चेत्
+१३॥१ आगामिसञ्चितप्रारब्धभेदेन त्रिविधानि सन्ति ।
+@en: If it be asked: How many kinds of Karma are there? 13.1 They are of three kinds: Āgāmi (future/newly generated), Sañcita (accumulated past store), and Prārabdha (fructifying karma that has begun this body).
+[app.: This threefold taxonomy resolves the question of how an enlightened sage continues to inhabit a body after Self-realization.]
+
+[13.2] आगामि-सञ्चित-प्रारब्ध-लक्षणानि — Definitions of Āgāmi, Sañcita, and Prārabdha
+१३॥१॥१ ज्ञानोत्पत्त्यनन्तरं ज्ञानिदेहकृतं पुण्यपापरूपं कर्म यदस्ति तदागामीत्यभिधीयते ।
+१३॥१॥२ सञ्चितं कर्म किम् ? अनन्तकोटिजन्मनां बीजभूतं सत् यत्कर्मजातं पूर्वार्जितं तिष्ठति तत् सञ्चितं ज्ञेयम् ।
+१३॥१॥३ प्रारब्धं कर्म किमिति चेत् । इदं शरीरमुत्पाद्य इह लोके एवं सुखदुःखादिप्रदं यत्कर्म तत्प्रारब्धं भोगेन नष्टं भवति प्रारब्धकर्मणां भोगादेव क्षय इति ।
+@en: 13.1.1 Whatever virtuous or sinful action is performed through the body of the knower after the dawn of knowledge is called Āgāmi. 13.1.2 What is Sañcita karma? That vast storehouse of actions accumulated in the past, which remains as the seed of countless millions of future births, is known as Sañcita. 13.1.3 What is Prārabdha karma? That karma which has produced this present body and bestows pleasure, pain, and the like in this world is Prārabdha. It is exhausted only through being experienced, for the destruction of Prārabdha karma comes solely through experiencing its fruits.
+[app.: Like an arrow already released from a bow, Prārabdha runs its course with respect to the body, even though the Jñānī is utterly unattached to it.]
+
+[13.3] ज्ञानेन कर्मक्षयः फलसङ्क्रमश्च — How Knowledge Dissolves Sañcita and Āgāmi Karma
+१३॥२ सञ्चितं कर्म ब्रह्मैवाहमिति निश्चयात्मकज्ञानेन नश्यति ।
+१३॥३ आगामि कर्म अपि ज्ञानेन नश्यति किंच आगामि कर्मणां नलिनीदलगतजलवत् ज्ञानिनां सम्बन्धो नास्ति ।
+१३॥४ किंच ये ज्ञानिनं स्तुवन्ति भजन्ति अर्चयन्ति तान्प्रति ज्ञानिकृतं आगामि पुण्यं गच्छति ।
+१३॥५ ये ज्ञानिनं निन्दन्ति द्विषन्ति दुःखप्रदानं कुर्वन्ति तान्प्रति ज्ञानिकृतं सर्वमागामि क्रियमाणं यदवाच्यं कर्म पापात्मकं तद्गच्छति ।
+@en: 13.2 Sañcita karma is destroyed by the unshakeable realization 'I am Brahman alone.' 13.3 Āgāmi karma is likewise destroyed by knowledge; moreover, the knower has no attachment to Āgāmi karmas, just as water does not cling to a lotus leaf. 13.4 Furthermore, the future merits of actions done by the knower go to those who praise, serve, and revere the knower. 13.5 And whatever unseemly or seemingly faulty future actions might be attributed to the knower pass on to those who revile, hate, or cause suffering to the knower.
+[app.: Echoes the Kauṣītaki and Bṛhadāraṇyaka Upaniṣads: because the sage acts without egoistic ownership, neither merit nor demerit binds him—the cosmic moral order distributes their effects to admirers and detractors respectively.]
+
+[13.4] शोकतरणं तत्कालमुक्तिश्च — Crossing Over Sorrow & Immediate Liberation
+१३॥६ तथा चात्मवित्संसारं तीर्त्वा ब्रह्मानन्दमिहैव प्राप्नोति । तरति शोकमात्मवित् इति श्रुतेः ।
+१३॥७ तनुं त्यजतु वा काश्यां श्वपचस्य गृहेऽथ वा । ज्ञानसंप्राप्तिसमये मुक्तोऽसौ विगताशयः । इति स्मृतेश्च ।
+
+इति तत्त्वबोधप्रकरणं समाप्तम् ।
+@en: 13.6 Thus, the knower of the Self crosses beyond saṁsāra and attains the supreme bliss of Brahman right here in this very life—in accordance with the Vedic declaration (Chāndogya Upaniṣad 7.1.3): 'The knower of the Self crosses beyond sorrow.' 13.7 And in accordance with the Smṛti declaration: 'Whether one casts off the body in sacred Kāśī or in the dwelling of an outcaste, at the very moment of attaining Self-knowledge, one is already liberated, freed from all latent mental impressions (vigatāśayaḥ).'  Thus concludes the treatise Tattvabodhaḥ.
+[app.: Liberation does not depend on geographical location, ritual purity, or the moment of physical death; it occurs instantaneously at the dawn of Self-realization.]
+
+इति १३॥० — कर्माणि (प्रकरणसमाप्तिश्च) समाप्तम् ॥ 13 ॥

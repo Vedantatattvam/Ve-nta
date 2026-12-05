@@ -1,0 +1,147 @@
+# Jīvanmuktānandalaharī
+# Title: Jīvanmuktānandalaharī (जीवन्मुक्तानन्दलहरी — शङ्कराचार्यकृतम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:jivanmuktanandalahari)
+
+=== CHAPTER 1: Jīvanmuktānandalaharī (Verses 1–17 & Colophon) ===
+## जीवन्मुक्तानन्दलहरी (श्लोकाः १–१७)
+
+[1.1] पुरपौरदर्शनम् — Seeing City-Dwellers as Forms of Consciousness
+पुरे पौरान्पश्यन्नरयुवतिनामाकृतिमयान्
+सुवेषान्स्वर्णालङ्करणकलितांश्चित्रसदृशान् ।
+स्वयं साक्षाद्द्रष्टेत्यपि च कलयंस्तैः सह रमन्
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १ ॥
+@en: Beholding citizens in the city—men and young women finely attired and adorned with golden ornaments, consisting solely of names and forms like figures in a painting—and knowing himself to be the direct Witness of all while moving happily among them, the sage whose darkness of ignorance has been shattered by the Guru's initiation never falls into delusion.
+[app.: Composed in the stately Śikhariṇī metre, the treatise opens with the recurring refrain: 'munir na vyāmohaṁ bhajati guru-dīkṣā-kṣata-tamāḥ'. Preserves manuscript variant 'साक्षाद्दृष्टेत्यपि' noted alongside grammatical reading 'साक्षाद्द्रष्टेत्यपि' ('being the direct Witness').]
+
+[1.2] वनविहारः — Wandering Through Lush Forests & Sleeping on the Bare Earth
+वने वृक्षान्पश्यन्दलफलभरान्नम्रसुशिखान्
+घनच्छायाच्छन्नान्बहुलकलकूजद्द्विजगणान् ।
+भजन्घस्रोरात्रादवनितलकल्पैकशयनो
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ २ ॥
+@en: Gazing in the forest upon trees with lovely boughs bowed low under the weight of leaves and fruit, veiled in dense shade and resounding with flocks of sweetly chirping birds, and resting day and night with the bare earth as his sole couch, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Contrasts the bustling city of v. 1 with idyllic forest solitude in v. 2. Manuscript reading 'घस्रोरात्रादवनितल...' preserved faithfully (paralleling printed variant 'भजन् घस्रे रात्राववनितल...').]
+
+[1.3] प्रासादकुटीरसमत्वम् — Equal Comfort in Palaces, Mountains & Hermitage Huts
+कदाचित्प्रासादे क्वचिदपि च सौधेषु धनिनां
+कदा काले शैले क्वचिदपि च कूलेषु सरिताम् ।
+कुटीरे दान्तानां मुनिजनवराणामपि वसन्
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ३ ॥
+@en: Dwelling at times in a royal palace or in the mansions of the wealthy, at other times upon a mountain crag, along riverbanks, or in the modest hut of self-controlled great sages, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Echoes Bhagavad Gītā 12.19 ('aniketaḥ sthiramatiḥ'): outer dwelling depends purely on prārabdha, while inner stillness remains invariant.]
+
+[1.4] बालयुवतिवृद्धसङ्गः — Moving Naturally Among Children, Youth & Anxious Elders
+क्वचिद्बालैः सार्धं करतलजतालैः सहसितैः
+क्वचित्तारुण्यालङ्कृतनरवधूभिः सह रमन् ।
+क्वचिद्वृद्धैश्चिन्ताकुलितहृदयैश्चापि विलपन्
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ४ ॥
+@en: At times clapping hands and laughing playfully with children, at times delighting in the company of youthful men and women, and at times even weeping alongside elderly folk whose hearts are bowed with care—yet inwardly untouched, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: A remarkably warm portrait of the realized sage's empathetic human responsiveness (loka-saṅgraha): playful with children, serene with youth, compassionate with grieving elders.]
+
+[1.5] विद्वत्कवितार्किकसङ्गः — Conversing with Scholars, Poets & Logicians
+कदाचिद्विद्वद्भिर्विविदिषुभिरत्यन्तनिरतैः
+कदाचित्काव्यालङ्कृतिरसरसालैः कविवरैः ।
+कदाचित्सत्तर्कैरनुमितिपरैस्तार्किकवरैर्-
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ५ ॥
+@en: Conversing now with deeply earnest scholars yearning to know the truth, now with master poets steeped in the nectar of poetic figures and rasa, and now with foremost logicians skilled in sound reasoning and inference, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Manuscript orthography 'सत्तर्कैर्रनुमितिपरस्तार्किकवरैर्' cleanly normalized for sandhi and metre ('sattarkair anumiti-parais tārkika-varair'). Celebrates intellectual versatility free from academic vanity.]
+
+[1.6] ध्यानाभ्यासः देवसपर्या च — Meditation & Joyful Worship with Flowers or Leaves
+कदा ध्यानाभ्यासैः क्वचिदपि सपर्यां विकसितैः
+सुगन्धैः सत्पुष्पैः क्वचिदपि दलैरेव विमलः ।
+प्रकुर्वन्देवस्य प्रमुदितमनाः संनतिपरो
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ६ ॥
+@en: Now absorbed in contemplative meditation, now joyfully performing worship of the Supreme Lord—at times with fresh, fragrant blossoms and at times with simple leaves alone—ever pure and bowing humbly with a glad heart, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Demonstrates the authentic Advaitic synthesis of Jñāna and Bhakti: realization does not disdain devotional pūjā; rather, the Jīvanmukta performs worship with pure joy and zero ritualistic bondage.]
+
+[1.7] नानादेवताकीर्तनम् — Chanting Names of Śivā, Śambhu, Viṣṇu & Gaṇeśa with Tears of Joy
+शिवायाः शम्भोर्वा क्वचिदपि च विष्णोरपि कदा
+गणाध्यक्षस्यापि प्रकटितवरस्यापि च कदा ।
+पठन्वै नामालिं नयनरचितानन्दसरितो
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ७ ॥
+@en: Reciting at times the sacred garlands of names of Devī Śivā or Śambhu, at times of Viṣṇu, and at times of boon-bestowing Gaṇeśa, while streams of blissful tears flow from his eyes, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Reflects the Smārta Pañcāyatana non-sectarian spirit (Śakti, Śiva, Viṣṇu, Gaṇapati, and Sūrya in v. 14): non-dual realization embraces all forms of Īśvara with melting devotion.]
+
+[1.8] नानास्नानसाम्यम् — Bathing Equally in Gaṅgā, Wells, Ponds, Hot Springs or Sacred Ash
+कदा गङ्गाम्भोभिः क्वचिदपि च कूपोत्थसलिलैः
+क्वचित्कासारोत्थैः क्वचिदपि सदुष्णैश्च शिशिरैः ।
+भजन्स्नानं भूत्या क्वचिदपि च कर्पूरनिभया
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ८ ॥
+@en: Bathing now in the sacred waters of the Gaṅgā, now in well water, now in pond water, now in warm springs or icy streams, and at times taking an ash-bath (bhasma-snāna) with sacred ash white as camphor, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Alludes to traditional Śaiva/Paramahaṁsa bhasma-snāna alongside river/well bathing—all external purifications are equally natural because the Self is already pure.]
+
+[1.9] अवस्थात्रयसाक्षित्वम् — Unmoved Witness Across Waking, Dream & Deep Sleep
+कदाचिज्जागर्त्यां विषयकरणैः संव्यवहरन्
+कदाचित्स्वप्नस्थानपि च विषयानेव च भजन् ।
+कदाचित्सौषुप्तं सुखमनुभवन्नेव सततं
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ९ ॥
+@en: At times interacting with sense-objects through the organs in the waking state, at times experiencing objects appearing in dream, and at times tasting the bliss of deep sleep—ever abiding as the Witness, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Māṇḍūkya Avasthātraya-viveka expressed in living experience: the sage does not need to suppress sleep or waking; knowing them as states passing before Turīya, delusion cannot touch him.]
+
+[1.10] वेशानपेक्षनिःसङ्गत्वम् — Clad in Space, Royal Robes, or Tiger-Skin
+कदाप्याशावासाः क्वचिदपि च दिव्याम्बरधरः
+क्वचित्पञ्चास्योत्थां त्वचमपि दधानः कटितटे ।
+मनस्वी निःसङ्गः सुजनहृदयानन्दजनको
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १० ॥
+@en: At times sky-clad (avadhūta), at times wearing splendid garments, and at times draping a lion's or tiger's skin around his waist—high-souled, wholly unattached, and bringing joy to the hearts of the virtuous, the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Uses poetic synonyms: āśāvāsāḥ ('clothed by the quarters of space', digambara) and pañcāsyotthā tvak ('skin of the lion/five-faced beast'). Mirrors Viveka-cūḍāmaṇi v. 542 on the outer freedom of the Jīvanmukta.]
+
+[1.11] त्रिगुणातीतत्वम् — Moving Through the Three Guṇas or Beyond All Three
+कदाचित्सत्त्वस्थः क्वचिदपि रजोवृत्तिसुगत-
+स्तमोवृत्तिः क्वापि त्रितयरहितः क्वापि च पुनः ।
+कदाचित्संसारी श्रुतिपथविहारी क्वचिदहो
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ ११ ॥
+@en: Ah, wondrous! Appearing at times poised in sattva, at times swept in modes of rajas, at times resting in tamas, and yet again utterly beyond all three guṇas; appearing now like an ordinary worldly person and now roaming along the high path of the Upaniṣads—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Echoes Bhagavad Gītā 14.22–25 (guṇātīta): because he neither hates nor craves the rising and subsiding of sattva, rajas, and tamas, he remains untouched even amidst their play.]
+
+[1.12] मौनवादलीला — Silent, Debating, Laughing in Self-Bliss, or Observing the World
+कदाचिन्मौनस्थः क्वचिदपि च वाग्वादनिरतः
+कदाचित्स्वानन्दं हसितरभसस्त्यक्तवचनः ।
+कदाचिल्लोकानां व्यवहृतिसमालोकनपरो
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १२ ॥
+@en: At times abiding in deep silence, at times engaged in spirited philosophical discourse, at times bursting into spontaneous laughter of Self-bliss beyond all words, and at times watching the varied drama of worldly affairs as a serene spectator—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Captures the spontaneity (svācchandya) of the realized master: profound silence, teaching debate, joyful laughter (cf. Avadhūta Gītā), and detached observation of human affairs.]
+
+[1.13] शक्तिसमानता — Manifesting Non-Dual Equality Beyond Self & Other
+कदाचिच्छक्तीनां विकचमुखपद्मेषु कमलं
+क्षिपंस्तासां क्वापि स्वयमपि च गृह्णन्स्वमुखतः ।
+तदद्वैतं रूपं निजपरविहीनं प्रकटयन्
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १३ ॥
+@en: At times tossing a lotus in playful reverence before the radiant, lotus-like faces of the Śaktis, and at times gracefully accepting offerings himself in return—thus revealing that supreme Non-Dual Reality devoid of any distinction between 'mine' and 'another's'—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Reflects the Śākta-Advaita synthesis prominent in the Śaṅkara tradition (e.g., Saundaryalaharī and Śrīvidyā paramparā): even within ecstatic Śakti worship or exchange, the sage sees zero division between self and other (nija-para-vihīnam).]
+
+[1.14] पञ्चायतनसमन्वयः — Dwelling Equally with Śaivas, Śāktas, Vaiṣṇavas, Sauras & Gāṇapatyas
+क्वचिच्छैवैः सार्धं क्वचिदपि च शाक्तैः सह वसन्
+कदा विष्णोर्भक्तैः क्वचिदपि च सौरैः सह वसन् ।
+कदा गाणापत्यैर्गतसकलभेदोऽद्वयतया
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १४ ॥
+@en: Dwelling happily at times with Śaivas and at times with Śāktas, now with devotees of Viṣṇu and now with worshippers of the Sun (Sauras), and at times with followers of Gaṇapati—all sense of sectarian division utterly gone through non-dual realization—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Manuscript typo 'सार्थं' normalized to 'सार्धं'. Famous celebration of Pañcāyatana inclusivity (Śiva, Devī, Viṣṇu, Sūrya, Gaṇapati)—the sage transcends all sectarian boundaries (gata-sakala-bheda) by seeing One Brahman behind every Iṣṭa-devatā.]
+
+[1.15] निराकारसाकारदर्शनम् — Beholding Both Formless & Formful Auspiciousness as One's Own Self
+निराकारं क्वापि क्वचिदपि च साकारममलं
+निजं शैवं रूपं विविधगुणभेदेन बहुधा ।
+कदाश्चर्यं पश्यन्किमिदमिति हृष्यन्नपि कदा
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १५ ॥
+@en: Beholding his own spotless auspicious Reality (śaivam rūpam) at times as utterly formless (nirākāra) and at times as appearing in myriad pure forms through varied play of qualities—now gazing in wonder, 'What marvel is this!' and now thrilled with quiet joy—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Unites nirākāra (formless Nirguṇa Brahman) and sākāra (the cosmic play as spotless Saguṇa splendor), recalling Bhagavad Gītā 2.29 ('āścaryavat paśyati kaścid enam'). Manuscript reading 'शैव रूपं' normalized to 'शैवं रूपं'.]
+
+[1.16] द्वैताभासनिरासः — Seeing All as Truth & Śiva, Exclaiming 'Śiva! Śiva!'
+कदा द्वैतं पश्यन्नखिलमपि सत्यं शिवमयं
+महावाक्यार्थानामवगतिसमभ्यासवशतः ।
+गतद्वैताभासः शिव शिव शिवेत्येव विलपन्
+मुनिर्न व्यामोहं भजति गुरुदीक्षाक्षततमाः ॥ १६ ॥
+@en: Through the power of deep realization and repeated contemplation of the Great Sayings (Mahāvākyas), every semblance of duality dissolved, seeing even the whole apparent multiplicity as nothing but Truth permeated with Auspiciousness (Śivamaya), and exclaiming 'Śiva! Śiva! Śiva!'—the sage whose darkness has been shattered by the Guru's initiation never falls into delusion.
+[app.: Climax of the 16 experiential vignettes: Mahāvākya realization transforms all experience into satyaṁ śivamayam ('pure Reality, wholly Śiva'), overflowing in the ecstatic mantra 'Śiva! Śiva! Śiva!'.]
+
+[1.17] फलश्रुतिः — Plunging into the Lake of Guru's Grace & Innate Bliss
+इमां मुक्तावस्थां परमशिवसंस्थां गुरुकृपा-
+सुधापाङ्गावाप्यां सहजसुखवाप्यामनुदिनम् ।
+मुहुर्मज्जन्मज्जन्भजति सुकृतैश्चेन्नरवरः
+तदा त्यागी योगी कविरिति वदन्तीह कवयः ॥ १७ ॥
+@en: If by accumulated merit a foremost human soul daily plunges again and again into this liberated state abiding in Supreme Śiva—a tranquil lake of effortless, natural bliss (sahaja-sukha-vāpī) attainable through the nectarous sidelong glance of the Guru's grace—then the wise seers of this world hail him as the true Renunciate (Tyāgī), the true Yogī, and the true Seer-Poet (Kavi)!  [Colophon: Thus concludes the Jīvanmuktānandalaharī in the work of the illustrious Paramahaṁsa Parivrājakācārya Śrī Śaṅkara Bhagavān, disciple of Śrī Govinda Bhagavatpūjyapāda.]
+[app.: Concludes with the luminous metaphor of sahaja-sukha-vāpī ('the placid pool of innate bliss') entered through the nectar-glance of Guru-kṛpā, crowning the treatise as a wave of living freedom.]
+
+इति जीवन्मुक्तानन्दलहरी (श्लोकाः १–१७) समाप्तम् ॥ 1 ॥

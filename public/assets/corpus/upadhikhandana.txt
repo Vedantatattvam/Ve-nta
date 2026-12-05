@@ -1,0 +1,17 @@
+# Upādhikhaṇḍana
+# Title: Upādhikhaṇḍana (उपाधिखण्डन)
+# Author: Śrī Madhvācārya (Ānandatīrtha)
+# Date: 13th Century CE
+# Tradition: Dvaita (Absolute Dualism / Tattvavāda)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:upadhikhandana)
+
+=== CHAPTER 1: Section 1: The Logical Inconsistency of Upādhi ===
+## प्रथमो भागः — उपाधिनिरूपण-भङ्गः
+
+[1] Refutation of Upādhi Causing Division in Brahman
+न चोपाधिकृतो भेदो ब्रह्मणो युज्यते क्वचित् ।
+अखण्डैकरसस्यास्य कथं भेदः प्रकल्प्यते ॥ १ ॥
+@en: It is impossible for external limiting adjuncts (Upādhis) to produce division in Brahman under any circumstance. How can real or apparent differentiation be conceived in that which is postulated as partless and homogeneous?
+[app.: Madhva demonstrates the fatal fallacy of mutual dependence (Anyonyāśraya-doṣa): Does the Upādhi divide the soul, or does division exist prior to applying the Upādhi?]
+
+इति प्रथमो भागः — उपाधिनिरूपण-भङ्गः समाप्तम् ॥ 1 ॥

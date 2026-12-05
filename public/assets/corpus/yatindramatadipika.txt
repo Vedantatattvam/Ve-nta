@@ -1,0 +1,16 @@
+# Yatīndramatadīpikā
+# Title: Yatīndramatadīpikā (यतीन्द्रमतदीपिका)
+# Author: Śrīnivāsadāsa
+# Date: 17th Century CE
+# Tradition: Viśiṣṭādvaita (Śrī Sampradāya Manual)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:yatindramatadipika)
+
+=== CHAPTER 1: Prathama Avatāra: Epistemology & Pramāṇa Nirūpaṇa ===
+## प्रथमोऽवतारः — प्रमाणनिरूपणम्
+
+[1] Definition of Valid Knowledge (Yathārtha-Jñānam)
+प्रमाकरणं प्रमाणम् । यथार्थज्ञानं प्रमा । सा च प्रत्यक्षानुमानशब्दभेदात् त्रिविधा ।
+@en: Pramāṇa is the instrumental cause of valid knowledge. Valid knowledge (Pramā) is cognition that conforms faithfully to reality as it is. It is threefold: direct perception (Pratyakṣa), inference (Anumāna), and verbal testimony (Śabda).
+[app.: Affirms Satkhyāti: All cognitions are intrinsically real because creation everywhere involves the triplication/quintuplication of elements.]
+
+इति प्रथमोऽवतारः — प्रमाणनिरूपणम् समाप्तम् ॥ 1 ॥

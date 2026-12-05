@@ -1,0 +1,16 @@
+# Nyāyāmṛta
+# Title: Nyāyāmṛta (न्यायामृत)
+# Author: Śrī Vyāsatīrtha (Vyāsarāja)
+# Date: 15th-16th Century CE
+# Tradition: Dvaita (Polemical Realism)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:nyayamrta)
+
+=== CHAPTER 1: Pariccheda 1: Refutation of Mithyātva (Mithyātvamithyātva Nirūpaṇa) ===
+## प्रथमः परिच्छेदः — मिथ्यात्वनिरूपण-भङ्गः
+
+[1.1] The Incoherence of the Anirvacanīya Concept
+सत्त्वे न बाधः, असत्त्वे न प्रतीतिः । सदसद्विलक्षणत्वं च व्याघातान्न सिद्ध्यति ॥
+@en: If an entity is real (Sat), it can never be sublated; if it is absolute unreality (Asat), it can never be experienced in perception. Positing a third category that is 'distinct from both real and unreal' (Sadasad-vilakṣaṇa) fails entirely due to the law of the excluded middle and self-contradiction.
+[app.: Vyāsatīrtha challenges the foundation of Advaitic epistemology: something must be either real or unreal; there is no third intermediate ontological state.]
+
+इति प्रथमः परिच्छेदः — मिथ्यात्वनिरूपण-भङ्गः समाप्तम् ॥ 1 ॥

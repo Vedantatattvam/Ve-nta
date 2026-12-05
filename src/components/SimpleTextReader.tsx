@@ -11,6 +11,13 @@ import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { CitationButton } from "./CitationButton";
 import GlobalTextSearch from "./GlobalTextSearch";
 import SimpleGranthaTree from "./SimpleGranthaTree";
+import FooterSocialShare from "./FooterSocialShare";
+import {
+  LibraryToolsDrawer,
+  LibraryToolsTrigger,
+  LibraryToolPanel,
+  writeSessionPanel,
+} from "./LibraryToolsDrawer";
 import { 
   BookOpen, 
   GraduationCap, 
@@ -30,6 +37,7 @@ import {
 interface SimpleTextReaderProps {
   initialTextId?: string;
   initialChapterId?: string;
+  initialCommentaryId?: string;
   initialTab?: "pathanam" | "reader" | "catalogue";
   onSwitchToScholarly: (textId?: string, chapterId?: string, subView?: "reader" | "catalog") => void;
   siteVersion: "simple" | "scholarly";
@@ -61,15 +69,40 @@ function matchesCommentaryParampara(entryPid?: ParamparaId, targetPid?: Parampar
   return false;
 }
 
+const DEDICATED_BHASHYA_GRANTHA_IDS = new Set([
+  "swaminarayan-upanishad-bhashyam",
+  "swaminarayan-gita-bhashyam",
+  "swaminarayan-brahmasutra-bhashyam",
+  "sribhasya",
+  "anubhasya",
+  "vedanta-parijata-saurabha",
+  "brahmasutra-saktabhasya",
+]);
+
+function resolveDefaultParampara(granthaId?: string, preferred?: string): ParamparaId {
+  const g = granthaId ? PRESEEDED_GRANTHAS.find((x) => x.id === granthaId) : undefined;
+  if (g?.paramparaId && g.paramparaId !== "vedic_root" && g.paramparaId !== "advaita") {
+    return g.paramparaId === "swaminarayan" ? "aksarapurusottama" : g.paramparaId;
+  }
+  if (preferred) {
+    return (preferred === "swaminarayan" ? "aksarapurusottama" : preferred) as ParamparaId;
+  }
+  if (g?.paramparaId && g.paramparaId !== "vedic_root") {
+    return g.paramparaId;
+  }
+  return "advaita";
+}
+
 export default function SimpleTextReader({
   initialTextId,
   initialChapterId,
+  initialCommentaryId,
   initialTab = "pathanam",
   onSwitchToScholarly,
   siteVersion,
   onToggleSiteVersion,
 }: SimpleTextReaderProps) {
-  const { transliterate, activeLipi } = useBharatiyaLipi();
+  const { transliterate, activeLipi, getTypographyStyle } = useBharatiyaLipi();
   const {
     resolveVerseField,
     getVerseApprovedCorrections,
@@ -86,10 +119,18 @@ export default function SimpleTextReader({
   const [showIast, setShowIast] = useState<boolean>(true);
   const [fontSize, setFontSize] = useState<"normal" | "large" | "xlarge">("large");
   const [verseSearchQuery, setVerseSearchQuery] = useState<string>("");
+  // Hidden-by-default Digital Library Tools Drawer (always starts closed)
+  const [libraryToolPanel, setLibraryToolPanel] = useState<LibraryToolPanel>(null);
 
-  // Optional Bhāṣya / Ṭīkā reading depth when opened from Grantha Pāṭhanam tree
-  const [commentaryViewMode, setCommentaryViewMode] = useState<"mula" | "bhashya" | "tika">("mula");
-  const [commentaryParamparaId, setCommentaryParamparaId] = useState<ParamparaId>("advaita");
+  // Optional Bhāṣya / Ṭīkā reading depth when opened from Grantha Pāṭhanam tree or Scholarly Reader
+  const [commentaryViewMode, setCommentaryViewMode] = useState<"mula" | "bhashya" | "tika">(() =>
+    Boolean(initialCommentaryId) || (initialTextId ? DEDICATED_BHASHYA_GRANTHA_IDS.has(initialTextId) : false)
+      ? "bhashya"
+      : "mula"
+  );
+  const [commentaryParamparaId, setCommentaryParamparaId] = useState<ParamparaId>(() =>
+    resolveDefaultParampara(initialTextId, initialCommentaryId)
+  );
   const [activeTikaMatchKey, setActiveTikaMatchKey] = useState<string | undefined>(undefined);
   const [activeTreeSelectionTitle, setActiveTreeSelectionTitle] = useState<string | undefined>(undefined);
 
@@ -103,12 +144,16 @@ export default function SimpleTextReader({
   // Copied verse feedback
   const [copiedVerseId, setCopiedVerseId] = useState<string | null>(null);
 
-  // Update selected grantha when initialTextId changes
+  // Update selected grantha & commentary paramparā when initial props change
   useEffect(() => {
     if (initialTextId) {
       setSelectedGranthaId(initialTextId);
+      setCommentaryParamparaId(resolveDefaultParampara(initialTextId, initialCommentaryId));
+      if (initialCommentaryId || DEDICATED_BHASHYA_GRANTHA_IDS.has(initialTextId)) {
+        setCommentaryViewMode("bhashya");
+      }
     }
-  }, [initialTextId]);
+  }, [initialTextId, initialCommentaryId]);
 
   useEffect(() => {
     if (initialChapterId) {
@@ -173,7 +218,8 @@ export default function SimpleTextReader({
   const handleSelectGrantha = (granthaId: string, chapterId: string = "all") => {
     setSelectedGranthaId(granthaId);
     setSelectedChapterId(chapterId);
-    setCommentaryViewMode("mula");
+    setCommentaryParamparaId(resolveDefaultParampara(granthaId));
+    setCommentaryViewMode(DEDICATED_BHASHYA_GRANTHA_IDS.has(granthaId) ? "bhashya" : "mula");
     setActiveTikaMatchKey(undefined);
     setActiveTreeSelectionTitle(undefined);
     setActiveSimpleTab("reader");
@@ -193,7 +239,7 @@ export default function SimpleTextReader({
       setCommentaryParamparaId(node.commentaryParamparaId || node.paramparaId || "advaita");
       setActiveTikaMatchKey(node.tikaMatchKey);
       setActiveTreeSelectionTitle(node.sanskritTitle);
-    } else if (node.nodeKind === "bhashya") {
+    } else if (node.nodeKind === "bhashya" || node.commentaryParamparaId) {
       setCommentaryViewMode("bhashya");
       setCommentaryParamparaId(node.commentaryParamparaId || node.paramparaId || "advaita");
       setActiveTikaMatchKey(undefined);
@@ -853,6 +899,15 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                       schools={[currentGrantha.school]}
                       analysisContent={`Author: ${currentGrantha.author} (${currentGrantha.century}). Foundational Root: ${currentGrantha.foundationalText}. Summary: ${currentGrantha.description}`}
                     />
+
+                    <LibraryToolsTrigger
+                      compact
+                      activePanel={libraryToolPanel}
+                      onSelectPanel={(panel) => {
+                        setLibraryToolPanel(panel);
+                        writeSessionPanel(currentGrantha.id, panel);
+                      }}
+                    />
                   </div>
 
                   {/* Verses Count & In-Text Verse Filter */}
@@ -1105,11 +1160,23 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                             {/* Optional Selected Tradition Bhāṣya & Ṭīkā Prose (when reading a commentary node or toggled on) */}
                             {commentaryViewMode !== "mula" && (() => {
                               const allBhashyas: BhashyaEntry[] = getBhashyasForVerse(effectiveVerse, currentGrantha.id);
-                              const matchedBhashyas = allBhashyas.filter((b) =>
-                                matchesCommentaryParampara(b.paramparaId, commentaryParamparaId)
-                              );
-                              const displayBhashyas = matchedBhashyas.length > 0 ? matchedBhashyas : allBhashyas.slice(0, 1);
-                              if (displayBhashyas.length === 0) return null;
+                              const isSingleTraditionGrantha =
+                                Boolean(currentGrantha.paramparaId) &&
+                                currentGrantha.paramparaId !== "vedic_root" &&
+                                allBhashyas.length === 1;
+                              const matchedBhashyas = isSingleTraditionGrantha
+                                ? allBhashyas
+                                : allBhashyas.filter((b) =>
+                                    matchesCommentaryParampara(b.paramparaId, commentaryParamparaId)
+                                  );
+                              if (matchedBhashyas.length === 0) {
+                                return (
+                                  <div className="max-w-3xl mx-auto mt-4 text-left bg-[#FAF8F4] border border-dashed border-[#D8CBB8] rounded-xl px-4 py-3 text-xs font-serif italic text-[#7A6550]">
+                                    This sampradāya&apos;s commentary (vyākhyā) for this passage is not yet digitized in the archive.
+                                  </div>
+                                );
+                              }
+                              const displayBhashyas = matchedBhashyas;
 
                               return (
                                 <div className="max-w-3xl mx-auto mt-5 text-left space-y-4">
@@ -1138,17 +1205,38 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                                         className="bg-[#FAF8F4] border border-[#E4DBCC] rounded-xl p-4 sm:p-5 space-y-3"
                                       >
                                         <div className="flex flex-wrap items-baseline justify-between gap-2 pb-2 border-b border-[#EFE9DE]">
-                                          <span className="font-serif font-bold text-sm text-[#7A3E00]">
-                                            {transliterate(bhashya.devanagariName || bhashya.name, activeLipi)}
+                                          <span
+                                            className="font-indic font-serif font-bold text-sm text-[#7A3E00]"
+                                            style={getTypographyStyle(activeLipi)}
+                                          >
+                                            {activeLipi === "iast"
+                                              ? bhashya.name
+                                              : transliterate(bhashya.devanagariName || bhashya.name, activeLipi)}
                                           </span>
-                                          <span className="text-xs font-serif text-[#6E5842]">
-                                            {bhashya.author}
+                                          <span
+                                            className="font-indic text-xs font-serif text-[#6E5842]"
+                                            style={activeLipi !== "iast" && bhashya.devanagariAuthor ? getTypographyStyle(activeLipi) : undefined}
+                                          >
+                                            {activeLipi !== "iast" && bhashya.devanagariAuthor
+                                              ? transliterate(bhashya.devanagariAuthor, activeLipi)
+                                              : bhashya.author}
                                           </span>
                                         </div>
 
                                         {bhashya.mulaExtract && (
-                                          <p className="font-serif text-[15px] sm:text-base leading-relaxed text-[#1F140A] whitespace-pre-line">
-                                            {transliterate(bhashya.mulaExtract, activeLipi)}
+                                          <p
+                                            className="font-indic font-serif text-[15px] sm:text-base leading-relaxed text-[#1F140A] whitespace-pre-line"
+                                            style={getTypographyStyle(activeLipi)}
+                                          >
+                                            {activeLipi === "iast" && bhashya.mulaIast
+                                              ? bhashya.mulaIast
+                                              : transliterate(bhashya.mulaExtract, activeLipi)}
+                                          </p>
+                                        )}
+
+                                        {bhashya.commentaryNotes && (
+                                          <p className="text-xs italic font-serif text-[#7A6550] pt-1">
+                                            ({bhashya.commentaryNotes})
                                           </p>
                                         )}
 
@@ -1378,6 +1466,52 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
         </main>
       )}
 
+      {currentGrantha && (
+        <LibraryToolsDrawer
+          grantha={currentGrantha}
+          activePanel={libraryToolPanel}
+          onChangePanel={(panel) => {
+            setLibraryToolPanel(panel);
+            writeSessionPanel(currentGrantha.id, panel);
+          }}
+          currentChapterId={selectedChapterId !== "all" ? selectedChapterId : undefined}
+          onJumpToChapter={(chapterId, chapterIndex) => {
+            const target =
+              currentGrantha.chapters?.find((c) => c.id === chapterId) ||
+              currentGrantha.chapters?.[chapterIndex];
+            if (target) {
+              setSelectedChapterId(target.id);
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+          }}
+          onJumpToPassage={(chapterId, chapterIndex, verseRef) => {
+            const target =
+              currentGrantha.chapters?.find((c) => c.id === chapterId) ||
+              currentGrantha.chapters?.[chapterIndex];
+            if (target) {
+              setSelectedChapterId(target.id);
+              const norm = verseRef.trim().toLowerCase();
+              const matchVerse = target.verses.find((v) => {
+                const m = String(v.number || "").match(/(\d+(?:\.\d+)*)/);
+                return (
+                  v.id.toLowerCase() === norm ||
+                  String(v.number || "").toLowerCase() === norm ||
+                  (m && m[1] === norm)
+                );
+              });
+              if (matchVerse) {
+                setTimeout(() => {
+                  const el =
+                    document.getElementById(`simple-verse-${matchVerse.id}`) ||
+                    document.getElementById(`verse-${matchVerse.id}`);
+                  if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                }, 160);
+              }
+            }
+          }}
+        />
+      )}
+
       {/* Clean Minimal Simple Mode Footer */}
       <footer className="max-w-5xl mx-auto px-4 sm:px-6 pb-10 pt-6 mt-6 border-t border-[#bf953f]/30">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#6e5842]">
@@ -1388,6 +1522,7 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
             © 2026 VedantaTattvam.com
           </span>
         </div>
+        <FooterSocialShare currentTabName="Simple Sacred Text Reader" />
       </footer>
     </div>
   );

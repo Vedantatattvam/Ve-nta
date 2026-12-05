@@ -1,0 +1,156 @@
+# Anātmaśrīvigarhaṇam
+# Title: Anātmaśrīvigarhaṇaprakaraṇam (अनात्मश्रीविगर्हणप्रकरणम् — शङ्कराचार्यकृतम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:anatmasrivigarhana)
+
+=== CHAPTER 1: Anātmaśrīvigarhaṇaprakaraṇam (Complete 18 Verses & Colophon) ===
+## अनात्मश्रीविगर्हणप्रकरणम् — श्लोकाः १.१–१.१८ (सम्पूर्णम्)
+
+[1.1] विद्या-संपत्-कामादि-निष्फलत्वम् — Scholarship, Wealth, and Sensual Pleasure
+लब्धा विद्या राजमान्या ततः किं
+प्राप्ता संपत्प्राभवाढ्या ततः किम् ।
+भुक्ता नारी सुन्दराङ्गी ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१ ॥
+@en: What if one has acquired learning honored by kings? What if one has obtained wealth abounding in power and splendor? What if one has enjoyed a lovely-limbed spouse?—what of all that, if one has not directly realized one's own Self (Svātmā)?
+[app.: Opens the Śālinī refrain ('tataḥ kim — yena svātmā naiva sākṣātkṛto'bhūt') by challenging the three worldly pursuits of fame/learning, wealth, and sensual fulfillment.]
+
+[1.2] आभरण-वस्त्र-भोग-निष्फलत्वम् — Ornaments, Silks, and Feasts
+केयूराद्यैर्भूषितो वा ततः किं
+कौशेयाद्यैरावृतो वा ततः किम् ।
+तृप्तो मृष्टान्नादिना वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.२ ॥
+@en: What if one is adorned with golden armlets and jewels? What if one is draped in fine silks? What if one is satiated with sumptuous delicacies?—what of all that, if one has not directly realized one's own Self?
+[app.: Targets bodily indulgence (annamaya-kośa luxuries)—ornaments, garments, and gourmet food—which nourish only the perishable sheath.]
+
+[1.3] देशभ्रमण-बन्धुपोषण-दारिद्र्यनाशादीनां निष्फलत्वम् — Travel, Prosperous Kin, and Freedom from Poverty
+दृष्टा नाना चारुदेशास्ततः किं
+पुष्टाश्चेष्टा बन्धुवर्गास्ततः किम् ।
+नष्टं दारिद्र्यादिदुःखं ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.३ ॥
+@en: What if one has beheld many scenic lands? What if one has nourished one's dear circle of kinsmen? What if the sorrow of poverty and hardship has been removed?—what of all that, if one has not directly realized one's own Self?
+[app.: Points out that worldly security, family prosperity, and travel leave the deepest existential poverty (sāṁsārika-dāridrya) untouched.]
+
+[1.4] तीर्थस्नान-दान-मन्त्रजपादीनां निष्फलत्वम् — Sacred Baths, Great Gifts, and Crores of Mantras
+स्नातस्तीर्थे जह्नुजादौ ततः किं
+दानं दत्तं द्व्यष्टसंख्यं ततः किम् ।
+जप्ता मन्त्राः कोटिशो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.४ ॥
+@en: What if one has bathed in sacred waters like the Gaṅgā? What if one has bestowed the sixteen great charitable gifts (ṣoḍaśa-mahādāna)? What if one has recited mantras by the millions?—what of all that, if one has not directly realized one's own Self?
+[app.: 'Jahnujā' refers to the sacred Gaṅgā; 'dvyaṣṭa-saṅkhyaṁ dānam' (2 × 8 = 16) denotes the classical Ṣoḍaśa-mahādāna (Tulāpuruṣa, Hiraṇyagarbha, etc.). Without knowledge, ritual karma yields only finite heavenly fruit.]
+
+[1.5] कुल-भस्म-रुद्राक्षादीनां निष्फलत्वम् — Noble Lineage, Sacred Ash, and Rudrākṣa
+गोत्रं सम्यग्भूषितं वा ततः किं
+गात्रं भस्माच्छादितं वा ततः किम् ।
+रुद्राक्षादिः सद्धृतो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.५ ॥
+@en: What if one has adorned one's ancestral lineage? What if one's body is smeared with sacred ash (bhasma)? What if one wears genuine rudrākṣa beads?—what of all that, if one has not directly realized one's own Self?
+[app.: Critiques external sectarian and ancestral markers when divorced from internal Self-awakening.]
+
+[1.6] अन्नदान-यज्ञ-कीर्तीनां निष्फलत्वम् — Feeding Scholars, Vedic Sacrifices, and Worldwide Fame
+अन्नैर्विप्रास्तर्पिता वा ततः किं
+यज्ञैर्देवास्तोषिता वा ततः किम् ।
+कीर्त्या व्याप्ताः सर्वलोकास्ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.६ ॥
+@en: What if learned Brāhmaṇas have been fed with feasts? What if the gods have been propitiated with Vedic sacrifices? What if all the worlds are filled with one's fame?—what of all that, if one has not directly realized one's own Self?
+[app.: Targets Iṣṭāpūrta-karma (philanthropy and Vedic yajñas) and fame across all realms: as Muṇḍaka Upaniṣad 1.2.7 declares, 'plavā hy ete adṛḍhā yajñarūpāḥ' (frail boats are these sacrificial forms).]
+
+[1.7] तपो-गार्हस्थ्य-प्राणायामानां निष्फलत्वम् — Fasts, Noble Progeny, and Breath-Control
+कायः क्लिष्टश्चोपवासैस्ततः किं
+लब्धाः पुत्राः स्वीयपत्न्यास्ततः किम् ।
+प्राणायामः साधितो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.७ ॥
+@en: What if the body has been emaciated by severe fasts? What if sons have been begotten through one's wedded wife? What if prāṇāyāma (breath-mastery) has been perfected?—what of all that, if one has not directly realized one's own Self?
+[app.: Demonstrates that neither austere bodily mortification (tapas), nor continuation of lineage (putraiṣaṇā), nor yogic breath control suffices without Jñāna.]
+
+[1.8] शत्रुजय-मित्रलाभ-योगसिद्धीनां निष्फलत्वम् — Victory in Battle, Allies, and Yogic Siddhis
+युद्धे शत्रुर्निर्जितो वा ततः किं
+भूयो मित्रैः पूरितो वा ततः किम् ।
+योगैः प्राप्ताः सिद्धयो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.८ ॥
+@en: What if enemies have been vanquished in battle? What if one is surrounded by countless loyal friends? What if supernatural powers (siddhis) have been attained through yoga?—what of all that, if one has not directly realized one's own Self?
+[app.: Transitions from martial and political power into the domain of extraordinary yogic powers (aṣṭa-siddhis), which vv. 1.9–1.11 elaborate in vivid detail.]
+
+[1.9] अब्धिलङ्घन-कुम्भक-मेरुधारण-निष्फलत्वम् — Walking on the Ocean, Holding Air in a Jar, Lifting Mount Meru
+अब्धिः पद्भ्यां लङ्घितो वा ततः किं
+वायुः कुम्भे स्थापितो वा ततः किम् ।
+मेरुः पाणावुद्धृतो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.९ ॥
+@en: What if one has crossed the ocean on foot? What if one has restrained the vital wind within (or bottled wind in a pot)? What if one has lifted Mount Meru in one's hand?—what of all that, if one has not directly realized one's own Self?
+[app.: 'Vāyuḥ kumbhe sthāpitaḥ' carries a double resonance: mastery of yogic Kumbhaka (breath retention in the vessel of the body) or literally confining wind in a jar by siddhi.]
+
+[1.10] विषपान-अग्निभक्षण-खेचरत्व-निष्फलत्वम् — Drinking Poison, Eating Fire, Flying in the Sky
+क्ष्वेलः पीतो दुग्धवद्वा ततः किं
+वह्निर्जग्धो लाजवद्वा ततः किम् ।
+प्राप्तश्चारः पक्षिवत्खे ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१० ॥
+@en: What if one has drunk deadly poison (kṣvela) like milk? What if one has eaten blazing fire like puffed rice? What if one has gained flight through the sky like a bird?—what of all that, if one has not directly realized one's own Self?
+[app.: Further vivid examples of haṭha-yoga and tantric siddhis (kṣvela-pāna, agni-bhakṣaṇa, khecarī-gamana): bodily invulnerability is not liberation from ignorance.]
+
+[1.11] अग्निस्तम्भ-धातुवेध-अञ्जनसिद्धीनां निष्फलत्वम् — Binding Fire, Alchemy, and Treasure-Finding
+बद्धाः सम्यक्पावकाद्यास्ततः किं
+साक्षाद्विद्धा लोहवर्यास्ततः किम् ।
+लब्धो निक्षेपोऽञ्जनाद्यैस्ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.११ ॥
+@en: What if fire and other elements have been completely bound (stambhana)? What if base metals have been directly transmuted into gold (rasavāda)? What if buried treasure has been uncovered by magical collyrium (añjana)?—what of all that, if one has not directly realized one's own Self?
+[app.: References classical medieval esoteric arts—agni-stambhana (arresting fire), loha-vedha (alchemical transmutation of metals), and añjana-siddhi (clairvoyant ointment for hidden treasure).]
+
+[1.12] भूपेन्द्र-देवेन्द्र-मठाधीशत्वानां निष्फलत्वम् — Kingship, Indra's Throne, and Monastic Sovereignty
+भूपेन्द्रत्वं प्राप्तमुर्व्यां ततः किं
+देवेन्द्रत्वं संभृतं वा ततः किम् ।
+मुण्डीन्द्रत्वं चोपलब्धं ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१२ ॥
+@en: What if one has attained supreme kingship over the earth? What if one has won the sovereignty of Indra among the gods? What if one has even obtained leadership over all tonsured ascetics (muṇḍīndratvam)?—what of all that, if one has not directly realized one's own Self?
+[app.: The striking phrase 'muṇḍīndratvam' candidly includes high monastic/ecclesiastical office alongside earthly empire and Indra's throne: even institutional spiritual authority cannot substitute for direct realization.]
+
+[1.13] स्तम्भन-धनुर्विद्या-कालज्ञानानां निष्फलत्वम् — Spell-Binding, Unerring Archery, and Clairvoyant Time-Knowledge
+मन्त्रैः सर्वः स्तम्भितो वा ततः किं
+बाणैर्लक्ष्यो भेदितो वा ततः किम् ।
+कालज्ञानं चापि लब्धं ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१३ ॥
+@en: What if everyone has been immobilized by mantras? What if the target has been pierced unerringly by arrows? What if knowledge of past, present, and future time (kāla-jñāna) has been acquired?—what of all that, if one has not directly realized one's own Self?
+[app.: Contrasts knowledge of temporal events (kāla-jñāna) with knowledge of the timeless Witness (kālātīta-ātman).]
+
+[1.14] काम-क्रोध-लोभ-दमनस्यापि अपूर्णत्वम् — Mere Suppression of Lust, Anger, and Greed
+कामातङ्कः खण्डितो वा ततः किं
+कोपावेशः कुण्ठितो वा ततः किम् ।
+लोभाश्लेषो वर्जितो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१४ ॥
+@en: What if the fever of lust has been broken? What if the surge of anger has been blunted? What if the embrace of greed has been cast off?—what of all that, if one has not directly realized one's own Self?
+[app.: Crucial Advaitic distinction (vv. 1.14–1.15): moral purification (Śama-dama / citta-śuddhi) is indispensable as an auxiliary, yet ethical self-restraint without Brahmajñāna cannot uproot Avidyā ('Ṛte jñānān na muktiḥ').]
+
+[1.15] मोह-मद-मात्सर्य-निग्रहस्यापि अपूर्णत्वम् — Subduing Delusion, Arrogance, and Envy Without Self-Knowledge
+मोहध्वान्तः पेषितो वा ततः किं
+जातो भूमौ निर्मदो वा ततः किम् ।
+मात्सर्यार्तिर्मीलिता वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१५ ॥
+@en: What if the darkness of infatuation has been crushed? What if one has become free from arrogance upon the earth? What if the torment of envy has been extinguished?—what of all that, if one has not directly realized one's own Self?
+[app.: Completes the Ari-ṣaḍvarga (six inner foes: kāma, krodha, lobha in v. 1.14; moha, mada, mātsarya in v. 1.15), establishing that virtue is the threshold, not the goal.]
+
+[1.16] ब्रह्म-विष्णु-शंभुलोकानामपि सापेक्षत्वम् — Even Attaining the Realms of Brahmā, Viṣṇu, and Śambhu
+धातुर्लोकः साधितो वा ततः किं
+विष्णोर्लोको वीक्षितो वा ततः किम् ।
+शंभोर्लोकः शासितो वा ततः किं
+येन स्वात्मा नैव साक्षात्कृतोऽभूत् ॥ १.१६ ॥
+@en: What if one has won the world of Brahmā the Creator (Satyaloka)? What if one has beheld the realm of Viṣṇu (Vaikuṇṭha)? What if one has even ruled the realm of Śambhu (Kailāsa)?—what of all that, if one has not directly realized one's own Self?
+[app.: The climax of the sixteen Śālinī verses: even the highest celestial abodes of the Trimūrti (Brahmaloka, Vaikuṇṭha, Kailāsa) remain within dualistic Saguṇa manifestation until the non-dual Self is realized as one's own immediate Being.]
+
+[1.17] आत्मसाक्षात्कारपात्रता — Who Is Qualified for Direct Self-Realization
+यस्येदं हृदये सम्यगनात्मश्रीविगर्हणम् ।
+सदोदेति स एवात्मसाक्षात्कारस्य भाजनम् ॥ १.१७ ॥
+@en: He alone in whose heart this thorough dispassion censuring all glories of the non-Self constantly arises is the worthy vessel (bhājanam) for the direct realization of the Self.
+[app.: Shifts from Śālinī to Anuṣṭubh metre to state the positive Adhikāra (spiritual qualification): unwavering inner Vairāgya makes the mind a fit receptacle for Aparokṣa-jñāna.]
+
+[1.18] व्यामोहदोषः समाप्तिश्च — Why the Deluded Fail to Realize the Self & Traditional Colophon
+अन्ये तु मायिकजगद्भ्रान्तिव्यामोहमोहिताः ।
+न तेषां जायते क्वापि स्वात्मसाक्षात्कृतिर्भुवि ॥ १.१८ ॥
+
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य
+श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य
+श्रीमच्छंकरभगवतः कृतौ
+अनात्मश्रीविगर्हणप्रकरणं संपूर्णम् ॥
+@en: As for others, deluded by the infatuation of the illusory world-appearance, never anywhere on this earth does direct realization of their own Self arise for them.  [Colophon: Thus concludes the Anātmaśrīvigarhaṇaprakaraṇam composed by Śrīmacchaṅkara Bhagavān, the illustrious Paramahaṁsa Parivrājakācārya and disciple of Śrī Govinda Bhagavatpūjyapāda.]
+[app.: Concludes the treatise by contrasting the qualified seeker (v. 1.17) with those intoxicated by māyika splendors (v. 1.18), followed by the complete traditional Śaṅkara colophon.]
+
+इति अनात्मश्रीविगर्हणप्रकरणम् — श्लोकाः १.१–१.१८ (सम्पूर्णम्) समाप्तम् ॥ 1 ॥

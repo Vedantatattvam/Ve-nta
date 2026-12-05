@@ -1,0 +1,371 @@
+# Praśnopaniṣad
+# Title: Praśnopaniṣad / Pippalādopaniṣad (प्रश्नोपनिषद्)
+# Author: Atharvaveda (Pippalāda Śākhā)
+# Date: Vedic Antiquity (Śruti Fountainhead)
+# Tradition: Vedic Śruti Root (All-Vedānta Fountainhead)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:prasnopanisad)
+
+=== CHAPTER 1: First Praśna: The Origin of Creatures — Rayi, Prāṇa, and the Two Paths ===
+## प्रथमः प्रश्नः — कबन्धिकृत्यः प्रजापतिसृष्टिप्रश्नः (रयिप्राणविचारः)
+
+[1] The Six Seekers of Brahman Approach Ṛṣi Pippalāda
+सुकेशा च भारद्वाजः शैब्यश्च सत्यकामः सौर्यायणी च गार्ग्यः कौसल्यश्चाश्वलायनो भार्गवो वैदर्भिः कबन्धी कात्यायनस्ते हैते ब्रह्मपरा ब्रह्मनिष्ठाः परं ब्रह्मान्वेषमाणा एष ह वै तत्सर्वं वक्ष्यतीति ते ह समित्पाणयो भगवन्तं पिप्पलादमुपसन्नाः ॥ १ ॥
+@en: Sukeśā, son of Bharadvāja; Satyakāma, son of Śibi; Sauryāyaṇī, belonging to the family of Garga; Kausalya, son of Aśvala; Bhārgava, of the lineage of Vidarbha; and Kabandhī, descendant of Katya — all these, devoted to Brahman and steadfast in Brahman, seeking the Supreme Brahman, thought: 'He indeed will declare all that to us.' Carrying sacrificial fuel in their hands, they approached the revered sage Pippalāda.
+[app.: Śāṅkarabhāṣya Upodghāta & 1.1: Introduces the Brāhmaṇa section as an elaboration of the Vedic mantra-import, explaining that the narrative of the sages' inquiry extols Brahmavidyā—accessible only through a year of tapas, brahmacarya, and co-residence under a nearly omniscient preceptor like Pippalāda. Gives the patronymic derivations of all six seekers, clarifies 'brahmaparāḥ' and 'brahmaniṣṭhāḥ' as devotion to Apara-Brahman while inquiring after the eternal Para-Brahman, and notes their humble approach carrying sacrificial fuel ('samitpāṇayaḥ').]
+
+[1] The Injunction of a Year of Tapas, Brahmacarya, and Śraddhā
+तान्ह स ऋषिरुवाच भूय एव तपसा ब्रह्मचर्येण श्रद्धया संवत्सरं संवत्स्यथ यथाकामं प्रश्नान्पृच्छत यदि विज्ञास्यामः सर्वं ह वो वक्ष्याम इति ॥ २ ॥
+@en: To them the sage said: 'Live with me for another year in austerity (tapas), self-restraint (brahmacarya), and faith (śraddhā). Then ask whatever questions you desire; if we know the answers, we shall surely tell you everything.'
+[app.: Śāṅkarabhāṣya 1.2: Even though the seekers already practiced austerities, Pippalāda prescribes another full year of sense-restraint (tapas), celibate discipline (brahmacarya), faith (śraddhā), and devoted service to the Guru. Śaṅkara emphasizes that 'yadi vijñāsyāmaḥ' ('if we know') expresses the sage's freedom from arrogance rather than any doubt or ignorance, as proved by his decisive answers to come.]
+
+[1] The Inquiry of Kabandhī Kātyāyana on the Origin of Creatures
+अथ कबन्धी कात्यायन उपेत्य पप्रच्छ भगवन्कुतो ह वा इमाः प्रजाः प्रजायन्त इति ॥ ३ ॥
+@en: Then, after the year had passed, Kabandhī Kātyāyana approached and asked: 'Venerable sir, from what source indeed are all these living creatures born?'
+[app.: Śāṅkarabhāṣya 1.3: After the year of probation, Kabandhī Kātyāyana asks whence creatures such as Brāhmaṇas and others are born. Śaṅkara notes that this question aims to reveal the cosmological product and post-mortem trajectory governed by the combination of Apara-vidyā (meditation) and Karma (ritual action).]
+
+[1] The Creation of the Primal Pair: Rayi (Matter) and Prāṇa (Energy)
+तस्मै स होवाच प्रजाकामो वै प्रजापतिः स तपोऽतप्यत स तपस्तप्त्वा स मिथुनमुत्पादयते रयिं च प्राणं चेत्येतौ मे बहुधा प्रजाः करिष्यत इति ॥ ४ ॥
+@en: To him the sage replied: 'Prajāpati, the Lord of creation, desired offspring. He performed tapas (brooded in creative contemplation). Having practiced tapas, He produced a pair — Rayi (matter/form/food) and Prāṇa (life/energy/eater) — thinking: 'These two shall produce creatures for me in manifold ways.'
+[app.: Śāṅkarabhāṣya 1.4: Identifies Prajāpati as Hiraṇyagarbha emerging at the dawn of the cosmic cycle (kalpa), whose 'tapas' is reflective contemplation on scriptural knowledge cultivated in the prior cycle. He generates the primal pair (mithuna): Rayi (Soma/Food/Moon) and Prāṇa (Agni/Eater/Sun), fashioning the Sun and Moon through the cosmic egg order.]
+
+[1] The Sun as Prāṇa, the Moon as Rayi, and Form as Substance
+आदित्यो ह वै प्राणो रयिरेव चन्द्रमा रयिर्वा एतत्सर्वं यन्मूर्तं चामूर्तं च तस्मान्मूर्तिरेव रयिः ॥ ५ ॥
+@en: The Sun indeed is Prāṇa; the Moon is Rayi. Rayi verily is all this that is formed (gross) and formless (subtle); therefore whatever has form is Rayi.
+[app.: Śāṅkarabhāṣya 1.5: Clarifies that Sun (Prāṇa/Agni/Eater) and Moon (Rayi/Soma/Food) together form one unified Prajāpati-pair, differentiated only as primary and secondary. Even gross (mūrta) and subtle (amūrta) things alike are food (Rayi), and relative to the formless Eater, whatever has form is Rayi because it is consumed.]
+
+[1] The Sun Gathering All Vital Breaths into His Rays
+अथादित्य उदयन्यत्प्राचीं दिशं प्रविशति तेन प्राच्यान्प्राणान्रश्मिषु संनिधत्ते । यद्दक्षिणां यत्प्रतीचीं यदुदीचीं यदधो यदूर्ध्वं यदन्तरा दिशो यत्सर्वं, प्रकाशयति तेन, सर्वान्प्राणान्रश्मिषु संनिधत्ते ॥ ६ ॥
+@en: Now, as the Sun rises and enters the eastern quarter, by that he gathers the vital breaths of all living beings in the east into his rays. As he illumines the south, the west, the north, below, above, and the intermediate quarters, by that he gathers all living breaths into his rays.
+[app.: Śāṅkarabhāṣya 1.6: Explains how the Sun (Prāṇa) pervades the eastern, southern, western, northern, lower, upper, and intermediate quarters with its light, gathering all embodied beings within those quarters into its rays and making them one with itself.]
+
+[1] The Universal Fire Rising as the Cosmic Person
+स एष वैश्वानरो विश्वरूपः प्राणोऽग्निरुदयते । तदेतदृचाभ्युक्तम् ॥ ७ ॥
+@en: He rises as the universal Self of all (Vaiśvānara), assuming all forms (Viśvarūpa), as Prāṇa and as Fire. This has been declared by the Ṛgveda verse:
+[app.: Śāṅkarabhāṣya 1.7: Glosses 'vaiśvānara' as the Self of all (sarvātmā) and 'viśvarūpa' as all-formed, noting that this cosmic Eater-Fire rises daily absorbing all quarters into itself, corroborated by the following mantra.]
+
+[1] The Ṛgvedic Hymn to the Thousand-Rayed Solar Prāṇa
+विश्वरूपं हरिणं जातवेदसं परायणं ज्योतिरेकं तपन्तम् । सहस्ररश्मिः शतधा वर्तमानः प्राणः प्रजानामुदयत्येष सूर्यः ॥ ८ ॥
+@en: Possessing all forms, radiant with golden rays, all-knowing, the supreme goal, the sole light, blazing with heat — endowed with a thousand rays and existing in a hundred ways, this Sun rises as the Life of all creatures.
+[app.: Śāṅkarabhāṣya 1.8: Parses each epithet of the solar mantra: 'harinam' (ray-endowed), 'jātavedasam' (of innate wisdom), 'parāyaṇam' (refuge of all prāṇas), 'jyotiḥ' (eye of all beings), 'ekam' (non-dual), and 'śatadhā' (existing manifoldly in distinct creatures).]
+
+[1] Prajāpati as the Year: The Southern Path (Dakṣiṇāyana / Pitṛyāṇa)
+संवत्सरो वै प्रजापतिस्तस्यायने दक्षिणं चोत्तरं च । तद्ये ह वै तदिष्टापूर्ते कृतमित्युपासते ते चान्द्रमसमेव लोकमभिजयन्ते । त एव पुनरावर्तन्ते तस्मादेत ऋषयः प्रजाकामा दक्षिणं प्रतिपद्यन्ते । एष ह वै रयिर्यः पितृयाणः ॥ ९ ॥
+@en: The Year verily is Prajāpati; of it there are two paths — the southern and the northern. Those who perform sacrificial works (iṣṭa) and public welfare deeds (pūrta), regarding them as the highest achievement, win only the lunar world. They indeed return again. Therefore, those sages who desire offspring follow the southern path. This path of the ancestors (pitṛyāṇa) is indeed Rayi (matter).
+[app.: Śāṅkarabhāṣya 1.9: Shows how the Sun-Moon pair produces creatures via Time (the Year = Prajāpati, composed of lunar days and solar days/nights). Its two six-month courses (Dakṣiṇāyana and Uttarāyaṇa) dispense fruits to pure ritualists vs. meditative practitioners: householders desiring progeny who rely only on created works (iṣṭāpūrta) attain the lunar world (Rayi/Pitṛyāṇa) and return when their merit is exhausted.]
+
+[1] The Northern Path (Uttarāyaṇa / Devayāna) Leading to Non-Return
+अथोत्तरेण तपसा ब्रह्मचर्येण श्रद्धया विद्ययात्मानमन्विष्यादित्यमभिजयन्ते । एतद्वै प्राणानामायतनमेतदमृतमभयमेतत्परायणमेतस्मान्न पुनरावर्तन्त इत्येष निरोधः । तदेष श्लोकः ॥ १० ॥
+@en: But by the northern path, seeking the Self through austerity, self-restraint, faith, and knowledge, they win the Sun. This verily is the refuge of all vital breaths; this is immortal, fearless, and the supreme goal. From this they do not return, for this is the end of the cycle. Concerning this, there is the following verse:
+[app.: Śāṅkarabhāṣya 1.10: Those combining ritual/meditation with sense-control, brahmacarya, faith, and knowledge of Prajāpati-Prāṇa realize the solar Self as 'I am' and attain Āditya via the northern path—an imperishable, fearless refuge unlike the waxing-waning moon—from which they do not return, whereas the ignorant are barred ('eṣa nirodhaḥ') by the Year itself.]
+
+[1] The Five-Footed Father of Twelve Forms
+पञ्चपादं पितरं द्वादशाकृतिं दिव आहुः परे अर्धे पुरीषिणम् । अथेमे अन्य उ परे विचक्षणं सप्तचक्रे षडर आहुरर्पितमिति ॥ ११ ॥
+@en: Some declare him to be the Father with five feet (the five seasons, combining hemanta and śiśira) and twelve forms (the twelve months), residing in the upper half of heaven as the source of rain. Others declare him to be the all-knowing one set in a chariot of seven wheels (seven solar horses or color rays) with six spokes (the six seasons).
+[app.: Śāṅkarabhāṣya 1.11: Explains the astronomical symbolism of the Year-Sun: five feet (seasons, merging Hemanta and Śiśira), twelve forms (months), stationed in the highest heaven ('third heaven') with rain-waters ('purīṣiṇam'), or else seven-wheeled (seven horses) and six-spoked (six seasons), in which the entire universe is fixed like spokes in a nave.]
+
+[1] The Month as Prajāpati: Dark Half (Rayi) and Bright Half (Prāṇa)
+मासो वै प्रजापतिस्तस्य कृष्णपक्ष एव रयिः शुक्लः प्राणस्तस्मादेत ऋषयः शुक्ल इष्टं कुर्वन्तीतर इतरस्मिन् ॥ १२ ॥
+@en: The Month verily is Prajāpati. Its dark fortnight is Rayi (matter/food); its bright fortnight is Prāṇa (life/energy). Therefore some sages perform sacrifice in the bright fortnight, while others perform it in the other.
+[app.: Śāṅkarabhāṣya 1.12: Shows that the entire Prajāpati-Year is contained within its limb, the Month: the dark fortnight is Rayi (Moon/Food) and the bright fortnight is Prāṇa (Sun/Eater). Seers of Prāṇa sacrifice in the bright fortnight even when sacrificing in the dark fortnight (seeing all as Prāṇa), whereas the non-seers perform their rites in the dark fortnight even when sacrificing in the bright.]
+
+[1] Day and Night as Prajāpati: The Discipline of Vital Energy
+अहोरात्रो वै प्रजापतिस्तस्याहरेव प्राणो रात्रिरेव रयिः प्राणं वा एते प्रस्कन्दन्ति ये दिवा रत्या संयुज्यन्ते ब्रह्मचर्यमेव तद्यद्रात्रौ रत्या संयुज्यन्ते ॥ १३ ॥
+@en: Day and night verily are Prajāpati. Day indeed is Prāṇa; night indeed is Rayi. Those who indulge in sensual union by day waste their life-energy; but when they unite at night in season, that is counted verily as self-restraint (brahmacarya).
+[app.: Śāṅkarabhāṣya 1.13: Reduces the Month-Prajāpati further to Day-and-Night (Day = Prāṇa, Night = Rayi). Incidental injunction/prohibition: daytime union drains one's vital Prāṇa, whereas lawful union in season at night counts as brahmacarya; then resumes the main cosmology as Day-and-Night Prajāpati abides as food (rice, barley, etc.).]
+
+[1] Food as Prajāpati and the Genesis of All Beings
+अन्नं वै प्रजापतिस्ततो ह वै तद्रेतस्तस्मादिमाः प्रजाः प्रजायन्त इति ॥ १४ ॥
+@en: Food (Anna) verily is Prajāpati. From that food indeed is produced the seed (retas), and from that seed all these living creatures are born.
+[app.: Śāṅkarabhāṣya 1.14: Concludes the causal answer to Kabandhī's question ('whence are creatures born?'): through the succession of Sun-Moon, Year, Month, Day-Night, Food, and Seed, all living beings are generated.]
+
+[1] The Vow of Prajāpati and the Attainment of the World of Brahman
+तद्ये ह वै तत्प्रजापतिव्रतं चरन्ति ते मिथुनमुत्पादयन्ते । तेषामेवैष ब्रह्मलोको येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठितम् ॥ १५ ॥
+@en: Therefore, those who observe this sacred vow of Prajāpati produce pairs of offspring. But to those alone belongs that world of Brahman (the realm of purity and light) in whom austerity, self-restraint, and truth are firmly established.
+[app.: Śāṅkarabhāṣya 1.15: Explains the seen and unseen fruits of the householder observing Prajāpati's vow (seasonal conjugal duty, snātaka austerity, restraint outside season, and unbroken truthfulness): visibly they beget children, and invisibly they attain the lunar Brahmaloka (Pitṛyāṇa) through charitable and sacrificial works.]
+
+[1] The Stainless Realm of Supreme Brahman Free from Deceit
+तेषामसौ विरजो ब्रह्मलोको न येषु जिह्ममनृतं न माया चेति ॥ १६ ॥
+@en: To them alone belongs that stainless world of Brahman (the supreme unconditioned realm), in whom there is no crookedness, no falsehood, and no deception.
+[app.: Śāṅkarabhāṣya 1.16: Contrasts the spotless ('viraja') solar Brahmaloka of the Northern Path (free from waxing/waning defects) with the lunar realm of mere ritualists: it belongs to solitary renunciates (brahmacārins, vānaprasthas, bhikṣus) combining knowledge with discipline, who lack the causes of crookedness (jihma), playful falsehood (anṛta), and hypocritical pretense (māyā).]
+
+इति प्रथमः प्रश्नः — कबन्धिकृत्यः प्रजापतिसृष्टिप्रश्नः (रयिप्राणविचारः) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Second Praśna: The Supremacy and Hymn of Chief Prāṇa ===
+## द्वितीयः प्रश्नः — भार्गवकृत्यः प्राणज्यैष्ठ्य-प्राणस्तुतिप्रश्नः
+
+[2] The Inquiry of Bhārgava Vaidarbhi on the Powers Sustaining Life
+अथ हैनं भार्गवो वैदर्भिः पप्रच्छ भगवन्कत्येव देवाः प्रजां विधारयन्ते कतर एतत्प्रकाशयन्ते कः पुनरेषां वरिष्ठ इति ॥ १ ॥
+@en: Then Bhārgava of Vidarbha questioned him: 'Venerable sir, how many divine powers (devas) sustain a living body? Which among them illumine and manifest it? And who among them is the foremost and greatest?'
+[app.: Śāṅkarabhāṣya 2.1: Explains the transition from Praśna 1: having taught that Prāṇa is the cosmic Eater and Prajāpati, the second Praśna establishes Prāṇa's sovereignty and eater-hood within the individual body through Bhārgava Vaidarbhi's threefold question about sustaining powers, illuminating powers, and their supreme chief.]
+
+[2] The Contending Powers and Their Boast of Sustenance
+तस्मै स होवाच । आकाशो ह वा एष देवो वायुरग्निरापः पृथिवी वाङ्मनश्चक्षुः श्रोत्रं च । ते प्रकाश्याभिवदन्ति वयमेतद्बाणमवष्टभ्य विधारयामः ॥ २ ॥
+@en: To him the sage replied: 'Ether (ākāśa) verily is this deity, and Air, Fire, Water, Earth, Speech, Mind, Eye, and Ear. Having manifested their powers, they boastingly said: We alone uphold and sustain this body (bāṇam).'
+[app.: Śāṅkarabhāṣya 2.2: Classifies the contending powers into the five material elements constituting the body ('kāryalakṣaṇa') and the organs of action and cognition ('karaṇalakṣaṇa'). Glosses 'bāṇa' as the body-sense aggregate upheld like a palace supported by pillars, with each deity vying for supremacy.]
+
+[2] The Admonition of Chief Prāṇa and the Disbelief of the Organs
+तान्वरिष्ठः प्राण उवाच मा मोहमापद्यथाहमेवैतत्पञ्चधात्मानं प्रविभज्यैतद्बाणमवष्टभ्य विधारयामीति तेऽश्रद्दधाना बभूवुः ॥ ३ ॥
+@en: Chief Prāṇa, the foremost, said to them: 'Do not fall into delusion! I alone, dividing myself into five parts (Prāṇa, Apāna, Samāna, Vyāna, Udāna), uphold and sustain this body.' Yet they remained incredulous and skeptical.
+[app.: Śāṅkarabhāṣya 2.3: Chief Prāṇa rebukes their arrogant delusion ('mā moham āpadyatha'), declaring that it alone upholds the body-aggregate by dividing into the five vital functions, while the organs skeptically disbelieve how this could be true.]
+
+[2] The Ordeal of Prāṇa and the Simile of the Queen Bee
+सोऽभिमानादूर्ध्वमुत्क्रामत इव तस्मिन्नुत्क्रामत्यथेतरे सर्व एवोत्क्रामन्ते तस्मिꣳश्च प्रतिष्ठमाने सर्व एव प्रातिष्ठन्ते । तद्यथा मक्षिका मधुकरराजानमुत्क्रामन्तं सर्वा एवोत्क्रामन्ते तस्मिꣳश्च प्रतिष्ठमाने सर्वा एव प्रातिष्ठन्त एवं वाङ्मनश्चक्षुः श्रोत्रं च ते प्रीताः प्राणं स्तुन्वन्ति ॥ ४ ॥
+@en: Through injured dignity, Prāṇa seemed to move upward as if departing. And as he departed, all the others were drawn out along with him; and as he settled down, all of them settled down again. Just as all the bees fly out when the queen bee departs, and settle down when she settles down, even so did speech, mind, eye, and ear. Delighted and awestruck, they began to sing praises to Prāṇa.
+[app.: Śāṅkarabhāṣya 2.4: Clarifies that Prāṇa feigned upward departure ('utkrāmata iva') with indignant detachment, immediately proving its sovereignty like the queen bee followed by all bees; cured of disbelief, speech and the senses break into praise.]
+
+[2] Prāṇa as Fire, Sun, Rain, Lord Indra, Earth, Being, and Immortality
+एषोऽग्निस्तपत्येष सूर्य एष पर्जन्यो मघवानेष वायुः । एष पृथिवी रयिर्देवः सदसच्चामृतं च यत् ॥ ५ ॥
+@en: He burns as Fire; he shines as the Sun; he rains as the Cloud (Parjanya); he is Indra the ruler; he is the Wind; he is the Earth, matter (Rayi), the luminous Deity; he is Being (the gross manifest), Non-Being (the subtle unmanifest), and that which is Immortal.
+[app.: Śāṅkarabhāṣya 2.5: Glosses the cosmic identities of Prāṇa as Agni, Sūrya, Parjanya, Indra (protector of beings and destroyer of asuras), Vāyu (with its cosmic currents Āvaha, Pravaha, etc.), Earth/Rayi, 'sat' (formed), 'asat' (formless), and 'amṛtam' (the gods' sustenance).]
+
+[2] All Vedas and Realities Fixed in Prāṇa like Spokes in a Wheel Hub
+अरा इव रथनाभौ प्राणे सर्वं प्रतिष्ठितम् । ऋचो यजूꣳषि सामानि यज्ञः क्षत्त्रं ब्रह्म च ॥ ६ ॥
+@en: As spokes are fixed in the hub of a chariot wheel, so is everything established in Prāṇa: the Ṛk verses, the Yajus formulas, the Sāman chants, the sacrifice, the ruling power (kṣatra), and the spiritual wisdom (brahma).
+[app.: Śāṅkarabhāṣya 2.6: Explains that everything from Śraddhā down to Nāma rests in Prāṇa during cosmic preservation like spokes in a nave, including the threefold Vedas, sacrifice, Kṣatra (protecting power), and Brahma (priestly eligibility for rites).]
+
+[2] Prāṇa as Prajāpati Moving in the Womb and Receiving Offerings
+प्रजापतिश्चरसि गर्भे त्वमेव प्रतिजायसे । तुभ्यं प्राण प्रजास्त्विमा बलिं हरन्ति यः प्राणैः प्रतितिष्ठसि ॥ ७ ॥
+@en: As Prajāpati thou movest in the womb, and thou art born again resembling the parents. To thee, O Prāṇa, who dwellest in the body together with the sensory organs, these living beings bring their offerings of food.
+[app.: Śāṅkarabhāṣya 2.7: Reveals that Prāṇa as Prajāpati moves in every womb and is born in the likeness of mother and father—being veiled by all body-forms yet the single Self of all—and receives tribute through the senses because Prāṇa is the sole Enjoyer ('bhoktā') while all else is its food.]
+
+[2] Chief Bearer to Gods, Svadhā to Ancestors, and Truth of the Ṛṣis
+देवानामसि वह्नितमः पितॄणां प्रथमा स्वधा । ऋषीणां चरितं सत्यमथर्वाङ्गिरसामसि ॥ ८ ॥
+@en: Thou art the chief carrier of oblations to the gods (as Agni); thou art the first offering (svadhā) to the ancestral fathers; thou art the true active power of the seers, the Atharvans and the Aṅgirases.
+[app.: Śāṅkarabhāṣya 2.8: Interprets 'vahnitamaḥ' as foremost conveyor of oblations to Indra and the gods, 'prathamā svadhā' as the primary Nāndīmukha ancestral offering conveyed before rites to gods, and 'ṛṣīṇām' as the eye and other prāṇas (the Atharvāṅgirases) whose unfailing bodily sustenance is Prāṇa itself.]
+
+[2] Prāṇa as Indra in Splendor, Rudra the Protector, and Lord of Lights
+इन्द्रस्त्वं प्राण तेजसा रुद्रोऽसि परिरक्षिता । त्वमन्तरिक्षे चरसि सूर्यस्त्वं ज्योतिषां पतिः ॥ ९ ॥
+@en: O Prāṇa, thou art Indra by thy fiery splendor; thou art Rudra, the supreme protector and destroyer. Thou traversest the intermediate sky; thou art the Sun, the sovereign Lord of all luminous bodies.
+[app.: Śāṅkarabhāṣya 2.9: Explains Prāṇa's cosmic roles as supreme Lord (Indra), destroyer-dissolver (Rudra), gentle universal preserver ('parirakṣitā'), and the Sun traversing the sky as lord of all lights.]
+
+[2] The Joy of Creation When Prāṇa Pours Down Rain
+यदा त्वमभिवर्षसि अथेमाः प्राण ते प्रजाः । आनन्दरूपास्तिष्ठन्ति कामायान्नं भविष्यतीति ॥ १० ॥
+@en: When thou pourest down rain as Parjanya, O Prāṇa, then these thy creatures stand ecstatic with joy, thinking: 'Food will now be available to satisfy our every desire!'
+[app.: Śāṅkarabhāṣya 2.10: Offers two syntactic readings—either creatures stir with life ('prāṇate') upon receiving rain-nourished food, or addressing Prāṇa ('he prāṇa'), creatures nurtured by its rain stand joyful at the very sight of the shower, confident of abundant food.]
+
+[2] Prāṇa the Ever-Pure Vrātya, Sole Ṛṣi, All-Consumer, and Lord of Being
+व्रात्यस्त्वं प्राणैकर्षिरत्ता विश्वस्य सत्पतिः । वयमाद्यस्य दातारः पिता त्वं मातरिश्व नः ॥ ११ ॥
+@en: Thou art Vrātya (ever pure, needing no ritual purification being the first-born), O Prāṇa; thou art the sacred fire Ekarṣi; thou art the consumer of the universe, the true Lord of all that exists. We are the givers of food to be consumed by thee; thou art our father, O universal Breath (Mātariśvan)!
+[app.: Śāṅkarabhāṣya 2.11: Defines 'Vrātya' as uninitiated not from impurity but because, as first-born, there was no prior consecrator—hence naturally pure; identifies Ekarṣi as the Atharvavedic fire, and reads 'mātariśva' either as vocative ('O Mātariśvan, our father') or as father of Vāyu (Mātariśvan), establishing Prāṇa's universal fatherhood.]
+
+[2] Prayer for the Auspicious Abidance of Prāṇa in Speech, Ear, Eye, and Mind
+या ते तनूर्वाचि प्रतिष्ठिता या श्रोत्रे या च चक्षुषि । या च मनसि सन्तता शिवां तां कुरु मोत्क्रमीः ॥ १२ ॥
+@en: That form of thine which is established in speech, that which is in the ear, that which is in the eye, and that which is continuously extended in the mind — make that form auspicious and gracious to us; do not depart!
+[app.: Śāṅkarabhāṣya 2.12: Explains the sense-organs' plea that Prāṇa keep its subtle bodily forms ('tanūḥ') operating calmly in speech, ear, eye, and mind, and not render them lifeless by departing.]
+
+[2] The Final Benediction: Protect Us as a Mother and Bestow Glory and Wisdom
+प्राणस्येदं वशे सर्वं त्रिदिवे यत्प्रतिष्ठितम् । मातेव पुत्रान्रक्षस्व श्रीश्च प्रज्ञां च विधेहि न इति ॥ १३ ॥
+@en: All this that is established in the three heavens is under the sovereign dominion of Prāṇa. Protect us as a mother protects her children, and bestow upon us prosperity (śrī) and spiritual wisdom (prajñā)!
+[app.: Śāṅkarabhāṣya 2.13: Concludes the Second Praśna—everything enjoyable in this world and the third heaven rests under Prāṇa's sway; hence the organs pray like children to a mother for both spiritual/royal splendor ('śrīḥ') and wisdom ('prajñā'), conclusively establishing Prāṇa's identity with Prajāpati.]
+
+इति द्वितीयः प्रश्नः — भार्गवकृत्यः प्राणज्यैष्ठ्य-प्राणस्तुतिप्रश्नः समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Third Praśna: The Origin, Fivefold Division, and Subtle Nāḍīs of Prāṇa ===
+## तृतीयः प्रश्नः — कौसल्यकृत्यः प्राणोत्पत्ति-विभागाध्यात्मप्रश्नः
+
+[3] The Six Subtle Questions on Prāṇa Posed by Kausalya Āśvalāyana
+अथ हैनं कौसल्यश्चाश्वलायनः पप्रच्छ भगवन्कुत एष प्राणो जायते कथमायात्यस्मिञ्छरीर आत्मानं वा प्रविभज्य कथं प्रातिष्ठते केनोत्क्रमते कथं बाह्यमभिधत्ते कथमध्यात्ममिति ॥ १ ॥
+@en: Then Kausalya, son of Aśvala, questioned him: 'Venerable sir, from where is this Prāṇa born? How does it come into this body? How does it abide dividing itself? By what does it depart? How does it sustain the external cosmos, and how the internal microcosm?'
+[app.: Śāṅkarabhāṣya 3.1: Explains the philosophical motive behind Kausalya Āśvalāyana's six questions: although Prāṇa's glory was ascertained in Praśna 2, because it is composite ('saṁhata') it must be an effect—prompting inquiry into its cause, entry into the body, fivefold self-division, mode of departure, and cosmic (adhibhūta/adhidaiva) vs. microcosmic (adhyātma) sustenance.]
+
+[3] Praise of the Questioner as Foremost Knower of Brahman
+तस्मै स होवाचातिप्रश्नान्पृच्छसि ब्रह्मिष्ठोऽसीति तस्मात्तेऽहं ब्रवीमि ॥ २ ॥
+@en: To him the sage replied: 'Thou art asking questions of supreme subtlety and depth! Because thou art foremost among knowers of Brahman (brahmiṣṭha), therefore I shall reveal it unto thee.'
+[app.: Śāṅkarabhāṣya 3.2: Notes that even Prāṇa itself is hard to comprehend, and asking about its birth and mechanics goes beyond ordinary questions ('atipraśnān'); pleased by Kausalya's depth as a knower of Brahman ('brahmiṣṭha'), Pippalāda agrees to explain.]
+
+[3] Prāṇa Born of the Ātman like a Shadow Cast by a Person
+आत्मन एष प्राणो जायते । यथैषा पुरुषे च्छायैतस्मिन्नेतदाततं मनोकृतेनायात्यस्मिञ्छरीरे ॥ ३ ॥
+@en: From the Supreme Self (Ātman) is this Prāṇa born. As a shadow is cast by a person, even so is Prāṇa projected upon the Self. By the action of the mind (past impressions and volitions) does it enter into this body.
+[app.: Śāṅkarabhāṣya 3.3: Answers the first two questions: Prāṇa arises from the Supreme Imperishable Truth (Ātman) as an unreal shadow-projection ('anṛtarūpaṁ tattvam') dependent upon the real Puruṣa, and enters the body by mental karma ('manokṛtena'—actions produced by mental volition and desire, citing Bṛhadāraṇyaka 4.4.6).]
+
+[3] The Sovereign Governance of Prāṇa Distributing Its Functionaries
+यथा सम्राडेवाधिकृतान्विनियुङ्क्त एतान्ग्रामानेतान्ग्रामानधितिष्ठस्वेत्येवमेवैष प्राण इतरान्प्राणान्पृथक्पृथगेव संनिधत्ते ॥ ४ ॥
+@en: Just as an emperor commands his appointed governors, saying: 'Superintend these villages and these villages,' even so does this Chief Prāṇa assign the other vital breaths to their respective stations.
+[app.: Śāṅkarabhāṣya 3.4: Introduces the third question (fivefold division): like an emperor deputing officers over villages, Chief Prāṇa assigns both the senses (eye, ear, etc.) and its own functional modes to their respective bodily stations.]
+
+[3] The Stations of Apāna, Prāṇa, and Samāna and the Seven Flames
+पायूपस्थेऽपानं चक्षुःश्रोत्रे मुखनासिकाभ्यां प्राणः स्वयं प्रातिष्ठते मध्ये तु समानः । एष ह्येतद्धुतमन्नं समं नयति तस्मादेताः सप्तार्चिषो भवन्ति ॥ ५ ॥
+@en: In the organs of excretion and generation he places Apāna; in the eyes, ears, mouth, and nose Prāṇa establishes himself; while in the middle (navel region) is Samāna. For Samāna distributes equally whatever food is offered into the gastric fire; from that digestion arise the seven luminous flames (the two eyes, two ears, two nostrils, and mouth).
+[app.: Śāṅkarabhāṣya 3.5: Details the anatomical allocation: Apāna in the lower excretory/generative organs; sovereign Prāṇa itself in the eyes, ears, mouth, and nose; and Samāna in the navel between them, evenly distributing food and drink offered into the digestive fire, whence the seven cranial flames illuminate sensory objects.]
+
+[3] The Heart-Abode of the Self and the 72,000 Branch Nāḍīs of Vyāna
+हृदि ह्येष आत्मा । अत्रैतदेकशतं नाडीनां तासां शतं शतमेकैकस्या द्वासप्ततिर्द्वासप्ततिः प्रतिशाखानाडीसहस्राणि भवन्त्यासु व्यानश्चरति ॥ ६ ॥
+@en: In the heart verily resides the Self. Here there are 101 principal nerve channels (nāḍīs); each of these has one hundred branches, and each branch has 72,000 sub-branches. In all these channels (numbering 727,200,000) Vyāna moves.
+[app.: Śāṅkarabhāṣya 3.6: Identifies 'ātmā' in the lotus-shaped heart-space as the subtle-bodied jīvātman (liṅgātmā); lays out the 101 chief nāḍīs, their 100 branches each, and 72,000 sub-branches apiece; and defines Vyāna (from √vyāp, pervading like solar rays from the heart) as active especially in joints, shoulders, and vital centers between Prāṇa and Apāna to perform vigorous actions.]
+
+[3] The Ascending Udāna Leading to Virtuous, Sinful, and Human Realms
+अथैकयोर्ध्व उदानः पुण्येन पुण्यं लोकं नयति पापेन पापमुभाभ्यामेव मनुष्यलोकम् ॥ ७ ॥
+@en: Now through one of these (the central Suṣumnā), Udāna rises upward: by virtuous deeds it leads to the world of virtue; by sinful deeds to the world of sin; and by a combination of both to the world of humans.
+[app.: Śāṅkarabhāṣya 3.7: Identifies the single upward-going channel as the Suṣumnā nāḍī, through which Udāna (operating from sole to crown) conducts the soul according to scriptural merit (god-worlds), sin (hell/subhuman births), or equally balanced merit and sin (human birth).]
+
+[3] The Cosmic Equivalents: Sun as Prāṇa, Earth as Apāna, Ether as Samāna, Wind as Vyāna
+आदित्यो ह वै बाह्यः प्राण उदयत्येष ह्येनं चाक्षुषं प्राणमनुगृह्णानः । पृथिव्यां या देवता सैषा पुरुषस्यापानमवष्टभ्यान्तरा यदाकाशः स समानो वायुर्व्यानः ॥ ८ ॥
+@en: The Sun indeed rises as the external Prāṇa, for he graciously aids the prāṇa in the eye. The deity that presides over the Earth supports the Apāna of man (by gravitational downward hold). The ether between heaven and earth is Samāna, and the atmospheric wind is Vyāna.
+[app.: Śāṅkarabhāṣya 3.8: Answers Kausalya's external/cosmic question: the Sun aids ocular perception with light; the Earth-deity holds Apāna downward (otherwise the heavy body would fall uncontrollably or float off); the air in the intermediate sky ('ākāśa' as 'mañcasthavat'—named after its locus) supports Samāna; and general outer wind supports Vyāna by shared pervasiveness.]
+
+[3] Subtle Fire as Udāna: The Quenching of Vital Heat Preceding Rebirth
+तेजो ह वाव उदानस्तस्मादुपशान्ततेजाः पुनर्भवमिन्द्रियैर्मनसि सम्पद्यमानैः ॥ ९ ॥
+@en: Luminosity and vital heat (Tejas) verily are Udāna. Therefore, one whose bodily warmth has subsided approaches a new birth, together with his sensory organs absorbed into the mind.
+[app.: Śāṅkarabhāṣya 3.9: Explains that cosmic light/heat (Tejas) aids internal Udāna, the agent of departure ('utkrāntikartā'); thus when a person's natural bodily warmth subsides, one knows their lifespan is spent and death is near, as speech and senses withdraw into the mind toward rebirth.]
+
+[3] The Dying Thought and the Soul Guided to its Destined World
+यच्चित्तस्तेनैष प्राणमायाति प्राणस्तेजसा युक्तः । सहात्मना यथासङ्कल्पितं लोकं नयति ॥ १० ॥
+@en: Whatever thought one has at the moment of death, with that he comes to Prāṇa. And Prāṇa, united with the upward-fire (Udāna), together with the individual soul (Ātman), leads him to whatever world was conceived in his dying intention.
+[app.: Śāṅkarabhāṣya 3.10: Describes the dying process—as external sense-activities fade and relatives observe only breathing ('ucchvasiti jīvati'), the jīva with its final mental resolve takes refuge in Chief Prāṇa, and Prāṇa united with Udāna ('tejasā') conducts the experiencer to the destined realm shaped by merit, sin, and dying intent.]
+
+[3] The Fruit of Realizing the Prāṇa: Undecaying Lineage and Immortality
+य एवंविद्वान्प्राणं वेद न हास्य प्रजा हीयतेऽमृतो भवति तदेष श्लोकः ॥ ११ ॥
+@en: The wise one who knows Prāṇa in this manner — his line of spiritual descendants never fails, and he attains immortality. Concerning this there is the following verse:
+[app.: Śāṅkarabhāṣya 3.11: States both the worldly and otherworldly fruits for the knower of Prāṇa's origin and functions: unbroken progeny in this life and immortality through union ('prāṇa-sāyujya') with Prāṇa upon the fall of the body.]
+
+[3] The Concluding Synthesis: Attaining Immortality Through Fivefold Understanding
+उत्पत्तिमायतिं स्थानं विभुत्वं चैव पञ्चधा । अध्यात्मं चैव प्राणस्य विज्ञायामृतमश्नुते विज्ञायामृतमश्नुत इति ॥ १२ ॥
+@en: Having known the origin of Prāṇa, its entry into the body, its resting-places, its fivefold sovereign governance, and its internal spiritual manifestation, one attains immortality; yea, one attains immortality!
+[app.: Śāṅkarabhāṣya 3.12: Summarizes the six topics answered in Praśna 3—Prāṇa's origin from the Supreme Self, mental-karmic entry into the body, bodily stations, fivefold imperial governance, and cosmic/internal forms—noting that the final repetition marks the conclusion of the Third Praśna.]
+
+इति तृतीयः प्रश्नः — कौसल्यकृत्यः प्राणोत्पत्ति-विभागाध्यात्मप्रश्नः समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Fourth Praśna: The Three States of Consciousness and the Supreme Imperishable Akṣara ===
+## चतुर्थः प्रश्नः — सौर्यायणीकृत्यः स्वप्न-सुषुप्ति-अक्षरात्मप्रश्नः
+
+[4] The Five Inquiries on Sleep, Dreams, Bliss, and Supreme Support
+अथ हैनं सौर्यायणी गार्ग्यः पप्रच्छ भगवन्नेतस्मिन्पुरुषे कानि स्वपन्ति कान्यस्मिञ्जाग्रति कतर एष देवः स्वप्नान्पश्यति कस्यैतत्सुखं भवति कस्मिन्नु सर्वे सम्प्रतिष्ठिता भवन्तीति ॥ १ ॥
+@en: Then Sauryāyaṇī, descendant of Garga, questioned him: 'Venerable sir, in this person, which organs sleep? Which remain awake? Which deity experiences dreams? Whose is this deep bliss? And in whom verily are all these established?'
+[app.: Śāṅkarabhāṣya 4.1: Marks the transition from the first three Praśnas (covering transient samsāra, causes, effects, and Apara-vidyā) to the last three Praśnas, which teach Para-vidyā—the unconditioned, tranquil, unborn Akṣara Puruṣa beyond prāṇa, mind, and means-end relations. Explains all five questions of Sauryāyaṇī Gārgya (waking/sleeping organs, the dreaming deity, the subject of effortless non-afflicting bliss in deep sleep, and the supreme ground into which all merge inseparably like juices in honey or rivers in the sea).]
+
+[4] The Analogy of the Setting Sun: Sensory Rays Merging into the Mind
+तस्मै स होवाच यथा गार्ग्य मरीचयोऽर्कस्यास्तं गच्छतः सर्वा एतस्मिंस्तेजोमण्डल एकीभवन्ति ताः पुनः पुनरुदयतः प्रचरन्त्येवं ह वै तत्सर्वं परे देवे मनस्येकीभवति । तेन तर्ह्येष पुरुषो न शृणोति न पश्यति न जिघ्रति न रसयते न स्पृशते नाभिवदते नादत्ते नानन्दयते न विसृजते नेयायते स्वपितीत्याचक्षते ॥ २ ॥
+@en: To him the sage replied: 'Just as, O Gārgya, all the rays of the setting sun become unified in that orb of blazing light, and go forth again when he rises anew — even so does all this (the ten sensory and motor organs) become unified in the higher deity, the Mind. Therefore at that time the person hears not, sees not, smells not, tastes not, touches not, speaks not, grasps not, enjoys not, evacuates not, nor moves about. People say: He sleeps.'
+[app.: Śāṅkarabhāṣya 4.2: Answers the first question ('which organs sleep?') using the solar-ray simile: because the eye and other sense-deities depend upon the mind ('manastantratvāt'), the mind is the 'higher deity' ('paro devaḥ') into which all sense-faculties and their objects merge indistinguishably during sleep and from which they radiate back out upon waking—explaining why a sleeping person neither perceives nor acts.]
+
+[4] The Prāṇa-Fires Staying Awake as the Sacred Sacrificial Fires
+प्राणाग्नय एवैतस्मिन्पुरे जाग्रति । गार्हपत्यो ह वा एषोऽपानो व्यानोऽन्वाहार्यपचनो यद्गार्हपत्यात्प्रणीयते प्रणयनादाहवनीयः प्राणः ॥ ३ ॥
+@en: The fires of Prāṇa alone remain awake in this city of the body. Apāna verily is the Gārhapatya (householder's) fire; Vyāna is the Anvāhāryapacana (southern) fire; and because it is drawn from the Gārhapatya fire, Prāṇa is the Āhavanīya (eastern sacrificial) fire.
+[app.: Śāṅkarabhāṣya 4.3: Answers the second question ('which remain awake?'): in the nine-gated city of the body, the five vital airs stay awake as sacrificial fires—Apāna as the Gārhapatya fire from which Prāṇa (moving through mouth and nostrils like the Āhavanīya) is drawn forth, and Vyāna as the Southern Dakṣiṇāgni issuing from the heart's right orifice.]
+
+[4] Samāna the Priest, Mind the Sacrificer, and Udāna the Fruit Leading to Brahman
+यदुच्छ्वासनिःश्वासावेतावाहुती समं नयतीति स समानः । मनो ह वाव यजमान इष्टफलमेवोदानः स एनं यजमानमहरहर्ब्रह्म गमयति ॥ ४ ॥
+@en: Because Samāna distributes equally the two oblations of inhalation and exhalation, he is the officiating priest (hotṛ). The Mind verily is the sacrificer (yajamāna); Udāna is the desired fruit of the sacrifice. Every single day, Udāna leads this sacrificer (the Mind) into the presence of Brahman (in deep sleep).
+[app.: Śāṅkarabhāṣya 4.4: Completes the Agnihotra allegory of sleep: Samāna is the Hotṛ priest balancing the twin oblations of in-breath and out-breath so that even the sage's sleep is a continuous sacrifice; the Mind is the Yajamāna proceeding toward the heaven of Brahman; and Udāna is the sacrificial fruit that daily leads the Mind past even dreaming into the imperishable Brahman in Suṣupti.]
+
+[4] The Visionary Play of the Mind Deity in the Dream State
+अत्रैष देवः स्वप्ने महिमानमनुभवति । यद्दृष्टं दृष्टमनुपश्यति श्रुतं श्रुतमेवार्थमनुशृणोति देशदिगन्तरैश्च प्रत्यनुभूतं पुनः पुनः प्रत्यनुभवति दृष्टं चादृष्टं च श्रुतं चाश्रुतं चानुभूतं चाननुभूतं च सच्चासच्च सर्वं पश्यति सर्वः पश्यति ॥ ५ ॥
+@en: There in the dream state this deity (the Mind) experiences its glory. Whatever has been seen, it sees again; whatever has been heard, it hears again; whatever has been experienced in different lands and directions, it experiences over and over again. Seen and unseen, heard and unheard, experienced and unexperienced, real (sat) and unreal (asat) — it sees all; becoming itself all, it beholds!
+[app.: Śāṅkarabhāṣya 4.5: Answers the third question ('who sees dreams?'): between sensory withdrawal and deep sleep, the Mind-deity (with the external senses withdrawn into it) experiences the glory of dream-duality. Śaṅkara offers an extended polemical defense reconciling 'the Mind sees dreams' with Bṛhadāraṇyaka's 'this Puruṣa is self-luminous (svayaṁjyotiḥ)': the Kṣetrajña neither sleeps nor wakes in truth—its waking, dreaming, and even all 'self-luminosity' discourse belong to the realm of avidyā and mental upādhis, yet precisely as the pure Seer distinct from visible mental vāsanās ('dṛśya'), its self-luminosity stands untouched even when dreaming occurs in the mind. Also explains 'adṛṣṭam' as impressions from prior lives, since vāsanās cannot arise without prior experience.]
+
+[4] Absorption into Light (Suṣupti): The Cessation of Dreams and Pure Serene Bliss
+स यदा तेजसाभिभूतो भवति । अत्रैष देवः स्वप्नान्न पश्यत्यथैतदस्मिञ्शरीरे एतत्सुखं भवति ॥ ६ ॥
+@en: When that deity (the Mind) is overpowered by light (the radiant inner energy of Suṣupti), then it sees no dreams. Then in this body arises that serene, unclouded bliss.
+[app.: Śāṅkarabhāṣya 4.6: Answers the fourth question ('whose is this bliss?'): when the Mind-deity is completely enveloped by the solar fiery energy called pitta abiding in the nāḍīs—closing all portals of latent vāsanās—its rays along with the senses withdraw into the heart, and consciousness abides throughout the whole body like latent fire in wood, yielding unobstructed, serene bliss.]
+
+[4] The Simile of Roosting Birds: All Entities Resting in the Supreme Self
+स यथा सोम्य वयांसि वासोवृक्षं सम्प्रतिष्ठन्त एवं ह वै तत्सर्वं पर आत्मनि सम्प्रतिष्ठते ॥ ७ ॥
+@en: Just as birds, O gentle youth, return to settle in their roosting tree at dusk, even so does all this universe settle and find repose in the Supreme Self (Para Ātman).
+[app.: Śāṅkarabhāṣya 4.7: Introduces the answer to the fifth question ('in whom are all established?'): when all effects and organs rooted in avidyā, desire, and karma subside in deep sleep, the Self—falsely appearing diversified by upādhis—abides as the one non-dual, auspicious, peaceful reality, illustrated by birds returning to their roosting tree.]
+
+[4] The Complete Catalog of the 24 Tattvas Settling in the Supreme Self
+पृथिवी च पृथिवीमात्रा चापश्चापोमात्रा च तेजश्च तेजोमात्रा च वायुश्च वायुमात्रा चाकाशश्चाकाशमात्रा च चक्षुश्च द्रष्टव्यं च श्रोत्रं च श्रोतव्यं च घ्राणं च घ्रातव्यं च रसश्च रसयितव्यं च त्वक्च स्पर्शयितव्यं च वाक्च वक्तव्यं च हस्तौ चादातव्यं चोपस्थश्चानन्दयितव्यं च पायुश्च विसर्जयितव्यं च पादौ च गन्तव्यं च मनश्च मन्तव्यं च बुद्धिश्च बोद्धव्यं चाहङ्कारश्चाहङ्कर्तव्यं च चित्तं च चेतयितव्यं च तेजश्च विद्योतयितव्यं च प्राणश्च विधारयितव्यं च ॥ ८ ॥
+@en: Earth and the subtle essence of earth (tanmātrā), water and subtle water, fire and subtle fire, air and subtle air, ether and subtle ether; the eye and what can be seen, the ear and what can be heard, the nose and what can be smelled, the taste-organ and what can be tasted, the skin and what can be touched; the voice and what can be spoken, the hands and what can be grasped, the organ of generation and what can be enjoyed, the organ of excretion and what can be eliminated, the feet and what can be traversed; the mind (manas) and what can be thought, the intellect (buddhi) and what can be determined, the ego (ahaṅkāra) and what can be appropriated as 'mine', memory-heart (citta) and what can be remembered, the luminous faculty (tejas) and what can be illuminated, and Prāṇa and what can be sustained — all these settle in the Supreme Self!
+[app.: Śāṅkarabhāṣya 4.8: Glosses each item of 'all this' that merges into the Supreme Self: the five gross elements and their five subtle tanmātrās; the five sensory and five motor organs with their respective objects; the fourfold inner instrument (manas, buddhi, ahaṅkāra, citta) with their objects; luminous skin-splendor ('tejas') and what it illumines; and the Sūtrātman Prāṇa with what it holds together—exhausting the entire composite realm of name and form.]
+
+[4] The Conscious Experiencer (Vijñānātmā) Merging into the Imperishable Self
+एष हि द्रष्टा स्प्रष्टा श्रोता घ्राता रसयिता मन्ता बोद्धा कर्ता विज्ञानात्मा पुरुषः । स परेऽक्षर आत्मनि सम्प्रतिष्ठते ॥ ९ ॥
+@en: For he indeed is the Seer, the Toucher, the Hearer, the Smeller, the Taster, the Thinker, the Knower, the Doer — the conscious Self (Vijñānātmā Puruṣa). And he becomes firmly established in the Supreme, Imperishable Self (Pare Akṣare Ātmani).
+[app.: Śāṅkarabhāṣya 4.9: Explains the Vijñānātmā Puruṣa—the reflection of the Self entering the body-mind complex as experiencer and agent like the sun reflected in water—which, upon the drying up of the watery adjuncts, resolves back into the Supreme Imperishable Self just as the reflection returns to the sun.]
+
+[4] Attaining the Shadowless, Bodiless, Pure Akṣara and Becoming All
+परमेवाक्षरं प्रतिपद्यते स यो ह वै तदच्छायमशरीरमलोहितं शुभ्रमक्षरं वेदयते यस्तु सोम्य । स सर्वज्ञः सर्वो भवति तदेष श्लोकः ॥ १० ॥
+@en: He attains the supreme Imperishable indeed who knows that which is shadowless (free from ignorance), bodiless, devoid of color (beyond the three gunas), pure, and indestructible, O gentle youth! He becomes omniscient, he becomes all! Concerning this there is the following verse:
+[app.: Śāṅkarabhāṣya 4.10: States the fruit of realizing oneness with the Imperishable: free from all cravings and renouncing everything ('sarvatyāgī'), one knows the Akṣara—shadowless (free of darkness/ignorance), bodiless (free of name-and-form upādhis), colorless (free of all guṇas), pure, unborn, within and without—and upon the removal of avidyā becomes omniscient and becomes the All.]
+
+[4] The Knower of the Imperishable Enters into All
+विज्ञानात्मा सह देवैश्च सर्वैः प्राणा भूतानि सम्प्रतिष्ठन्ति यत्र । तदक्षरं वेदयते यस्तु सोम्य स सर्वज्ञः सर्वमेवाविवेशेति ॥ ११ ॥
+@en: He who knows that Imperishable wherein the conscious soul (Vijñānātmā), together with all the deities (senses), the vital breaths, and the elements, find their final rest — he, O gentle youth, becomes all-knowing and enters into all!
+[app.: Śāṅkarabhāṣya 4.11: Glosses the concluding verse of the Fourth Praśna—one who knows that Imperishable into which the Vijñānātmā, along with the deities (Agni, etc.), the prāṇas (eye, etc.), and the elements (earth, etc.), enters, becomes omniscient and enters into the All.]
+
+इति चतुर्थः प्रश्नः — सौर्यायणीकृत्यः स्वप्न-सुषुप्ति-अक्षरात्मप्रश्नः समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Fifth Praśna: Meditation on the Sacred Syllable OM (Oṅkāra-Upāsanā) ===
+## पञ्चमः प्रश्नः — सत्यकामकृत्यः ओङ्कारोपासनाप्रश्नः
+
+[5] The Inquiry of Śaibya Satyakāma on Lifelong Meditation on OM
+अथ हैनं शैब्यः सत्यकामः पप्रच्छ । स यो ह वै तद्भगवन्मनुष्येषु प्रायणान्तमोङ्कारमभिध्यायीत कतमं वाव स तेन लोकं जयतीति ॥ १ ॥
+@en: Then Śaibya Satyakāma questioned him: 'Venerable sir, if anyone among men should meditate on the syllable OM continually until the very end of life (death), which world indeed would he win by that?'
+[app.: Śāṅkarabhāṣya 5.1: Introduces Oṅkāra meditation as the means to attain Para and Apara Brahman. Gives Śaṅkara's classic definition of 'abhidhyāna'—withdrawing the senses from external objects, entering samādhi, and maintaining an unbroken stream of Self-cognition on OM infused with Brahman-devotion, unobstructed by dissimilar thoughts and steady like a lamp-flame in a windless place, supported by yamas and niyamas (truth, brahmacarya, ahiṁsā, renunciation, purity, guilelessness) throughout life.]
+
+[5] OM as the Higher and Lower Brahman
+तस्मै स होवाच । एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोङ्कारः । तस्माद्विद्वानेतेनैवायतनेनैकतरमन्वेति ॥ २ ॥
+@en: To him the sage replied: 'O Satyakāma, this syllable OM is verily both the Higher (unconditioned, Nirguṇa) and the Lower (conditioned, Saguṇa/Hiraṇyagarbha) Brahman. Therefore, the wise person, by this sole spiritual support, attains either the one or the other according to his meditation.'
+[app.: Oṅkāra is the supreme sonic vehicle (pratīka) accommodating both the aspirant seeking cosmic sovereignty (Apara Brahman) and the seeker of non-dual liberation (Para Brahman).]
+
+[5] Meditation on the Single Mora (A): Rapid Return to Exalted Human Life
+स यद्येकमात्रमभिध्यायीत स तेनैव संवेदितस्तूर्णमेव जगत्यामभिसम्पद्यते । तमृचो मनुष्यलोकमुपनयन्ते स तत्र तपसा ब्रह्मचर्येण श्रद्धया सम्पन्नो महिमानमनुभवति ॥ ३ ॥
+@en: If he meditates on one mora only (the letter 'A'), enlightened by that he quickly returns to this earth. The Ṛk verses lead him to the world of men; there, endowed with austerity, self-restraint, and faith, he experiences spiritual greatness.
+[app.: Even partial, single-mora meditation on OM ensures that the sādhaka is never lost; karmic merit and spiritual impressions quickly manifest in an auspicious human rebirth.]
+
+[5] Meditation on Two Moras (U): Attainment of the Lunar Realm via the Yajurveda
+अथ यदि द्विमात्रेण मनसि सम्पद्यते सोऽन्तरिक्षं यजुर्भिरुन्नीयते सोमलोकम् । स सोमलोके विभूतिमनुभूय पुनरावर्तते ॥ ४ ॥
+@en: Again, if he is united in mind with two moras (the letter 'U' along with 'A'), he is carried up by the Yajus formulas to the intermediate sky, the world of the Moon (Somaloka). Having enjoyed celestial glory in the lunar world, he returns again.
+[app.: Corresponds to the subtle mental sphere (Svapna / Antarikṣa); two-mora contemplation yields celestial splendor, but does not yet grant permanent liberation.]
+
+[5] Meditation on Three Moras (A-U-M): Liberation, Solar Radiance, and Vision of the Heart-Puruṣa
+यः पुनरेतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषमभिध्यायीत स तेजसि सूर्ये सम्पन्नः । यथा पादोदरस्त्वचा विनिर्मुच्यत एवं ह वै स पाप्मना विनिर्मुक्तः स सामभिरुन्नीयते ब्रह्मलोकं स एतस्माज्जीवघनात्परात्परं पुरिशयं पुरुषमीक्षते । तदेतौ श्लोकौ भवतः ॥ ५ ॥
+@en: He, however, who meditates on the Supreme Puruṣa with this very syllable OM of three moras (A-U-M), becomes unified in the radiant light of the Sun. Just as a snake is completely freed from its slough, even so is he freed from all sin. He is borne upward by the Sāman chants to the world of Brahmā (Brahmaloka); and from this collective sphere of all life (Jīvaghana), he beholds the Supreme Puruṣa who dwells in the city of every heart (Puriśaya Puruṣa). Concerning this there are two verses:
+[app.: The pinnacle of Oṅkāra meditation: shedding karmic impurities like a serpent shedding its old skin, ascending to Brahmaloka via Krama-Mukti, and realizing the transcendent Puruṣa lodged within all beings.]
+
+[5] The Three Moras Harmonized: The Wise Knower Never Shakes
+तिस्रो मात्रा मृत्युमत्यः प्रयुक्ता अन्योन्यसक्ता अनविप्रयुक्ताः । क्रियासु बाह्याभ्यन्तरमध्यमासु सम्यक्प्रयुक्तासु न कम्पते ज्ञः ॥ ६ ॥
+@en: The three moras (A, U, M), if employed individually and disconnectedly, are subject to death. But when they are mutually interlinked, harmoniously integrated, and properly applied to external (waking), internal (dreaming), and intermediate (deep sleep) meditative actions, the wise knower never wavers.
+[app.: Warns against fragmented, superficial chanting; when the three states of consciousness (jāgrat, svapna, suṣupti) are integrated into Turīya through continuous awareness of OM, unshakable equanimity is attained.]
+
+[5] Attaining the Tranquil, Ageless, Immortal, Fearless, and Supreme Reality
+ऋग्भिरेतं यजुर्भिरन्तरिक्षं सामभिर्यत्तत्कवयो वेदयन्ते । तमोङ्कारेणैवायतनेनान्वेति विद्वान्यत्तच्छान्तमजरममृतमभयं परं चेति ॥ ७ ॥
+@en: Through the Ṛk verses one attains this human world; through the Yajus formulas the intermediate sky; through the Sāman chants that realm which the wise seers know (Brahmaloka). And by the sole support of the sacred syllable OM, the enlightened knower attains That which is tranquil (śānta), ageless (ajara), immortal (amṛta), fearless (abhaya), and supreme (para)!
+[app.: The grand conclusion of the Fifth Praśna: Oṅkāra serves as the universal ladder, spanning every level of manifestation and leading to the unconditioned, fearlessly peaceful Absolute.]
+
+इति पञ्चमः प्रश्नः — सत्यकामकृत्यः ओङ्कारोपासनाप्रश्नः समाप्तम् ॥ 5 ॥
+
+=== CHAPTER 6: Sixth Praśna: The Person of Sixteen Kalās and the Supreme Dissolution into the Partless Ocean ===
+## षष्ठः प्रश्नः — सुकेशकृत्यः षोडशकलपुरुष-मोक्षप्रकरणप्रश्नः
+
+[6] The Inquiry of Sukeśā Bhāradvāja and the Vow of Absolute Truthfulness
+अथ हैनं सुकेशा भारद्वाजः पप्रच्छ । भगवन्हिरण्यनाभः कौसल्यो राजपुत्रो मामुपेत्यैतं प्रश्नमपृच्छत षोडशकलं भारद्वाज पुरुषं वेत्थ । तमहं कुमारमब्रवं नाहमिमं वेद यद्यहमिममवेदिषं कथं ते नावक्ष्यमिति, समूलो वा एष परिशुष्यति योऽनृतमभिवदति तस्मान्नार्हाम्यनृतं वक्तुम् । स तूष्णीं रथमारुह्य प्रवव्राज । तं त्वा पृच्छामि क्वासौ पुरुष इति ॥ १ ॥
+@en: Then Sukeśā, son of Bharadvāja, questioned him: 'Venerable sir, Prince Hiraṇyanābha of Kosala once came to me and asked this question: Bhāradvāja, do you know the Person of sixteen parts (ṣoḍaśakalaṁ puruṣam)? I told that young prince: I do not know him. If I knew him, why should I not tell you? Verily, he who speaks an untruth is dried up down to his very roots; therefore I dare not utter an untruth. He mounted his chariot in silence and rode away. Now I ask you, revered master: Where is that Puruṣa?'
+[app.: Contains one of the most solemn Scriptural warnings against lying: untruth withers a human soul from its root. It also highlights Sukeśā's supreme integrity in admitting honest ignorance.]
+
+[6] The Puruṣa Residing Within the Body Where the Sixteen Parts Originate
+तस्मै स होवाचेहैवान्तःशरीरे सोम्य स पुरुषो यस्मिन्नेताः षोडश कलाः प्रभवन्तीति ॥ २ ॥
+@en: To him the sage replied: 'Right here within this very body, O gentle youth, is that Puruṣa in whom these sixteen parts originate!'
+[app.: Pippalāda brings the search inward: the supreme Puruṣa is not far away in an unapproachable heaven, but the intimate conscious core within one's own heart.]
+
+[6] The Primordial Contemplation (Īkṣaṇā) of the Creator
+स ईक्षाञ्चक्रे कस्मिन्नहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीति ॥ ३ ॥
+@en: That Puruṣa reflected within Himself (practiced creative contemplation): 'At whose departure shall I depart? In whose remaining established shall I remain established?'
+[app.: Describes the divine deliberation (Īkṣaṇā) that precedes creation: the Self projects an adjunct (upādhi) through which cosmic movement and presence are experienced.]
+
+[6] The Projection of the Sixteen Kalās: From Prāṇa to Name
+स प्राणमसृजत प्राणाच्छ्रद्धा खं वायुर्ज्योतिरापः पृथिवीन्द्रियं मनः । अन्नमन्नाद्वीर्यं तपो मन्त्राः कर्म लोका लोकेषु च नाम च ॥ ४ ॥
+@en: He created Prāṇa. From Prāṇa He created Faith (śraddhā), Ether (kham), Air, Light, Water, Earth, the Sense-Organs, and the Mind; from Mind He created Food; from Food came Vigor (vīryam); from Vigor came Austerity (tapas); from Tapas sacred Mantras; from Mantras ritual Action (karma); from Action the Worlds (lokāḥ); and in the worlds, Name (individuated distinction).
+[app.: The canonical list of the 16 Kalās (parts/facets) spanning cosmic breath, moral aspiration, the five elements, senses, mind, nourishment, vitality, discipline, sacred utterance, deed, realm, and nomenclature.]
+
+[6] The Rivers Merging into the Ocean: Dissolution of Name and Form into the Immortal Puruṣa
+स यथेमा नद्यः स्यन्दमानाः समुद्रायणाः समुद्रं प्राप्यास्तं गच्छन्ति भिद्येते तासां नामरूपे समुद्र इत्येवं प्रोच्यते । एवमेवास्य परिद्रष्टुरिमाः षोडश कलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति भिद्येते चासां नामरूपे पुरुष इत्येवं प्रोच्यते स एषोऽकलोऽमृतो भवति तदेष श्लोकः ॥ ५ ॥
+@en: Just as these flowing rivers, with their destination the ocean, on reaching the ocean disappear, their individual names and forms being dissolved, and are called simply 'the ocean' — even so do these sixteen parts of this all-seeing Witness, whose goal is the Puruṣa, on reaching the Puruṣa disappear, their name and form being completely dissolved, and are spoken of simply as 'the Puruṣa'. That one becomes partless (akāla) and immortal! Concerning this there is the following verse:
+[app.: One of the most celebrated similes in all world philosophy: as rivers lose their separate individuality in the vast sea, so all projected categories and names dissolve in the non-dual ocean of pure Consciousness.]
+
+[6] Know That Puruṣa in Whom the Kalās are Fixed like Spokes in a Wheel
+अरा इव रथनाभौ कला यस्मिन्प्रतिष्ठिताः । तं वेद्यं पुरुषं वेद यथा मा वो मृत्युः परिव्यथा इति ॥ ६ ॥
+@en: Know that Puruṣa who is to be known, in whom the parts are established like spokes in the hub of a chariot wheel — so that death may never torment you!
+[app.: Urgent pedagogical exhortation: anchor identity in the central hub (the unmoving Puruṣa) rather than the spinning periphery of perishable parts, conquering the fear of death.]
+
+[6] The Ultimate Declaration: Beyond This Nothing Exists
+तान्होवाचैतावदेवाहमेतत्परं ब्रह्म वेद नातः परमस्तीति ॥ ७ ॥
+@en: The sage Pippalāda said unto them: 'Only thus far do I know this Supreme Brahman; beyond this there is nothing else!'
+[app.: Confirming that the teaching is total, final, and complete. There is no higher secret or residue of reality beyond the realization of the non-dual Akṣara Puruṣa.]
+
+[6] Worship of the Guru and the Crossing of the Ocean of Ignorance
+ते तमर्चयन्तस्त्वं हि नः पिता योऽस्माकमविद्यायाः परं पारं तारयसीति । नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥ ८ ॥
+@en: Worshiping him with deep devotion, the disciples exclaimed: 'Thou indeed art our true father, who hast ferried us across the great ocean of ignorance to the other shore of supreme realization! Salutations to the supreme Ṛṣis! Salutations to the supreme Ṛṣis!'
+[app.: The sublime conclusion of the Praśnopaniṣad. The physical father gives birth to a mortal frame; the Guru gives the second birth into immortal Brahmavidyā. The repetition 'namaḥ paramarṣibhyaḥ' honors the entire lineage of Vedic seers.]
+
+इति षष्ठः प्रश्नः — सुकेशकृत्यः षोडशकलपुरुष-मोक्षप्रकरणप्रश्नः समाप्तम् ॥ 6 ॥

@@ -369,8 +369,9 @@ export function AuthProofreadProvider({
   // 2. Public listener: Approved Corrections (Zero-PII overlay visible to all visitors)
   useEffect(() => {
     const path = "approvedCorrections";
+    const correctionsQuery = query(collection(db, path), limit(500));
     const unsub = onSnapshot(
-      collection(db, path),
+      correctionsQuery,
       (snapshot) => {
         const items: ApprovedCorrectionRecord[] = snapshot.docs.map((d) => ({
           id: d.id,
@@ -379,6 +380,9 @@ export function AuthProofreadProvider({
         setApprovedCorrections(items);
       },
       (error) => {
+        if (error?.code === "unavailable") {
+          return;
+        }
         handleFirestoreError(error, OperationType.LIST, path);
       }
     );

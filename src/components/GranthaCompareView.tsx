@@ -20,13 +20,11 @@ import {
   Layers,
   FileText,
   Bookmark,
-  Share2,
   FileDown,
   Loader2
 } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
-import AcademicShareModal, { AcademicShareData } from "./AcademicShareModal";
 
 interface GranthaCompareViewProps {
   onBackToCatalog?: () => void;
@@ -127,7 +125,6 @@ export default function GranthaCompareView({
   const [compareMode, setCompareMode] = useState<"verse" | "chapter">("verse");
   const [syncScroll, setSyncScroll] = useState(false);
   const [copiedCitationSide, setCopiedCitationSide] = useState<"left" | "right" | "dual" | null>(null);
-  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
   const [isPdfExporting, setIsPdfExporting] = useState(false);
 
   // Left Column State
@@ -335,17 +332,6 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
     setTimeout(() => setCopiedCitationSide(null), 2200);
   };
 
-  const dualShareData: AcademicShareData = {
-    title: `Comparative Exegesis: ${leftGrantha.title} vs ${rightGrantha.title}`,
-    subtitle: `${leftVerse?.number || ""} & ${rightVerse?.number || ""}`,
-    sanskritText: `${leftVerse?.mulaSanskrit || ""}\n\n[vs]\n\n${rightVerse?.mulaSanskrit || ""}`,
-    translation: `(${leftGrantha.school}): ${leftVerse?.englishTranslation || ""}\n\n(${rightGrantha.school}): ${rightVerse?.englishTranslation || ""}`,
-    sourceText: `${leftGrantha.title} (${leftGrantha.author}) • ${rightGrantha.title} (${rightGrantha.author})`,
-    authorOrSchool: `${leftGrantha.school} vs ${rightGrantha.school}`,
-    url: `${CANONICAL_PORTAL_URL}/#mapping?compareLeft=${leftGrantha.id}&compareRight=${rightGrantha.id}`,
-    type: "comparative",
-  };
-
   return (
     <div className="space-y-4 animate-in fade-in duration-200">
       {/* Top Header Card */}
@@ -500,14 +486,11 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
               )}
             </button>
 
-            <button
-              type="button"
-              onClick={() => setIsShareModalOpen(true)}
-              className="px-3 py-1.5 rounded-xl bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/40 text-[#735013] hover:text-[#2D2319] font-medium text-xs transition shadow-xs flex items-center gap-1.5 cursor-pointer"
-            >
-              <Share2 className="w-3.5 h-3.5 text-[#8c6011]" />
-              <span>Share & Export</span>
-            </button>
+            <CitationButton
+              title={`Comparative Exegesis: ${leftGrantha.title} vs ${rightGrantha.title}`}
+              sourceText={`${leftGrantha.title} & ${rightGrantha.title}`}
+              moduleName="Grantha Comparison"
+            />
           </div>
         </div>
 
@@ -1126,13 +1109,6 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
           </div>
         </div>
       </div>
-
-      {/* Academic Share Modal */}
-      <AcademicShareModal
-        isOpen={isShareModalOpen}
-        onClose={() => setIsShareModalOpen(false)}
-        shareData={dualShareData}
-      />
     </div>
   );
 }

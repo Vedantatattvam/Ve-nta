@@ -1,0 +1,240 @@
+# Advaitamakaranda
+# Title: Advaitamakarandaḥ (अद्वैतमकरन्दः — केवलद्वैतप्रकरणम्)
+# Author: Śrī Lakṣmīdhara Kavi (श्रीलक्ष्मीधरकविविरचितः)
+# Date: 15th / 17th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:advaitamakaranda)
+
+=== CHAPTER 1: Prakaraṇa 1: Svarūpa-Nirūpaṇa (Sat-Cit-Ānanda & The Changeless Witness) ===
+## प्रथमः विभागः — स्वरूपनिरूपणम् (श्लोकाः १–१४)
+
+[1.1] मङ्गलाचरणम् — Invocation to Anantānanda Kṛṣṇa
+कटाक्षकिरणाचान्त
+    नमन्मोहाब्धये नमः ।
+अनन्तानन्दकृष्णाय
+    जगन्मङ्गलमूर्तये ॥१॥
+@en: Salutations unto Lord Śrī Kṛṣṇa, of infinite bliss and world-auspicious embodiment, by the mere radiant glance of whose compassionate eyes the entire ocean of delusion of all who bow in surrender is completely evaporated.
+[app.: Śrī Lakṣmīdhara Kavi begins with an invocatory verse celebrating the Supreme Self under the auspicious name of Kṛṣṇa (the drawing, attractive, all-blissful unconditioned Reality). Svayamprakāśa Yati notes in his commentary 'Rasābhivyañjikā' that the guru's or Lord's gracious side-glance (kaṭākṣa) dissolves primordial Avidyā effortlessly.]
+
+[1.2] सच्चिदानन्द-ब्रह्मरूपता — Direct Proof of the Self as Sat-Cit-Ānanda
+अहमस्मि सदा भामि
+    कदाचिन्नाहमप्रियः ।
+ब्रह्मैवाहमतः सिद्धं
+    सच्चिदानन्दलक्षणम् ॥२॥
+@en: I exist; I ever shine (as luminous awareness); never am I non-dear unto myself. Therefore, it is established that I am verily Brahman, whose essential definition is Existence-Consciousness-Bliss (Sat-Cit-Ānanda).
+[app.: One of the most celebrated verses in post-Śaṅkara literature. It provides the direct, undeniable experiential triad of Selfhood: 1) 'Aham asmi' proves eternal Existence (Sat); 2) 'Sadā bhāmi' proves self-luminous Awareness (Cit); 3) 'Na kadācid apy apriyaḥ' proves unconditional Bliss (Ānanda), since every being loves themselves supremely.]
+
+[1.3] सर्वकारणत्वम् — The Universe Rises in the Sky of Consciousness
+मय्येवोदेति चिद्व्योम्नि
+    जगद्गन्धर्वपत्तनम् ।
+अतोऽहं न कथं ब्रह्म
+    सर्वज्ञं सर्वकारणम् ॥३॥
+@en: In Me alone, the boundless ether of Consciousness, arises this world like an illusory celestial city in the clouds (gandharva-nagara). Why then am I not Brahman, the omniscient and universal ground of all existence?
+[app.: Invokes the classical metaphor of Gandharva-nagara (a phantom city seen in the clouds) to establish Vivartavāda. The cosmos has no independent reality apart from the conscious substrate in which it appears and dissolves.]
+
+[1.4] आत्मनोऽविनाशित्वम् — The Absolute Indestructibility of the Self
+न स्वतः प्रत्यभिज्ञानान्
+    निरंशत्वान्न चान्यतः ।
+न चाश्रयविनाशान्मे
+    विनाशः स्यादनाश्रयात् ॥४॥
+@en: Destruction can never happen to Me: not of myself, because of unbroken self-recognition ('I who was then am now'); nor from another agent, because I am devoid of parts (niraṁśa); nor through the destruction of a support, because I am supportless (self-subsistent).
+[app.: Dialectically refutes all possible modes of destruction recognized in Indian epistemology: 1) Internal decay (svataḥ) is impossible due to uninterrupted self-recognition across time; 2) Disintegration by external causes (anyataḥ) is impossible because the Self has no constituent parts; 3) Loss of locus (āśraya-nāśa) is impossible because Consciousness is the ultimate foundation needing no other base.]
+
+[1.5] असङ्गत्वम् — Intangibility by Elemental Elements or Weapons
+न शोषप्लोषविक्लेद
+    च्छेदाश्चिन्नभसो मम ।
+सत्यैरप्यनिलाग्न्यम्भः
+    शस्त्रैः किमुत कल्पितैः ॥५॥
+@en: Drying, burning, wetting, or cleaving can never occur to Me, the ether of Consciousness, even by real wind, fire, water, or weapons—what then to speak of illusory, imagined ones?
+[app.: Echoes the seminal Bhagavad Gītā 2.23-24 ('nainaṁ chindanti śastrāṇi...'). The physical elements themselves are merely illusory appearances projected in Consciousness; hence, an illusory object cannot harm the real foundation.]
+
+[1.6] सर्वगत्वम् — The Self as the Universal Illuminator
+अभारूपस्य विश्वस्य
+    भानं भासंनिधेर्विना ।
+कदाचिन्नावकल्पेत
+    भा चाहं तेन सर्वगः ॥६॥
+@en: The manifestation of this intrinsically insentient universe could never be conceivable without the proximity of Light (Consciousness). And I verily am that Light; therefore, I am all-pervading (sarvagaḥ).
+[app.: Objects by nature are inert (jaḍa / abhā-rūpa). Just as jar or cloth cannot reveal itself without light, inert phenomena cannot be cognized without the illuminating proximity of pure Consciousness. Since objects are cognized everywhere, Consciousness must be omnipresent.]
+
+[1.7] अद्वैतसिद्धिः — The Non-Duality of Consciousness
+न हि भानादृते सत्त्वं
+    नर्ते भानं चितोऽचितः ।
+चित्सम्भेदोऽपि नाध्यासात्
+    ऋते तेनाहमद्वयः ॥७॥
+@en: There is no existence for inert matter apart from being manifested; nor is there any manifestation of the insentient without Consciousness; nor can there be any relation between Consciousness and the inert without superimposition (adhyāsa). Therefore, I am non-dual (advaya).
+[app.: A masterstroke of Advaita epistemology: 1) What is unmanifest has no recognized existence; 2) What is inert cannot shine without Consciousness; 3) The inert and Consciousness, being completely opposed in nature (like light and darkness), can have no real contact (saṁbandha) except through illusory superimposition (Adhyāsa). Because superimposition has no independent reality, Consciousness alone exists.]
+
+[1.8] देहाद्यनात्मत्वम् — Discrimination of the Self from Body, Senses, and Mind
+न देहो नेन्द्रियं चाहं
+    न प्राणो न मनो न धीः ।
+ममतापरीरब्धत्वात्
+    अक्रीडत्वादिदं धियः ॥८॥
+@en: I am neither the physical body, nor the organs of sense, nor the vital breaths (prāṇa), nor the mind, nor the intellect; because all these are embraced by 'mine-ness' (mamatā) and are the playground and objects of the 'this'-cognition (idam-dhī).
+[app.: Applies the fundamental Drg-Drsya-Viveka rule: whatever is perceived as 'mine' (mamedam) or 'this' (idam) is an objective percept, completely distinct from the experiencing Witness ('Aham').]
+
+[1.9] साक्षित्वम् — The Witness Distinct from the Afflicted Ego
+साक्षी सर्वान्वितः प्रेयान्
+    अहं नाहं कदाचन ।
+परिणामपरिच्छेद
+    परितापैरुपप्लवात् ॥९॥
+@en: I am the Witness, immanent in all, the dearest Self; I am never the ego-sense (ahaṅkāra), for the ego is tormented by constant modifications, spatial-temporal limitations, and burning afflictions.
+[app.: Differentiates the true metaphysical 'I' (the Witness / Sākṣī) from the empirical psychological 'I' (the ego / Ahaṅkāra). The ego changes, suffers, and is limited; the Witness calmly registers the ego's rise and fall without being touched.]
+
+[1.10] सुप्तौ संसाराभावः — Samsara Belongs to the Ego, Not the Witness
+सुप्तेऽहमि न दृश्यन्ते
+    दुःखदोषप्रवृत्तयः ।
+अतस्तस्यैव संसारो
+    न मे संसर्तृसाक्षिणः ॥१०॥
+@en: When the ego is asleep (in deep dreamless sleep), no sorrows, defects, or strivings are perceived. Therefore, saṁsāra belongs solely to the ego, not to Me who am the Witness of the wandering ego.
+[app.: Applies the classical Anvaya-Vyatireka logic to deep sleep (Suṣupti): whenever the ego is active (in waking and dream), sorrow is perceived; whenever the ego is dormant (in deep sleep), all misery ceases, while awareness remains. Hence, saṁsāra is a property of the ego, not of the Witness.]
+
+[1.11] अवस्थात्रयसाक्षिता — The Witness Transcends the Three States
+सुप्तः सुप्तिं न जानाति
+    नासुप्ते स्वप्नजागरौ ।
+जाग्रत्स्वप्नसुषुप्तीनां
+    साक्ष्यतोऽहमतदृशः ॥११॥
+@en: The sleeper does not know deep sleep (being merged in latency); nor do dream and waking exist in the state of sleep. Therefore, I who am the continuous Witness of waking, dream, and deep sleep am distinct from their conditioned nature.
+[app.: Māṇḍūkya Upaniṣad analysis: the three states (Avasthātraya) alternate and exclude each other, but the conscious Witness persists identically through all three, validating Turiya (the Fourth, transcendent Reality).]
+
+[1.12] नित्यज्ञानस्वरूपत्वम् — Consciousness Unborn and Undying
+विज्ञानविरतिः सुप्तिस्
+    तज्जन्म स्वप्नजागरौ ।
+तत्साक्षिणः कथं मे स्युर्
+    नित्यज्ञानस्य ते त्रयः ॥१२॥
+@en: Deep sleep is merely the cessation of particular cognitive modifications (vṛtti); dream and waking are their emergence. How can these three states ever belong to Me, their Witness, who am Eternal Knowledge itself?
+[app.: Cognition with mental modifications (Vṛtti-jñāna) arises and subsides, whereas essential Awareness (Svarūpa-jñāna) neither begins nor ends. Confusing Vṛtti with the Self leads to the delusion of waking, dreaming, and sleeping.]
+
+[1.13] निर्विकारत्वम् — The Changeless Knower of the Six Modifications
+षड् विकारवतां वेत्ता
+    निर्विकारोऽहमन्यथा ।
+तद्विकारानुसन्धानं
+    सर्वथा नावकल्पते ॥१३॥
+@en: I am the knower of entities subject to the sixfold mutations (birth, existence, growth, transformation, decline, and destruction), and am myself changeless (nirvikāra); otherwise, the continuous synthesis and memory of those mutations would never be intelligible.
+[app.: Based on Yāska's six modifications of being (Ṣaḍ-bhāva-vikārāḥ). A mutating knower would mutate away with each phase and could never correlate before and after; therefore, the synthesizing witness of change must be changeless.]
+
+[1.14] विकारिणोऽनुसन्धातृत्वानुपपत्तिः — Why Mutating Objects Cannot Synthesize Memories
+तेन तेन हि रूपेण
+    जायते लीयते मुहुः ।
+विकारि वस्तु तस्यैषाम्
+    अनुसन्धातृता कुतः ॥१४॥
+@en: A mutating entity is repeatedly born and dissolves under this or that successive form; how could such an entity ever be the synthesizer and rememberer of all these stages?
+[app.: Refutes the Buddhist Kṣaṇikavāda (doctrine of momentariness) and materialistic models of mind: an ever-changing stream of thoughts cannot synthesize itself into a continuous personal memory without a changeless underlying witness.]
+
+इति प्रथमः विभागः — स्वरूपनिरूपणम् (श्लोकाः १–१४) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Prakaraṇa 2: Māyā-Nirāsa & Akhaṇḍārtha (The Nectar of Non-Duality) ===
+## द्वितीयः विभागः — मायानिरासः अखण्डार्थबोधश्च (श्लोकाः १५–२८)
+
+[2.1] स्वजन्मानाशादर्शित्वम् — Impossibility of Perceiving One's Own Birth or Death
+न च स्वजन्म नाशं वा
+    द्रष्टुमर्हति कश्चन ।
+तौ हि प्रागुत्तराभाव
+    चरमप्रथमक्षणौ ॥१५॥
+@en: No one can ever perceive their own birth or their own destruction; for birth is the final moment of prior non-existence (prāgabhāva), and destruction is the initial moment of subsequent non-existence (pradhvaṁsābhāva).
+[app.: A brilliant Nyāya-Vedānta epistemological deduction: for you to witness your own birth, you would have to already exist prior to your birth; for you to witness your own death, you would have to continue existing after your death! Hence, the conscious self never witnesses its own beginning or end; it is experientially and ontologically eternal (Anādi-Ananta).]
+
+[2.2] स्वप्रकाशत्वम् — The Self-Luminous Nature Cannot Be Touched by Darkness
+न प्रकाशेऽहमित्युक्तिर्
+    यत्प्रकाशनिबन्धना ।
+स्वप्रकाशं तमात्मानम्
+    अप्रकाशः कथं स्पृशेत् ॥१६॥
+@en: The very statement 'I am not illuminated' is dependent upon the illumination of that self-same consciousness. How then could absence of light (ignorance or darkness) ever touch that Self-luminous Ātman?
+[app.: Even skepticism or confession of ignorance presupposes awareness: the utterance 'I do not know' is itself illuminated by consciousness. Darkness can never eclipse the sun that reveals the darkness itself.]
+
+[2.3] अविद्यास्वरूपम् — Ignorance as a Mist in the Sky of Consciousness
+तथाप्याभाति कोऽप्येष
+    विचाराभावजीवनः ।
+अवश्यायश्चिदाकाशे
+    विचारार्कोदयावधिः ॥१७॥
+@en: Even so, there appears this indefinable mist (avidyā / ignorance) in the sky of Consciousness, which thrives solely on the absence of philosophical inquiry (vicāra), and lasts only until the sunrise of critical inquiry.
+[app.: Defines the ontological nature of Avidyā/Māyā in Kevalādvaita: it is 'Vicārābhāva-jīvana' (subsisting only as long as one does not inquire) and 'Anirvacanīya' (indescribable as either absolutely real or unreal). Just as morning fog vanishes the moment the sun ascends, ignorance dissolves upon the awakening of Self-knowledge.]
+
+[2.4] दीर्घस्वप्नः — Samsara as a Long Dream of Cosmic Ignorance
+आत्माज्ञानमहानिद्रा
+    जृम्भितेऽस्मिञ्जगन्मये ।
+दीर्घस्वप्ने स्फुरन्त्येते
+    स्वर्गमोक्षादिविभ्रमाः ॥१८॥
+@en: In this long cosmic dream that is this universe, projected by the yawning stupor of the great sleep of Self-ignorance, these delusions of heaven, liberation, bondage, and worlds flash forth.
+[app.: Echoes the Gauḍapādīya Kārikā (Vaitathya Prakaraṇa): waking experience and dream experience share the same illusory structure (Dṛśyatva and Mithyātva). Even notions of bondage and seeking liberation are part of the pedagogical dream until awakening.]
+
+[2.5] चित्रभित्तिदृष्टान्तः — Sentient and Insentient Figures on the Flat Canvas
+जडाजडविभागोऽयम्
+    अजडे मयि कल्पितः ।
+भित्तिभागे समे चित्र
+    चराचरविभागवत् ॥१९॥
+@en: This apparent division between the sentient (living beings) and the insentient (matter) is superimposed upon Me, who am pure non-inert Consciousness—just like the painted figures of moving animals and motionless hills depicted on a smooth, uniform wall.
+[app.: One of the most poetic similes in Vedānta: on a flat painted mural, one painted person appears alive and a painted stone appears inert, yet the canvas or wall beneath is entirely uniform. Similarly, the diverse universe of sentient Jīvas and insentient Prakṛti is projected on the single homogeneous screen of Brahman.]
+
+[2.6] साक्षित्वस्यौपाधिकत्वम् — Witnesshood as an Indicative Pointer (Upalakṣaṇa)
+चेत्योपरागरूपा मे
+    साक्षितापि न तात्त्विकी ।
+उपलक्षणमेवेयं
+    निस्तरङ्गचिदम्बुधेः ॥२०॥
+@en: Even my status as 'Witness', which involves relation to objects known (cetya-uparāga), is not absolute reality (tāttvikī). It is merely an indicative pointer (upalakṣaṇa) to the waveless ocean of Pure Consciousness.
+[app.: A profound height of non-dual dialectics: 'Witnesshood' (Sākṣitva) requires an object to be witnessed (Sākṣya). When all objects are realized to be non-existent in the absolute standpoint, the status of 'witness' dissolves into pure, relationless Awareness (Śuddha Caitanya).]
+
+[2.7] अविक्रियत्वम् — Undecayed by Illusory Foam and Unstained by Dream Clouds
+अमृताब्धेर्न मे जीर्णिर्
+    मृषा डिण्डीरजन्मभिः ।
+स्फटिकाद्रेर्न मे रागः
+    स्वाप्नसन्ध्याभ्रविभ्रमैः ॥२१॥
+@en: I am the ocean of immortality; no depletion or decay comes to Me from the birth of false foam (the cosmic worlds). I am a mountain of crystal; no redness or tint touches Me from illusory dream-twilight clouds.
+[app.: Sublime imagery illustrating the absolute immutability of the Self: worlds rise and pop like foam on the ocean of nectar without diminishing the ocean; worldly emotions and forms reflect like evening clouds on a crystal peak without coloring the crystal.]
+
+[2.8] स्वरूपभूतसत्त्वम् — Existence is the Essence, Not an Accidental Genus
+स्वरूपमेव मे सत्त्वं
+    न तु धर्मो नभस्त्ववत् ।
+मदन्यस्य सतोऽभावान्
+    न हि सा जातिरिष्यते ॥२२॥
+@en: Existence (sattva) is my very essential nature, not an accidental attribute like 'spaceness' in ether. Because nothing exists other than Me, Existence cannot be considered a universal genus (jāti).
+[app.: Refutes the Nyāya theory of 'Sattā' as a universal category (Jāti) inhering in multiple substances. In Kevalādvaita, since there is no second real entity besides Consciousness, Existence is not a genus shared by many, but the indivisible Self itself.]
+
+[2.9] स्वरूपभूतज्ञानम् — Knowledge is the Essence, Not a Mutable Quality
+स्वरूपमेव मे ज्ञानं
+    न गुणः स गुणो यदि ।
+अनात्मत्वमसत्त्वं वा
+    ज्ञेयाज्ञेयत्वयोः पतेत् ॥२३॥
+@en: Consciousness is my very essential nature, not an accidental quality (guṇa). If it were a quality, then by being known it would become an insentient non-Self (like a jar), or by being unknowable it would collapse into absolute non-existence (like a hare's horn).
+[app.: Dialectical dilemma dismantling the Nyāya-Vaiśeṣika view that consciousness is an adventitious quality of the soul produced by mind-soul contact: If knowledge is a knowable quality, it is an object and therefore non-conscious; if it cannot be known, it is non-existent. Hence, Knowledge is the Self-luminous Subject itself.]
+
+[2.10] स्वरूपभूतानन्दः — The Self Alone is Supreme Unconditional Bliss
+अहमेव सुखं नान्यद्
+    अन्यच्चेन्नैव तत् सुखम् ।
+अमदर्थं न हि प्रेयो
+    मदर्थं न स्वतः प्रियम् ॥२४॥
+@en: I alone am Bliss, nothing else; if anything else were considered bliss, it would not truly be bliss at all. For whatever is not for my sake is never dear, and whatever is for my sake is not loved for its own sake.
+[app.: Grounded in the celebrated teaching of Yājñavalkya to Maitreyī in Bṛhadāraṇyaka Upaniṣad 2.4.5: external objects (wealth, spouse, worlds) are secondary means to happiness and loved only for the sake of the Self; the Self alone is loved unconditionally for its own sake, proving that the Self is Supreme Bliss.]
+
+[2.11] अखण्डैकरसत्वम् — The Indivisible Unity of Reality
+न हि नानास्वरूपं स्याद्
+    एकं वस्तु कदाचन ।
+तस्मादखण्ड एवास्मि
+    विजहज्जागतीं भिदाम् ॥२५॥
+@en: A single entity can never possess multiple disparate essences at any time. Therefore, casting aside all worldly distinctions, I am verily indivisible (akhaṇḍa).
+[app.: Refutes Bhedābhedavāda (difference-and-non-difference) and pluralism: one indivisible Reality cannot simultaneously have mutually contradictory natures (e.g. finite and infinite, mortal and immortal). All multiplicity is apparent; Reality is Akhaṇḍa-Ekarasa.]
+
+[2.12] महावाक्यसमन्वयः — The Supreme Purport of 'Tat Tvam Asi'
+परोक्षतापरिच्छेद
+    शाबल्यापोहनिर्मलम् ।
+तदसीति गिरा लक्ष्यम्
+    अहमेकरसं महः ॥२६॥
+@en: Purified of the limiting taints of mediacy (attributed to 'Tat') and finite limitation (attributed to 'Tvam'), indicated through implied meaning (lakṣaṇā) by the great dictum 'Tat Tvam Asi', I am that one indivisible Radiance of homogeneous essence.
+[app.: Exposition of Mahāvākya hermeneutics via Bhāgalakṣaṇā (Jahad-ajahal-lakṣaṇā): The literal meaning (Vācyārtha) of 'Tat' (God with cosmic omniscience) has remoteness, and 'Tvam' (individual with finite body) has limitation. Discarding these two conditioned adjuncts, the implied meaning (Lakṣyārtha) is the identical, pure, unconditioned Consciousness (Akhaṇḍārtha-Mahaḥ).]
+
+[2.13] परिनिष्पन्नता — The Quelling of All Illusions of Teacher, Disciple, and God
+उपशान्तजगज्जीव
+    शिष्याचार्येश्वरभ्रमम् ।
+स्वतः सिद्धमनाद्यन्तं
+    परिपूर्णमहं महः ॥२७॥
+@en: With all illusions of the cosmos, individual souls, disciple, teacher, and personal Lord completely dissolved, I am the self-evident, beginningless, endless, all-full supreme Radiance.
+[app.: Matches the ultimate summit of Gauḍapāda's Ajātivāda and Śaṅkara's Nirvāṇa-ṣaṭkam ('Na dharmo na cārtho... cidānandarūpaḥ śivo'ham śivo'ham'). In the paramārtha standpoint, there is no learner, no teacher, and no created world; the Self alone shines in its unconditioned majesty.]
+
+[2.14] फलश्रुतिः — The Honey of Non-Duality for Discerning Honeybees
+लक्ष्मीधरकवेः सूक्ति
+    शरदम्भोजसम्भृतः ।
+अद्वैतमकरन्दोऽयं
+    विद्वद्भृङ्गैर्निपीयताम् ॥२८॥
+@en: Drawn from the autumn lotus of the exquisite poetic utterances of poet Lakṣmīdhara, may this 'Nectar of Non-Duality' (Advaitamakaranda) be deeply drunk by the honeybees of discerning scholars!
+[app.: The concluding benediction and colophon. Lakṣmīdhara Kavi poetically compares his verses to pristine autumn lotuses, the non-dual realization to supreme floral honey (makaranda), and the qualified seekers and scholars to discerning honeybees who drink nothing but the purest nectar of Truth.]
+
+इति द्वितीयः विभागः — मायानिरासः अखण्डार्थबोधश्च (श्लोकाः १५–२८) समाप्तम् ॥ 2 ॥

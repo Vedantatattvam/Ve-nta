@@ -1,0 +1,295 @@
+# Dṛgdṛśyaviveka
+# Title: Dṛgdṛśyavivekaḥ (दृग्दृश्यविवेकः — वाक्यसुधा)
+# Author: Śrī Bhāratī Tīrtha Svāmī (भारतीतीर्थस्वामिविरचितः)
+# Date: 14th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śṛṅgerī Śāradā Pīṭha Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:drgdrsyaviveka)
+
+=== CHAPTER 1: Part 1: Dṛk-Dṛśya-Viveka, Ahaṁkāra & Pañcāṁśa-Vicāra (Verses 1–21) ===
+## प्रथमः विभागः — दृग्दृश्यविवेकः, अहङ्कारः, मायाशक्तिद्वयं, अस्तिभातिप्रिय-विचारश्च (श्लोकाः १–२१)
+
+[1] दृग्दृश्यविवेकक्रमः — The Progressive Chain of Seer and Seen
+रूपं दृश्यं लोचनं दृक् तद्दृश्यं दृक्तु मानसम् ।
+दृश्या धीवृत्तयः साक्षी दृगेव न तु दृश्यते ॥ १॥
+@en: External form is the seen (object), and the eye is the seer (subject). That eye itself is an object seen, while the mind is its seer. Again, all modifications of the mind are objects seen, while the Witness (Sākṣī) is solely the Seer and is never seen as an object.
+[app.: The celebrated opening sūtra-verse of Dṛg-Dṛśya-Viveka establishes the foundational Advaitic criterion (anvaya-vyatireka): whatever is an object of awareness (dṛśya) is inert and distinct from the conscious Witness (dṛk), culminating in the irreducible, non-objectifiable Sākṣī.]
+
+[2] नेत्रस्यैकविधद्रष्टृत्वम् — The Unitary Eye Beholding Manifold Forms
+नीलपीतस्थूलसूक्ष्मह्रस्वदीर्घादिभेदतः ।
+नानाविधानि रूपाणि पश्येल्लोचनमेकधा ॥ २॥
+@en: Though external forms vary endlessly by differences of blue or yellow, gross or subtle, short or long, the single faculty of the eye beholds all these manifold forms uniformly as one undivided perceiver.
+[app.: Illustrates the first rung of the Seer–Seen distinction: multiplicity belongs strictly to the perceived objects (rūpa), while unity belongs to the perceiving eye.]
+
+[3] मनसः एकविधत्वम् — The Unitary Mind Observing Sensory Conditions
+आन्ध्यमान्द्यपटुत्वेषु नेत्रधर्मेषु चैकधा ।
+संकल्पयेन्मनः श्रोत्रत्वगादौ योज्यतामिदम् ॥ ३॥
+@en: Even amid changing conditions of the eye—blindness, dullness, or keenness of sight—the unitary mind apprehends them all uniformly as one witness; let this same principle be applied to the ear, skin, and all other senses.
+[app.: Demonstrates that the eye is itself an object (dṛśya) because its states of impairment or acuity are observed by the unchanged inner mind (manas). The same holds for hearing, touch, taste, and smell.]
+
+[4] चितेः एकधा भासकत्वम् — Pure Consciousness Illumining All Mental States
+कामः संकल्पसन्देहौ श्रद्धाऽश्रद्धे धृतीतरे ।
+ह्रीर्धीर्भीरित्येवमादीन् भासयत्येकधा चितिः ॥ ४॥
+@en: Desire, determination and doubt, faith and disbelief, steadiness and unsteadiness, modesty, understanding, fear, and all similar mental modifications are uniformly illumined by the single Pure Consciousness (Citi).
+[app.: Directly echoes Bṛhadāraṇyaka Upaniṣad 1.5.3 ('kāmaḥ saṅkalpo vicikitsā śraddhāśraddhā dhṛtir adhṛtir hrīr dhīr bhīr ity etat sarvaṁ mana eva'). Here those very antaḥkaraṇa-vṛttis are shown to be illumined objects of Pure Consciousness.]
+
+[5] चितिस्वरूपम् — Self-Luminous, Changeless Nature of Pure Consciousness
+नोदेति नास्तमेत्येषा न वृद्धिं याति न क्षयम् ।
+स्वयं विभात्यथानन्यानि भासयेत् साधनं विना ॥ ५॥
+@en: This Consciousness neither rises nor sets, neither increases nor decays. Self-effulgent by its own nature, it illumines all other things (all insentient objects and thoughts) without requiring any external instrument or aid.
+[app.: Establishes svaprakāśatva (self-luminosity) and kūṭasthatā (immutability): unlike the sun or mind, Sākṣī-Caitanya needs no other light to be known, nor does it undergo birth, wax, wane, or absence even in deep sleep.]
+
+[6] चिच्छायावेशः बुद्धेर्द्वैविध्यं च — Reflection of Consciousness & Twofold Intellect
+चिच्च्हायाऽऽवेशतो बुदौ भानं धीस्तु द्विधा स्थिता ।
+एकाहंकृतिरन्या स्यादन्तःकरणरूपिणी ॥ ६॥
+@en: Cognition appears in the intellect because of the entry (reflection) of Consciousness into it. The intellect itself functions in a twofold form: one is egoity (Ahaṁkṛti, the 'I'-notion), and the other is the inner cognitive organ (Antaḥkaraṇa, the mind-instrument of thoughts).
+[app.: Explains the mechanics of empirical experience (vyavahāra) via Ābhāsavāda / Pratibimbavāda: inert buddhi appears sentient only when pervaded by the reflected gleam of Consciousness (cicchāyā).]
+
+[7] तप्तायःपिण्डन्यायः — The Heated Iron-Ball Analogy of Ego and Body
+च्हायाऽहंकारयोरैक्यं तप्तायःपिण्डवन्मतम् ।
+तदहंकारतादात्म्यद्देहश्चेतनतामगात् ॥ ७॥
+@en: The apparent fusion of the reflection of Consciousness and the ego is understood to be like a red-hot iron ball (in which fire and iron seem indistinguishable). Through mutual identification with that sentient-seeming ego, the physical body too appears to acquire consciousness.
+[app.: A classic Advaita cascade of adhyāsa: just as an iron ball burns and glows by fusing with fire, the ego borrows sentience from Cidābhāsa, and the physical body borrows sentience by fusing with the ego.]
+
+[8] अहंकारस्य त्रिविधतादात्म्यम् — Threefold Identification of the Ego
+अहंकारस्य तादात्म्यं चिच्च्हायादेहसाक्षिभिः ।
+सहजं कर्मजं भ्रान्तिजन्यं च त्रिविधं क्रमात् ॥ ८॥
+@en: The ego's identification with (1) the reflection of Consciousness, (2) the physical body, and (3) the Witness Self is of three kinds respectively: innate (sahaja), born of past karma (karmaja), and born of delusion (bhrāntijanya).
+[app.: Crucial distinction for understanding both empirical life and liberation: (1) ego + reflection is co-existent as long as ego lasts (sahaja), (2) ego + gross body is driven by prārabdha karma (karmaja), and (3) ego + Sākṣī is pure error (bhrāntijanya).]
+
+[9] तादात्म्यत्रयनिवृत्तिप्रकारः — How Each of the Three Identifications Ceases
+संबन्धिनोः सतोर्नास्ति निवृत्तिः सहजस्य तु ।
+कर्मक्षयात् प्रबोधाच्च निवर्तेते क्रमादुभे ॥ ९॥
+@en: So long as the two related terms (ego and reflection) exist, their innate identification does not cease. The other two identifications, however, cease respectively through the exhaustion of karma (for bodily identification) and through awakening to Truth (for identification with the Witness).
+[app.: Explains the state of Jīvanmukti: even after enlightenment (prabodha) destroys the illusory confusion between ego and Sākṣī, the ego–Cidābhāsa link persists naturally and bodily identification lasts until prārabdha-karma is exhausted.]
+
+[10] अवस्थात्रये अहंकारस्थितिः — Role of the Ego in Deep Sleep, Dream, and Waking
+अहंकारलये सुप्तौ भवेद्देहोऽप्यचेतनः ।
+अहंकारविकासार्धः स्वप्नः सर्वस्तु जागरः ॥ १०॥
+@en: In deep sleep, when the ego merges into its causal state, the physical body too becomes insentient. The half-unfoldment of the ego constitutes dream, while its complete unfoldment constitutes the waking state.
+[app.: Offers a penetrating phenomenological proof that sentience of body and experience tracks the activity of the ego: absent in suṣupti, half-expressed inwardly in svapna, and fully expanded outward in jāgrat.]
+
+[11] स्वप्नजाग्रद्वृत्तयः — Mental Modifications in Dream and Waking
+अन्तःकरणवृत्तिश्च चितिच्चच्हायैक्यमागता ।
+वासनाः कल्पयेत् स्वप्ने बोधेऽक्षैर्विषयान् बहिः ॥ ११॥
+@en: And the modification of the inner cognitive organ, united with the reflection of Consciousness, fashions impressions (vāsanās) into objects in dream, and cognizes external objects through the sense organs in the waking state.
+[app.: Describes how the second aspect of buddhi—antaḥkaraṇa—operates across dream and waking while energized by Cidābhāsa.]
+
+[12] लिङ्गशरीरनिरूपणम् — Nature and Transmigration of the Subtle Body
+मनोऽहंकृत्युपादानं लिङ्गमेकं जडात्मकम् ।
+अवस्थात्रयमन्वेति जायते म्रियते तथा ॥ १२॥
+@en: Formed of mind and egoity as its material constituents, the single insentient subtle body (liṅga-śarīra) runs continuously through the three states (waking, dream, deep sleep), and undergoes birth and death.
+[app.: Establishes that transmigration, birth, and death belong solely to the insentient subtle body composed of ahaṁkāra and antaḥkaraṇa—never to the immutable Witness Self.]
+
+[13] मायायाः शक्तिद्वयम् — The Two Powers of Māyā: Projection and Veiling
+शक्तिद्वयं हि मायाया विक्षेपावृत्तिरूपकम् ।
+विक्षेपशक्तिर्लिङ्गादिब्रह्माण्डान्तं जगत् सृजेत् ॥ १३॥
+@en: Verily Māyā possesses two powers: projection (vikṣepa) and veiling (āvṛti / āvaraṇa). The power of projection creates the entire universe, extending from the subtle body up to the cosmic egg (Brahmāṇḍa).
+[app.: Introduces the classic Advaitic dual potency of Māyā: āvaraṇa-śakti (which conceals non-dual truth) and vikṣepa-śakti (which projects the manifold cosmos).]
+
+[14] सृष्टिलक्षणम् — Definition of Creation Like Foam on the Ocean
+सृष्टिर्नाम ब्रह्मरूपे सच्चिदानन्दवस्तुनि ।
+अब्धौ फेनादिवत् सर्वनामरूपप्रसारणा ॥ १४॥
+@en: What is called 'creation' is simply the spreading forth of all names and forms upon the Reality that is Brahman—Existence, Consciousness, and Bliss—just as foam, bubbles, and waves spread over the ocean.
+[app.: Presents Vivartavāda through one of Vedānta's quintessential analogies: foam and waves appear upon water without ever becoming substances independent of water.]
+
+[15] आवरणशक्तिः — How Veiling Power Conceals Inner and Outer Distinctions
+अन्तर्दृग्दृश्ययोर्भेदं बहिश्च ब्रह्मसत्गयोः ।
+आवृणोत्यपरा शक्तिः सा संसारस्य कारणम् ॥ १५॥
+@en: The other power (Veiling) conceals inwardly the distinction between the Seer and the seen, and outwardly the distinction between Brahman and the created universe; this veiling power is the root cause of saṁsāra (transmigratory bondage).
+[app.: Identifies āvaraṇa-śakti as the primary source of bondage: inwardly we confuse Sākṣī with mind/body, and outwardly we mistake ephemeral creation for independent reality.]
+
+[16] व्यावहारिकजीवोदयः — Rise of the Empirical Individual (Vyāvahārika Jīva)
+साक्षिणः पुरतो भाति लिङ्गं देहेन संयुतम् ।
+चितिच्च्हायासमावेशाज्जीवः स्याद्व्यावहारिकः ॥ १६॥
+@en: In the presence of the Witness shines the subtle body joined with the gross physical body; pervaded by the reflection of Consciousness, this composite appears as the empirical individual (vyāvahārika jīva).
+[app.: Defines the transactional individual (vyāvahārika jīva) as the gross-subtle organism illumined by Cidābhāsa in the presence of Sākṣī.]
+
+[17] साक्षिणि जीवत्वारोपः तन्निवृत्तिश्च — Superimposition of Jīva-hood and Its Removal
+अस्य जीवत्वमारोपात् साक्षिण्यप्यवभासते ।
+आवृतौ तु विनष्टायां भेदे भातेऽपयाति तत् ॥ १७॥
+@en: Through illusory superimposition, the individual's state of being a jīva appears even in the Witness Self; when the veil of ignorance is destroyed and the distinction between Witness and body-mind shines clearly, that superimposed jīva-hood disappears.
+[app.: Highlights how inner discrimination directly dissolves the illusion of bondage: once the Witness is known as distinct from the body-mind, finite jīvahood falls away.]
+
+[18] ब्रह्मसर्गयोर्भेदतिरोधानम् — Apparent Mutability of Brahman Due to Veiling
+तथा सर्गब्रह्मणोश्च भेदमावृत्य तिष्ठति ।
+या शक्तिस्तद्वशाद्ब्रह्म विकृतत्वेन भासते ॥ १८॥
+@en: Similarly, on account of that power which stands concealing the distinction between Brahman and creation, Brahman itself appears as though undergoing transformation and change.
+[app.: Mirrors the microcosmic verse 17 at the cosmic level (adhidaivata): failure to distinguish unchanging Substratum from changing appearance makes Brahman look mutable.]
+
+[19] विकारस्य सर्गमात्रनिष्ठत्वम् — Change Belongs Solely to Creation, Never to Brahman
+अत्राप्यावृतिनाशेन विभाति ब्रह्मसर्गयोः ।
+भेदस्तयोर्विकारः स्यात् सर्गे न ब्रह्मणि क्वचित् ॥ १९॥
+@en: Here too, upon the destruction of the veiling power, the distinction between Brahman and creation becomes crystal clear; of the two, all change and modification belong solely to creation, and never in any way to Brahman.
+[app.: Clarifies the crucial Vedāntic insight: knowledge does not annihilate appearances physically; it distinguishes substratum from appearance so mutation no longer touches Brahman.]
+
+[20] अंशपञ्चकविभागः — The Five Aspects of Every Experienced Thing
+अस्ति भाति प्रियं रूपं नाम चेत्यंशपञ्चकम् ।
+आद्यत्रयं ब्रह्मरूपं जगद्रूपं ततो द्वयम् ॥ २०॥
+@en: Every object in experience exhibits five aspects: Existence (Asti), Luminosity/Awareness (Bhāti), Dearness/Bliss (Priyam), Form (Rūpa), and Name (Nāma). The first three constitute the nature of Brahman, whereas the latter two constitute the nature of the world.
+[app.: One of the most famous verses in Advaita Vedānta! Every finite perception simultaneously reveals Sat-Cit-Ānanda (Asti-Bhāti-Priya) overlaid with mutable Nāma-Rūpa.]
+
+[21] पञ्चभूतादिषु सच्चिदानन्दानुगमः — Non-Difference of Sat-Cit-Ānanda Amid Diverse Names and Forms
+खवाय्वग्निजलोर्वीषु देवतिर्यङ्नरादिषु ।
+अभिन्नाः सच्चिदानन्दाः भिद्यते रूपनामनि ॥ २१॥
+@en: Across space, air, fire, water, and earth, as well as among gods, animals, and human beings, Existence, Consciousness, and Bliss remain undivided and identical; it is only form and name that differ.
+[app.: Universally extends the fivefold analysis of verse 20 to the five cosmic elements (pañcabhūtas) and all sentient classes, preparing the transition to outer and inner Samādhi in verse 22.]
+
+इति प्रथमः विभागः — दृग्दृश्यविवेकः, अहङ्कारः, मायाशक्तिद्वयं, अस्तिभातिप्रिय-विचारश्च (श्लोकाः १–२१) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Part 2: Ṣaḍvidha-Samādhi & Jīva-Traividhya-Siddhānta (Verses 22–46) ===
+## द्वितीयः विभागः — षड्विधसमाधिः, जीवत्रैविध्यं, सत्तात्रय-नीरतरङ्गफेनदृष्टान्तोपसंहारश्च (श्लोकाः २२–४६)
+
+[22] समाध्युपदेशः — Turning Away from Name and Form Toward Samādhi
+उपेक्ष्य नामरूपे द्वे सच्चिदानन्दतत्परः ।
+समाधिं सर्वदा कुर्याद्धृतये वाऽथवा बहिः ॥ २२॥
+@en: Setting aside the two (mutable) aspects of name and form, and wholly absorbed in Existence-Consciousness-Bliss, one should constantly practice Samādhi—either inwardly within the heart or outwardly in the perceived world.
+[app.: Introduces the celebrated sixfold Samādhi pedagogy of Dṛg-Dṛśya-Viveka: three internal (hṛdaye) and three external (bahiḥ), transforming both inner meditation and outward perception into realization of Sat-Cit-Ānanda.]
+
+[23] हृदयसमाधिभेदाः — Savikalpa and Nirvikalpa Samādhi Within the Heart
+सविकल्पो निर्विकल्पः समाधिर्द्विविधो हृदि ।
+दृश्यशब्दानुवेधेन सविकल्पः पुनर्द्विधा ॥ २३॥
+@en: In the heart, Samādhi is of two kinds: determinate (Savikalpa) and indeterminate (Nirvikalpa). Determinate Samādhi is further twofold, according to whether it is associated with a perceived mental object (dṛśya) or with a scriptural word/thought (śabda).
+[app.: Classifies internal meditation into three distinct stages: dṛśyānuviddha savikalpa, śabdānuviddha savikalpa, and nirvikalpa samādhi.]
+
+[24] दृश्यानुविद्धसविकल्पसमाधिः — Internal Samādhi Associated with Mental Objects
+कामाद्याश्चित्तगा दृश्यास्तत्साक्षित्वेन चेतनम् ।
+ध्यायेद्दृश्यानुविद्धोऽयं समाधिः सविकल्पकः ॥ २४॥
+@en: Desires and other movements arising in the mind are objects seen; one should contemplate pure Consciousness as their detached Witness. This is Savikalpa Samādhi associated with seen objects (dṛśyānuviddha).
+[app.: Teaches how inner mental turbulence (desire, anxiety, thought) itself becomes the stepping-stone of contemplation by turning awareness toward the Witness observing it.]
+
+[25] शब्दानुविद्धसविकल्पसमाधिः — Internal Samādhi Associated with Scriptural Word
+असंगः सच्चिदानन्दः स्वप्रभो द्वैतवर्जितः ।
+अस्मीति शब्दविद्धोऽयं समाधिः सविकल्पकः ॥ २५॥
+@en: 'I am the unattached, Existence-Consciousness-Bliss, self-effulgent, free from all duality'—meditation sustained by these contemplative words is Savikalpa Samādhi associated with sound/word (śabdānuviddha).
+[app.: Moves from witnessing mental objects to dwelling directly in the affirmative Mahāvākya awareness 'Asmi' (I am non-dual Sat-Cit-Ānanda).]
+
+[26] आन्तरनिर्विकल्पसमाधिः — Inner Nirvikalpa Samādhi Like an Unflickering Lamp
+स्वानुभूतिरसावेशाद्दृश्यशब्दावुपेक्ष्य तु ।
+निर्विकल्पः समाधिः स्यान्निवातस्थितदीपवत् ॥ २६॥
+@en: When, absorbed in the bliss of direct Self-realization, one lets go of both mental objects and contemplative words, there arises Nirvikalpa Samādhi—utterly steady like a lamp in a windless place.
+[app.: Echoes Bhagavad Gītā 6.19 ('yathā dīpo nivātastho neṅgate sopamā smṛtā'), describing the silent culmination of internal meditation where even the contemplative sentence subsides into pure experience.]
+
+[27] बाह्यप्रथमसमाधिः — First External Samādhi: Separating Being from Name and Form
+हृदीव बाह्यदेशेऽपि यस्मिन् कस्मिंश्च वस्तुनि ।
+समाधिराद्यः सन्मात्रान्नामरूपपृथक्कृतिः ॥ २७॥
+@en: Just as within the heart, so also in the external world, in any object whatsoever, distinguishing and setting apart name and form from pure Existence (Sat-mātra) is the first external Samādhi.
+[app.: Applies the Asti–Bhāti–Priya vs Nāma–Rūpa insight (verse 20) directly to everyday perception of any outer object, transforming world-perception into Vedāntic contemplation.]
+
+[28] बाह्यमध्यमसमाधिः — Second External Samādhi: Unbroken Contemplation of the Whole
+अखण्डैकरसं वस्तु सच्चिदानन्दलक्षणम् ।
+इत्यविच्च्हिन्नचिन्तेयं समाधिर्मध्यमो भवेत् ॥ २८॥
+@en: 'The Reality characterized by Existence, Consciousness, and Bliss is indivisible and of one uniform essence'—such unbroken stream of contemplation (in the midst of outer perception) is the middle external Samādhi.
+[app.: Corresponds externally to śabdānuviddha savikalpa samādhi: seeing the entire external universe continuously as one undivided ocean of Sat-Cit-Ānanda.]
+
+[29] बाह्यतृतीयसमाधिः षड्विधसमाधिकालयापनं च — Third External Samādhi and Continuous Practice
+स्तब्धीभावोरसास्वादात्तृतीयः पूर्ववन्मतः ।
+एतैः समाधिभिः षड्भिर्नयेत् कालं निरन्तरम् ॥ २९॥
+@en: The silent stillness of mind arising from tasting the bliss of that Reality is held to be the third (external Nirvikalpa) Samādhi, just like the earlier one. With these six forms of Samādhi, one should pass all one's time uninterruptedly.
+[app.: Completes the sixfold Samādhi system (3 internal + 3 external), uniting contemplative depth with continuous mindfulness across waking life.]
+
+[30] सहजसमाधिः — Effortless Samādhi Wherever the Mind Turns
+देहाभिमाने गलिते विज्ञाते परमात्मनि ।
+यत्र यत्र मनो याति तत्र तत्र समाधयः ॥ ३०॥
+@en: Once identification with the body has melted away and the Supreme Self is directly known, wherever the mind goes, right there is Samādhi!
+[app.: One of the most beloved verses of Advaita Vedānta, celebrating Sahaja Samādhi—effortless natural absorption where no object or movement can disturb non-dual abidance.]
+
+[31] ज्ञानफलम् — Cutting the Heart's Knot, Doubts, and Karmas
+भिद्यते हृदयग्रन्थिश्च्हिद्यन्ते सर्वसंशयाः ।
+क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥ ३१॥
+@en: When That Supreme Reality—which encompasses both the transcendent and the immanent—is directly realized, the knot of the heart (avidyā-kāma-karma) is pierced asunder, all doubts are severed, and all binding karmas are exhausted.
+[app.: Directly cites Muṇḍaka Upaniṣad 2.2.8 as the Śruti seal confirming the fruit of the Dṛg-Dṛśya discrimination and sixfold Samādhi taught in verses 1–30.]
+
+[32] जीवत्रैविध्यम् — The Three Orders of Jīva
+अवच्च्हिन्नश्चिदाभासस्तृतीयः स्वप्नकल्पितः ।
+विज्ञेयस्त्रिविधो जीवस्तत्राद्यः पारमार्थिकः ॥ ३२॥
+@en: The jīva is to be understood as threefold: (1) the seemingly delimited Self (Avacchinna), (2) the reflection of Consciousness (Cidābhāsa), and (3) the third, imagined in dream (Svapnakalpita). Of these, the first alone is ultimately real (Pāramārthika).
+[app.: Opens the final ontological section of the treatise (vv. 32–46), harmonizing the Avaccheda, Ābhāsa, and Prātibhāsika perspectives of post-Śaṅkara Advaita.]
+
+[33] अवच्छिन्नजीवस्य पारमार्थिकत्वोपपत्तिः — Why the Delimited Reality Is Inherently Brahman
+अवच्च्हेदः कल्पितः स्यादवच्च्हेद्यं तु वास्तवम् ।
+तस्मिन् जीवत्वमारोपाद्ब्रह्मत्वं तु स्वभावतः ॥ ३३॥
+@en: The limiting adjunct is imagined, whereas That which appears delimited (pure Consciousness) is real. In It, jīva-hood is solely due to superimposition, whereas Brahman-hood is Its own intrinsic nature.
+[app.: Just as pot-space appears bounded only by the imagined pot-walls while the space itself is real and infinite, Kūṭastha is inherently Brahman.]
+
+[34] महावाक्यलक्ष्यार्थः — The Mahāvākyas Declare the Identity of Avacchinna With Full Brahman
+अवच्च्हिन्नस्य जीवस्य पूर्णेन ब्रह्मणैकताम् ।
+तत्त्वमस्यादिवाक्यानि जगुर्नेतरजीवयोः ॥ ३४॥
+@en: The great Vedic declarations such as 'Tat Tvam Asi' ('That Thou Art') proclaim the identity of the delimited Witness-Self (Avacchinna) with the infinite, full Brahman—not of the other two (the reflected empirical jīva or the dream-imagined jīva).
+[app.: Crucial hermeneutical precision explaining Bhāgalakṣaṇā / Jahadajahallakṣaṇā: 'Tvam' cannot mean the changing ego-reflection or dream-persona, which are sublated; it indicates Kūṭastha-Caitanya directly identical with Brahman.]
+
+[35] ब्रह्मनिष्ठा माया — Māyā Resting in Brahman Projects World and Empirical Jīva
+ब्रह्मण्यवस्थिता माया विक्षेपावृतिरूपिणी ।
+आवृत्यखण्डतां तस्मिन् जगज्जीवौ प्रकल्पयेत् ॥ ३५॥
+@en: Māyā, resting in Brahman and possessed of the two powers of projection and veiling, conceals Brahman's indivisible wholeness and projects upon It both the empirical world and the empirical jīva.
+[app.: Explains the cosmic generation of the Vyāvahārika order (both objective world and subjective empirical experiencer) upon non-dual Brahman.]
+
+[36] भोक्तृभोग्यविभागः — The Empirical Enjoyer and the Enjoyable World
+जीवो धीस्थचिदाभासो भवेद्भोक्ता हि कर्मकृत् ।
+भोग्यरूपमिदं सर्वं जगत् स्याद्भूतभौतिकम् ॥ ३६॥
+@en: The empirical jīva, which is the reflection of Consciousness situated in the intellect, becomes the doer of actions and the experiencer of fruits; while this entire universe of elements and elemental compounds becomes the object of its experience.
+[app.: Clearly delineates the transactional subject–object polarity (bhoktṛ–bhogya): action and enjoyment belong to Cidābhāsa in buddhi, not to Kūṭastha.]
+
+[37] व्यावहारिकसत्तावधिः — Duration of the Empirical Order Until Liberation
+अनादिकालमारभ्य मोक्षात् पूर्वमिदं द्वयम् ।
+व्यवहारे स्थितं तस्मादुभयं व्यावहारिकम् ॥ ३७॥
+@en: From beginningless time until the dawn of liberation, this pair (the empirical jīva and the empirical world) abides in transactional reality; therefore, both are termed Vyāvahārika.
+[app.: Defines Vyāvahārika Satta precisely: beginningless (anādi) in empirical experience yet finite (sānta), because it is sublated upon Brahmajñāna.]
+
+[38] प्रातिभासिकसृष्ट्युदयः — How Sleep Projects the Dream Jīva and Dream World
+चिदाभासस्थिता निद्रा विक्षेपावृतिरूपिणी ।
+आवृत्य जीवजगती पूर्वे नूत्ने तु कल्पयेत् ॥ ३८॥
+@en: Sleep, abiding in the reflected Consciousness (the empirical jīva) and possessing the same two powers of projection and veiling, conceals the earlier empirical jīva and world and projects a brand-new dream jīva and dream world.
+[app.: Draws a striking structural parallel between cosmic Māyā (v. 35) and dream-producing sleep (nidrā): just as Māyā veils Brahman to project the waking order, sleep veils the waking order to project dream.]
+
+[39] प्रातिभासिकसत्तालक्षणम् — Ephemeral Reality of Dream Phenomena
+प्रतीतिकाल एवैते स्थितत्वात् प्रातिभासिके ।
+न हि स्वप्नप्रबुद्धस्य पुनः स्वप्ने स्थितिस्तयोः ॥ ३९॥
+@en: Because these two (the dream jīva and dream world) exist solely during the time of their perception, they are called Prātibhāsika (merely apparent); indeed, for one who has awakened from a dream, those two no longer exist in that dream.
+[app.: Defines Prātibhāsika Sattā (pratīti-kāla-mātra-sthititvam): unlike the continuous waking world remembered across days, each dream's world dissolves completely on waking.]
+
+[40] प्रातिभासिकव्यावहारिकदृष्टी — Perspective of the Dream Jīva vs the Waking Jīva
+प्रातिभासिकजीवो यस्तज्जगत् प्रातिभासिकम् ।
+वास्तवं मन्यतेऽन्यस्तु मिथ्येति व्यावहारिकः ॥ ४०॥
+@en: The dream (Prātibhāsika) jīva considers that dream world to be real; the other—the waking (Vyāvahārika) jīva—knows it to be illusory.
+[app.: Begins a symmetrical triad of verses (40–42) illustrating how what appears solid from within a lower level of consciousness is recognized as unreal from the higher level.]
+
+[41] व्यावहारिकपारमार्थिकदृष्टी — Perspective of the Waking Jīva vs the Realized Self
+व्यावहारिकजीवो यस्तज्जगद्व्यावहारिकम् ।
+सत्यं प्रत्येति मिथ्येति मन्यते पारमार्थिकः ॥ ४१॥
+@en: The empirical (Vyāvahārika) jīva takes that empirical world to be truly real; the supreme (Pāramārthika) realized Self knows it to be an illusory appearance (mithyā).
+[app.: Extends the exact dream-waking analogy of verse 40 upward: ordinary empirical certainty about the physical world is itself like the dreamer's certainty prior to Self-awakening.]
+
+[42] पारमार्थिकजीवदृष्टिः — Vision of the Supreme Self: Non-Dual Oneness Alone
+पारमार्थिकजीवस्तु ब्रह्मैक्यं पारमार्थिकम् ।
+प्रत्येति वीक्षते नान्यद्वीक्षते त्वनृतात्मना ॥ ४२॥
+@en: The ultimate (Pāramārthika) Self realizes solely Its absolute oneness with Brahman and beholds nothing else as real; if anything other appears to be seen, It beholds it solely as unreal appearance.
+[app.: Captures the pinnacle of Jīvanmukti vision: whether absorbed in Nirvikalpa stillness (seeing nothing else) or perceiving multiplicity during waking life (seeing it as mere mithyā), non-dual Brahman alone is known as true.]
+
+[43] नीरतरङ्गफेनदृष्टान्तः — Sweetness, Fluidity, and Coolness Pervading Wave and Foam
+माधुर्यद्रवशैत्यानि नीरधर्मास्तरङ्गके ।
+अनुगम्याथ तन्निष्टे फेनेऽप्यनुगता यथा ॥ ४३॥
+@en: Just as sweetness, fluidity, and coolness—the intrinsic qualities of water—first enter into the wave and then, through the wave, pass into the foam resting upon the wave...
+[app.: Sets up the magnificent three-tier analogy of Ocean (Water = Sākṣī), Wave (Vyāvahārika), and Foam (Prātibhāsika) to explain how Sat-Cit-Ānanda pervades all three levels of experience.]
+
+[44] सच्चिदानन्दानुगमसिद्धान्तः — Sat-Cit-Ānanda Pervading Empirical and Dream Levels
+साक्षिस्थाः सच्चिदानन्दाः संबन्धाद्व्यावहारिके ।
+तद्द्वारेणानुगच्च्हन्ति तथैव प्रातिभासिके ॥ ४४॥
+@en: ...Even so do Existence, Consciousness, and Bliss, abiding in the Witness, pass by association into the empirical individual and world (Vyāvahārika), and through that into the dream order (Prātibhāsika).
+[app.: Completes the upward-to-downward flow (anugama) of the analogy from verse 43: even dream objects appear to exist, shine, and delight solely by borrowed Sat-Cit-Ānanda.]
+
+[45] फेनतरङ्गलयदृष्टान्तः — Dissolution of Foam into Wave and Wave into Water
+लये फेनस्य तद्धर्मा द्रवाद्याः स्युस्तरङ्गके ।
+तस्यापि विलये नीरे निष्ठन्त्येते यथा पुरा ॥ ४५॥
+@en: Just as upon the dissolution of the foam, its properties of fluidity, sweetness, and coolness return to the wave, and upon the subsidence of the wave itself, those properties abide in the water just as before...
+[app.: Presents the reverse movement (laya / apavāda): dissolving lower superimpositions returns every borrowed attribute cleanly to its deeper substratum without loss.]
+
+[46] उपसंहारः — Dissolution of the Lower Jīvas Into Non-Dual Witness Consciousness
+प्रातिभासिकजीवस्य लये स्युर्व्यावहारिके ।
+तल्लये सच्चिदानन्दाः पर्यवस्यन्ति साक्षिणि ॥ ४६॥
+
+इति भारती तीर्थ स्वामिना विरचितः
+दृग्दृश्यविवेकः समाप्तः ॥
+@en: ...So too, upon the dissolution of the dream (Prātibhāsika) jīva, Existence, Consciousness, and Bliss abide in the empirical (Vyāvahārika) jīva; and upon the dissolution of the latter through Self-knowledge, Sat-Cit-Ānanda rests solely and eternally in the Witness Self.  [Colophon: Thus concludes the Dṛg-Dṛśya-Viveka composed by Svāmī Bhāratī Tīrtha.]
+[app.: The crowning verse and colophon of Dṛg-Dṛśya-Viveka (46 verses): dream dissolves into waking, and waking illusion dissolves upon Self-realization into the sole, unconditioned Sat-Cit-Ānanda Witness—closing the loop opened in Verse 1.]
+
+इति द्वितीयः विभागः — षड्विधसमाधिः, जीवत्रैविध्यं, सत्तात्रय-नीरतरङ्गफेनदृष्टान्तोपसंहारश्च (श्लोकाः २२–४६) समाप्तम् ॥ 2 ॥

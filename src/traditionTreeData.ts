@@ -201,37 +201,66 @@ function buildUniformTraditionTree(spec: UniformTraditionSpec): TraditionTreeNod
             paramparaId: spec.paramparaId,
             nodeKind: "branch",
             defaultExpanded: true,
-            children: TEN_UPANISADS.map((u) => ({
-              id: `${spec.prefix}-up-${u.key}`,
-              sanskritTitle: u.sanskritTitle,
-              iastTitle: u.iastTitle,
+            children: TEN_UPANISADS.map((u) => {
+              const branchChildren = spec.buildUpanisadBranch(u);
+              const primaryBhashya =
+                branchChildren.find((c) => c.nodeKind === "bhashya") || branchChildren[0];
+              const hasDedicatedGrantha = Boolean(
+                primaryBhashya?.granthaId && primaryBhashya.granthaId !== u.granthaId
+              );
+              return {
+                id: `${spec.prefix}-up-${u.key}`,
+                sanskritTitle: u.sanskritTitle,
+                iastTitle: u.iastTitle,
+                paramparaId: spec.paramparaId,
+                nodeKind: (hasDedicatedGrantha ? "bhashya" : "mula") as TreeNodeKind,
+                commentaryParamparaId: spec.commentaryParamparaId,
+                granthaId: hasDedicatedGrantha ? primaryBhashya!.granthaId : u.granthaId,
+                chapterId: hasDedicatedGrantha ? primaryBhashya!.chapterId : u.chapterId,
+                readerNote: hasDedicatedGrantha ? primaryBhashya?.readerNote : undefined,
+                children: branchChildren,
+              };
+            }),
+          },
+          (() => {
+            const primaryGita =
+              spec.gitaBhashyas.find((c) => c.nodeKind === "bhashya") || spec.gitaBhashyas[0];
+            const hasDedicatedGita = Boolean(
+              primaryGita?.granthaId && primaryGita.granthaId !== "bhagavadgita"
+            );
+            return {
+              id: `${spec.prefix}-gita-branch`,
+              sanskritTitle: "श्रीमद्भगवद्गीता",
+              iastTitle: "Śrīmad Bhagavad Gītā",
               paramparaId: spec.paramparaId,
-              nodeKind: "mula" as const,
-              granthaId: u.granthaId,
-              chapterId: u.chapterId,
-              children: spec.buildUpanisadBranch(u),
-            })),
-          },
-          {
-            id: `${spec.prefix}-gita-branch`,
-            sanskritTitle: "श्रीमद्भगवद्गीता",
-            iastTitle: "Śrīmad Bhagavad Gītā",
-            paramparaId: spec.paramparaId,
-            nodeKind: "mula",
-            granthaId: "bhagavadgita",
-            defaultExpanded: true,
-            children: spec.gitaBhashyas,
-          },
-          {
-            id: `${spec.prefix}-bs-branch`,
-            sanskritTitle: "ब्रह्मसूत्राणि",
-            iastTitle: "Brahmasūtrāṇi",
-            paramparaId: spec.paramparaId,
-            nodeKind: "mula",
-            granthaId: "brahmasutra",
-            defaultExpanded: true,
-            children: spec.brahmasutraBhashyas,
-          },
+              nodeKind: (hasDedicatedGita ? "bhashya" : "mula") as TreeNodeKind,
+              commentaryParamparaId: spec.commentaryParamparaId,
+              granthaId: hasDedicatedGita ? primaryGita!.granthaId : "bhagavadgita",
+              chapterId: hasDedicatedGita ? primaryGita!.chapterId : undefined,
+              defaultExpanded: true,
+              children: spec.gitaBhashyas,
+            };
+          })(),
+          (() => {
+            const primaryBs =
+              spec.brahmasutraBhashyas.find((c) => c.nodeKind === "bhashya") ||
+              spec.brahmasutraBhashyas[0];
+            const hasDedicatedBs = Boolean(
+              primaryBs?.granthaId && primaryBs.granthaId !== "brahmasutra"
+            );
+            return {
+              id: `${spec.prefix}-bs-branch`,
+              sanskritTitle: "ब्रह्मसूत्राणि",
+              iastTitle: "Brahmasūtrāṇi",
+              paramparaId: spec.paramparaId,
+              nodeKind: (hasDedicatedBs ? "bhashya" : "mula") as TreeNodeKind,
+              commentaryParamparaId: spec.commentaryParamparaId,
+              granthaId: hasDedicatedBs ? primaryBs!.granthaId : "brahmasutra",
+              chapterId: hasDedicatedBs ? primaryBs!.chapterId : undefined,
+              defaultExpanded: true,
+              children: spec.brahmasutraBhashyas,
+            };
+          })(),
         ],
       },
       // 2. [Founder/Preceptor]-विरचिताः प्रकरणग्रन्थाः
@@ -496,7 +525,7 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
               commentaryParamparaId: "advaita",
               tikaMatchKey: "Ānandagiri",
               granthaId: "brhadaranyakopanisad",
-              readerNote: "Verbatim Ānandagiri Ṭīkā available for Adhyāya 1 (1.1–1.4 complete: 1.1.1–1.4.17), Adhyāya 2 (Brāhmaṇa 1 complete: 2.1.1–2.1.20; Brāhmaṇas 4–6 complete: 2.4.1–2.6.3), and Adhyāya 3 (Brāhmaṇas 1 & 4–9 complete: 3.1.1–3.1.10, 3.4.1–3.9.28.7)",
+              readerNote: "Verbatim Ānandagiri Ṭīkā available for Adhyāya 1 (1.1–1.4 complete: 1.1.1–1.4.17), Adhyāya 2 (Brāhmaṇa 1 complete: 2.1.1–2.1.20; Brāhmaṇas 4–6 complete: 2.4.1–2.6.3), Adhyāya 3 (Brāhmaṇas 1 & 4–9 complete: 3.1.1–3.1.10, 3.4.1–3.9.28.7), and Adhyāya 4 (Brāhmaṇa 1 complete: 4.1.1–4.1.7)",
             },
             {
               id: "adv-brh-vartika",
@@ -937,7 +966,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "prakarana",
       granthaId: "drgdrsyaviveka",
     },
-    { id: "adv-pancadasi", sanskritTitle: "पञ्चदशी", iastTitle: "Pañcadaśī", author: "Swāmī Vidyāraṇya", century: "14th Century CE", nodeKind: "prakarana" },
+    {
+      id: "adv-pancadasi",
+      sanskritTitle: "पञ्चदशी",
+      iastTitle: "Pañcadaśī",
+      author: "Swāmī Vidyāraṇya",
+      century: "14th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "prakarana",
+      granthaId: "pancadasi",
+    },
     { id: "adv-naiskarmyasiddhi", sanskritTitle: "नैष्कर्म्यसिद्धिः", iastTitle: "Naiṣkarmyasiddhiḥ", author: "Sureśvarācārya", century: "8th–9th Century CE", nodeKind: "prakarana" },
     {
       id: "adv-advaitamakaranda",
@@ -1985,14 +2023,18 @@ const SWAMINARAYAN_TREE: TraditionTreeNode = buildUniformTraditionTree({
   otherPrakaranasTitleSanskrit: "इतरे प्रकरणग्रन्थाः",
   otherPrakaranasTitleIast: "Other Akṣara-Puruṣottama Prakaraṇas",
   buildUpanisadBranch: (u) => {
-    const chapterHint =
-      u.key === "mundaka"
-        ? "sb-up-mundaka"
-        : u.key === "katha"
-        ? "sb-up-katha"
-        : u.key === "taittiriya"
-        ? "sb-up-taittiriya"
-        : undefined;
+    const swaminarayanChapterMap: Record<string, string> = {
+      isa: "sb-up-isha",
+      kena: "sb-up-kena",
+      katha: "sb-up-katha",
+      prasna: "sb-up-prasna",
+      mundaka: "sb-up-mundaka",
+      mandukya: "sb-up-mandukya",
+      taittiriya: "sb-up-taittiriya",
+      aitareya: "sb-up-aitareya",
+      brhadaranyaka: "sb-up-brhadaranyaka",
+    };
+    const chapterHint = swaminarayanChapterMap[u.key];
     return [
       {
         id: `swa-${u.key}-bhashya`,
@@ -2005,6 +2047,9 @@ const SWAMINARAYAN_TREE: TraditionTreeNode = buildUniformTraditionTree({
         commentaryParamparaId: "aksarapurusottama",
         granthaId: chapterHint ? "swaminarayan-upanishad-bhashyam" : u.granthaId,
         chapterId: chapterHint,
+        readerNote: chapterHint
+          ? "Opens Svāminārāyaṇa Bhāṣyam (MM Sādhu Bhadreśadāsa Svāmī)"
+          : "Full Svāminārāyaṇa Bhāṣyam volume not yet uploaded; opens with Akṣara-Puruṣottama perspective selected",
         children: [
           {
             id: `swa-${u.key}-sudha`,

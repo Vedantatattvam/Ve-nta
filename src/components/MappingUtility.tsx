@@ -866,6 +866,7 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         grantha={readingGrantha}
         initialChapterId={readingChapterId}
         initialVerseId={readingVerseId}
+        initialCommentaryId={initialCommentaryId}
         onBack={closeReader}
         onNavigateToTab={onNavigateToTab}
         onOpenFacilitiesDrawer={onOpenFacilitiesDrawer}

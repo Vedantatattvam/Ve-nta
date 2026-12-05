@@ -1,0 +1,530 @@
+# Advaitānubhūtiḥ
+# Title: Advaitānubhūtiḥ (अद्वैतानुभूतिः — शङ्कराचार्यकृतम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:advaitanubhuti)
+
+=== CHAPTER 1: Part 1: Non-Dual Substratum, Space, Water & Fire Analogies (1.1–1.28) ===
+## प्रथमः विभागः — अद्वैतस्वरूपं दृष्टान्तपरम्परा च (१.१–१.२८)
+
+[1.1] मङ्गलं स्वरूपनिर्धारणं च — The Pure, Auspicious, Non-Dual Self
+अहमानन्दसत्यादिलक्षणः केवलः शिवः ।
+सदानन्दादिरूपं यत्तेनाहमचलोऽद्वयः ॥ १.१ ॥
+@en: I am the Pure, Auspicious Absolute (Kevalaḥ Śivaḥ), defined as Bliss, Truth, and Consciousness. Because I am that very Reality whose nature is eternal Existence and Bliss, I am immovable and utterly non-dual.
+[app.: The opening maṅgala verse simultaneously serves as the pratijñā (thesis statement) of the entire treatise: the immediate 'I' (aham), stripped of limiting adjuncts, is identical with Sat-Cit-Ānanda Brahman.]
+
+[1.2] द्विचन्द्रदृष्टान्तः — Like the Double Moon Seen by Diseased Eyes
+अक्षिदोषाद्यथैकोऽपि द्वयवद्भाति चन्द्रमाः ।
+एकोऽप्यात्मा तथा भाति द्वयवन्मायया मृषा ॥ १.२ ॥
+@en: Just as the single moon appears as two due to a defect in the eye (akṣi-doṣa / diplopia), so too the single, undivided Ātman falsely appears as duality through Māyā.
+[app.: Introduces the classical Advaitic dṛṣṭānta of Dvicandra-darśana (seeing a double moon when pressing the eyelid or suffering from timira). The multiplicity lies solely in the perceiving defect, never in the moon itself.]
+
+[1.3] दोषविहीनदृष्टिः — To Those Free from Māyā, the Self Is Ever One
+अक्षिदोषविहीनानामेक एव यथा शशी ।
+मायादोषविहीनानामात्मैवैकस्तथा सदा ॥ १.३ ॥
+@en: Just as for those free from eye-defect the moon is ever one alone, so too for those free from the defect of Māyā, the Self alone is ever One.
+[app.: Shows that non-duality is not created by removing Māyā—just as healing the eye does not merge two moons into one, it merely reveals the ever-present unity.]
+
+[1.4] द्वैतस्य मृषात्वम् — Falsity of Duality in the Moon and in the Self
+द्वित्वं भात्यक्षिदोषेण चन्द्रे स्वे मायया जगत् ।
+द्वित्वं मृषा यथा चन्द्रे मृषा द्वैतं तथात्मनि ॥ १.४ ॥
+@en: Duality appears in the moon due to eye-defect, and the world appears in one's own Self due to Māyā. Just as twoness in the moon is false, so is duality in the Self false.
+[app.: Concludes the Dvicandra triad (vv. 1.2–1.4): empirical perception of multiplicity is no argument against ultimate non-duality.]
+
+[1.5] आत्मनः पूर्णत्वम् — Fullness of the Cause Surpassing Space
+आत्मनः कार्यमाकाशो विनात्मानं न संभवेत् ।
+कार्यस्य पूर्णता सिद्धा किं पुनः पूर्णतात्मनः ॥ १.५ ॥
+@en: Space (ākāśa), being an effect of the Self, cannot exist without the Self. When even the effect (space) is established as all-pervasive and full, how much more so is the fullness of the Self!
+[app.: Employs the Kaimutika-nyāya (argument a fortiori) grounded in Taittirīya Upaniṣad 2.1.1 ('Ātmana ākāśaḥ sambhūtaḥ'): an effect cannot exceed its material/substratum cause in pervasiveness.]
+
+[1.6] कारणैकत्वम् — Unity of Space and Unity of the Self
+कार्यभूतो यथाकाश एक एव न हि द्विधा ।
+हेतुभूतस्तथात्मायमेक एव विजानतः ॥ १.६ ॥
+@en: Just as space, though an effect, is one alone and never twofold, so too for one who truly knows, this Self—the causal ground of all—is one alone.
+[app.: Introduces the celebrated Ākāśa-dṛṣṭānta (space analogy), explored thoroughly across verses 1.6–1.10.]
+
+[1.7] उपाधिकृतद्वैताभासः — Apparent Duality Through Limiting Adjuncts
+एकोऽपि द्वयवद्भाति यथाकाश उपाधितः ।
+एकोऽपि द्वयवत्पूर्णस्तथात्मायमुपाधितः ॥ १.७ ॥
+@en: Just as space, though one, appears as twofold (cosmic space and pot-space) through a limiting adjunct, so too this Self, though one and all-full, appears as twofold through limiting adjuncts.
+[app.: Illustrates Avacchedavāda / Upādhi-bheda: the division between Mahākāśa and Ghaṭākāśa is purely nominal and caused by the earthen pot.]
+
+[1.8] कार्योपाधिकारणोपाधिचैतन्ययोः साम्यम् — No Real Superiority Between Cosmic and Individual Consciousness
+कारणोपाधिचैतन्यं कार्यसंस्थाच्चितोऽधिकम् ।
+न घटाभ्रान्मृदाकाशः कुत्रचिन्नाधिको भवेत् ॥ १.८ ॥
+@en: Consciousness conditioned by the causal adjunct (Īśvara) is not greater in essential nature than Consciousness abiding in the effect (Jīva); the space in clay is nowhere intrinsically greater than the space in a pot.
+[app.: A subtle and incisive Advaitic insight: while Īśvara and Jīva differ in their upādhis (Māyā vs. Avidyā/Antaḥkaraṇa), the underlying Citsvarūpa (pure Consciousness) is strictly identical, just as space permeating unbaked clay and space enclosed by the finished pot are identical.]
+
+[1.9] निरुपाधिता — Space and Self Free of Adjuncts Are Ever One
+निर्गतोपाधिराकाश एक एव यथा भवेत् ।
+एक एव तथात्मायं निर्गतोपाधिकः सदा ॥ १.९ ॥
+@en: Just as space freed from all limiting adjuncts is one alone, so too this Self, ever devoid of limiting adjuncts, is eternally one alone.
+[app.: Points out that even while the adjunct appears, the Self is intrinsically nirgatopādhika (free of real contact with adjuncts).]
+
+[1.10] स्वतोऽद्वैतसिद्धिः — Space Cannot Have Another Space, Nor Self Another Self
+आकाशादन्य आकाश आकाशस्य यथा न हि ।
+एकत्वादात्मनो नान्य आत्मा सिध्यति चात्मनः ॥ १.१० ॥
+@en: Just as for space there is no other space distinct from space, so too, because of the oneness of the Self, no other Self is ever established apart from the Self.
+[app.: Refutes Sāṅkhya and Dvaita theories of plurality of selves (Nānā-jīva / Puruṣa-bahutva): without physical limiting adjuncts, there is no principle of individuation between one pure Self and another.]
+
+[1.11] जलकरकादृष्टान्तः — Like Water Appearing as Hailstones Through Clouds
+मेघयोगाद्यथा नीरं करकाकारतामियात् ।
+मायायोगात्तथैवात्मा प्रपञ्चाकारतामियात् ॥ १.११ ॥
+@en: Just as through association with clouds fluid water assumes the form of solid hailstones (karakā), so too through association with Māyā the Self appears in the form of the manifold universe.
+[app.: Introduces the Karaka / Varṣopala (hailstone) analogy (vv. 1.11–1.13) illustrating how subtle, formless Reality appears solidified into gross worldly multiplicity without ceasing to be itself.]
+
+[1.12] वर्षोपलनाशे नीराविनाशः — Melting of Hailstones Does Not Destroy Water
+वर्षोपल इवाभाति नीरमेवाभ्रयोगतः ।
+वर्षोपलविनाशेन नीरनाशो यथा न हि ॥ १.१२ ॥
+@en: Through association with clouds, water alone appears as if it were hailstones; and just as through the destruction of the hailstones there is no destruction of the water...
+[app.: Forms a Yugmaka (syntactic pair) with verse 1.13, applying the hailstone-and-water insight to prapañca-vilaya (dissolution of the cosmic appearance).]
+
+[1.13] प्रपञ्चनाशे आत्मनित्यत्वम् — Dissolution of the World Leaves the Self Unharmed
+आत्मैवायं तथा भाति मायायोगात्प्रपञ्चवत् ।
+प्रपञ्चस्य विनाशेन स्वात्मनाशो न हि क्वचित् ॥ १.१३ ॥
+@en: ...so too this Self alone appears like the universe through association with Māyā; by the destruction or sublation of the universe, there is never any destruction of one's own Self.
+[app.: Reassures the seeker who fears annihilation at cosmic dissolution or liberation: only the illusory solidified form dissolves, leaving the infinite ocean of Being untouched.]
+
+[1.14] जल-बुद्बुद-दृष्टान्तः — Like Foam and Bubbles Rising from Water
+जलादन्य इवाभाति जलोत्थो बुद्बुदो यथा ।
+तथात्मनः पृथगिव प्रपञ्चोऽयमनेकधा ॥ १.१४ ॥
+@en: Just as a bubble arisen from water appears as though distinct from the water, so too this manifold universe appears as though separate from the Self.
+[app.: Uses the classic Jalottha-budbuda analogy to show that multiplicity ('anekadhā') has no separate substance apart from its conscious substratum.]
+
+[1.15] बुद्बुदनाशे जलाविनाशः — When the Bubble Bursts, Water Remains
+यथा बुद्बुदनाशेन जलनाशो न कर्हिचित् ।
+तथा प्रपञ्चनाशेन नाशः स्यादात्मनो न हि ॥ १.१५ ॥
+@en: Just as the bursting of a bubble never causes the destruction of the water, so too the dissolution of the cosmos never causes the destruction of the Self.
+[app.: Reinforces the Vivarta doctrine: forms come and go as transient configurations, while the underlying Sat-Cit remains immutable.]
+
+[1.16] अहिनिर्ल्वयनीदृष्टान्तः — Defilement of the Cast-off Slough Does Not Touch the Serpent
+अहिनिर्ल्वयनीजातः शुच्यादिर्नाहिमाप्नुयात् ।
+तथा स्थूलादिसंभूतः शुच्यादिर्नाप्नुयादिमम् ॥ १.१६ ॥
+@en: Purity or impurity arising in a snake's cast-off slough (nirlvayanī) does not affect the snake; likewise, purity or impurity arising in the gross and other bodies never touches this Self.
+[app.: Draws directly on Bṛhadāraṇyaka Upaniṣad 4.4.7 ('Tadyathāhinirlvayanī valmīke mṛtā pratyastā śayītaivaṁ vā idaṁ śarīraṁ śete'): the discarded snake-skin lying on an anthill. Note: manuscript/PDF orthography occasionally renders 'निर्ल्वयनी' as 'निल्र्वयनी' and implies 'शुच्यादि / अशुच्यादि' (purity, impurity, etc.).]
+
+[1.17] देहत्रयत्यागः — The Sage Views the Three Bodies Like a Discarded Skin
+त्यक्तां त्वचमहिर्यद्वदात्मत्वेन न मन्यते ।
+आत्मत्वेन सदा ज्ञानी त्यक्तदेहत्रयं तथा ॥ १.१७ ॥
+@en: Just as a serpent never regards its cast-off skin as itself, so too the illumined sage never regards the three renounced bodies (gross, subtle, and causal) as his Self.
+[app.: Vividly expresses the detachment of Jīvanmukti: even while living in the body, the sage sees the entire body-mind complex as already sloughed off through discrimination.]
+
+[1.18] देहत्रयनाशे आत्माविनाशः — Destruction of the Three Bodies Cannot Destroy the Self
+अहिनिर्ल्वयनीनाशादहेर्नाशो यथा न हि ।
+देहत्रयविनाशेन नात्मनाशस्तथा भवेत् ॥ १.१८ ॥
+@en: Just as the destruction of the snake's cast-off skin does not destroy the snake, so too the destruction of the three bodies can never bring about the destruction of the Self.
+[app.: Completes the serpent-slough triad (vv. 1.16–1.18), establishing both non-contamination in life and immortality at death.]
+
+[1.19] तक्रलवणदृष्टान्तः — Mistaking the Salt in Buttermilk for Buttermilk's Own Quality
+तक्रादिलवणोपेतमज्ञैर्लवणवद्यथा ।
+आत्मा स्थूलादिसंयुक्तो दूष्यते स्थूलकादिवत् ॥ १.१९ ॥
+@en: Just as buttermilk mixed with salt is mistaken by the ignorant to be inherently salty like salt itself, so too the Self associated with the gross and subtle bodies is wrongly imputed with their flaws—as if It were gross, frail, or miserable.
+[app.: Illustrates Saṁsarga-adhyāsa (confusing the nature of two closely associated things, like attributing 'I am fat' or 'I am blind' to the pure Witness).]
+
+[1.20] अयस्काष्ठाग्निन्यायः — As Iron Glows Like Fire, the Body Shines Through the Self
+अयःकाष्ठादिकं यद्वद्वह्निवद्वह्नियोगतः ।
+भाति स्थूलादिकं सर्वमात्मवत्स्वात्मयोगतः ॥ १.२० ॥
+@en: Just as iron, wood, and the like glow like fire through contact with fire, so too the entire gross body and mind shine as if conscious through their association with one's own Self.
+[app.: Reverses the delusion of verse 1.19: not only are bodily flaws falsely superimposed on the Self, but the body's apparent sentience is itself borrowed from the Self, like a red-hot iron ball borrowing heat and light from fire.]
+
+[1.21] दाहकदाह्यविवेकः — Fire and Fuel Never Become Each Other; Self and Non-Self Never Merge
+दाहको नैव दाह्यं स्याद्दाह्यं तद्वन्न दाहकः ।
+नैवात्मायमनात्मा स्यादनात्मायं न चात्मकः ॥ १.२१ ॥
+@en: The burner (fire) can never become the combustible fuel, nor can the fuel ever become the burner. Likewise, this Self can never become the non-Self, nor can the non-Self ever become the Self.
+[app.: Establishes the foundational Dṛg-Dṛśya-Viveka principle mirroring Śaṅkara's Adhyāsa-Bhāṣya ('Yuṣmad-asmat-pratyaya-gocarayoḥ'): Subject and Object are as mutually opposed as darkness and light.]
+
+[1.22] प्रमेयभासकत्वम् — Distinct from All Objects of Knowledge
+प्रमेयादित्रयं सार्थं भानुना घटकुड्यवत् ।
+येन भाति स एवाहं प्रमेयादिविलक्षणः ॥ १.२२ ॥
+@en: Just as pots and walls are illumined by the sun, that by whose light the entire triad of knower, means of knowledge, and known object—along with all sense-objects—is revealed, That alone am I, utterly distinct from the known.
+[app.: Refers to the epistemological Triputī (Pramātā, Pramāṇa, Prameya). Just as the sun is untouched by the pot or wall it reveals, the Sākṣī-Caitanya is distinct from the entire cognitive triad.]
+
+[1.23] भानुस्फुरणन्यायः — All Experience Shines by Borrowed Consciousness
+भानुस्फुरणतो यद्वत्स्फुरतीव घटादिकम् ।
+स्फुरतीव प्रमेयादिरात्मस्फुरणतस्तथा ॥ १.२३ ॥
+@en: Just as a pot and the like appear to shine through the shining of the sun, so too all objects of knowledge appear to shine solely through the shining of the Self.
+[app.: Echoes the Śruti 'Tasya bhāsā sarvam idaṁ vibhāti' (Kaṭha 2.2.15 / Muṇḍaka 2.2.10): the word 'iva' ('as it were') marks that insentient objects never acquire intrinsic luminosity.]
+
+[1.24] गुलपिष्टदृष्टान्तः — Objects Derive Their Attractiveness from the Self's Bliss
+पिष्टादिगुलसंपर्काद्गुलवत्प्रीतिमान्यथा ।
+आत्मयोगात्प्रमेयादिरात्मवत्प्रीतिमान्भवेत् ॥ १.२४ ॥
+@en: Just as flour and dough become sweet and pleasing like jaggery (guḍa/gula) through contact with jaggery, so too objects of experience appear dear and pleasurable like the Self solely through their connection with the Self.
+[app.: Presents a charming everyday illustration of Yājñavalkya's Maitreyī-Brāhmaṇa teaching (Bṛhadāraṇyaka 2.4.5): all worldly pleasure is an oblique reflection of Ātmānanda.]
+
+[1.25] वह्निसंपर्कात् उष्णत्वम् — No Heat Without Fire
+घटनीरान्नपिष्टानामुष्णत्वं वह्नियोगतः ।
+वह्निं विना कथं तेषामुष्णता स्याद्यथा क्वचित् ॥ १.२५ ॥
+@en: Just as the warmth of pots, water, cooked rice, and dough arises solely from contact with fire—for without fire, how could they ever have warmth anywhere?—
+[app.: Paired with verse 1.26 to prove that sentience (sphūrtitā) is never an intrinsic property of matter.]
+
+[1.26] आत्मयोगात् स्फूर्तिता — No Sentience of Bodies Without the Self
+भूतभौतिकदेहानां स्फूर्तिता स्वात्मयोगतः ।
+विनात्मानं कथं तेषां स्फूर्तिता स्यात्तथा क्वचित् ॥ १.२६ ॥
+@en: ...so too the vitality and manifestation of the elements, elemental products, and bodies arise solely from contact with one's own Self; without the Self, how could they ever exhibit consciousness anywhere?
+[app.: Refutes Cārvāka / materialist emergence theories: matter (bhūta-bhautika) is inherently inert (jaḍa), and its seeming life or awareness depends entirely on Cit-sannidhāna.]
+
+[1.27] कुम्भाकाशदृष्टान्तः — One Self Dwelling in Many Bodies Like One Space in Many Pots
+नानाविधेषु कुम्भेषु वसत्येकं नभो यथा ।
+नानाविधेषु देहेषु तद्वदेको वसाम्यहम् ॥ १.२७ ॥
+@en: Just as one undivided space dwells within pots of manifold shapes and sizes, so too I, the One Self, dwell within all manifold bodies.
+[app.: Echoes Brahma Sūtra 3.2.18–20 and Gauḍapāda Kārikā 3.3–7 (Ghaṭākāśa-nyāya) across the triad vv. 1.27–1.29.]
+
+[1.28] देहानां नानाविधत्वास्पर्शः — Unmodified by Bodily Diversity
+नानाविधत्वं कुम्भानां न यात्येव यथा नभः ।
+नानाविधत्वं देहानां तद्वदेव न याम्यहम् ॥ १.२८ ॥
+@en: Just as space never assumes the diversity of the pots, so too I never assume the diversity of the bodies.
+[app.: Demonstrates the transcendence of varṇa, āśrama, gender, age, and species—all belonging strictly to the bodily vessel, never to the indwelling Space of Consciousness.]
+
+इति प्रथमः विभागः — अद्वैतस्वरूपं दृष्टान्तपरम्परा च (१.१–१.२८) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Part 2: Witness Discrimination & Reflection Theory (1.29–1.56) ===
+## द्वितीयः विभागः — साक्षिविवेकः प्रतिबिम्बवादश्च (१.२९–१.५६)
+
+[2.1] कुम्भनाशे नभोऽविनाशः — When Pots Break, Space Never Perishes
+यथा घटेषु नष्टेषु घटाकाशो न नश्यति ।
+तथा देहेषु नष्टेषु नैव नश्यामि सर्वगः ॥ १.२९ ॥
+@en: Just as pot-space is not destroyed when the pots are destroyed, so too when bodies perish, I, the all-pervading Self, am never destroyed.
+[app.: Concludes the Ghaṭākāśa triad (vv. 1.27–1.29): spatial omnipresence (sarvagatatva) guarantees imperishability across bodily birth and death.]
+
+[2.2] सूत्रपुष्पन्यायः — Like Flowers Strung Upon One Thread
+उत्तमादीनि पुष्पाणि वर्तन्ते सूत्रके यथा ।
+उत्तमाद्यास्तथा देहा वर्तन्ते मयि सर्वदा ॥ १.३० ॥
+@en: Just as superior, middling, and inferior flowers rest strung upon a single thread, so too high and low bodies abide forever in Me.
+[app.: Echoes Bhagavad Gītā 7.7 ('Sūtre maṇigaṇā iva'): introduces the Sūtra-puṣpa triad (vv. 1.30–1.32) showing the Self as the unifying thread (Sūtrātman / Adhiṣṭhāna) of all embodiments.]
+
+[2.3] उत्तमत्वादिदोषराहित्यम् — The Thread Is Untouched by the Qualities of Flowers
+यथा न संस्पृशेत्सूत्रं पुष्पाणामुत्तमादिता ।
+तथा नैकं सर्वगं मां देहानामुत्तमादिता ॥ १.३१ ॥
+@en: Just as the excellence or inferiority of the flowers does not touch the thread, so too the superiority or inferiority of bodies never touches Me, the One all-pervading Self.
+[app.: Directly dismantles bodily pride and social hierarchy in spiritual ontology: Ātman is strictly homogeneous (eka) across all beings.]
+
+[2.4] पुष्पनाशे सूत्राविनाशः — Flowers Wither, the Thread Endures
+पुष्पेषु तेषु नष्टेषु यद्वत्सूत्रं न नश्यति ।
+तथा देहेषु नष्टेषु नैव नश्याम्यहं सदा ॥ १.३२ ॥
+@en: Just as when those flowers wither and perish the thread is not destroyed, so too when bodies perish, I am never destroyed.
+[app.: Concludes the Sūtra-puṣpa triad (vv. 1.30–1.32), reinforcing immortality amid transmigration.]
+
+[2.5] पर्यङ्करज्जुरन्ध्र-सूर्यभादृष्टान्तः — One Sunlight Through Many Holes in Woven Bed-Cords
+पर्यङ्करज्जुरन्ध्रेषु नानेवैकापि सूर्यभा ।
+एकोऽप्यनेकवद्भाति तथा क्षेत्रेषु सर्वगः ॥ १.३३ ॥
+@en: Just as a single beam of sunlight passing through the woven gaps of a cot's cords appears as though manifold, so too the One all-pervading Self appears as many across the bodily fields (kṣetras).
+[app.: A remarkably vivid domestic analogy (paryaṅka-rajju-randhra—the lattice of interwoven ropes in a traditional charpoy/cot) used across vv. 1.33–1.35 to distinguish the Kṣetrajña from the Kṣetra.]
+
+[2.6] रन्ध्रदोषानलिप्तत्वम् — Sunlight Untouched by Defects in the Openings
+रज्जुरन्ध्रस्थदोषादि सूर्यभां न स्पृशेद्यथा ।
+तथा क्षेत्रस्थदोषादि सर्वगं मां न संस्पृशेत् ॥ १.३४ ॥
+@en: Just as dust or blemishes in the gaps of those cords never touch the sunlight passing through them, so too defects residing in the bodily field never touch Me, the all-pervading One.
+[app.: Demonstrates Asaṅgatva (absolute non-attachment) of the Kṣetrajña as taught in Bhagavad Gītā Ch. 13.]
+
+[2.7] क्षेत्रनाशे आत्माविनाशः — Destroy the Cords, the Sunlight Is Unharmed
+तद्रज्जुरन्ध्रनाशेषु नैव नश्यति सूर्यभा ।
+तथा क्षेत्रविनाशेषु नैव नश्यामि सर्वगः ॥ १.३५ ॥
+@en: When those cord-openings are destroyed, the sunlight does not perish; so too when the bodily fields are destroyed, I, the all-pervading Self, never perish.
+[app.: Concludes the sunlight-and-lattice triad (vv. 1.33–1.35), preparing the transition to systematic Neti-Neti discrimination in vv. 1.36–1.39.]
+
+[2.8] नेति-नेति-विवेकः १ — Negation of Body, Senses, Vital Breaths, and Mind
+देहो नाहं प्रदृश्यत्वाद्भौतिकत्वान्न चेन्द्रियम् ।
+प्राणो नाहमनेकत्वान्मनो नाहं चलत्वतः ॥ १.३६ ॥
+@en: I am not the body, because it is a perceived object (pradṛśyatvāt); nor am I the senses, because they are elemental products (bhautikatvāt); I am not the vital breath (prāṇa), because it is manifold; nor am I the mind, because it is restless and fickle.
+[app.: Provides crisp logical hetus (inferential reasons) for each step of Kośa-viveka, directly paralleling Advaita Prakaraṇas like Daśaślokī and Ātma-ṣaṭkam.]
+
+[2.9] नेति-नेति-विवेकः २ — Negation of Intellect, Ignorance, and All Composite Things
+बुद्धिर्नाहं विकारित्वात्तमो नाहं जडत्वतः ।
+देहेन्द्रियादिकं नाहं विनाशित्वाद्धटादिवत् ॥ १.३७ ॥
+@en: I am not the intellect (buddhi), because it undergoes modification; I am not tamas (causal ignorance), because it is insentient; I am none of the body, senses, and the rest, because like a pot they are perishable.
+[app.: Negates even the subtle Vijñānamaya and causal Ānandamaya/Avidyā layers by the universal rule: whatever is mutable, inert, or perishable belongs to the category of the pot (ghaṭādivat), never the Witness.]
+
+[2.10] सर्वभासकः साक्षी — Shining as the Illuminator of Body, Mind, Ignorance, and Ego
+देहेन्द्रियप्राणमनोबुद्ध्यज्ञानानि भासयन् ।
+अहंकारं तथा भामि चैतेषामभिमानिनम् ॥ १.३८ ॥
+@en: Illuminating the body, senses, vital airs, mind, intellect, and ignorance—as well as the ego (ahaṅkāra) that identifies itself with all of these—I shine forever as the Witness.
+[app.: Crucial Advaitic distinction between Ahaṅkāra (the ego-knot that falsely claims ownership of body and mind) and the pure 'I' (Sākṣī) that lights up even the ego's presence and absence.]
+
+[2.11] इदमहंप्रत्ययसाक्षित्वम् — Neither the Objective World Nor the Ego-Notion
+सर्वं जगदिदं नाहं विषयत्वादिदंधियः ।
+अहं नाहं सुषुप्त्यादौ अहमः साक्षितः सदा ॥ १.३९ ॥
+@en: I am not this entire universe, because it is the object of the cognition 'this' (idaṁ-dhī). Nor am I the ego-notion 'I' (aham-vṛtti), for I am ever the Witness of that ego in deep sleep and all other states.
+[app.: Resolves a classic Advaitic subtlety: both 'this' (external world/body) and the empirical 'I'-thought (ahaṅkāra) are witnessed objects—proven by deep sleep where the ego ceases yet Witness Awareness persists.]
+
+[2.12] अवस्थात्रयाविकारित्वम् — Changeless Across Waking, Dream, and Deep Sleep
+सुप्तौ यथा निर्विकारस्तथावस्थाद्वयेऽपि च ।
+द्वयोर्मात्राभियोगेन विकारीव विभाम्यहम् ॥ १.४० ॥
+@en: Just as I am utterly changeless in deep sleep, so too am I changeless in the other two states (waking and dream); only through association with sensory contacts (mātrābhiyoga) in those two states do I appear as if undergoing change.
+[app.: Avasthātraya-viveka: recalls Māṇḍūkya Upaniṣad and Bhagavad Gītā 2.14 ('mātrā-sparśās tu kaunteya'). Nothing changes in the Witness between sleep and waking; only the cognitive objects come and go.]
+
+[2.13] स्फटिकदृष्टान्तः — Untainted Like Pure Crystal Beside Colored Flowers
+उपाधिनीलरक्ताद्यैः स्फटिको नैव लिप्यते ।
+तथात्मा कोशजैः सर्वैः कामाद्यैर्नैव लिप्यते ॥ १.४१ ॥
+@en: Just as a crystal is never stained by the blue, red, or other colors of adjacent adjuncts, so too the Self is never stained by desire, anger, and all other modifications born of the sheaths (kośas).
+[app.: Invokes the celebrated Sphaṭika-maṇi (crystal and hibiscus) analogy alongside Bṛhadāraṇyaka 1.5.3 ('kāmaḥ saṅkalpo vicikitsā... etad sarvaṁ mana eva'): emotions belong to the mental sheath, never to Ātman.]
+
+[2.14] भ्राम्यमाणफाल-महीदृष्टान्तः — Like the Earth Appearing to Spin Before a Turning Ploughshare
+फालेन भ्राम्यमाणेन भ्रमतीव यथा मही ।
+अगोऽप्यात्मा विमूढेन चलतीव प्रदृश्यते ॥ १.४२ ॥
+@en: Just as the stationary earth appears to spin because of a whirling ploughshare (or turning wheel), so too the immovable Self (agaḥ) appears to the deluded as if moving.
+[app.: Parallels Bṛhadāraṇyaka 4.3.7 ('dhyāyatīva lelāyatīva'): motion belongs strictly to the turning mind, projected onto the unmoving Witness.]
+
+[2.15] देहत्रयाभिमानदोषः — Root Cause of Transmigration
+देहत्रयमिदं नित्यमात्मत्वेनाभिमन्यते ।
+यावत्तावदयं मूढो नानायोनिषु जायते ॥ १.४३ ॥
+@en: For as long as one constantly identifies these three bodies as the Self, for so long this deluded being goes on being born in manifold wombs.
+[app.: Identifies dehātma-abhimāna (identification with gross, subtle, and causal bodies) as the sole engine of saṁsāra.]
+
+[2.16] निद्रादेह-जाग्रद्देह-दृष्टान्तः — Dream Misery Cannot Touch the Waking Body
+निद्रादेहजदुःखादि जाग्रद्देहं न संस्पृशेत् ।
+जाग्रद्देहजदुःखादिस्तथात्मानं न संस्पृशेत् ॥ १.४४ ॥
+@en: Just as pain and suffering arising in the dream-body never touch the waking body lying on the bed, so too pain and suffering arising in the waking body never touch the Self.
+[app.: A powerfully comforting realization across vv. 1.44–1.48: just as a dreamer's wounds vanish upon waking into the physical body, all waking suffering belongs to a higher-order dream relative to Turiya-Ātman.]
+
+[2.17] निद्रादेहनाशे जाग्रद्देहाविनाशः — Waking from Dream Does Not Harm the Waker
+जाग्रद्देहवदाभाति निद्रादेहस्तु निद्रया ।
+निद्रादेहविनाशेन जाग्रद्देहो न नश्यति ॥ १.४५ ॥
+@en: Through sleep, the dream-body appears just like a real waking body; yet upon the destruction of the dream-body, the waking body does not perish.
+[app.: Forms a pair with verse 1.46, mapping sleep:dream-body :: cosmic ignorance:waking-body.]
+
+[2.18] जाग्रद्देहनाशे आत्माविनाशः — Waking from the Waking Body Leaves the Self Immortal
+तथायमात्मवद्भाति जाग्रद्देहस्तु जागरात् ।
+जाग्रद्देहविनाशेन नात्मा नश्यति कर्हिचित् ॥ १.४६ ॥
+@en: Similarly, through empirical waking consciousness, this waking body appears as if it were the Self; yet upon the destruction of the waking body, the Self never perishes under any circumstance.
+[app.: Completes the parallel with verse 1.45, establishing fearless serenity regarding physical mortality.]
+
+[2.19] स्वप्नत्यागन्यायः — Awakening from the Waking Body to the Self
+हित्वायं स्वाप्निकं देहं जाग्रद्देहमपेक्षते ।
+जाग्रद्देहप्रबुद्धोऽयं हित्वात्मानं यथा तथा ॥ १.४७ ॥
+@en: Just as one awakening from dream leaves behind the dream-body and turns to the waking body, so too one awakened from the illusion of the waking body leaves it behind and abides in the Self.
+[app.: The condensed poetic syntax 'jāgrad-deha-prabuddho'yaṁ hitvātmānaṁ yathā tathā' aligns symmetrically with the first half: 'hitvā [jāgrad-deham] ātmānam [apekṣate]'.]
+
+[2.20] स्वर्गादिभोगवैराग्यम् — Dispassion Toward Heaven Like Dispassion Toward Dream Pleasures
+स्वप्नभोगे यथैवेच्छा प्रबुद्धस्य न विद्यते ।
+असत्स्वर्गादिके भोगे नैवेच्छा ज्ञानिनस्तथा ॥ १.४८ ॥
+@en: Just as an awakened person has no craving for dream-enjoyments, so too the illumined sage has no craving for transient enjoyments here or in heaven.
+[app.: Illustrates the perfection of Vairāgya ('Ihāmutrārtha-phala-bhoga-virāgaḥ') arising naturally from awakening rather than forced suppression.]
+
+[2.21] रज्जुसर्पवत् भोग्यकल्पना — Sensory Delights Are Superimpositions Like a Snake on Stone or Rope
+भोक्त्रा बहिर्यथा भोग्यः सर्पो दृषदि कल्पितः ।
+रूपशीलादयश्चात्मभोगा भोग्यस्वरूपकाः ॥ १.४९ ॥
+@en: Just as an external object of experience—like an imagined snake on a stone—is projected by the perceiver, so too beauty, temperament, and all objects enjoyed in relation to the embodied self are merely projected appearances.
+[app.: Points out that even refined personal qualities (rūpa, śīla) belong to the field of the experienced (bhogya), projected onto the pure Witness.]
+
+[2.22] ज्ञस्यासंसारित्वम् — The Knower Has No Transmigration, Just as One Who Knows the Rope Has No Fear
+ज्ञस्य नास्त्येव संसारो यद्वदज्ञस्य कर्मिणः ।
+जानतो नैव भीर्यद्वद्रज्जुसर्पमजानतः ॥ १.५० ॥
+@en: For the knower of Truth there is no saṁsāra whatsoever, unlike for the ignorant ritualist bound to actions—just as for one who knows the rope there is no fear, unlike for one who mistakes it for a snake.
+[app.: Reinforces Śaṅkara's core thesis against Karma-mīmāṁsā: saṁsāra is rooted in Avidyā, not ontological bondage; hence knowledge alone ends fear without requiring ritual action.]
+
+[2.23] सैन्धवघनदृष्टान्तः — Like Salt Dissolving into Water, the Sage's Intellect Merges into the Self
+सैन्धवस्य घनो यद्वज्जलयोगाज्जलं भवेत् ।
+स्वात्मयोगात्तथा बुद्धिरात्मैव ब्रह्मवेदिनः ॥ १.५१ ॥
+@en: Just as a lump of rock salt (saindhava-ghana) becomes wholly water upon union with water, so too the intellect of the knower of Brahman becomes the Self alone upon union with the Self.
+[app.: Directly alludes to Yājñavalkya's celebrated Saindhava-ghana analogy in Bṛhadāraṇyaka Upaniṣad 2.4.12 and 4.5.13, describing Akhaṇḍākāra-vṛtti dissolving into pure Consciousness.]
+
+[2.24] जलसूर्यप्रतिबिम्बः १ — One Sun Appearing Many in Many Waters
+तोयाश्रयेषु सर्वेषु भानुरेकोऽप्यनेकवत् ।
+एकोऽप्यात्मा तथा भाति सर्वक्षेत्रेष्वनेकवत् ॥ १.५२ ॥
+@en: Just as one sun appears as if many across all reservoirs of water, so too the One Self appears as if many across all embodied fields (kṣetras).
+[app.: Opens the rich Pratibimbavāda / Cidābhāsa section (vv. 1.52–1.64), echoing Brahma Sūtra 3.2.18 ('Ata eva copamā sūryakādivat') and Pañcadaśī.]
+
+[2.25] चिदाभासप्रतीतिः — Reflection of Consciousness in the Intellect
+भानोरन्य इवाभाति जलभानुर्जले यथा ।
+आत्मनोऽन्य इवाभासो भाति बुद्धौ तथात्मनः ॥ १.५३ ॥
+@en: Just as the sun reflected in water appears as though distinct from the real sun, so too the reflection of the Self (cidābhāsa) in the intellect appears as though distinct from the Self.
+[app.: Explains the origin of the empirical Jīva-sense: Cidābhāsa (reflected consciousness in the sattvic intellect) looks separate from Kūṭastha-Brahman only through misidentification with the reflecting medium.]
+
+[2.26] बिम्बसापेक्षत्वम् — No Reflection Without the Original Sun or Self
+बिम्बं विना यथा नीरे प्रतिबिम्बो भवेत्कथम् ।
+विनात्मानं तथा बुद्धौ चिदाभासो भवेत्कथम् ॥ १.५४ ॥
+@en: Just as without the original orb how could there be a reflection in water, so too without the Self how could there be reflected consciousness (cidābhāsa) in the intellect?
+[app.: Establishes the ontological priority of Bimba-Caitanya over Pratibimba: every conscious thought is a living proof of the Self's presence.]
+
+[2.27] प्रतिबिम्बधर्मास्पर्शः — Trembling of the Reflection Never Pertains to the Sun
+प्रतिबिम्बचलत्वाद्या यथा बिम्बस्य कर्हिचित् ।
+न भवेयुस्तथाभासकर्तृत्वाद्यास्तु नात्मनः ॥ १.५५ ॥
+@en: Just as the trembling and distortion of a reflection can never belong to the original sun, so too the agency (kartṛtva) and other states of the reflected consciousness never belong to the Self.
+[app.: Directly refutes the attribution of human suffering and bondage to Brahman/Kūṭastha.]
+
+[2.28] शैत्यादिधर्मास्पर्शः — Coldness of Water Touches Neither the Sun Nor Even the Reflection Essentially
+जले शैत्यादिकं यद्वज्जलभानुं न संस्पृशेत् ।
+बुद्धेः कर्मादिकं तद्वच्चिदाभासं न संस्पृशेत् ॥ १.५६ ॥
+@en: Just as coldness and impurities in water do not actually touch the reflected sun in water, so too the actions and modifications of the intellect do not intrinsically touch even the reflected consciousness (cidābhāsa).
+[app.: A remarkably subtle distinction bridging vv. 1.56 and 1.57: even the Jīva's apparent bondage is purely an effect of Aviveka (non-discrimination between Cidābhāsa and the Buddhi-medium).]
+
+इति द्वितीयः विभागः — साक्षिविवेकः प्रतिबिम्बवादश्च (१.२९–१.५६) समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Part 3: Sublation of Superimposition & Saccidānanda Synthesis (1.57–1.84) ===
+## तृतीयः विभागः — अध्यासनिरासः सच्चिदानन्दोपसंहारश्च (१.५७–१.८४)
+
+[3.1] शरावस्थाम्बुभानुदृष्टान्तः — Cidābhāsa Appears Mutable Through Association with Intellect
+बुद्धेः कर्तृत्वभोक्तृत्वदुःखित्वाद्यैस्तु संयुतः ।
+चिदाभासो विकारीव शरावस्थाम्बुभानुवत् ॥ १.५७ ॥
+@en: Yet when associated with the intellect's agency, enjoyership, and sorrow, reflected consciousness (cidābhāsa) appears as if undergoing modification—like the sun reflected in water held in a shallow earthen dish (śarāva).
+[app.: Explains why the empirical individual (Jīva / Cidābhāsa) feels afflicted despite Consciousness being untainted (v. 1.56): through non-discrimination with the trembling water of the mind.]
+
+[3.2] बुद्धिलये आभासलयाभासः — In Deep Sleep Cidābhāsa Appears Suspended, Never Destroyed
+शरावस्थोदके नष्टे तत्स्थो भानुर्विनष्टवत् ।
+बुद्धेर्लये तथा सुप्तौ नष्टवत्प्रतिभात्ययम् ॥ १.५८ ॥
+@en: When the water in the dish dries up or spills, the sun therein seems as though perished; likewise, when the intellect dissolves in deep sleep, this Self seems as if extinguished (yet abides untouched).
+[app.: Resolves the fear of loss of consciousness in deep sleep or Nirvikalpa Samādhi: only the reflecting medium (buddhi) temporarily subsides, leaving the Original Sun undisturbed.]
+
+[3.3] बिम्बसाक्षित्वम् — The Sun Illuminates Water, Wave, and Reflection Alike
+जलस्थार्कं जलं चोर्मिं भासयन्भाति भास्करः ।
+आत्माभासं धियं बुद्धेः कर्तृत्वादीनयं तथा ॥ १.५९ ॥
+@en: Just as the sun shines while illuminating the water, the ripples, and the sun reflected in the water, so too this Self shines while illuminating the intellect, its agency and states, and the reflection of consciousness therein.
+[app.: A landmark verse distinguishing Kūṭastha-Sākṣī from Cidābhāsa—closely paralleling Vidyāraṇya's Kūṭastha-dīpa in Pañcadaśī Ch. 8.]
+
+[3.4] मेघच्छन्नभानुदृष्टान्तः — Like the Sun Seeming Veiled by Clouds That It Illuminates
+मेघावभासको भानुर्मेघच्छन्नोऽवभासते ।
+मोहावभासकस्तद्वन्मोहच्छन्नो विभात्ययम् ॥ १.६० ॥
+@en: The sun, though itself the illuminator of the clouds, appears veiled by clouds; similarly, this Self, though the very illuminator of delusion, appears as if veiled by delusion.
+[app.: Resolves the paradox of Avidyā-āvaraṇa (how ignorance seems to conceal self-luminous Brahman): just as a small cloud never covers the sun itself but only blocks a tiny eye's line of sight while glowing in the sun's own light, so too ignorance shines solely by the Witness's light.]
+
+[3.5] भास्यभासकभावः — Shining While Revealing Gross and Subtle Objects
+भास्यं मेघादिकं भानुर्भासयन्प्रतिभासते ।
+तथा स्थूलादिकं भास्यं भासयन्प्रतिभात्ययम् ॥ १.६१ ॥
+@en: Just as the sun shines while illuminating the clouds and other objects it reveals, so too this Self shines while illuminating the gross body and all illumined objects.
+[app.: Shows that every perception of an object (bhāsya) is simultaneously an undeniable testimony to the self-luminous Illuminator (bhāsaka).]
+
+[3.6] प्रकाश्यदोषानलिप्तत्वम् — The Illuminator Is Untainted by What It Illumines
+सर्वप्रकाशको भानुः प्रकाश्यैर्नैव दूष्यते ।
+सर्वप्रकाशको ह्यात्मा सर्वैस्तद्वन्न दूष्यते ॥ १.६२ ॥
+@en: The sun, illuminator of all, is never defiled by the objects it illumines; similarly, the Self, illuminator of all, is never defiled by any of the phenomena it reveals.
+[app.: Direct poetic rendering of Kaṭha Upaniṣad 2.2.11 ('Sūryo yathā sarvalokasya cakṣur na lipyate cākṣuṣair bāhya-doṣaiḥ').]
+
+[3.7] मुकुरमुखप्रतिबिम्बः — Reflection in a Mirror Appears Real Only Falsely
+मुकुरस्थं मुखं यद्वन्मुखवत्प्रथते मृषा ।
+बुद्धिस्थाभासकस्तद्वदात्मवत्प्रथते मृषा ॥ १.६३ ॥
+@en: Just as a face seen in a mirror falsely appears as if it were the real face, so too the reflection abiding in the intellect falsely parades as the true Self.
+[app.: Introduces the mirror-face (mukura-mukha) analogy (vv. 1.63–1.64), paralleling Ādi Śaṅkara's Hastāmalaka-bhāṣya and Śataślokī.]
+
+[3.8] मुकुरनाशे मुखाविनाशः — Breaking the Mirror Never Harms the Face
+मुकुरस्थस्य नाशेन मुखनाशो भवेत्कथम् ।
+बुद्धिस्थाभासनाशेन नाशो नैवात्मनः क्वचित् ॥ १.६४ ॥
+@en: How could the destruction of the reflection in the mirror ever destroy the real face? So too through the dissolution of the reflection in the intellect, there is never any destruction of the Self.
+[app.: Answers the common existential fear of ego-dissolution (aham-nāśa) in enlightenment: losing the mirror-image leaves the real face completely intact.]
+
+[3.9] ताम्रकल्पितदेवादिदृष्टान्तः — As Copper Takes the Form of Deities, So the Self Appears as Cosmos
+ताम्रकल्पितदेवादिस्ताम्रादन्य इव स्फुरेत् ।
+प्रतिभास्यादिरूपेण तथात्मोत्थमिदं जगत् ॥ १.६५ ॥
+@en: Images of deities and other forms fashioned out of copper shine as though distinct from the copper; so too this universe arisen upon the Self shines as empirical and apparent appearances (pratibhāsya, etc.).
+[app.: Uses the metal-and-idol analogy (tāmra-kalpita-devādi, vv. 1.65–1.67) alongside the three Advaitic orders of appearance (Prātibhāsika, Vyāvahārika, Pāramārthika).]
+
+[3.10] ईशजीवादिभासः — One Copper Appears as Lord, Devotee, and Vessel
+ईशजीवात्मवद्भाति यथैकमपि ताम्रकम् ।
+एकोऽप्यात्मा तथैवायमीशजीवादिवन्मृषा ॥ १.६६ ॥
+@en: Just as one and the same copper appears in the forms of both Lord and individual creature, so too this one Self falsely appears in the guises of Īśvara, Jīva, and the world.
+[app.: Shows that the distinction between worshipper (Jīva) and Worshipped (Īśvara) is wholly within the realm of name and form (nāma-rūpa), resting on one non-dual substratum.]
+
+[3.11] ईश्वरादिनाशे आत्माविनाशः — Melting the Forms Leaves Copper Undestroyed
+यथेश्वरादिनाशेन ताम्रनाशो न विद्यते ।
+तथेश्वरादिनाशेन नाशो नैवात्मनः सदा ॥ १.६७ ॥
+@en: Just as when the copper images of deity and devotee are melted down there is no destruction of the copper, so too when the superimposed forms of Īśvara, Jīva, and world dissolve, there is never any destruction of the Self.
+[app.: Completes the copper-idol triad (vv. 1.65–1.67), echoing the Chāndogya Vācārambhaṇa Śruti (6.1.4–6).]
+
+[3.12] रज्जुसर्पसत्ता — The World Borrows Its Apparent Reality from the Self's Existence
+अध्यस्तो रज्जुसर्पोऽयं सत्यवद्रज्जुसत्तया ।
+तथा जगदिदं भाति सत्यवत्स्वात्मसत्तया ॥ १.६८ ॥
+@en: This superimposed rope-snake appears as though real solely through the existence of the rope; likewise, this universe appears as though real solely through the existence of one's own Self.
+[app.: Classic articulation of Adhiṣṭhāna-sattā-bhāna (borrowed existence): every time we say 'the pot is' or 'the world is', the 'is-ness' belongs to Brahman alone.]
+
+[3.13] बाधे सति अधिष्ठानावशेषः — Sublation of the World Leaves Pure Being Alone
+अध्यस्ताहेरभावेन रज्जुरेवावशिष्यते ।
+तथा जगदभावेन सदात्मैवावशिष्यते ॥ १.६९ ॥
+@en: Upon the negation of the superimposed snake, the rope alone remains; similarly, upon the negation of the illusory universe, the ever-existent Self alone remains.
+[app.: Defines Bādha (sublation) in Advaita: unlike Śūnyavāda nihilism where negation leaves a void, Advaitic negation always terminates in the positive, luminous Substratum (sad-ātmaiva).]
+
+[3.14] स्फटिक-गगनोपमा — Like Redness in Crystal and Blueness in the Sky
+स्फटिके रक्तता यद्वदुपाधेर्नीलताम्बरे ।
+यथा जगदिदं भाति तथा सत्यमिवाद्वये ॥ १.७० ॥
+@en: Just as redness appears in a crystal from a nearby flower-adjunct, and blueness appears in the clear sky as though real, so too this universe appears as though real in the Non-Dual Reality.
+[app.: Combines two standard Vedic/Nyāya-Advaita optical illusions: the crystal near a red hibiscus (sopādhika-bhrama) and the apparent blue dome of empty space (ākāśa-nīlimā).]
+
+[3.15] अद्वैतमिथ्यात्वनिर्णयः — Both Blueness in Sky and World in Me Are Unreal
+स्फटिके रक्तता मिथ्या मृषा खे नीलता यथा ।
+तथा जगदिदं मिथ्या एकस्मिन्नद्वये मयि ॥ १.७१ ॥
+@en: Just as redness in the crystal is false and blueness in the sky is unreal, so too this entire universe is unreal in Me, the One without a second.
+[app.: Directly leads into the dissolution of the Jīva-Īśvara division in vv. 1.72–1.74.]
+
+[3.16] भेददृष्टिखण्डनम् — Only the Fool Sees Division in the Indivisible
+जीवेश्वरादिभावेन भेदं पश्यति मूढधीः ।
+निर्भेदे निर्विशेषेऽस्मिन्कथं भेदो भवेद्ध्रुवम् ॥ १.७२ ॥
+@en: Only the person of deluded intellect sees division as Jīva, Īśvara, and the world. In this Reality devoid of parts and devoid of distinctions, how could division ever truly exist?
+[app.: Echoes Kaṭha Upaniṣad 2.1.10–11 ('Neha nānāsti kiñcana'): internal, external, and homogeneous differences cannot apply to Nirviśeṣa Brahman.]
+
+[3.17] लिङ्गधारणादेव जीवत्वम् — Jīva-hood Exists Solely Through Bearing the Subtle Body
+लिङ्गस्य धारणादेव शिवोऽयं जीवतां व्रजेत् ।
+लिङ्गनाशे शिवस्यास्य जीवतावेशता कुतः ॥ १.७३ ॥
+@en: Solely through wearing the subtle body (liṅga-śarīra) does this Śiva (Pure Consciousness) appear to assume the state of an individual soul; when that subtle adjunct is dissolved, whence could any entry into jīva-hood remain for this Śiva?
+[app.: The compound 'jīvatāveśatā' reads primarily as jīvatā + āveśatā ('investment/entry into jīva-hood'), and also hints at the vanishing of the Jīva/Īśa polarity (jīvatā + īśatā) once the upādhi of liṅga-śarīra is sublated.]
+
+[3.18] जीवशिवैक्यज्ञानम् — Who Knows the Identity of Jīva and Śiva Alone Knows the Self
+शिव एव सदा जीवो जीव एव सदा शिवः ।
+वेत्त्यैक्यमनयोर्यस्तु स आत्मज्ञो न चेतरः ॥ १.७४ ॥
+@en: Śiva alone is ever the Jīva, and the Jīva alone is ever Śiva. Whosoever knows the absolute identity of these two is alone the knower of the Self, and none else.
+[app.: A luminous Mahāvākya proclamation echoing Śaṅkara's 'Jīvo Brahmaiva nāparaḥ': the identity of Jīva and Śiva is not a future attainment but an eternal fact (sadā).]
+
+[3.19] क्षीरनीरदृष्टान्तः १ — Water Mixed with Milk Appears Like Milk
+क्षीरयोगाद्यथा नीरं क्षीरवद्दृश्यते मृषा ।
+आत्मयोगादनात्मायमात्मवद्दृश्यते तथा ॥ १.७५ ॥
+@en: Just as water mixed with milk falsely appears like milk, so too this non-Self, through association with the Self, appears as though it were the conscious Self.
+[app.: Introduces the classical Paramahaṁsa-nyāya (the mythical swan separating milk from water, vv. 1.75–1.77).]
+
+[3.20] हंसविवेकः — Separating the Self from the Non-Self Like the Swan Separating Milk from Water
+नीरात्क्षीरं पृथक्कृत्य हंसो भवति नान्यथा ।
+स्थूलादेः स्वं पृथक्कृत्य मुक्तो भवति नान्यथा ॥ १.७६ ॥
+@en: Only by separating milk from water does the swan show itself a true swan (haṁsa), and not otherwise; only by discriminating one's own Self from the gross and subtle bodies does one become liberated, and not otherwise.
+[app.: Explains the etymology of 'Paramahaṁsa': the supreme spiritual aspirant who exercises discriminative discernment (Viveka) between Nitya-Ātman and Anitya-Anātman.]
+
+[3.21] यतिलक्षणम् — Only the Knower of Self-Non-Self Discrimination Is a True Ascetic
+क्षीरनीरविवेकज्ञो हंस एव न चेतरः ।
+आत्मानात्मविवेकज्ञो यतिरेव न चेतरः ॥ १.७७ ॥
+@en: Only he who knows how to separate milk from water is a swan, and no other bird; only he who knows the discrimination between Self and non-Self is a true Yati (sage), and none else.
+[app.: Defines true renunciation (sannyāsa / yatitva) internally as Ātmānātma-viveka rather than mere external emblems.]
+
+[3.22] स्थाणुचोरदृष्टान्तः — An Imagined Thief Never Modifies the Wooden Post
+अध्यस्तचोरजः स्थाणोर्विकारः स्यान्न हि क्वचित् ।
+नात्मनो निर्विकारस्य विकारो विश्वजस्तथा ॥ १.७८ ॥
+@en: Never can any modification arise in a wooden post from a thief falsely superimposed upon it; so too no modification can ever arise from the universe in the changeless Self.
+[app.: Employs the classical Sthāṇu-Cora (post-and-thief) illusion alongside Rajju-Sarpa to show complete absence of transformation (apariṇāmitva).]
+
+[3.23] स्वबोधे विश्वभयनिवृत्तिः — When the Post Is Known, Whence the Thief or Fear?
+ज्ञाते स्थाणौ कुतश्चोरश्चोराभावे भयं कुतः ।
+ज्ञाते स्वस्मिन्कुतो विश्वं विश्वाभावे कुतोऽखिलम् ॥ १.७९ ॥
+@en: Once the wooden post is recognized, where is the thief? And in the absence of the thief, where is fear? Once one's own Self is known, where is the illusory universe? And in the absence of that universe, where is all worldly bondage?
+[app.: Recalls Bṛhadāraṇyaka 1.4.2 ('Dvitīyād vai bhayaṁ bhavati'—fear arises only from duality) and Taittirīya 2.9.1 ('Na bibheti kutaścana').]
+
+[3.24] महासिद्धिः १ — Partless substratum of the Three Guṇas and Three Modifications
+गुणवृत्तित्रयं भाति परस्परविलक्षणम् ।
+सत्यात्मलक्षणे यस्मिन्स एवाहं निरंशकः ॥ १.८० ॥
+@en: That partless, Truth-and-Consciousness-natured Self in Whom the mutually distinct triad of the three Guṇas (sattva, rajas, tamas) and their threefold mental states shines—That alone am I, utterly indivisible (niraṁśaka).
+[app.: Begins the majestic five-verse concluding crescendo (vv. 1.80–1.84), gathering up all cosmic, microcosmic, and epistemological triads into direct first-person non-dual realization ('Sa evāham').]
+
+[3.25] महासिद्धिः २ — Beyond the Three Bodies
+देहत्रयमिदं भाति यस्मिन्ब्रह्मणि सत्यवत् ।
+तदेवाहं परं ब्रह्म देहत्रयविलक्षणः ॥ १.८१ ॥
+@en: That Supreme Brahman in Whom these three bodies (gross, subtle, and causal) shine as though real—That Supreme Brahman alone am I, utterly distinct from the three bodies.
+[app.: Synthesizes Pañcakośa-viveka with the Mahāvākya 'Aham Brahmāsmi'.]
+
+[3.26] महासिद्धिः ३ — Beyond the Three States of Consciousness
+जाग्रदादित्रयं यस्मिन्प्रत्यगात्मनि सत्यवत् ।
+स एवाहं परं ब्रह्म जाग्रदादिविलक्षणः ॥ १.८२ ॥
+@en: That innermost Self (Pratyagātman) in Whom the three states beginning with waking (waking, dream, and deep sleep) appear as though real—That alone am I, Supreme Brahman, utterly distinct from the three states.
+[app.: Identifies the Turīya witness of Avasthātraya directly with Parabrahman.]
+
+[3.27] महासिद्धिः ४ — Beyond the Three Individual Selves (Viśva, Taijasa, Prājña)
+विश्वादिकत्रयं यस्मिन्परमात्मनि सत्यवत् ।
+स एव परमात्माहं विश्वादिकविलक्षणः ॥ १.८३ ॥
+@en: That Supreme Self in Whom the three individual experiencers—Viśva, Taijasa, and Prājña—appear as though real: That Supreme Self alone am I, utterly distinct from Viśva and the rest.
+[app.: Maps onto the Māṇḍūkya analysis of the three microcosmic (vyaṣṭi) identifications: Viśva (waking), Taijasa (dream), Prājña (deep sleep).]
+
+[3.28] सच्चिदानन्दस्वयंप्रभत्वम् — Beyond the Three Cosmic Selves & Traditional Colophon
+विराडादित्रयं भाति यस्मिन्साक्षिणि सत्यवत् ।
+स एव सच्चिदानन्दलक्षणोऽहं स्वयंप्रभः ॥ १.८४ ॥
+
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य
+श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य
+श्रीमच्छंकरभगवतः कृतौ
+अद्वैतानुभूतिः संपूर्णा ॥
+@en: That Witness in Whom even the cosmic triad beginning with Virāṭ (Virāṭ, Hiraṇyagarbha, and Īśvara/Avyākṛta) shines as though real—That Self-effulgent Reality characterized as Existence-Consciousness-Bliss (Saccidānanda) alone am I!  [Colophon: Thus concludes the Advaitānubhūtiḥ composed by Śrīmacchaṅkara Bhagavān, the illustrious Paramahaṁsa Parivrājakācārya and disciple of Śrī Govinda Bhagavatpūjyapāda.]
+[app.: Culminates the macrocosmic-microcosmic synthesis (after Viśva-Taijasa-Prājña in 1.83, Virāṭ-Hiraṇyagarbha-Īśvara in 1.84 are dissolved into the single Witness, echoing v. 1.1's Sat-Cit-Ānanda declaration) followed by the complete traditional Śaṅkara colophon.]
+
+इति तृतीयः विभागः — अध्यासनिरासः सच्चिदानन्दोपसंहारश्च (१.५७–१.८४) समाप्तम् ॥ 3 ॥

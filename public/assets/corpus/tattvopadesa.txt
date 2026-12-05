@@ -1,0 +1,545 @@
+# तत्त्वोपदेशः
+# Title: Tattvopadeśaḥ (तत्त्वोपदेशः)
+# Author: Ādi Śaṅkarācārya Bhagavatpāda
+# Date: 8th Century CE
+# Tradition: Śāṅkarādvaita (Unconditional Non-Dualism)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:tattvopadesa)
+
+=== CHAPTER 1: Tvam-Padārtha-Śodhana (Inquiry into the Inmost Self) ===
+## १. त्वंपदार्थशोधनम् (श्लोकाः १–२४)
+
+[1.1] तत्त्वंपदार्थशोधनप्रतिज्ञा — Resolve to Investigate the 'Tvam' Term of Tat Tvam Asi
+तत्त्वंपदार्थशुद्ध्यर्थं गुरुः शिष्यं वचोऽब्रवीत् ।
+वाक्ये तत्त्वमसीत्यत्र त्वंपदार्थं विवेचय ॥ १ ॥
+@en: In order to clarify the exact meanings of the terms 'Tat' (That) and 'Tvam' (Thou), the Guru spoke these words to the disciple: 'In the great Vedic statement Tat Tvam Asi (That Thou Art), first discriminate carefully the true meaning of the word Tvam (Thou).'
+[app.: Opens the Prakaraṇa with Mahāvākya-padārtha-śodhana. Manuscript reading preserves metrical variant 'वचोऽब्रावीत्' alongside standard 'वचोऽब्रवीत्'.]
+
+[1.2] देहव्यतिरेकहेतवः — Five Reasons Why You Are Not the Physical Body
+न त्वं देहोऽसि दृश्यत्वादुपजात्यादिमत्त्वतः ।
+भौतिकत्वादशुद्धत्वादनित्यत्वात्तथैव च ॥ २ ॥
+@en: You are certainly not the physical body, because it is an object of perception (dṛśya), possesses birth, species, and modifications (upajātyādi), is composed of the five elements, is impure, and is likewise impermanent.
+[app.: Sets forth the classical fivefold logical inference (pañca-hetu) negating dehātmabuddhi (body-self identification).]
+
+[1.3] आत्मनो दृग्रूपत्वम् — Your True Nature as Pure, Unseen Seer-Consciousness
+अदृश्यो रूपहीनस्त्वं जातिहीनोऽप्यभौतिकः ।
+शुद्धनित्योऽसि दृग्रूपो घटो यद्वन्न दृग्भवेत् ॥ ३ ॥
+@en: You are invisible, formless, devoid of class or caste distinctions, non-elemental, pure, eternal, and of the very nature of the Seer (Consciousness)—just as an observed clay pot can never become the seer.
+[app.: Establishes the foundational Dṛg-Dṛśya-Viveka principle: whatever is an object of sight (like a pot or the body) belongs to the insentient realm and cannot be the Witness.]
+
+[1.4] इन्द्रियव्यतिरेकः — You Are the Mover, Not the Sense-Organs (Instruments)
+न भवानिन्द्रियाण्येषां करणत्वेन या श्रुतिः ।
+प्रेरकस्त्वं पृथक्तेभ्यो न कर्ता करणं भवेत् ॥ ४ ॥
+@en: Nor are you the sense-organs, for the Vedas declare them to be mere instruments (karaṇa). You are distinct from them as their impeller; an agent (or Witness-director) can never be identical with an instrument.
+[app.: Reflects Kenopaniṣad 1.1–2 ('śrotrasya śrotraṁ manaso mano...').]
+
+[1.5] एकात्मत्वान्नैकेन्द्रियत्वम् — One Witness Cannot Be Many Senses or Any Single Sense
+नानैतान्येकरूपस्त्वं भिन्नस्तेभ्यः कुतः शृणु ।
+न चैकेन्द्रियरूपस्त्वं सर्वत्राहंप्रतीतितः ॥ ५ ॥
+@en: These senses are many, whereas you are of a single uniform nature and therefore distinct from them. Why so? Listen: neither are you any single sense-organ, because the sense of 'I' persists uniformly through all sense-experiences.
+[app.: Demonstrates the unity of apperception (anusamdhāna) across the five distinct sense modalities.]
+
+[1.6] इन्द्रियसमुदायव्यतिरेकः — Not the Aggregate of Senses Either
+न तेषां समुदायोऽसि तेषामन्यतमस्य च ।
+विनाशेऽप्यात्मधीस्तावदस्ति स्यान्नैवमन्यथा ॥ ६ ॥
+@en: Nor are you the mere aggregate of the senses; for even when any one of them is lost (as in blindness or deafness), the conviction of Selfhood ('I am') persists—which could never happen otherwise.
+[app.: Refutes the materialist/Cārvāka or aggregate-self view: an aggregate ceases to be that same aggregate if a component is lost, yet the Self remains undiminished.]
+
+[1.7] नानास्वामिकदोषः — Refutation of Plurality of Selves in One Body
+प्रत्येकमपि तान्यात्मा नैव तत्र नयं शृणु ।
+नानास्वामिकदेहोऽयं नश्येद्भिन्नमताश्रयः ॥ ७ ॥
+@en: Nor can each sense-organ separately be the Self. Hear the reasoning on this point: if this single body had multiple independent masters with divergent inclinations, it would swiftly perish.
+[app.: Classical Vedāntic argument against pratyekendriyātmavāda (paralleling Upadeśasāhasrī and Vivekacūḍāmaṇi).]
+
+[1.8] एकपार्थिवदृष्टान्तः — Analogy of a Kingdom Ruled by One Sovereign
+नानात्माभिमतं नैव विरुद्धविषयत्वतः ।
+स्वाम्यैक्ये तु व्यवस्था स्यादेकपार्थिवदेशवत् ॥ ८ ॥
+@en: The notion of multiple selves is untenable because their aims and objects would conflict. Only when there is a single sovereign master does harmonious order prevail—just as in a kingdom ruled by one king.
+[app.: Compares the unified coordination of the senses under one Sākṣī to administrative harmony under a single monarch.]
+
+[1.9] मनःप्राणव्यतिरेकः — You Are Neither the Mind Nor the Vital Breath (Prāṇa)
+न मनस्त्वं न वा प्राणो जडत्वादेव चैतयोः ।
+गतमन्यत्र मे चित्तमित्यन्यत्वानुभूतितः ॥ ९ ॥
+@en: You are neither the mind nor the vital force (prāṇa), because both are inherently insentient (jaḍa); moreover, common experience such as 'My mind had wandered elsewhere' directly proves that the mind is distinct from 'Me.'
+[app.: Alludes to Bṛhadāraṇyaka Upaniṣad 1.5.3 ('anyatramanā abhūvaṁ nādarśam').]
+
+[1.10] प्राणसाक्षित्वम् — Distinct from Prāṇa Like a Beholder from a Pot
+क्षुत्तृड्भ्यां पीडितः प्राणो ममायं चेति भेदतः ।
+तयोर्द्रष्टा पृथक्ताभ्यां घटद्रष्टा घटाद्यथा ॥ १० ॥
+@en: Because one feels the distinction 'This prāṇa of mine is afflicted by hunger and thirst,' you, the seer of both mind and prāṇa, are entirely separate from them—just as the seer of a pot is separate from the pot.
+[app.: Manuscript prints 'क्षत्तृड्भ्यां' and 'तयोद्र्रष्टा', corrected orthographically to 'क्षुत्तृड्भ्यां' and 'तयोर्द्रष्टा'.]
+
+[1.11] बुद्धिव्यतिरेकः — Why You Are Not the Intellect (Buddhi)
+सुप्तौ लीनास्ति या बोधे सर्वं व्याप्नोति देहकम् ।
+चिच्छायया च संबद्धा न सा बुद्धिर्भवान्द्विज ॥ ११ ॥
+@en: O twice-born seeker, that intellect (buddhi) which dissolves in deep sleep, pervades the entire body during waking, and appears sentient only through its association with the reflection of consciousness (cicchāyā)—you are not that intellect.
+[app.: Introduces the crucial Advaitic concept of cidābhāsa / cicchāyā (reflection of pure consciousness in the subtle intellect).]
+
+[1.12] बुद्धेः प्रकाशकत्वम् — You Are the Unchanging Illuminator of the Fluctuating Intellect
+नानारूपवती बोधे सुप्तौ लीनातिचञ्चला ।
+यतो दृगेकरूपस्त्वं पृथक्तस्याः प्रकाशकः ॥ १२ ॥
+@en: Because the intellect assumes manifold modifications in waking, dissolves in deep sleep, and is exceedingly fickle, you—who are of the single, unchanging nature of Pure Sight—are separate from it and its Illuminator.
+[app.: Preserves grammatical feminine reference 'तस्याः' (of the buddhi; transcript printed 'दृगेकरूपस्त्व पृथक्तस्य').]
+
+[1.13] स्वप्रकाशसाक्षित्वम् — Self-Luminous Witness Even in Deep Sleep
+सुप्तौ देहाद्यभावेऽपि साक्षी तेषां भवान्यतः ।
+स्वानुभूतिस्वरूपत्वान्नान्यस्तस्यास्ति भासकः ॥ १३ ॥
+@en: Even when the body, senses, and intellect are absent in deep sleep, you remain the Witness of their very absence; being of the nature of Self-luminous Direct Experience (svānubhūti), there is no other illuminator of that Consciousness.
+[app.: Classic proof of Sākṣī-caitanya from the universal recollection of deep sleep.]
+
+[1.14] प्रमाणानपेक्षित्वम् — Seeking to Know Consciousness Through Means of Knowledge Is Like Burning Fire with Fuel
+प्रमाणं बोधयन्तं तं बोधं मानेन ये जनाः ।
+बुभुत्स्यन्ते त एधोभिर्दग्धुं वाञ्छन्ति पावकम् ॥ १४ ॥
+@en: Those people who seek to objectify and know through means of proof (pramāṇa) that very Awareness which illuminates all proofs themselves—they are like fools who try to burn fire with pieces of firewood!
+[app.: A celebrated Advaitic epigram illustrating svaprakāśatva (self-luminosity of consciousness).]
+
+[1.15] आत्मनोऽनुभाव्यत्वाभावः — The Self Experiences and Illuminates the Universe, Never Vice Versa
+विश्वमात्मानुभवति तेनासौ नानुभूयते ।
+विश्वं प्रकाशयत्यात्मा तेनासौ न प्रकाश्यते ॥ १५ ॥
+@en: The Self experiences the entire universe; It is never experienced by it. The Self illuminates the entire universe; It is never illuminated by it.
+[app.: Echoes Muṇḍaka Upaniṣad 2.2.10 ('tameva bhāntam anubhāti sarvam') and Bṛhadāraṇyaka 3.4.2 ('na dṛṣṭer draṣṭāraṁ paśyeḥ').]
+
+[1.16] सद्रूपब्रह्मत्वम् — Not an Object, Never Indirect: That Immediate Being-Consciousness Is Brahman
+ईदृशं तादृशं नैतन्न परोक्षं सदेव यत् ।
+तद्ब्रह्म त्वं न देहादिदृश्यरूपोऽसि सर्वदृक् ॥ १६ ॥
+@en: It is neither 'like this' nor 'like that'; never remote or indirect, It is pure Existence itself. That Brahman you are—you are not the seen forms such as the body, for you are the All-Seeing Witness.
+[app.: Throughout the manuscript/OCR source, 'ब्रह्म' appears as 'ब्राहृ', normalized here to standard Sanskrit 'ब्रह्म'.]
+
+[1.17] अनिदंत्वम् — Beyond Speech and Objectification ('An-Idam')
+इदंत्वेनैव यद्भाति सर्वं तच्च निषिध्यते ।
+अवाच्यतत्त्वमनिदं न वेद्यं स्वप्रकाशतः ॥ १७ ॥
+@en: Whatever appears as 'this' (an objectified phenomenon) is all negated (by 'Neti, Neti'). The Reality is beyond speech, never a 'this' (an-idam), and never an object to be known, because It is Self-luminous.
+[app.: Emphasizes the Vedāntic contrast between 'idam' (all objective phenomena) and 'an-idam' (the non-objectifiable Self).]
+
+[1.18] सत्यं ज्ञानमनन्तं ब्रह्म — Embodiment of the Taittirīya Definition of Brahman
+सत्यं ज्ञानमनन्तं च ब्रह्मलक्षणमुच्यते ।
+सत्यत्वाज्ज्ञानरूपत्वादनन्तत्वात्त्वमेव हि ॥ १८ ॥
+@en: Truth, Knowledge, and Infinity (Satyam, Jñānam, Anantam) are declared to be the defining nature of Brahman. Because you are unsublatable Truth, of the essence of Knowledge, and Infinite, you yourself are indeed That!
+[app.: Applies Taittirīya Upaniṣad 2.1.1 ('satyaṁ jñānam anantaṁ brahma') directly to the purified 'Tvam'.]
+
+[1.19] उपाधिकृतजीवईश्वरभेदः — Jīva and Īśvara Through Adjuncts; Self-Effulgent When Both Are Sublated
+सति देहाद्युपाधौ स्याज्जीवस्तस्य नियामकः ।
+ईश्वरः शक्त्युपाधित्वाद्द्वयोर्बाधे स्वयंप्रभः ॥ १९ ॥
+@en: When conditioned by the limiting adjuncts of body and mind, It appears as the individual Jīva; conditioned by Cosmic Power (Māyā-śakti) as its inner ruler, It is Īśvara; when both adjuncts are sublated, only the Self-effulgent Absolute remains.
+[app.: Concise formulation of Advaita's upādhi-based account of Jīva-Īśvara-vibhāga and pāramārthika non-duality.]
+
+[1.20] वेदप्रमाणमहिमा — Śruti as the Independent, Supreme Pramāṇa for Brahman
+अपेक्ष्यतेऽखिलैर्मानैर्न यन्मानमपेक्षते ।
+वेदवाक्यं प्रमाणं तद्ब्रह्मात्मावगतौ मतम् ॥ २० ॥
+@en: That which is depended upon by all other means of knowledge yet itself depends on no other proof—that Vedic Word (Vedānta-vākya) is recognized as the valid means for realizing the identity of Brahman and Ātman.
+[app.: States the Mīmāṁsā-Vedānta doctrine of svataḥ-prāmāṇya of Śabda (Śruti) in supersensuous reality.]
+
+[1.21] महावाक्यविचारप्रतिज्ञा — Promise to Explain the Logic of 'Tat Tvam Asi'
+अतो हि तत्त्वमस्यादिवेदवाक्यं प्रमाणतः ।
+ब्रह्मणोऽस्ति यया युक्त्या सास्माभिः संप्रकीर्त्यते ॥ २१ ॥
+@en: Therefore, the exact reasoning by which Vedic declarations like 'Tat Tvam Asi' function as an authoritative means of knowing Brahman is now clearly set forth by us.
+[app.: Transitions from tvam-padārtha-śodhana to Mahāvākya-vṛtti-vicāra (sāmānādhikaraṇya and bhāgalakṣaṇā).]
+
+[1.22] पदार्थशोधनप्राथम्यम् — Why Clarification of 'Tvam' Precedes Mahāvākya Contemplation
+शोधिते त्वंपदार्थे हि तत्त्वमस्यादि चिन्तितम् ।
+संभवेन्नान्यथा तस्माच्छोधनं कृतमादितः ॥ २२ ॥
+@en: Only when the meaning of the word 'Tvam' has been purified does reflection on 'Tat Tvam Asi' bear fruit—never otherwise. For that very reason, this purification was carried out first.
+[app.: Explains pedagogical sequencing in Advaita Sādhanā (padārtha-viveka before vākyārtha-bodha).]
+
+[1.23] त्वंपदस्य वाच्यार्थः — The Literal (Direct) Meaning of 'Tvam'
+देहेन्द्रियादिधर्मान्यः स्वात्मन्यारोपयन्मृषा ।
+कर्तृत्वाद्यभिमानी च वाच्यार्थस्त्वंपदस्य सः ॥ २३ ॥
+@en: He who falsely superimposes the attributes of the body, senses, and mind upon his own Self and identifies himself as a doer and enjoyer—that conditioned Jīva is the literal (direct) meaning (vācyārtha) of the word 'Tvam.'
+[app.: Defines tvam-pada-vācyārtha (the empirical ego qualified by adhyāsa).]
+
+[1.24] त्वंपदस्य लक्ष्यार्थः — The Implied (Secondary) Meaning of 'Tvam'
+देहेन्द्रियादिसाक्षी यस्तेभ्यो भाति विलक्षणः ।
+स्वयं बोधस्वरूपत्वाल्लक्ष्यार्थस्त्वंपदस्य सः ॥ २४ ॥
+@en: That Witness of the body, senses, and mind, which shines forth distinct from them all by virtue of being pure Awareness itself—that is the implied meaning (lakṣyārtha) of the word 'Tvam.'
+[app.: Defines tvam-pada-lakṣyārtha (Pratyag-abhinna Kūṭastha Sākṣī).]
+
+इति १. त्वंपदार्थशोधनम् (श्लोकाः १–२४) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Tat-Padārtha, Bhāgalakṣaṇā & Mahāvākya Synthesis ===
+## २. तत्पदार्थ-भागलक्षणा-महावाक्यविवेकः (श्लोकाः २५–५६)
+
+[2.1] तत्पदस्य लक्ष्यार्थः — The Implied Meaning of 'Tat'
+वेदान्तवाक्यसंवेद्यविश्वातीताक्षराद्वयम् ।
+विशुद्धं यत्स्वसंवेद्यं लक्ष्यार्थस्तत्पदस्य सः ॥ २५ ॥
+@en: That pure, self-luminous, imperishable, non-dual Reality transcending the universe, made known through the Vedāntic sentences—that is the implied meaning (lakṣyārtha) of the word 'Tat.'
+[app.: Defines tat-pada-lakṣyārtha (transcending the saguna/māyā-upādhi aspect of Īśvara).]
+
+[2.2] सामानाधिकरण्यसंबन्धः — Grammatical Apposition (Sāmānādhikaraṇya) Between 'Tat' and 'Tvam'
+सामानाधिकरण्यं हि पदयोस्तत्त्वमोर्द्वयोः ।
+संबन्धस्तेन वेदान्तैर्ब्रह्मैक्यं प्रतिपाद्यते ॥ २६ ॥
+@en: Between the two words 'Tat' and 'Tvam' stands the relation of grammatical co-referentiality (sāmānādhikaraṇya); by means of this relation the Upaniṣads establish the absolute oneness of Brahman.
+[app.: Introduces the classical three-tier Vedāntic method (Vākyārtha-vicāra via sāmānādhikaraṇya, viśeṣaṇa-viśeṣyatā, and lakṣya-lakṣaṇa-sambandha).]
+
+[2.3] सामानाधिकरण्यलक्षणम् — Classical Definition of Sāmānādhikaraṇya
+भिन्नप्रवृत्तिहेतुत्वे पदयोरेकवस्तुनि ।
+वृत्तित्वं यत्तथैवैक्यं विभक्त्यन्तकयोस्तयोः ॥ २७ ॥
+@en: When two words having different grounds of application (pravṛtti-nimitta) refer to one and the same reality and share the same case-ending—
+[app.: Sentence continues directly into v. 28; quotes Patañjali's Mahābhāṣya definition of sāmānādhikaraṇya.]
+
+[2.4] विशेषणविशेष्यभावः — Sāmānādhikaraṇya and Qualifier-Qualified Relation
+सामानाधिकरण्यं तत्संप्रदायिभिरीरितम् ।
+तथा पदार्थयोरेव विशेषणविशेष्यता ॥ २८ ॥
+@en: —that is called sāmānādhikaraṇya by the traditional preceptors. Likewise, between the two word-meanings themselves there obtains the relation of qualifier and qualified (viśeṣaṇa-viśeṣyatā).
+[app.: Completes the definition from v. 27 and introduces the second relation (cf. Vedāntasāra).]
+
+[2.5] विरोधापत्त्या लक्षणाप्रवेशः — Mutual Contradiction of Literal Meanings Necessitates Lakṣaṇā
+अयं सः सोऽयमितिवत्संबन्धो भवति द्वयोः ।
+प्रत्यक्त्वं सद्वितीयत्वं परोक्षत्वं च पूर्णता ॥ २९ ॥
+@en: The connection between the two terms resembles 'This is that' or 'That is this.' Yet on the literal plane there appear inward-limitation and duality (in 'Tvam'), and remoteness and infinite fullness (in 'Tat')—
+[app.: Sets up the conflict of incompatible qualifiers (parāmarśa-virodha) completed in v. 30.]
+
+[2.6] लक्ष्यलक्षणसंबन्धः — The Relation of Implied Reality and Implicative Sign
+परस्परविरुद्धं स्यात्ततो भवति लक्षणा ।
+लक्ष्यलक्षणसंबन्धः पदार्थप्रत्यगात्मनोः ॥ ३० ॥
+@en: —which are mutually contradictory; therefore, secondary implication (lakṣaṇā) must operate. Thus arises the third relation, that of implied Reality and implicative terms (lakṣya-lakṣaṇa-sambandha), between the word-meanings and the Inmost Self.
+[app.: Completes the triad of relations in Mahāvākya-vyākhyā (Sāmānādhikaraṇya, Viśeṣaṇa-viśeṣyabhāva, and Lakṣya-lakṣaṇa-sambandha).]
+
+[2.7] लक्षणालक्षणम् — Definition of Lakṣaṇā (Secondary Implication)
+मानान्तरोपरोधाच्च मुख्यार्थस्यापरिग्रहे ।
+मुख्यार्थस्याविनाभूते प्रवृत्तिर्लक्षणोच्यते ॥ ३१ ॥
+@en: When the primary literal meaning cannot be accepted due to conflict with another valid means of knowledge (or syntactic incompatibility), the word's shift to a meaning invariably connected with the literal sense is called lakṣaṇā.
+[app.: Standard Nyāya-Vedānta definition of lakṣaṇā (śakya-sambandha / mukhyārtha-bādha).]
+
+[2.8] लक्षणात्रैविध्यम् — Three Kinds of Lakṣaṇā
+त्रिविधा लक्षणा ज्ञेया जहत्यजहती तथा ।
+अन्योभयात्मिका ज्ञेया तत्राद्या नैव संभवेत् ॥ ३२ ॥
+@en: Lakṣaṇā should be known as threefold: exclusive (jahatī), inclusive (ajahatī), and the third combining both (bhāga-lakṣaṇā). Among these, the first cannot apply here.
+[app.: Enumerates the three classical varieties of lakṣaṇā prior to testing each on 'Tat Tvam Asi'.]
+
+[2.9] जहल्लक्षणोदाहरणम् — Exclusive Implication (Jahatī Lakṣaṇā): 'A Village on the Gaṅgā'
+वाच्यार्थमखिलं त्यक्त्वा वृत्तिः स्याद्या तदन्विते ।
+गङ्गायां घोष इतिवज्जहती लक्षणा हि सा ॥ ३३ ॥
+@en: When a word completely abandons its literal sense and signifies something related to it—as in 'a cowherd village on the Gaṅgā' (meaning on the bank)—that is exclusive implication (jahatī lakṣaṇā).
+[app.: Classic Sanskrit semantic example of jahallakṣaṇā.]
+
+[2.10] तत्त्वमस्यत्र जहत्यसंभवः — Why Jahatī Lakṣaṇā Cannot Apply to 'Tat Tvam Asi'
+वाच्यार्थस्यैकदेशस्य प्रकृते त्याग इष्यते ।
+जहती संभवेन्नैव संप्रदायविरोधतः ॥ ३४ ॥
+@en: In the present Mahāvākya, the abandonment of only a part of the literal meaning is desired (not the Consciousness aspect itself); hence jahatī lakṣaṇā is impossible, being contrary to the Advaita tradition.
+[app.: Explains why total rejection of vācyārtha would contradict the retention of pure Consciousness.]
+
+[2.11] अजहल्लक्षणोदाहरणम् — Inclusive Implication (Ajahatī Lakṣaṇā): 'The Red Runs'
+वाच्यार्थमपरित्यज्य वृत्तिरन्यार्थके तु या ।
+कथितेयमजहती शोणोऽयं धावतीतिवत् ॥ ३५ ॥
+@en: When a word does not abandon its literal meaning at all while indicating another connected object—as in 'the red is running' (meaning the red horse)—that is termed inclusive implication (ajahatī lakṣaṇā).
+[app.: Standard example of ajahallakṣaṇā (śoṇo dhāvati).]
+
+[2.12] अत्राजहत्यसंभवः — Why Ajahatī Lakṣaṇā Fails Here Too
+न संभवति साप्यत्र वाच्यार्थेऽतिविरोधतः ।
+विरोधांशपरित्यागो दृश्यते प्रकृते यतः ॥ ३६ ॥
+@en: That inclusive implication too is impossible here because of the stark contradiction in the literal meanings; in the present case, the contradictory aspects must necessarily be relinquished.
+[app.: Completes the elimination of the first two lakṣaṇās.]
+
+[2.13] भागलक्षणास्वरूपम् — Definition of Part-Abandoning Implication (Bhāgalakṣaṇā)
+वाच्यार्थस्यैकदेशं च परित्यज्यैकदेशकम् ।
+या बोधयति सा ज्ञेया तृतीया भागलक्षणा ॥ ३७ ॥
+@en: That third mode of implication which discards one part of the literal meaning while conveying the remaining non-contradictory part is to be known as bhāgalakṣaṇā (part-retaining implication).
+[app.: Also widely known in Advaita as jahad-ajahal-lakṣaṇā or bhāgatyāga-lakṣaṇā.]
+
+[2.14] सोऽयं विप्रदृष्टान्तः — Example of 'This Is That Brāhmaṇa' (So 'yaṁ Vipraḥ)
+सोऽयं विप्र इदं वाक्यं बोधयत्यादितस्तथा ।
+तत्कालत्वविशिष्टं च तथैतत्कालसंयुतम् ॥ ३८ ॥
+@en: Just as the sentence 'This is that Brāhmaṇa' initially presents a person qualified by 'that' past time and place as well as joined with 'this' present time and place—
+[app.: Classic Vedāntic recognition statement ('so 'yaṁ Devadattaḥ' / 'so 'yaṁ vipraḥ'), continued in v. 39.]
+
+[2.15] विरोधांशत्यागेन पिण्डैक्यबोधः — Dropping Conflicting Time-Place Qualifiers Reveals the Identical Person
+अतस्तयोर्विरुद्धं तत्तत्कालत्वादिधर्मकम् ।
+त्यक्त्वा वाक्यं यथा विप्रपिण्डं बोधयतीरितम् ॥ ३९ ॥
+@en: —therefore, discarding the mutually contradictory attributes of 'that time' and 'this time,' the sentence conveys the identical individual Brāhmaṇa himself, as traditionally explained—
+[app.: Syntactically links to v. 40 ('tathaiva prakṛte...').]
+
+[2.16] त्वंपदविरुद्धांशपरित्यागः — Discarding the Limiting Jīva-Attributes from 'Tvam'
+तथैव प्रकृते तत्त्वमसीत्यत्र श्रुतौ शृणु ।
+प्रत्यक्त्वादीन्परित्यज्य जीवधर्मांस्त्वमः पदात् ॥ ४० ॥
+@en: —in the very same way, listen to how this works in the Śruti 'Tat Tvam Asi': setting aside from the word 'Tvam' the limiting attributes of the Jīva such as inward-limitation and finitude—
+[app.: Applies bhāgalakṣaṇā first to the 'Tvam' pole, completed with 'Tat' in v. 41.]
+
+[2.17] तत्पदविरुद्धांशत्यागेन शुद्धब्रह्मबोधः — Discarding Indirectness & Conditioning from 'Tat' Reveals Pure Non-Dual Consciousness
+सर्वज्ञत्वपरोक्षादीन्परित्यज्य ततः पदात् ।
+शुद्धं कूटस्थमद्वैतं बोधयत्यादरात्परम् ॥ ४१ ॥
+@en: —and setting aside from the word 'Tat' the attributes of omniscience, creatorhood, and remoteness, the Śruti lovingly reveals the Pure, Immutable, Non-Dual Supreme Consciousness.
+[app.: Culmination of the Mahāvākya-lakṣaṇā exposition.]
+
+[2.18] ऐक्यावबोधेन दृढज्ञानम् — Firm Knowledge Born of Realizing the Identity of 'Tat' and 'Tvam'
+तत्त्वमोः पदयोरैक्यमेव तत्त्वमसीत्यलम् ।
+इत्थमैक्यावबोधेन सम्यग्ज्ञानं दृढं नयैः ॥ ४२ ॥
+@en: The entire import of 'Tat Tvam Asi' is verily the oneness of 'Tat' and 'Tvam.' Thus, through comprehending this identity by valid Vedāntic reasoning, right knowledge becomes unshakably firm.
+[app.: Marks the transition from logical analysis to lived realization.]
+
+[2.19] शोकतरणम् — Knowing 'I Am Brahman' Crosses Beyond All Sorrow
+अहं ब्रह्मेति विज्ञानं यस्य शोकं तरत्यसौ ।
+आत्मा प्रकाशमानोऽपि महावाक्यैस्तथैकता ॥ ४३ ॥
+@en: He who possesses the direct realization 'I am Brahman' crosses beyond all sorrow. Yet even though the Self is ever self-shining and this unity is taught by the Mahāvākyas—
+[app.: Echoes Chāndogya Upaniṣad 7.1.3 ('tarati śokam ātmavit'). Sentence continues into v. 44.]
+
+[2.20] श्रीगुरोः करुणापेक्षा — Direct Realization Is Impossible Without the Guru's Grace
+तत्त्वमोर्बोध्यतेऽथापि पौर्वापर्यानुसारतः ।
+तथापि शक्यते नैव श्रीगुरोः करुणां विना ॥ ४४ ॥
+@en: —and although the oneness of 'Tat' and 'Tvam' is explained according to textual context and sequence, still it can never be directly realized without the grace of the noble Guru—
+[app.: Syntactically linked to v. 45 ('aparokṣayituṁ loke...').]
+
+[2.21] अन्तःकरणसंशुद्धौ ज्ञानोदयः — Self-Knowledge Dawns Upon Purification of the Mind
+अपरोक्षयितुं लोके मूढैः पण्डितमानिभिः ।
+अन्तःकरणसंशुद्धौ स्वयं ज्ञानं प्रकाशते ॥ ४५ ॥
+@en: —by deluded people who merely pride themselves on scholarship. When the inner instrument (mind) is purified, direct Self-knowledge shines forth of its own accord.
+[app.: Completes the sentence from vv. 43–44.]
+
+[2.22] आचार्यवान्पुरुषो वेद — Śruti Authority for the Necessity of a Teacher
+वेदवाक्यैरतः किं स्याद्गुरुणेति न सांप्रतम् ।
+आचार्यवान्पुरुषो हि वेदेत्येवं श्रुतिर्जगौ ॥ ४६ ॥
+@en: Therefore, it is improper to say, 'What need is there of a Guru when we have the Vedic texts?' For the Śruti itself proclaims: 'Only one who has an Ācārya truly knows.'
+[app.: Directly cites Chāndogya Upaniṣad 6.14.2 ('ācāryavān puruṣo veda'), preparing the Gandhāra parable in vv. 57–73.]
+
+[2.23] गुरोरेव बोधकत्वम् — In Beginningless Saṁsāra, the Guru Alone Awakens
+अनादाविह संसारे बोधको गुरुरेव हि ।
+अतो ब्रह्मात्मवस्त्वैक्यं ज्ञात्वा दृश्यमसत्तया ॥ ४७ ॥
+@en: In this beginningless cycle of transmigration, the Guru alone is the awakener. Therefore, recognizing the perceived universe as unreal and knowing the oneness of Brahman and Ātman—
+[app.: Syntactically runs into v. 48 ('advaite brahmaṇi stheyam...').]
+
+[2.24] अद्वैतब्रह्मनिष्ठा — Abiding Ever in Non-Dual Brahman-Consciousness
+अद्वैते ब्रह्मणि स्थेयं प्रत्यग्ब्रह्मात्मना सदा ।
+तत्प्रत्यक्षात्परिज्ञातमद्वैतब्रह्मचिद्धनम् ॥ ४८ ॥
+@en: —one should ever abide in non-dual Brahman as one's own Inmost Self. That non-dual Brahman, a compact mass of Consciousness directly realized—
+[app.: Connects to v. 49.]
+
+[2.25] वेदान्ततात्पर्यम् — Vedānta Teaches Non-Dual Bliss, Not Inert Duality
+प्रतिपाद्यं तदेवात्र वेदान्तैर्न द्वयं जडम् ।
+सुखरूपं चिदद्वैतं दुःखरूपमसज्जडम् ॥ ४९ ॥
+@en: —that alone is the purport taught by the Upaniṣads, never inert duality. Non-dual Consciousness is of the nature of Bliss, whereas the insentient and unreal (duality) is of the nature of sorrow.
+[app.: Contrasts sat-cit-ānanda non-duality with jaḍa-asat-duḥkha duality.]
+
+[2.26] अद्वैतसत्यत्वनिश्चयः — Know Non-Duality Alone as Real, Duality as Always Unreal
+वेदान्तैस्तद्द्वयं सम्यङ्निर्णीतं वस्तुतो नयात् ।
+अद्वैतमेव सत्यं त्वं विद्धि द्वैतमसत्सदा ॥ ५० ॥
+@en: The Upaniṣads have thoroughly determined both of these through sound reasoning as to their true reality: know non-duality alone to be Real, and know duality to be forever unreal.
+[app.: Summarizes the central Advaitic ontological verdict.]
+
+[2.27] शुक्तिरूप्यदृष्टान्तः — The Universe Appears in the Self Like Silver in Mother-of-Pearl
+शुद्धे कथमशुद्धः स्याद्दृश्यं मायामयं ततः ।
+शुक्तौ रूप्यं मृषा यद्वत्तथा विश्वं परात्मनि ॥ ५१ ॥
+@en: How could impurity exist in the Pure One? Therefore the entire perceived universe is a product of Māyā: just as silver appears illusorily in mother-of-pearl, so does the universe appear in the Supreme Self.
+[app.: Employs the classical śukti-rajata (shell-silver) vivarta illustration.]
+
+[2.28] द्वैतस्य सदसद्विलक्षणत्वम् — Duality Is Neither Purely Real Nor Totally Non-Existent
+विद्यते न स्वतः सत्त्वं नासतः सत्त्वमस्ति वा ।
+बाध्यत्वान्नैव सद्द्वैतं नासत्प्रत्यक्षभानतः ॥ ५२ ॥
+@en: Duality possesses no intrinsic reality of its own, nor can absolute non-existence acquire real being; being subject to sublation, duality is not truly existent (sat), yet being directly perceived, it is not utterly non-existent (asat) either.
+[app.: Articulates the hallmark Advaitic criterion of mithyātva (sadasad-vilakṣaṇatva), completed in v. 53.]
+
+[2.29] अनिर्वाच्यत्वम् सृष्टिप्रवेशश्रुतिश्च — Inexplicable Appearance & The Supreme Creator Who Entered as the Jīva
+सदसन्न विरुद्धत्वादतोऽनिर्वाच्यमेव तत् ।
+यः पूर्वमेक एवासीत्सृष्ट्वा पश्चादिदं जगत् ॥ ५३ ॥
+@en: Nor can it be both existent and non-existent together, as that is self-contradictory; hence it is wholly inexplicable (anirvācya). He who existed as the One alone in the beginning, having subsequently projected this universe—
+[app.: Alludes to Chāndogya 6.2.1 and Taittirīya 2.6.1 ('tat sṛṣṭvā tad evānuprāviśat'), continued in v. 54.]
+
+[2.30] जीवरूपप्रवेशः — That Very Creator Who Entered as Jīva Is Yourself
+प्रविष्टो जीवरूपेण स एवात्मा भवान्परः ।
+सच्चिदानन्द एव त्वं विस्मृत्यात्मतया परम् ॥ ५४ ॥
+@en: —and entered into it in the form of the Jīva—that very Supreme Self are you! You are verily Existence-Consciousness-Bliss (Saccidānanda), though having forgotten the Supreme as your own true Self—
+[app.: Connects directly with v. 55.]
+
+[2.31] स्वाराज्यप्राप्तिः — Awakening to Self-Sovereignty
+जीवभावमनुप्राप्तः स एवात्मासि बोधतः ।
+अद्वयानन्दचिन्मात्रः शुद्धः साम्राज्यमागतः ॥ ५५ ॥
+@en: —you fell into the notion of being an individual Jīva; yet upon awakening, you are that very Self—pure, non-dual Bliss and Consciousness alone, restored to your spiritual sovereignty.
+[app.: Alludes to Chāndogya 7.25.2 ('sa svarāḍ bhavati') and the return to sovereignty celebrated in the parable below.]
+
+[2.32] कर्तृत्वादिविचारप्रस्तावः — Examining the True Nature of Agency and Experience Superimposed on Brahman
+कर्तृत्वादीनि यान्यासंस्त्वयि ब्रह्माद्वये परे ।
+तानीदानीं विचार्य त्वं किंस्वरूपाणि वस्तुतः ॥ ५६ ॥
+@en: Investigate now what the true nature actually is of those states of doership and enjoyment that seemed to appear in you, the Supreme Non-Dual Brahman.
+[app.: Introduces the extended Chāndogya 6.14 parable of the man from Gandhāra.]
+
+इति २. तत्पदार्थ-भागलक्षणा-महावाक्यविवेकः (श्लोकाः २५–५६) समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: The Parable of Gandhāra, Ajātivāda & Jīvanmukti ===
+## ३. गान्धारदृष्टान्त-जीवन्मुक्ति-निष्ठा (श्लोकाः ५७–८७)
+
+[3.1] गान्धारदेशीयवृत्तान्तः — The Vedic Parable of the Nobleman from Gandhāra
+अत्रैव शृणु वृत्तान्तमपूर्वं श्रुतिभाषितम् ।
+कश्चिद्गान्धारदेशीयो महारत्नविभूषितः ॥ ५७ ॥
+@en: Listen right here to the wondrous parable spoken by the Śruti (Chāndogya Upaniṣad): There was a certain resident of the land of Gandhāra, richly adorned with priceless jewels—
+[app.: Retells Chāndogya Upaniṣad 6.14.1–2 across vv. 57–73.]
+
+[3.2] प्रमादनिद्रायां चौरप्रवेशः — Asleep and Unheeding at Home, Set Upon by Thieves
+स्वगृहे स्वाङ्गणे सुप्तः प्रमत्तः सन्कदाचन ।
+रात्रौ चौरः समागत्य भूषणानां प्रलोभितः ॥ ५८ ॥
+@en: —who once lay asleep and off-guard in the courtyard of his own home. At night, thieves lured by his ornaments came upon him—
+[app.: Continues the Gandhāra narrative (vv. 57–63 form the narrative sequence).]
+
+[3.3] बन्धनं हरणं च — Robbed, Blindfolded, Bound Hand and Foot, and Carried Off
+बद्ध्वा देशान्तरं चौरैर्नीतः सन्गहने वने ।
+भूषणान्यपहृत्यापि बद्धाक्षकरपादकः ॥ ५९ ॥
+@en: —bound him, carried him far away to another land into a dense forest, stripped him of all his ornaments, and tied his eyes, hands, and feet—
+[app.: Corrects OCR artifact 'पह्मत्यापि' to 'पहृत्यापि' (having snatched away).]
+
+[3.4] भयानकारण्यनिक्षेपः — Cast into a Wilderness Filled with Thorns, Scorpions, and Beasts
+निक्षिप्तो विपिनेऽतीव कुशकण्टकवृश्चिकैः ।
+व्यालव्याघ्रादिभिश्चैव संकुले तरुसंकटे ॥ ६० ॥
+@en: —and abandoned him in an impenetrable thicket of a forest teeming with sharp kuśa-grass, thorns, scorpions, serpents, and tigers—
+[app.: Vivid elaboration of Chāndogya's 'araṇye' (wilderness of saṁsāra).]
+
+[3.5] अरण्ये भयार्तता — Terrified by Wild Beasts and Cut by Stones and Thorns
+व्यालादिदुष्टसत्त्वेभ्यो महारण्ये भयातुरः ।
+शिलाकण्टकदर्भाद्यैर्देहस्य प्रतिकूलकैः ॥ ६१ ॥
+@en: —stricken with terror by fierce beasts in the great forest, and wounded by jagged stones, thorns, and sharp blades of grass hostile to the body—
+[app.: Continues directly into v. 62.]
+
+[3.6] क्षुत्तृडादिभिः पीडा — Writhing in Pain from Hunger, Thirst, Heat, and Wind
+क्रियमाणे विलुठने विशीर्णाङ्गोऽसमर्थकः ।
+क्षुत्तृडातपवाय्वग्न्यादिभिस्तप्तोऽतितापकैः ॥ ६२ ॥
+@en: —his limbs bruised and broken as he rolled helplessly upon the ground, scorched by tormenting hunger, thirst, blazing sun, wind, and forest heat—
+[app.: Symbolizes the threefold tāpa (ādhyātmika, ādhibhautika, ādhidaivika) in saṁsāra.]
+
+[3.7] आक्रन्दनम् — Crying Out Helplessly for Release and a Way Home
+बन्धमुक्तौ तथा देशप्राप्तावेव सुदुःखधीः ।
+ददृशे कंचिदाक्रोशन्नैकं तत्रैव तस्थिवान् ॥ ६३ ॥
+@en: —grieving bitterly over how to be freed from his bonds and reach his homeland again, he cried aloud; seeing no rescuer nearby, he remained stranded right there.
+[app.: Parallels Chāndogya 6.14.1: 'so 'bhinaddhākṣa ānīya...', 'ākrośet...'.]
+
+[3.8] दृष्टान्तार्थाध्यारोपः — Spiritual Meaning of the Thieves: Desire, Anger, and Body-Identification
+तथा रागादिभिर्वर्गैः शत्रुभिर्दुःखदायिभिः ।
+चौरैर्देहाभिमानाद्यैः स्वानन्दधनहारिभिः ॥ ६४ ॥
+@en: Even so are you beset by the sorrow-bringing inner enemies—passion, anger, and their host—and by thieves such as identification with the body, who rob you of the treasure of your own innate Bliss—
+[app.: Begins the allegorical decoding of the parable (dārṣṭāntika) spanning vv. 64–70.]
+
+[3.9] अज्ञाननिद्रायां बन्धनम् — Bound Fast by Craving and Feverish Desires in the Sleep of Ignorance
+ब्रह्मानन्दे प्रमत्तः स्वाज्ञाननिद्रावशीकृतः ।
+बद्धस्त्वं बन्धनैर्भोगतृष्णाज्वरादिभिर्दृढम् ॥ ६५ ॥
+@en: —heedless of the Bliss of Brahman and overcome by the sleep of self-ignorance, you have been tightly bound by the fetters of sensory craving and the fever of desires—
+[app.: Continues directly into v. 66.]
+
+[3.10] संसारारण्यप्राप्तिः — Carried Far Away into the Forest of Transmigratory Bodies
+अद्वयानन्दरूपात्त्वां प्रच्याव्यातीव धूर्तकैः ।
+दूरनीतोऽसि देहेषु संसारारण्यभूमिषु ॥ ६६ ॥
+@en: —torn away from your home of non-dual Bliss by those cunning rogues, you have been carried far off into embodied existences amid the wilderness of saṁsāra—
+[app.: Continues into v. 67.]
+
+[3.11] शरीरत्रययोनिभ्रमणम् — Cast into the Three Bodies and Countless Wombs of Karma
+सर्वदुःखनिदानेषु शरीरादित्रयेषु च ।
+नानायोनिषु कर्मान्धवासनानिर्मितासु च ॥ ६७ ॥
+@en: —into the three bodies (gross, subtle, and causal), which are the source of all suffering, and into countless wombs fashioned by blind karmic impressions—
+[app.: Continues into v. 68.]
+
+[3.12] अनादिदुःखानुभवः — Blinded to Inner Bliss, Experiencing Suffering Since Beginningless Time
+प्रवेशितोऽसि सृष्टोऽसि बद्धः स्वानन्ददृष्टितः ।
+अनादिकालमारभ्य दुःखं चानुभवन्सदा ॥ ६८ ॥
+@en: —there you have been cast and brought forth, blindfolded from perceiving your own innate Bliss, endlessly experiencing sorrow from beginningless time—
+[app.: Continues into v. 69.]
+
+[3.13] जन्ममृत्युजरापरम्परा — Endlessly Grieving Through Birth, Death, Old Age, and Hells
+जन्ममृत्युजरादोषनरकादिपरम्पराम् ।
+निरन्तरं विषण्णोऽनुभवन्नत्यन्तशोकवान् ॥ ६९ ॥
+@en: —ceaselessly undergoing the succession of birth, death, old age, afflictions, and realms of torment, despondent and overwhelmed with grief—
+[app.: Continues into v. 70.]
+
+[3.14] सत्योपायालाभः — Ignorant of the True Means to Escape Ignorance and Regain Innate Bliss
+अविद्याभूतबन्धस्य निवृत्तौ दुःखदस्य च ।
+स्वरूपानन्दसंप्राप्तौ सत्योपायं न लब्धवान् ॥ ७० ॥
+@en: —you found no true remedy for ending this sorrow-laden bondage born of ignorance or for regaining the Bliss of your own true nature.
+[app.: Concludes the spiritual parallel of the stranded state.]
+
+[3.15] दयालुपान्थेन बन्धमोचनम् — Rescued at Last by Compassionate Wayfarers
+यथा गान्धारदेशीयश्चिरं दैवाद्दयालुभिः ।
+कैश्चित्पान्थैः परिप्राप्तैर्मुक्तदृष्ट्यादिबन्धनः ॥ ७१ ॥
+@en: Just as the man from Gandhāra, after long suffering, was by good fortune chanced upon by compassionate travelers who untied the blindfold from his eyes and loosed his bonds—
+[app.: Manuscript prints 'मुक्तदृष्ट¬ादिबन्धनः', resolved as 'मुक्तदृष्ट्यादिबन्धनः' (freed from the bindings on his eyes, hands, and feet).]
+
+[3.16] स्वगृहपन्थाः — Following the Wise Guidance Step by Step Along the Road
+सः स्वस्थैरुपदिष्टश्च पण्डितो निश्चितात्मकः ।
+ग्रामाद्ग्रामान्तरं गच्छेन्मेधावी मार्गतत्परः ॥ ७२ ॥
+@en: —and being instructed by those clear-sighted guides, if he is wise, resolute, intelligent, and intent upon the path, he travels onward from village to village—
+[app.: Directly echoes Chāndogya Upaniṣad 6.14.2 ('sa grāmād grāmaṁ pṛcchan paṇḍito medhāvī gāndhārān evopasampadyeta').]
+
+[3.17] स्वगृहप्रत्यागमनम् — Reaching Gandhāra and Resting in Joy Among Loved Ones
+गत्वा गान्धारदेशं स स्वगृहं प्राप्य पूर्ववत् ।
+बान्धवैः संपरिष्वक्तः सुखी भूत्वा स्थितोऽभवत् ॥ ७३ ॥
+@en: —and having reached the land of Gandhāra and regained his own home as before, embraced by his kinsfolk, he dwelt in peace and happiness.
+[app.: Concludes the return-home phase of the parable.]
+
+[3.18] साधकस्य सन्मार्गप्राप्तिः — Likewise, You Have Turned to the Auspicious Path After Many Births
+त्वमप्येवमनेकेषु दुःखदायिषु जन्मसु ।
+भ्रान्तो दैवाच्छुभे मार्गे जातश्रद्धः सुकर्मकृत् ॥ ७४ ॥
+@en: In the same way, after wandering through countless sorrowful births, you too—by providence—have developed faith in the auspicious path, performed noble deeds—
+[app.: Applies the rescue to the actual disciple before the Guru (vv. 74–77).]
+
+[3.19] ब्रह्मविद्गुरुलाभः — Attaining a True Brahma-Knower Guru by Divine Grace
+वर्णाश्रमाचारपरोऽवाप्तपुण्यमहोदयः ।
+ईश्वरानुग्रहाल्लब्धो ब्रह्मविद्गुरुसत्तमः ॥ ७५ ॥
+@en: —devoted to dharmic conduct, having gathered abundant spiritual merit, you have by the grace of the Lord attained the best of Gurus, a knower of Brahman—
+[app.: Emphasizes Īśvarānugraha and varṇāśramācāra as preparatory purification (cittaśuddhi).]
+
+[3.20] संन्यासः ब्रह्मोपदेशश्च — Entering Renunciation and Receiving Initiation into Brahman
+विधिवत्कृतसंन्यासो विवेकादियुतः सुधीः ।
+प्राप्तो ब्रह्मोपदेशोऽद्य वैराग्याभ्यासतः परम् ॥ ७६ ॥
+@en: —having duly entered renunciation, endowed with discrimination and the fourfold qualifications, and practiced dispassion, you of pure intellect have today received instruction in Brahman—
+[app.: Notes Sādhana-catuṣṭaya (viveka, vairāgya, etc.) and Brahmopadeśa.]
+
+[3.21] निदिध्यासनसंपन्नस्य परमपदप्राप्तिः — Attaining the Supreme State Through Inquiry and Contemplation
+पण्डितस्तत्र मेधावी युक्त्या वस्तु विचारयन् ।
+निदिध्यासनसंपन्नः प्राप्तो हि त्वं परं पदम् ॥ ७७ ॥
+@en: —and like that wise, perceptive traveler, inquiring into the Truth with reason and perfected in profound contemplation (nididhyāsana), you have indeed attained the Supreme Abode.
+[app.: Draws the final parallel to Chāndogya's 'paṇḍito medhāvī'.]
+
+[3.22] आचार्योपदेशनिर्वहणम् — Apply Yourself Earnestly to the Science Taught by the Teacher
+अतो ब्रह्मात्मविज्ञानमुपदिष्टं यथाविधि ।
+मयाचार्येण ते धीर सम्यक्तत्र प्रयत्नवान् ॥ ७८ ॥
+@en: Therefore, O steadfast seeker, the direct science of Brahman and Ātman has been duly imparted to you by me, your teacher. Exert yourself wholeheartedly therein—
+[app.: Continues into v. 79.]
+
+[3.23] निःसंशयस्य स्वैरविचरणम् — Move Freely Without Doubts, Dualities, or Craving
+भूत्वा विमुक्तबन्धस्त्वं छिन्नद्वैतात्मसंशयः ।
+निर्द्वन्द्वो निःस्पृहो भूत्वा विचरस्व यथासुखम् ॥ ७९ ॥
+@en: —freed from all bondage, with every doubt concerning duality and the Self severed, free from pairs of opposites and free from craving, roam at ease in happiness!
+[app.: Corrects transcript 'निद्र्वन्द्वो' to 'निर्द्वन्द्वो'.]
+
+[3.24] नित्यमुक्तस्वभावत्वम् — Bondage and Liberation Are Only Imagined Upon Your Ever-Free Nature
+वस्तुतो निष्प्रपञ्चोऽसि नित्यमुक्तः स्वभावतः ।
+न ते बन्धविमोक्षौ स्तः कल्पितौ तौ यतस्त्वयि ॥ ८० ॥
+@en: In truth, you are utterly devoid of cosmic illusion and eternally free by nature. Neither bondage nor liberation truly belongs to you, since both are merely imagined upon you.
+[app.: Prepares the famous Ajātivāda declaration in v. 81.]
+
+[3.25] अजातिवादपरमार्थः — Neither Dissolution Nor Origination: The Supreme Truth
+न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।
+न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥ ८१ ॥
+@en: There is neither dissolution nor origination, neither anyone bound nor anyone striving, neither seeker of liberation nor one liberated—this indeed is the Ultimate Truth.
+[app.: Direct quotation of Gauḍapādīya Kārikā 2.32 (also found in Vivekacūḍāmaṇi v. 574 and Amṛtabindu Upaniṣad 10).]
+
+[3.26] श्रुतिसिद्धान्तनिदिध्यासनम् — Contemplate This Essence of Vedānta Until Direct Vision
+श्रुतिसिद्धान्तसारोऽयं तथैव त्वं स्वया धिया ।
+संविचार्य निदिध्यास्य निजानन्दात्मकं परम् ॥ ८२ ॥
+@en: This is the quintessence of the Upaniṣadic conclusion. Reflecting deeply upon it with your own intellect and contemplating that Supreme Reality whose essence is your own Bliss—
+[app.: Continues into v. 83.]
+
+[3.27] जीवन्मुक्तिशान्तिः — Realizing the Imperishable Brahman, Rest in Peace While Living
+साक्षात्कृत्वा परिच्छिन्नाद्वैतब्रह्माक्षरं स्वयम् ।
+जीवन्नेव विनिर्मुक्तो विश्रान्तः शान्तिमाश्रय ॥ ८३ ॥
+@en: —having directly realized for yourself the limitless, non-dual, imperishable Brahman, liberated even while living, rest in supreme Peace!
+[app.: Manuscript reads 'साक्षात्कृत्वा परिच्छिन्नाद्वैत...' (an elided sandhi for 'अपरिच्छिन्न' = unconditioned/limitless, or variant 'परं चिन्मात्रमद्वैत...').]
+
+[3.28] वेदान्तविचारो गुरुवन्दनं च — Ever Reflect on Vedānta and Revere the Guru
+विचारणीया वेदान्ता वन्दनीयो गुरुः सदा ।
+गुरूणां वचनं पथ्यं दर्शनं सेवनं नृणाम् ॥ ८४ ॥
+@en: The Upaniṣads are always to be reflected upon, and the Guru is ever to be revered; the words, sight, and service of the Gurus are wholesome medicine for human beings.
+[app.: Begins the closing ethical-devotional tribute to Guru-bhakti (vv. 84–87).]
+
+[3.29] गुरोः साक्षाद्ब्रह्मत्वम् — The Guru Is Brahman Manifest, Never to Be Displeased
+गुरुर्ब्रह्म स्वयं साक्षात्सेव्यो वन्द्यो मुमुक्षुभिः ।
+नोद्वेजनीय एवायं कृतज्ञेन विवेकिना ॥ ८५ ॥
+@en: The Guru is verily Brahman in person, worthy of service and worship by all seekers of liberation; never should he be caused distress by a grateful and discriminating disciple.
+[app.: Reinforces Śvetāśvatara Upaniṣad 6.23 ('yasya deve parā bhaktir yathā deve tathā gurau').]
+
+[3.30] आजीवनं गुरुश्रुतिपूजनम् — Throughout Life Honor Vedānta, the Guru, and Īśvara
+यावदायुस्त्वया वन्द्यो वेदान्तो गुरुरीश्वरः ।
+मनसा कर्मणा वाचा श्रुतिरेवैष निश्चयः ॥ ८६ ॥
+@en: As long as life lasts, revere Vedānta, the Guru, and the Lord in thought, deed, and speech—this indeed is the settled verdict of the Śruti.
+[app.: Unifies reverence for scripture (Vedānta), teacher (Guru), and Supreme Lord (Īśvara).]
+
+[3.31] भावाद्वैतं न तु क्रियाद्वैतम् — Ever Practice Non-Duality in Attitude, Never in Action Toward the Guru
+भावाद्वैतं सदा कुर्यात्क्रियाद्वैतं न कर्हिचित् ।
+अद्वैतं त्रिषु लोकेषु नाद्वैतं गुरुणा सह ॥ ८७ ॥
+
+॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ तत्त्वोपदेशः संपूर्णः ॥
+@en: Always cultivate non-duality in inner conviction (bhāvādvaita), never non-duality in outward conduct (kriyādvaita); practice non-duality throughout the three worlds, yet never presume non-duality (disrespectful familiarity) with one's Guru.  [Colophon:] Thus concludes the Tattvopadeśaḥ, composed by Śrīmacchaṅkara Bhagavān, the Paramahaṁsa Parivrājakācārya and disciple of Śrī Govinda Bhagavatpūjyapāda.
+[app.: Closes with the celebrated Advaita maxim distinguishing internal non-dual realization (bhāvādvaita) from ethical and reverential propriety (kriyādvaita / Guru-bhakti), followed by the traditional colophon.]
+
+इति ३. गान्धारदृष्टान्त-जीवन्मुक्ति-निष्ठा (श्लोकाः ५७–८७) समाप्तम् ॥ 3 ॥

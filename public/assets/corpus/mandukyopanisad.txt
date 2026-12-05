@@ -1,0 +1,1384 @@
+# Māṇḍūkyopaniṣad & Kārikā
+# Title: Māṇḍūkyopaniṣad & Gauḍapāda Kārikā (माण्डूक्योपनिषत् सकारिका / अथर्ववेदीया)
+# Author: Atharvaveda (Śruti Mūla) & Bhagavān Gauḍapādācārya (Kārikā)
+# Date: Vedic Antiquity & c. 6th-7th Century CE
+# Tradition: Vedic Śruti & Advaita Vedānta Fountainhead
+# Edition: Vedāntatattvam Critical Digital Corpus (id:mandukyopanisad)
+
+=== CHAPTER 1: Māṇḍūkyopaniṣad (Mūla Śruti): The Four Pādas of Ātman and the Fourfold Praṇava ===
+## माण्डूक्योपनिषत् (मूलश्रुतिः — आत्मचतुष्पात्प्रणवतत्त्वम्)
+
+[1] The Syllable OM as the Cosmic Whole Across Past, Present, Future, and Eternity
+ओमित्येतदक्षरमिदं सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्वमोङ्कार एव ।
+यच्चान्यत्त्रिकालातीतं तदप्योङ्कार एव ॥ १ ॥
+@en: OM—this imperishable syllable is all this. A clear exposition of it follows: all that is past, present, and future is verily OM alone; and whatever else transcends the threefold division of time, that too is verily OM alone.
+[app.: Śaṅkara notes that words and their meanings are inextricably unified; since OM is the supreme sound-symbol (vācaka) of Brahman (vācya), meditating on OM encompasses the entirety of empirical manifestation and timeless reality.]
+
+[2] The Mahāvākya: All This is Brahman, This Ātman is Brahman, Having Four Quarters
+सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म सोऽयमात्मा चतुष्पात् ॥ २ ॥
+@en: All this manifested universe is verily Brahman. This Self (within) is Brahman. This very Self possesses four quarters (pādas).
+[app.: Enunciates the supreme Atharva-Vedic Mahāvākya: 'Ayam Ātmā Brahma' (This Self is Brahman). The four 'pādas' are not limbs of an animal, but progressive depths of realization like the denominations of a coin or levels of consciousness resolving into Turiya.]
+
+[3] The First Quarter: Vaiśvānara in the Waking State, Outer-Cognitive and Gross-Enjoying
+जागरितस्थानो बहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूलभुग्वैश्वानरः प्रथमः पादः ॥ ३ ॥
+@en: The first quarter is Vaiśvānara, whose sphere is the waking state, whose consciousness is directed outward, who has seven limbs and nineteen mouths, and who is the experiencer of the gross universe.
+[app.: The seven limbs correspond to the cosmic Virāṭ (heavens as head, sun as eye, air as breath, ether as trunk, water as bladder, earth as feet, sacrificial fire as mouth). The nineteen mouths are the 5 sense organs, 5 motor organs, 5 vital prāṇas, and the 4-fold inner instrument (manas, buddhi, ahaṅkāra, citta).]
+
+[4] The Second Quarter: Taijasa in the Dream State, Inward-Cognitive and Subtle-Enjoying
+स्वप्नस्थानोऽन्तःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः प्रविविक्तभुक्तैजसो द्वितीयः पादः ॥ ४ ॥
+@en: The second quarter is Taijasa (the Luminous), whose sphere is the dream state, whose consciousness is directed inward, who has seven limbs and nineteen mouths, and who is the experiencer of the subtle impressions.
+[app.: In dream, external senses are dormant; consciousness projects internal worlds composed purely of residual latent impressions (vāsanās), illumined by the self-luminosity of the mind-consciousness.]
+
+[5] The Third Quarter: Prājña in Deep Sleep, Undifferentiated Mass of Consciousness and Bliss
+यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति तत्सुषुप्तम् ।
+सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो ह्यानन्दभुक्चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ ५ ॥
+@en: That state wherein the sleeper desires no desire whatever and beholds no dream whatever is deep sleep (Suṣupti). Stationed in deep sleep, unified, a consolidated mass of consciousness, full of bliss, experiencing bliss, whose mouth is consciousness itself—this is Prājña, the third quarter.
+[app.: In deep sleep, all subject-object distinctions dissolve into potentiality (kāraṇa). Because the agitations of waking and dreaming cease, there is pure bliss (ānandabhuk), yet shrouded by causal ignorance (bījanidrā).]
+
+[6] Prājña as the Inner Ruler, All-Knowing Womb, Origin and Dissolution of All Beings
+एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य प्रभवाप्ययौ हि भूतानाम् ॥ ६ ॥
+@en: This is the Lord of all (Sarveśvara); this is the Knower of all (Sarvajña); this is the Inner Controller (Antaryāmin); this is the source of all, the origin and dissolution of all created beings.
+[app.: Prājña at the macrocosmic level is Īśvara, the causal seed of the universe. From this causal state all things arise and back into it they merge.]
+
+[7] The Supreme Revelation of Turiya: The Unnamable, Peaceful, Non-Dual Fourth
+नान्तःप्रज्ञं नबहिःप्रज्ञं नोभयतःप्रज्ञं नप्रज्ञानघनं नप्रज्ञं नाप्रज्ञम् ।
+अदृश्यमव्यवहार्यमग्राह्यमलक्षणमचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं प्रपञ्चोपशमं शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः ॥ ७ ॥
+@en: Not inwardly cognitive (like dream), not outwardly cognitive (like waking), not cognitive in both ways, not a consolidated mass of consciousness, not simple cognition, nor non-cognition; unseeable, beyond worldly transactions, ungraspable, without distinctive mark, unthinkable, indescribable; whose essence is the certitude of the one undivided Self; the cessation of all phenomena, tranquil, auspicious, non-dual—such they deem the Fourth (Turiya). That is the Self; That is to be realized!
+[app.: The apogee of Vedāntic apophatic theology (neti neti). Turiya is not a fourth state juxtaposed against the other three, but the unconditioned reality upon which the three states are superimposed.]
+
+[8] The Identity of the Self and OM: The Quarters are the Letters A, U, M
+सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति ॥ ८ ॥
+@en: This very Self, viewed from the standpoint of the Syllable, is OM; viewed from the standpoint of constituent sounds (mātrās), the quarters are the letters, and the letters are the quarters: namely, the letter 'A', the letter 'U', and the letter 'M'.
+[app.: Connects consciousness (ādhyātmika) with sacred phonetics (vācaka). OM comprises the primordial phonemes encompassing the entire range of human articulation from throat to lips.]
+
+[9] The Letter 'A' as Vaiśvānara: Pervading All and Being First
+जागरितस्थानो वैश्वानरोऽकारः प्रथमा मात्राप्तेरादिमत्त्वाद्वाप्नोति ह वै सर्वान्कामानादिश्च भवति य एवं वेद ॥ ९ ॥
+@en: Vaiśvānara, whose sphere is the waking state, is the letter 'A', the first sound-element, on account of its pervasiveness (āpti) and being primal (ādimattva). Verily, he who knows this attains all desires and becomes foremost among all.
+[app.: The letter 'A' is the matrix of all sounds (akāro vai sarvā vāk), just as the waking consciousness permeates our entire empirical orientation.]
+
+[10] The Letter 'U' as Taijasa: Exaltation and Intermediate Position
+स्वप्नस्थानस्तैजस उकारो द्वितीया मात्रोत्कर्षादुभयत्वाद्वोत्कर्षति ह वै ज्ञानसन्ततिं समानश्च भवति नास्याब्रह्मवित्कुले भवति य एवं वेद ॥ १० ॥
+@en: Taijasa, whose sphere is the dream state, is the letter 'U', the second sound-element, on account of superiority (utkarṣa) and intermediate position (ubhayatva). Verily, he who knows this exalts the lineage of knowledge, becomes balanced and impartial, and in his family none is born who is not a knower of Brahman.
+[app.: The letter 'U' mediates between 'A' and 'M', just as dream consciousness mediates between waking and deep sleep.]
+
+[11] The Letter 'M' as Prājña: Measure and Final Dissolution
+सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा मिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं वेद ॥ ११ ॥
+@en: Prājña, whose sphere is deep sleep, is the letter 'M', the third sound-element, on account of measuring (miti) or merging/dissolution (apīti). Verily, he who knows this measures all this universe and becomes its very place of dissolution.
+[app.: When pronouncing OM, 'A' and 'U' merge into 'M' as the mouth closes, just as waking and dream experiences resolve into deep sleep.]
+
+[12] The Partless Soundless Fourth: The Auspicious Non-Dual Self Beyond Transactions
+अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत एवमोङ्कार आत्मैव संविशत्यात्मनात्मानं य एवं वेद ॥ १२ ॥
+@en: The soundless, partless (Amātra) is the Fourth: beyond worldly transaction, the cessation of all duality and phenomena, blissful, non-dual. Thus OM is verily the Self. He who knows this merges his individual self into the supreme Self by the Self!
+[app.: The silence that resonates following the chant of A-U-M is the Amātra Turiya—the pure, unconditioned consciousness that never rises or sets.]
+
+इति माण्डूक्योपनिषत् (मूलश्रुतिः — आत्मचतुष्पात्प्रणवतत्त्वम्) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Māṇḍūkya Kārikā: Prathamaṁ Prakaraṇam (Āgama Prakaraṇa / Scriptural Testimony) ===
+## माण्डूक्यकारिका — प्रथमं प्रकरणम् (आगमप्रकरणम्)
+
+[1] The One Consciousness Stationed Threefold as Viśva, Taijasa, and Prājña
+बहिःप्रज्ञो विभुर्विश्वो ह्यन्तःप्रज्ञस्तु तैजसः।
+घनप्रज्ञस्तथा प्राज्ञ एक एव त्रिधा स्थितः ॥ १ ॥
+@en: Viśva is all-pervading and outwardly cognitive; Taijasa is inwardly cognitive; and Prājña is a consolidated mass of cognition. It is the one Self alone that is stationed in three ways.
+[app.: Gauḍapāda demonstrates that despite apparent division across the three states, the underlying conscious principle is single and indivisible.]
+
+[2] The Physical Seats of Experience: Right Eye, Mind, and Heart-Space
+दक्षिणाक्षिमुखे विश्वो मनस्यन्तस्तु तैजसः।
+आकाशे च हृदि प्राज्ञस्त्रिधा देहे व्यवस्थितः ॥ २ ॥
+@en: Viśva is experienced predominantly in the right eye; Taijasa is within the mind; and Prājña is in the ether of the heart. Thus the Self is threefold stationed within the physical frame.
+[app.: The right eye is considered the chief instrument of waking sensory perception; mind is the stage for dream; the heart-ether is the retreat of deep sleep.]
+
+[3] The Three Orders of Enjoyment: Gross, Subtle, and Bliss
+विश्वो हि स्थूलभुङ् नित्यं तैजसः प्रविविक्तभुक् ।
+आनन्दभुक्तथा प्राज्ञस्त्रिधा भोगं निबोधत ॥ ३ ॥
+@en: Viśva ever experiences the gross; Taijasa experiences the subtle; and Prājña experiences bliss. Understand this threefold nature of enjoyment.
+[app.: Shows the gradation of experience from physical objects to mental concepts, resolving into unagitated subjective rest.]
+
+[4] The Threefold Satisfaction: Gross, Subtle, and Peaceful
+स्थूलं तर्पयते विश्वं प्रविविक्तं तु तैजसम् ।
+आनन्दश्च तथा प्राज्ञं त्रिधा तृप्तिं निबोधत ॥ ४ ॥
+@en: The gross gives satisfaction to Viśva; the subtle satisfies Taijasa; and bliss satisfies Prājña. Comprehend this threefold satisfaction.
+[app.: Each level of subjective awareness is matched with a corresponding dimension of fulfillment.]
+
+[5] Non-Attachment of the Knower of the Eater and the Eaten in All Three Realms
+त्रिषु धामसु यद्भोज्यं भोक्ता यश्च प्रकीर्तितः ।
+वेदैतदुभयं यस्तु स भुञ्जानो न लिप्यते ॥ ५ ॥
+@en: He who knows both the object of enjoyment and the enjoyer declared in all the three states is not tainted even while experiencing them.
+[app.: By recognizing the non-dual substratum behind both observer and observed, the sage attains absolute freedom from karmic taint.]
+
+[6] Creation Theories: The Prāṇa Originates All Entities, Puruṣa Projects Consciousness-Rays
+प्रभवः सर्वभावानां सतामिति विनिश्चयः।
+सर्वं जनयति प्राणश्चेतोऽंशून्पुरुषः पृथक् ॥ ६ ॥
+@en: The settled conviction of some thinkers is that existing entities originate from an existing cause. Prāṇa (the cosmic seed) generates everything, and Puruṣa radiates the individual conscious sparks (jīvas).
+[app.: Gauḍapāda begins enumerating various classical theories of cosmogenesis to contrast them later with Ajātivāda.]
+
+[7] Creation as Divine Glory, or Similar to Dream and Magic
+विभूतिं प्रसवं त्वन्ये मन्यन्ते सृष्टिचिन्तकाः।
+स्वप्नमायासरूपेति सृष्टिरन्यैर्विकल्पिता ॥ ७ ॥
+@en: Other cosmological theorists consider creation to be the manifold manifestation of divine glory (vibhūti); while others conceive creation to be comparable to dream and magical illusion (māyā).
+[app.: Points out the distinction between theological realism (creation as real divine glory) and radical Vedāntic illusionism (creation as dream/māyā).]
+
+[8] Creation as Pure Will of the Lord, or Emanation from Time
+इच्छामात्रं प्रभोः सृष्टिरिति सृष्टौ विनिश्चिताः।
+कालात्प्रसूतिं भूतानां मन्यन्ते कालचिन्तकाः ॥ ८ ॥
+@en: Those expert in cosmogony resolve that creation is merely the will of the Lord; while astronomers and astrologers attribute the emergence of beings to Time (Kāla).
+[app.: Refers to voluntaristic theism (God's mere wish creates) vs. temporal determinism (Kālavāda).]
+
+[9] Creation for Enjoyment or Sport? It is the Inherent Nature of the Divine!
+भोगार्थं सृष्टिरित्यन्ये क्रीडार्थमिति चापरे।
+देवस्यैष स्वभावोऽयमाप्तकामस्य का स्पृहा ॥ ९ ॥
+@en: Some say creation is for the Lord's enjoyment; others that it is for sport (līlā). But what desire can belong to One whose desires are eternally fulfilled? This appearance is simply the intrinsic nature (svabhāva) of the Divine!
+[app.: A crucial Advaitic critique: Brahman has no unfulfilled desires to satisfy via recreation or enjoyment; cosmic projection is an unforced appearance (svabhāva/māyā).]
+
+[10] Turiya: The All-Pervading Lord, Dispeller of All Sorrows, Non-Dual Reality
+निवृत्तेः सर्वदुःखानामीशानः प्रभुरव्ययः।
+अद्वैतः सर्वभावानां देवस्तुर्यो विभुः स्मृतः ॥ १० ॥
+@en: Through the cessation of all miseries, Turiya is recognized as the supreme Sovereign (Īśāna), the omnipotent Lord (Prabhu), the Changeless (Avyaya), the non-dual essence of all existences, the all-pervading radiant Deity.
+[app.: Direct realization of Turiya dissolves the entire root of existential suffering (saṁsāra-duḥkha).]
+
+[11] Viśva and Taijasa Bound by Cause and Effect; Prājña by Cause Alone; Turiya Free from Both
+कार्यकारणबद्धौ ताविष्येते विश्वतैजसौ।
+प्राज्ञः कारणबद्धस्तु द्वौ तौ तुर्ये न सिध्यतः ॥ ११ ॥
+@en: Viśva and Taijasa are held to be bound by both cause and effect (non-apprehension and misapprehension of Truth). Prājña is bound by cause alone (non-apprehension). In Turiya, neither of these two is established.
+[app.: Foundational formula: Kāraṇa = ignorance (tattvāpratibodha); Kārya = false projection (anyathāgrahaṇa). Waking and dream have both; sleep has only ignorance; Turiya has neither.]
+
+[12] Prājña Knows Neither Self nor Non-Self; Turiya is the Ever-Conscious All-Seer
+नात्मानं न परं चैव न सत्यं नापि चानृतम् ।
+प्राज्ञः किञ्चन संवेत्ति तुर्यं तत्सर्वदृक्सदा ॥ १२ ॥
+@en: Prājña knows neither oneself nor others, neither truth nor falsehood; it perceives nothing whatsoever. But that Turiya is the eternal, ever-present Witness and Knower of all.
+[app.: Deep sleep is an absence of dual cognition due to tamas, whereas Turiya is the self-luminous pure consciousness that never dims.]
+
+[13] Non-Perception of Duality is Common to Both, but Prājña Possesses Causal Sleep
+द्वैतस्याग्रहणं तुल्यमुभयोः प्राज्ञतुर्ययोः।
+बीजनिद्रायुतः प्राज्ञः सा च तुर्ये न विद्यते ॥ १३ ॥
+@en: The non-perception of duality is identical in both Prājña and Turiya. But Prājña is endowed with causal sleep (the seed of future delusion), whereas in Turiya that causal sleep does not exist.
+[app.: Solves the riddle: why is deep sleep not liberation? Because in sleep the seed of ignorance remains latent (bījanidrā), causing one to awaken back into duality.]
+
+[14] The First Two Have Dream and Sleep; Prājña Has Dreamless Sleep; Turiya Has Neither
+स्वप्ननिद्रायुतावाद्यौ प्राज्ञस्त्वस्वप्ननिद्रया ।
+न निद्रां नैव च स्वप्नं तुर्ये पश्यन्ति निश्चिताः ॥ १४ ॥
+@en: The first two (Viśva and Taijasa) are accompanied by both dream and sleep (projection and veiling). Prājña is accompanied by dreamless sleep alone. The illumined seers behold neither sleep nor dream in Turiya.
+[app.: Dream represents misapprehension (vikṣepa); sleep represents non-apprehension (āvaraṇa). Turiya is pure wakeful transparency.]
+
+[15] Dream is False Apprehension, Sleep is Ignorance; When Both Vanish, Turiya is Reached
+अन्यथा गृह्णतः स्वप्नो निद्रा तत्त्वमजानतः ।
+विपर्यासे तयोः क्षीणे तुरीयं पदमश्नुते ॥ १५ ॥
+@en: Dream belongs to him who apprehends things wrongly; sleep belongs to him who knows not the Truth. When the erroneous states of both are destroyed, one attains the state of Turiya.
+[app.: The classical definition of cognitive delusion: avidya (nidrā) leads to adhyāsa (svapna).]
+
+[16] When the Soul Awakens from Beginningless Māyā, It Realizes the Unborn Non-Dual
+अनादिमायया सुप्तो यदा जीवः प्रबुध्यते ।
+अजमनिद्रमस्वप्नमद्वैतं बुध्यते तदा ॥ १६ ॥
+@en: When the individual soul (Jīva), asleep under the influence of beginningless cosmic illusion (Māyā), awakens, it then realizes the Unborn (Aja), the Sleepless (Anidra), the Dreamless (Asvapna), the Non-Dual (Advaita).
+[app.: One of the most famous verses in Advaita philosophy. The waking from saṁsāra is not an event in time, but the realization of that which was ever unborn.]
+
+[17] If the Phenomenal Universe Truly Existed, It Would Cease; Duality is Mere Illusion
+प्रपञ्चो यदि विद्येत निवर्तेत न संशयः।
+मायामात्रमिदं द्वैतमद्वैतं परमार्थतः ॥ १७ ॥
+@en: If the manifold phenomenal world truly existed, it would undoubtedly cease to be. But this duality is mere illusion (Māyāmātram); in the ultimate sense, Non-Duality alone is real.
+[app.: What does not truly exist cannot undergo ontological annihilation; the rope-snake does not die when light is brought, for it never was.]
+
+[18] Dualistic Distinctions Are Merely for Instruction; When Known, No Duality Remains
+विकल्पो विनिवर्तेत कल्पितो यदि केनचित्।
+उपदेशादयं वादो ज्ञाते द्वैतं न विद्यते ॥ १८ ॥
+@en: The conceptual division would disappear if it were imagined by someone. This dualistic exposition is employed only for the purpose of instruction; once Truth is realized, no duality exists at all.
+[app.: Pedagogical accommodation: distinctions like guru, disciple, and path are provisional ladders discarded upon reaching non-dual realization.]
+
+[19] The Identity of Viśva with 'A': Primal Priority and Pervasiveness
+विश्वस्यात्वविवक्षायामादिसामान्यमुत्कटम् ।
+मात्रासम्प्रतिपत्तौ स्यादाप्तिसामान्यमेव च ॥ १९ ॥
+@en: When the identity of Viśva with the letter 'A' is to be explained, the common quality of being primal is conspicuous; in understanding the sound-element, the common quality of pervasiveness is also evident.
+[app.: Elucidates mantra 9 of the Upaniṣad: both 'A' and waking consciousness initiate their respective domains.]
+
+[20] The Identity of Taijasa with 'U': Superiority and Intermediacy
+तैजसस्योत्वविज्ञान उत्कर्षो दृश्यते स्फुटम् ।
+मात्रासम्प्रतिपत्तौ स्यादुभयत्वं तथाविधम् ॥ २० ॥
+@en: In apprehending Taijasa as the letter 'U', excellence is clearly perceived; and in comprehending the sound-element, the intermediate nature is similarly established.
+[app.: Corresponds to mantra 10 of the Upaniṣad.]
+
+[21] The Identity of Prājña with 'M': Measuring and Dissolution
+मकारभावे प्राज्ञस्य मानसामान्यमुत्कटम् ।
+मात्रासम्प्रतिपत्तौ तु लयसामान्यमेव च ॥ २१ ॥
+@en: In the identification of Prājña with the letter 'M', the common feature of measuring is conspicuous; and in understanding the sound-element, the common feature of dissolution is equally evident.
+[app.: Corresponds to mantra 11 of the Upaniṣad.]
+
+[22] He Who Knows the Common Features in the Three Spheres is a Worshipped Sage
+त्रिषु धामसु यस्तुल्यं सामान्यं वेत्ति निश्चितः।
+स पूज्यः सर्वभूतानां वन्द्यश्चैव महामुनिः ॥ २२ ॥
+@en: He who with unshakable conviction knows the common feature equally present in the three states is a great sage, worthy of adoration and veneration by all living beings.
+[app.: Reverence accorded to the seeker who integrates sound meditation with psychological self-inquiry.]
+
+[23] The Letters Lead Through the States, but in the Soundless Amātra There is No Transmigration
+अकारो नयते विश्वमुकारश्चापि तैजसम् ।
+मकारश्च पुनः प्राज्ञं नामात्रे विद्यते गतिः ॥ २३ ॥
+@en: The letter 'A' leads to Viśva; the letter 'U' leads to Taijasa; and the letter 'M' leads to Prājña. But in the soundless, partless Amātra (Turiya), no motion or realm of arrival exists.
+[app.: Turiya is not a realm to be reached in space or time; it is the immovable substratum of all motion.]
+
+[24] Know OM by its Quarters; Having Known OM, One Should Think of Nothing Else
+ओङ्कारं पादशो विद्यात्पादा मात्रा न संशयः ।
+ओङ्कारं पादशो ज्ञात्वा न किञ्चिदपि चिन्तयेत् ॥ २४ ॥
+@en: One should comprehend OM quarter by quarter; without doubt, the quarters of the Self are the sound-elements of OM. Having known OM quarter by quarter, one should think of nothing else whatsoever.
+[app.: Total absorption of thought in the silent Witness: Citta-vṛtti-nirodha culminating in Nirvikalpa Samādhi.]
+
+[25] Fix the Mind on Praṇava: Praṇava is Brahman, the Fearless
+युञ्जीत प्रणवे चेतः प्रणवो ब्रह्म निर्भयम् ।
+प्रणवे नित्ययुक्तस्य न भयं विद्यते क्वचित् ॥ २५ ॥
+@en: Unite the mind with Praṇava, for Praṇava is Brahman, the Fearless. For one who is constantly absorbed in Praṇava, there exists no fear anywhere.
+[app.: Fear arises only from the illusion of a second (dvitīyād vai bhayaṁ bhavati). In the non-dual Praṇava, fear is completely annihilated.]
+
+[26] Praṇava is Both the Lower and Higher Brahman; Without Precedent, Without Exterior
+प्रणवो ह्यपरं ब्रह्म प्रणवश्च परं स्मृतः।
+अपूर्वोऽनन्तरोऽबाह्योऽनपरः प्रणवोऽव्ययः ॥ २६ ॥
+@en: Praṇava is verily the Lower Brahman (Apara Brahman as cosmos) and Praṇava is declared to be the Higher Brahman (Para Brahman). Praṇava is without prior cause, without interior, without exterior, without an effect, and imperishable.
+[app.: Echoes the Bṛhadāraṇyaka formula: apūrvam, anantaram, abāhyam, anaparam.]
+
+[27] Praṇava is the Beginning, Middle, and End of All
+सर्वस्य प्रणवो ह्यादिर्मध्यमन्तस्तथैव च ।
+एवं हि प्रणवं ज्ञात्वा व्यश्नुते तदनन्तरम् ॥ २७ ॥
+@en: Praṇava is verily the beginning, middle, and end of all things. Knowing Praṇava in this manner, one immediately attains identity with Brahman.
+[app.: Brahman as OM is the material, sustaining, and resolving ground of all phenomena.]
+
+[28] Praṇava Stationed in the Heart of All: Knowing the All-Pervading, the Wise Grieve Not
+प्रणवं हीश्वरं विद्यात्सर्वस्य हृदि संस्थितम् ।
+सर्वव्यापिनमोङ्कारं मत्वा धीरो न शोचति ॥ २८ ॥
+@en: One should know Praṇava to be the Lord stationed in the heart of all beings. Having realized the all-pervading OM, the wise sage grieves no more.
+[app.: Connects macrocosmic divinity with the indwelling Antaryāmin in the lotus of the heart.]
+
+[29] The Soundless, Infinite, Auspicious OM: He Who Knows It is the True Sage
+अमात्रोऽनन्तमात्रश्च द्वैतस्योपशमः शिवः।
+ओङ्कारो विदितो येन स मुनिर्नेतरो जनः ॥ २९ ॥
+@en: He who knows OM as both without sound-elements (amātra) and of infinite elements (ananta-mātra), the cessation of all duality, and eternally auspicious—he alone is the true sage, and none other!
+[app.: Concluding declaration of the Āgama Prakaraṇa. True sagehood (munitva) consists of direct intuitive knowledge of the non-dual Praṇava.]
+
+इति माण्डूक्यकारिका — प्रथमं प्रकरणम् (आगमप्रकरणम्) समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Māṇḍūkya Kārikā: Dvitīyaṁ Prakaraṇam (Vaitathya Prakaraṇa / Unreality of Duality) ===
+## माण्डूक्यकारिका — द्वितीयं प्रकरणम् (वैतथ्यप्रकरणम्)
+
+[1] The Wise Declare the Unreality of All Objects in Dream Due to Confinement Within the Body
+वैतथ्यं सर्वभावानां स्वप्न आहुर्मनीषिणः।
+अन्तःस्थानात्तु भावानां संवृतत्वेन हेतुना ॥ १ ॥
+@en: The wise declare the unreality (vaitathya) of all objects seen in dream, on account of their being confined inside the body within a restricted space.
+[app.: Dream objects like mountains, oceans, and elephants cannot physically fit inside the small body; hence their perception is purely illusory (mithyā).]
+
+[2] Lack of Time and Failure to Wake in the Distant Dream Realm
+अदीर्घत्वाच्च कालस्य गत्वा देशान्न पश्यति ।
+प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ २ ॥
+@en: Moreover, owing to the brevity of time, one does not go outside the body to behold dream objects; nor, upon awakening, does anyone find oneself in that distant place seen in dream.
+[app.: A person dreams of traveling thousands of leagues in a few seconds and wakes up in the same bed, proving spatial travel in dream is mental fabrication.]
+
+[3] Scripture and Reason Establish the Absence of Real Chariots in Dream
+अभावश्च रथादीनां श्रूयते न्यायपूर्वकम् ।
+वैतथ्यं तेन वै प्राप्तं स्वप्न आहुः प्रकाशितम् ॥ ३ ॥
+@en: The absence of real chariots, roads, etc. in dream is confirmed by scripture with logical reasoning (Bṛhadāraṇyaka Upaniṣad 4.3.10). Therefore, the unreality of dream objects is proven and declared by thinkers.
+[app.: Combines Śruti authority with yukti to show that dream creations are unsubstantial mental projections.]
+
+[4] Waking Objects Are Equally Unreal: As in Dream, So in Waking
+अन्तःस्थानात्तु भेदानां तस्माज्जागरिते स्मृतम् ।
+यथा तत्र तथा स्वप्ने संवृतत्वेन भिद्यते ॥ ४ ॥
+@en: Just as dream objects are unreal, so too are the objects perceived in the waking state; for both are experienced as distinct entities within consciousness. The only difference is the apparent enclosure of space in dream.
+[app.: The crucial leap in Gauḍapāda's epistemology: the common property of both waking and dream objects is dṛśyatva (being perceived) and jadatva (insentience).]
+
+[5] The Wise Declare Waking and Dream to be One on Account of Common Perception
+स्वप्नजागरिते स्थाने ह्येकमाहुर्मनीषिणः ।
+भेदानां हि समत्वेन प्रसिद्धेनैव हेतुना ॥ ५ ॥
+@en: The wise declare the waking and dream states to be identical, on the well-known logical ground of the common nature of the entities perceived in both.
+[app.: In both states, a perceiving subject confronts an objective world, feels emotions, and believes in the reality of the experience while it lasts.]
+
+[6] The Golden Rule of Mithyātva: What Exists Neither Before Nor After is Unreal Even in the Present
+आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा ।
+वितथैः सदृशाः सन्तोऽवितथा इव लक्षिताः ॥ ६ ॥
+@en: That which does not exist in the beginning and at the end does not exist even in the present. Being identical to unreal things, objects appear as though real only to the undiscerning.
+[app.: One of the most celebrated philosophical axioms in Indian thought. Real existence (Sat) is unalterable and eternal; whatever is non-existent before production and after destruction is non-existent in essence even while perceived.]
+
+[7] Pragmatic Utility is Contradicted in Dream: Therefore Waking Objects are Truly False
+सप्रयोजनता तेषां स्वप्ने विप्रतिपद्यते ।
+तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृताः ॥ ७ ॥
+@en: The practical utility (saprayojanatā) of waking objects is contradicted in the dream state. Therefore, on account of possessing a beginning and an end, they are rightly known to be verily illusory.
+[app.: Refutes the realist objection that waking is real because of practical causal efficacy (arthakriyākāritva). Dream water quenches dream thirst, but neither dream nor waking water crosses into the other state.]
+
+[8] Novelties in Dream are Merely Conditions of the Perceiver, like Heaven to Celestials
+अपूर्वं स्थानिधर्मो हि यथा स्वर्गनिवासिनाम् ।
+तानयं प्रेक्षते गत्वा यथैवेह सुशिक्षितः ॥ ८ ॥
+@en: Unprecedented experiences (apūrva) in dream are merely the specific conditions belonging to the perceiver in that state, just as the wondrous sights of the heaven-dwellers are. One beholds them just as an educated man goes to see foreign lands.
+[app.: Novel configurations in dream (e.g. flying or having multiple heads) do not prove dream reality; they are mental syntheses peculiar to the dreaming mind.]
+
+[9] In Dream: Mental Imaginations Are Unreal, External Senses Regarded Real; Yet Both Are False
+स्वप्नवृत्तावपि त्वन्तश्चेतसा कल्पितं त्वसत् ।
+बहिश्चेतो गृहीतं सद्दृष्टं वैतथ्यमेतयोः ॥ ९ ॥
+@en: In the dream state, what is imagined within by the mind is deemed unreal, and what is apprehended outside by the dream senses is considered real; yet both these are seen to be completely false upon waking.
+[app.: Within the dream itself, a distinction between subjective imagination and objective reality is made; upon awakening, both are recognized as equally unreal.]
+
+[10] In Waking Likewise: Subjective Thought is Unreal, Sensory Object Real; Yet Both Are Equally False
+जाग्रद्वृत्तावपि त्वन्तश्चेतसा कल्पितं त्वसत् ।
+बहिश्चेतो गृहीतं सद्युक्तं वैतथ्यमेतयोः ॥ १० ॥
+@en: In the waking state likewise, that which is imagined within by thought is considered unreal, and that which is perceived outside by the senses is considered real; yet the unreality of both is logically established.
+[app.: Waking internal reverie and external perception are both constructs of consciousness, dissolving alike in transcendental awareness.]
+
+[11] The Inquiry: If Objects in Both States Are Unreal, Who Knows Them and Who Imagines Them?
+उभयोरपि वैतथ्यं भेदानां स्थानयोर्यदि ।
+क एतान्बुध्यते भेदान्को वै तेषां विकल्पकः ॥ ११ ॥
+@en: If the manifold objects in both states (waking and dream) are unreal, who is it that cognizes these distinctions? Who, verily, is their imaginer?
+[app.: A critical philosophical challenge: does Advaita lapse into nihilism (Śūnyavāda) by negating both waking and dream?]
+
+[12] The Answer: The Self, the Resplendent Deity, Imagines Itself by Itself Through Its Own Māyā
+कल्पयत्यात्मनात्मानमात्मा देवः स्वमायया ।
+स एव बुध्यते भेदानिति वेदान्तनिश्चयः ॥ १२ ॥
+@en: The luminous Self, by Its own power of cosmic illusion (Māyā), imagines Itself within Itself; and It alone cognizes the different manifold objects. Such is the definitive verdict of Vedānta.
+[app.: The conclusive answer: Reality is not a void (śūnya). The eternal conscious Self is both the substrate (adhiṣṭhāna) and the witness (sākṣī) of all projections.]
+
+[13] The Lord Projects Inner Changing Thoughts and Fixed Outer Objects
+विकरोत्यपरान्भावानन्तश्चित्तेऽव्यवस्थितान् ।
+नियतांश्च बहिश्चित्त एवं कल्पयते प्रभुः ॥ १३ ॥
+@en: The all-powerful Lord diversifies the various modifications stationed within the mind, and projects as well the fixed, determinate objects outside. Thus does the Lord imagine.
+[app.: Internal thoughts are transient and indeterminate; external objects appear durable and rule-bound (niyata); yet both are cosmic imagination.]
+
+[14] Inner Objects Depend on Subjective Time; Outer Objects Depend on Dual Time; Both are Imagined
+चित्तकाला हि येऽन्तस्तु द्वयकालाश्च ये बहिः ।
+कल्पिता एव ते सर्वे विशेषो नान्यहेतुकः ॥ १४ ॥
+@en: Those entities that exist within the mind last only as long as thought lasts (citta-kāla); those outside depend on dual time (the duration of thought and external clocks). All of them are verily imagined; their distinction has no other cause.
+[app.: A brilliant psychological insight: internal moods last only while noticed; external objects appear to outlast our perception because of external temporal coordination; yet both are mental fabrications.]
+
+[15] Internal Impressions are Unmanifest, External Objects are Distinct; Distinction Due to Sense Organs
+अव्यक्ता एव येऽन्तस्तु स्फुटा एव च ये बहिः ।
+कल्पिता एव ते सर्वे विशेषस्त्विन्द्रियान्तरे ॥ १५ ॥
+@en: Those objects within are subtle and unmanifest, while those outside are vivid and distinct. All of them are verily imagined; the difference lies solely in the intervention of different sense organs.
+[app.: Vividness (sphutatva) is an epistemological feature of sensory mediation, not a proof of ontological reality.]
+
+[16] First the Jīva is Imagined, Then the Manifold Entities, Outer and Inner
+जीवं कल्पयते पूर्वं ततो भावान्पृथग्विधान् ।
+बाह्यानाध्यात्मिकांश्चैव यथाविद्यस्तथास्मृतिः ॥ १६ ॥
+@en: First the individual soul (Jīva) is imagined, and then the manifold entities, external and internal. As is one's knowledge, so is one's memory.
+[app.: The primary illusion is the ego-sense (jīvabhāva). Once an individual experiencer is superimposed on consciousness, a corresponding world of objects inevitably follows.]
+
+[17] As an Unascertained Rope in Darkness is Imagined as a Snake or Stream, So is the Self Imagined
+अनिश्चिता यथा रज्जुरन्धकारे विकल्पिता ।
+सर्पधारादिभिर्भावैस्तद्वदात्मा विकल्पितः ॥ १७ ॥
+@en: Just as a rope not definitely ascertained in darkness is imagined as a snake, a stream of water, or a staff; so is the Self imagined in diverse forms.
+[app.: The classical locus classicus of Adhyāsa (superimposition): the rope-snake analogy illustrating how the non-dual reality is misconstrued.]
+
+[18] When the Rope is Ascertained, Doubts Cease; So Too in Ascertaining the Self
+निश्चितायां यथा रज्ज्वां विकल्पो विनिवर्तते ।
+रज्जुरेवेति चाद्वैतं तद्वदात्मविनिश्चयः ॥ १८ ॥
+@en: As, when the rope is definitely ascertained, the misapprehension vanishes and the non-dual certitude 'this is the rope alone' remains; so is the decisive ascertainment of the Self.
+[app.: Knowledge (jñāna) alone destroys error (bhrama). When Brahman is recognized, the manifold cosmos dissolves without leaving a trace.]
+
+[19] The Self Imagined as Endless Entities: Prāṇa, Elements, etc., Deluded by Its Own Māyā
+प्राणादिभिरनन्तैस्तु भावैरेतैर्विकल्पितः ।
+मायैषा तस्य देवस्य ययायं मोहितः स्वयम् ॥ १९ ॥
+@en: The Self is imagined as endless entities such as Prāṇa and the rest. This is the cosmic illusion (Māyā) of that luminous Lord, by which He Himself appears to be deluded.
+[app.: Māyā does not affect Brahman in reality; the appearance of delusion belongs to the empirical realm.]
+
+[20] Philosophical Sects: Knower of Prāṇa Call it Prāṇa; Knowers of Elements Call it Elements
+प्राण इति प्राणविदो भूतानीति च तद्विदः ।
+गुणा इति गुणविदस्तत्त्वानीति च तद्विदः ॥ २० ॥
+@en: The knowers of Prāṇa declare the reality to be Prāṇa; the cosmologists say it is the physical Elements; the knowers of Guṇas say it is the Gunas; and the metaphysicians say it is the Tattvas.
+[app.: Gauḍapāda surveys all philosophical systems of ancient India, showing that each identifies ultimate reality with its own preferred category.]
+
+[21] Knowers of Pādas, Sense Objects, Worlds, and Gods
+पादा इति पादविदो विषया इति तद्विदः ।
+लोका इति लोकविदो देवा इति च तद्विदः ॥ २१ ॥
+@en: Those who know the quarters call it Pādas; those who know sense objects call it sense objects; those who know cosmic planes call it the worlds; and theists call it the Gods.
+[app.: Catalogues the theological and ritualistic conceptions of reality.]
+
+[22] Knowers of Vedas, Sacrifices, Enjoyer, and Objects of Enjoyment
+वेदा इति वेदविदो यज्ञा इति च तद्विदः ।
+भोक्तेति च भोक्तृविदो भोज्यमिति च तद्विदः ॥ २२ ॥
+@en: The knowers of the Vedas declare it to be the Vedas; ritualists call it Sacrifices; those who know the enjoyer say it is the Experiencer (puruṣa); and sensualists say it is the Enjoyed (prakṛti/food).
+[app.: Mīmāṁsā, Sāṅkhya, and Materialist viewpoints.]
+
+[23] Knowers of Subtle, Gross, Formed, and Formless
+सूक्ष्म इति सूक्ष्मविदः स्थूल इति च तद्विदः ।
+मूर्त इति मूर्तविदोऽमूर्त इति च तद्विदः ॥ २३ ॥
+@en: Knowers of the subtle call it Subtle (atoms); knowers of the gross call it Gross (physical body); those who know formed deities call it Formed; and those who know the formless call it Formless (space).
+[app.: Vaiśeṣika atomism, dehavāda, and formless space worship.]
+
+[24] Knowers of Time, Space, Philosophical Debates, and Universe
+काल इति कालविदो दिश इति च तद्विदः ।
+वादा इति वादविदो भुवनानीति तद्विदः ॥ २४ ॥
+@en: Knowers of time call it Time; knowers of space call it the Cardinal Directions; dialecticians call it Philosophical Debates; and cosmographers call it the Fourteen Worlds.
+[app.: Every intellectual craft hypostatizes its own field of study into the supreme truth.]
+
+[25] Knowers of Mind, Intellect, Memory, and Dharma-Adharma
+मन इति मनोविदो बुद्धिरिति च तद्विदः ।
+चित्तमिति चित्तविदो धर्माधर्मौ च तद्विदः ॥ २५ ॥
+@en: Psychologists call it the Mind; epistemologists call it the Intellect (Buddhi); Yogis call it Consciousness-stuff (Citta); and moralists declare it to be Virtue and Vice (Dharma and Adharma).
+[app.: Yogic and moral philosophies.]
+
+[26] Theories of Numerical Principles: Twenty-Five, Twenty-Six, Thirty-One, or Infinite
+पञ्चविंशक इत्येके षड्विंश इति चापरे ।
+एकत्रिंशक इत्याहुरनन्त इति चापरे ॥ २६ ॥
+@en: Some proclaim twenty-five principles (Sāṅkhya); others say twenty-six (Yoga with Īśvara); others assert thirty-one (Pāśupata); and still others maintain infinite principles.
+[app.: Numerical ontological schemas: 25 (Sāṅkhya: 24 Prakṛti evolutes + Puruṣa), 26 (Yoga: + Īśvara), 31 (Pāśupata), etc.]
+
+[27] Knowers of Worlds, Stages of Life, Gender, and Transcendence
+लोकांल्लोकविदः प्राहुराश्रमा इति तद्विदः ।
+स्त्रीपुंनपुंसकं लैङ्गाः परापरमथापरे ॥ २७ ॥
+@en: Sociologists say it is the Social Worlds; institutionalists say it is the Stages of Life (Āśramas); grammarians speak of masculine, feminine, or neuter genders; and others speak of the higher and lower causes.
+[app.: Shows how language, social status, and gender roles become conceptual prisons.]
+
+[28] Theories of Creation, Dissolution, and Sustenance Ever Proposed
+सृष्टिरिति सृष्टिविदो लय इति च तद्विदः ।
+स्थितिरिति स्थितिविदः सर्वे चेह तु सर्वदा ॥ २८ ॥
+@en: Knowers of cosmogony declare it to be Creation; knowers of dissolution call it Dissolution; knowers of sustenance call it Preservation. All these are ever projected in the world.
+[app.: Even the triad of Sṛṣṭi, Sthiti, and Laya are empirical superimpositions on changeless Brahman.]
+
+[29] Whatever Idea is Presented to Someone, That Alone He Sees; That Idea Possesses Him
+यं भावं दर्शयेद्यस्य तं भावं स तु पश्यति ।
+तं चावति स भूत्वासौ तद्ग्रहः समुपैति तम् ॥ २९ ॥
+@en: Whichever concept is presented to a person by his teacher, that concept alone he beholds. Becoming thoroughly identified with it, he defends it; that dogmatic obsession completely grips him.
+[app.: A profound deconstruction of sectarian dogmatism: religious and philosophical commitments are conditioned cognitive grips (tadgraha).]
+
+[30] The Self Appears Distinct Through Non-Distinct Projections; The Sage Imagines Without Fear
+एतैरेषोऽपृथग्भावैः पृथगेवेति लक्षितः ।
+एवं यो वेद तत्त्वेन कल्पयेत्सोऽविशङ्कितः ॥ ३० ॥
+@en: Through these entities that are not distinct from Itself, this Self is perceived as though distinct. He who knows this in its true nature may interpret the scriptures without fear of contradiction.
+[app.: The sage who sees that all names and forms are waves on the non-dual ocean of consciousness is never unsettled by conflicting doctrines.]
+
+[31] As Dream, Magic, and a Castle in the Sky: So is This Universe Beheld in Vedānta
+स्वप्नमाये यथा दृष्टे गन्धर्वनगरं यथा ।
+तथा विश्वमिदं दृष्टं वेदान्तेषु विचक्षणैः ॥ ३१ ॥
+@en: As dream and magic are seen, as a city in the clouds (Gandharvanagara) is beheld, so is this entire cosmos viewed by the wise seers of Vedānta.
+[app.: The three classic analogies for cosmic unreality: svapna (dream), māyā (magician's illusion), and gandharvanagara (fata morgana / mirage city in the sky).]
+
+[32] The Pinnacle of Non-Duality: No Dissolution, No Creation, No Bound, No Seeker, No Liberated
+न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।
+न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥ ३२ ॥
+@en: There is no dissolution, nor is there creation; there is no one bound, nor is there any spiritual aspirant; there is no one longing for liberation, nor is there anyone liberated—this is the absolute Ultimate Truth (Paramārthatā)!
+[app.: Universally acknowledged as one of the most radical, soaring proclamations in world philosophy. From the transcendental standpoint (Paramārtha), bondage, practice, and liberation were never real; pure Brahman alone is.]
+
+[33] All Imagined Objects Arise from Non-Duality; Therefore Non-Duality Alone is Auspicious
+भावैरसद्भिरेवायमद्वयेन च कल्पितः ।
+भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥ ३३ ॥
+@en: This world is imagined through unreal entities by the non-dual Self; the entities themselves exist only by virtue of that Non-Duality. Therefore Non-Duality alone is auspicious (Śiva).
+[app.: Even false appearances borrow their appearance of being from the singular non-dual substratum.]
+
+[34] This Diversity Does Not Exist as Self, Nor in Its Own Right: Sages Know Nothing Separate Exists
+नात्मभावेन नानेदं न स्वेनापि कथञ्चन ।
+न पृथङ् नापृथक्किञ्चिदिति तत्त्वविदो विदुः ॥ ३४ ॥
+@en: This diversity does not exist in the nature of the Self, nor does it exist in its own right in any manner whatsoever. Neither distinct nor non-distinct does anything exist: so know the knowers of Truth.
+[app.: Anticipates the later Advaitic doctrine of Anirvacanīyatva (indescribability of appearances as neither absolutely real nor totally unreal like a sky-lotus).]
+
+[35] Beheld by Sages Free from Attachment, Fear, and Wrath, Well-Versed in the Vedas
+वीतरागभयक्रोधैर्मुनिभिर्वेदपारगैः ।
+निर्विकल्पो ह्ययं दृष्टः प्रपञ्चोपशमोऽद्वयः ॥ ३५ ॥
+@en: By sages free from attachment, fear, and anger, well-versed in the essence of the Vedas, this unconditioned, changeless Self—the cessation of all phenomenal appearance, non-dual—is directly realized.
+[app.: Moral and intellectual prerequisites for Advaitic realization: Sādhana-catuṣṭaya and Vairāgya.]
+
+[36] Fix Constant Mindfulness in Non-Duality; Having Realized Non-Duality, Move in the World Like a Simpleton
+तस्मादेवं विदित्वैनमद्वैते योजयेत्स्मृतिम् ।
+अद्वैतं समनुप्राप्य जडवल्लोकमाचरेत् ॥ ३६ ॥
+@en: Therefore, having known this Self thus, fix your constant remembrance upon Non-Duality. Having fully attained Non-Duality, move about in the world as though an unconcerned simpleton (jaḍavat).
+[app.: The Jīvanmukta behaves without ostentation, pride, or self-display, unconcerned with social praise or blame (Jaḍabharata archetype).]
+
+[37] Beyond Praise, Salutation, and Ancestral Rites; A Wandering Ascetic Living as Chance Decrees
+निःस्तुतिर्निर्नमस्कारो निःस्वधाकार एव च ।
+चलाचलनिकेतश्च यतिर्यादृच्छिको भवेत् ॥ ३७ ॥
+@en: Beyond praise, beyond salutations, and beyond ancestral libations (svadhākāra); with the moving body or immovable Self as his only dwelling, the ascetic should live content with whatever comes by chance.
+[app.: Complete renunciation (Paramahaṁsa Sannyāsa): the sage is established beyond all scriptural rituals and social conventions.]
+
+[38] Beholding Truth Within and Truth Without, Become Truth Itself, Rejoicing in Truth, Never Swerving
+तत्त्वमाध्यात्मिकं दृष्ट्वा तत्त्वं दृष्ट्वा तु बाह्यतः ।
+तत्त्वीभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥ ३८ ॥
+@en: Having beheld the Truth within oneself, and having beheld the Truth equally in all external objects, becoming Truth itself, rejoicing in Truth, one should never swerve from the Truth!
+[app.: The triumphant conclusion of the Vaitathya Prakaraṇa: non-dual vision everywhere, inner and outer, culminating in unwavering Sahaja Samādhi.]
+
+इति माण्डूक्यकारिका — द्वितीयं प्रकरणम् (वैतथ्यप्रकरणम्) समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Māṇḍūkya Kārikā: Tṛtīyaṁ Prakaraṇam (Advaita Prakaraṇa / Non-Duality & Asparśa Yoga) ===
+## माण्डूक्यकारिका — तृतीयं प्रकरणम् (अद्वैतप्रकरणम्)
+
+[1] Worship Committed to Born Entities: The Worshipper Remains Pitiable (Kṛpaṇa)
+उपासनाश्रितो धर्मो जाते ब्रह्मणि वर्तते ।
+प्रागुत्पत्तेरजं सर्वं तेनासौ कृपणः स्मृतः ॥ १ ॥
+@en: The individual soul attached to formal meditation/worship (upāsanā) confines itself to a created, conditioned Brahman. Prior to apparent origination, everything is verily unborn; hence such a worshipper is called pitiable (kṛpaṇa).
+[app.: Echoes the Bṛhadāraṇyaka (3.8.10): 'He who departs from this world without knowing the Imperishable is a kṛpaṇa (miser/pitiable)'. Dualistic devotion accepts a created God and keeps one in limitation.]
+
+[2] I Shall Now Expound the State Free from Misery: Non-Origination (Ajāti) and Sameness
+अतो वक्ष्याम्यकार्पण्यमजाति समतां गतम् ।
+यथा न जायते किञ्चिज्जायमानं समन्ततः ॥ २ ॥
+@en: Therefore I shall expound that reality which is free from all wretchedness, unborn (Ajāti), and established in absolute sameness—how nothing whatsoever is born, though appearing to be born all around.
+[app.: Formal introduction to Ajātivāda: the doctrine of radical non-origination. Things appear to arise, yet in truth nothing is ever produced.]
+
+[3] The Self is Like Space; Jīvas are Like Pot-Spaces; Aggregates are Like Pots
+आत्मा ह्याकाशवज्जीवैर्घटाकाशैरिवोदितः ।
+घटादिवच्च संघातैर्जातावेष निदर्शनम् ॥ ३ ॥
+@en: The Supreme Self is like infinite space; the individual jīvas are like spaces enclosed within pots. The physical aggregates (bodies/minds) are like the pots. This is the illustration when apparent birth is spoken of.
+[app.: The foundational Ghaṭākāśa-dṛṣṭānta: space is never fragmented by the pot walls; the enclosure is only an apparent limitation (upādhi).]
+
+[4] When Pots are Broken, Pot-Spaces Merge into Space; So Too Jīvas in the Self
+घटादिषु प्रलीनेषु घटाकाशादयो यथा ।
+आकाशे संप्रलीयन्ते तद्वज्जीवा इहात्मनि ॥ ४ ॥
+@en: Just as when pots are destroyed, the pot-spaces merge completely into universal space; so do the individual jīvas merge into the Self here.
+[app.: Liberation is not an acquisition of a new status or a travel to a distant realm; it is the dissolution of fictitious bounding boundaries.]
+
+[5] Dust in One Pot Does Not Affect Other Pots; So Too Happiness and Misery of One Jīva Do Not Taint Others
+यथैकस्मिन्घटाकाशे रजोधूमादिभिर्युते ।
+न सर्वे संप्रयुज्यन्ते तद्वज्जीवाः सुखादिभिः ॥ ५ ॥
+@en: Just as when one pot-space is filled with dust or smoke, not all pot-spaces are affected by it; so too the jīvas are not collectively affected by the joy, grief, or karma of any single individual.
+[app.: Resolves the classical realist objection: 'If the Self is one, when one person suffers or dies, all should suffer or die!' Gauḍapāda shows that experiences belong to the psycho-physical pot (upādhi), not the all-pervading space.]
+
+[6] Forms, Functions, and Names Differ, but Space Suffers No Division; So It is With Jīvas
+रूपकार्यसमाख्याश्च भिद्यन्ते तत्र तत्र वै ।
+आकाशस्य न भेदोऽस्ति तद्वज्जीवेषु निर्णयः ॥ ६ ॥
+@en: Forms, functions, and designations differ from container to container; but space itself suffers no differentiation whatsoever. So is the definitive verdict regarding the jīvas.
+[app.: Difference in name, form, and function (nāma-rūpa-kārya) belongs entirely to the body-mind construct; Pure Consciousness remains undivided.]
+
+[7] Pot-Space is Neither a Modification Nor a Part of Universal Space; So Too the Jīva in Relation to the Self
+नाकाशस्य घटाकाशो विकारावयवौ यथा ।
+नैवात्मनः सदा जीवो विकारावयवौ तथा ॥ ७ ॥
+@en: Just as pot-space is neither a modification (transformation) nor an actual part of universal space; exactly so, the jīva is neither a modification nor a part of the Supreme Self.
+[app.: Refutes both Pariṇāmavāda (transformation of Brahman) and Visiṣṭādvaita/Dvaita notions of jīva as an aṁśa (literal spatial part) of Brahman.]
+
+[8] As Children Regard the Sky as Tainted by Impurity, So the Unwise Regard the Self as Tainted by Impurities
+यथा भवति बालानां गगनं मलिनं मलैः ।
+तथा भवत्यबुद्धानामात्मापि मलिनो मलैः ॥ ८ ॥
+@en: Just as to children the pure sky appears tainted with surface dirt (blue, dark, or smoky); so to the unenlightened does the Self appear tainted by the impurities of mundane existence.
+[app.: The classical sky analogy for taintlessness: the sky is never wet by rain, burnt by fire, or dirtied by dust, yet ignorant children superimpose color upon it.]
+
+[9] In Death, Birth, Departure, Coming, and Abidance Across Bodies: Identical With Space
+मरणे संभवे चैव गत्यागमनयोरपि ।
+स्थितौ सर्वशरीरेषु चाकाशेनाविलक्षणः ॥ ९ ॥
+@en: In death, in birth, in departing and arriving, and in residing across all bodies, the Self is verily not different from space (ever motionless and changeless).
+[app.: When a pot is moved, pot-space does not travel; when the pot is smashed, pot-space is not broken. Transmigration belongs to the subtle body, not the Atman.]
+
+[10] All Aggregates are Dream-Like, Projected by the Self's Māyā; Superiority or Equality Has No Rational Basis
+संघाताः स्वप्नवत्सर्वे आत्ममायाविसर्जिताः ।
+आधिक्ये सर्वसाम्ये वा नोपपत्तिर्हि विद्यते ॥ १० ॥
+@en: All psycho-physical aggregates are like dream-creations, projected forth by the Māyā of the Self. Neither in the superiority of some (like gods) nor in the equality of all is there any ultimate rational reality.
+[app.: Hierarchy of forms (gods, humans, animals) is purely an appearance within the cosmic dream.]
+
+[11] The Five Sheaths in the Taittirīya: The Supreme Self of the Jīva is Revealed as Space
+रसादयो हि ये कोशा व्याख्यातास्तैत्तिरीयके ।
+तेषामात्मा परो जीवः खं यथा संप्रकाशितः ॥ ११ ॥
+@en: The sheaths beginning with food-essence (Annamaya to Ānandamaya) famous in the Taittirīya Upaniṣad—their inner Self, the true soul of the jīva, is revealed to be the Supreme, all-pervading like space.
+[app.: Re-reads the Pañcakośa-viveka of the Taittirīya: shedding outer layers reveals the unconfined inner sky of Brahman.]
+
+[12] In the Madhu-Vidyā Pairs, the Supreme Brahman is Revealed as Space in Earth and Belly
+द्वयोर्द्वयोर्मधुज्ञाने परं ब्रह्म प्रकाशितम् ।
+पृथिव्यामुदरे चैव यथाकाशः प्रकाशितः ॥ १२ ॥
+@en: In each pair of the Madhu-Vidyā (Bṛhadāraṇyaka Upaniṣad), the Supreme Brahman is revealed as one and the same; just as the space in the external earth and the space in the belly are identical.
+[app.: The Madhu Brāhmaṇa systematically demonstrates that the cosmic deity (Adhidaiva) and the indwelling witness (Adhyātma) are non-dual.]
+
+[13] The Identity of Jīva and Ātman: Praise of Oneness and Condemnation of Multiplicity
+जीवात्मनोरनन्यत्वमभेदेन प्रशस्यते ।
+नानात्वं निन्द्यते यच्च तदेवं हि समञ्जसम् ॥ १३ ॥
+@en: The non-difference of jīva and Ātman is extolled through non-duality, and the perception of multiplicity is condemned; this is verily fitting and consistent only in Non-Duality.
+[app.: Harmonizes scriptural affirmations of unity and condemnations of seeing differences (e.g. Kaṭha 4.10: 'He goes from death to death who sees diversity here').]
+
+[14] Separate Mention Prior to Creation is Only Secondary Anticipation, Not Literal Primary Reality
+जीवात्मनोः पृथक्त्वं यत्प्रागुत्पत्तेः प्रकीर्तितम् ।
+भविष्यद्वृत्त्या गौणं तन्मुख्यत्वं हि न युज्यते ॥ १४ ॥
+@en: Whatever separation between the jīva and the Supreme Self is declared prior to apparent creation is merely figurative in anticipation of future manifestation (bhaviṣyadvṛttyā); its literal primary sense is logically untenable.
+[app.: Explains how Karma-kāṇḍa and creation statements anticipate the empirical distinction (like calling rice 'cooked food' before boiling) without implying real separation.]
+
+[15] Creation Illustrated Through Clay, Metal, Sparks: A Pedagogic Means to Introduce Non-Duality
+मृल्लोहविस्फुलिङ्गाद्यैः सृष्टिर्या चोदितान्यथा ।
+उपायः सोऽवताराय नास्ति भेदः कथञ्चन ॥ १५ ॥
+@en: The creation that is depicted through analogies of clay, iron, sparks, etc. is merely a pedagogic means (upāya) for initiating seekers into Non-Duality. In truth, no difference exists anywhere whatsoever.
+[app.: One of Gauḍapāda's most brilliant hermeneutic principles (Adhyāropa-Apavāda): scripture temporarily introduces creation metaphors only to resolve effects into their uncaused substrate.]
+
+[16] Three Grades of Seekers (Inferior, Middling, Superior): Meditation Taught Out of Compassion
+आश्रमास्त्रिविधा हीनमध्यमोत्कृष्टदृष्टयः ।
+उपासनोपदिष्टेयं तदर्थमनुकम्पया ॥ १६ ॥
+@en: Spiritual aspirants in different stages of life possess threefold vision: low, middling, and superior. For their sake, this dualistic meditation was taught out of compassionate consideration.
+[app.: Explains why dualistic worship exists in the Vedas: it is a compassionate concession for lower and middling minds incapable of immediate non-dual contemplation.]
+
+[17] Dualists Confirmed in Their Own Sects Quarrel With One Another; Advaita Quarrels With None
+स्वसिद्धान्तव्यवस्थासु द्वैतिनो निश्चिता दृढम् ।
+परस्परं विरुध्यन्ते तैरयं न विरुध्यते ॥ १७ ॥
+@en: Dualists, firmly committed to their own respective sectarian dogmas, quarrel endlessly with one another. But this non-dual philosophy conflicts with none of them!
+[app.: Advaita does not take a partisan position in the arena of sectarian disputes; it encompasses all doctrines as partial reflections of the one whole.]
+
+[18] Non-Duality is Ultimate Truth, Duality is Its Variety; Duality Belongs to Both Standpoints, Hence No Conflict
+अद्वैतं परमार्थो हि द्वैतं तद्भेद उच्यते ।
+तेषामुभयथा द्वैतं तेनायं न विरुध्यते ॥ १८ ॥
+@en: Non-Duality is verily the Ultimate Truth (Paramārtha); duality is said to be its apparent differentiation. For them, duality exists in both ultimate and relative realms; therefore this Non-Duality has no dispute with them.
+[app.: Just as a person's hands and feet do not fight each other because they are one body, the non-dualist harbors no antagonism toward dualistic systems.]
+
+[19] The Unborn Appears Divided Only Through Māyā; If Truly Divided, the Immortal Would Become Mortal
+मायया भिद्यते ह्येतन्नान्यथाजं कथञ्चन ।
+तत्त्वतो भिद्यमाने हि मर्त्यताममृतं व्रजेत् ॥ १९ ॥
+@en: This Unborn Reality appears divided solely through Māyā, and in no other way whatsoever. For if it were divided in ultimate reality, the Immortal would become mortal!
+[app.: A lethal logical dilemma: that which is immortal (Amṛta) cannot undergo real change or division, for division entails destruction.]
+
+[20] Disputants Assert Birth of the Unborn: How Can the Unborn Immortal Ever Become Mortal?
+अजातस्यैव भावस्य जातिमिच्छन्ति वादिनः ।
+अजातो ह्यमृतो भावो मर्त्यतां कथमेष्यति ॥ २० ॥
+@en: Disputants maintain the birth of the very entity that is unborn! How can an unborn, immortal entity ever undergo mortality?
+[app.: Exposes the self-contradiction in asserting that eternal Brahman generates temporal beings.]
+
+[21] The Immortal Cannot Become Mortal, Nor the Mortal Immortal; Inherent Nature Never Changes
+न भवत्यमृतं मर्त्यं न मर्त्यममृतं तथा ।
+प्रकृतेरन्यथाभावो न कथञ्चिद्भविष्यति ॥ २१ ॥
+@en: The immortal can never become mortal, nor can the mortal ever become immortal. An alteration of essential nature (prakṛti/svabhāva) can never take place under any circumstance.
+[app.: Essential nature is inalienable: fire cannot lose heat, water cannot lose wetness; consciousness cannot lose immortality.]
+
+[22] If By Nature Immortal it Becomes Mortal, How Could an Artificially Created Immortal Remain Changeless?
+स्वभावेनामृतो यस्य भावो गच्छति मर्त्यताम् ।
+कृतकेनामृतस्तस्य कथं स्थास्यति निश्चलः ॥ २२ ॥
+@en: If, according to a theorist, an entity immortal by its very nature could lapse into mortality, how could an entity made immortal through artificial effort (kṛtaka) ever remain immutable?
+[app.: If liberation were produced by action or transformation, it would be transient (yad kṛtakaṁ tad anityam).]
+
+[23] Scripture Speaks of Creation Literally or Metaphorically; That Which is Logically Sound is the True Meaning
+भूततोऽभूततो वापि सृज्यमाने समा श्रुतिः ।
+निश्चितं युक्तियुक्तं च यत्तद्भवति नेतरत् ॥ २३ ॥
+@en: Whether creation is described in scripture as real or illusory, scriptural texts exist for both. But that meaning alone which is ascertained by unassailable logic is the ultimate truth, and not the other.
+[app.: The role of Yukti (reasoning) in Vedānta: reasoning consistent with non-dual Śruti purges the literal understanding of creation passages.]
+
+[24] 'There is No Multiplicity Here' and 'Indra Through Māyā': The Unborn Appears Manifold Through Māyā
+नेह नानेति चाम्नायादिन्द्रो मायाभिरित्यपि ।
+अजायमानो बहुधा मायया जायते तु सः ॥ २४ ॥
+@en: From scriptural passages such as 'There is no diversity whatsoever here' (Bṛhadāraṇyaka 4.4.19) and 'The Lord assumed diverse forms through His powers of illusion' (Ṛgveda 6.47.18), it is proven that He, being unborn, appears born manifold solely through Māyā.
+[app.: Cites direct Śruti authorities proving that multiplicity is an illusory appearance.]
+
+[25] Through Condemnation of Origination, Becoming is Negated; 'Who Could Generate Him?' Negates All Cause
+संभूतेरपवादाच्च संभवः प्रतिषिध्यते ।
+कोन्वेनं जनयेदिति कारणं प्रतिषिध्यते ॥ २५ ॥
+@en: By the scriptural censure of origination (as in the Īśāvāsya: 'Into blinding darkness enter they who worship the created'), birth is refuted; and through the passage 'Who could generate Him?' (Bṛhadāraṇyaka 3.9.28), all causal generation is explicitly negated.
+[app.: Negation of both effect (kārya) and cause (kāraṇa) in the Upaniṣads.]
+
+[26] 'Not This, Not This' Negates Everything Defined; The Unborn Shines Forth as Incomprehensible
+स एष नेति नेतीति व्याख्यातं निह्नुते यतः ।
+सर्वमग्राह्यभावेन हेतुनाजः प्रकाशते ॥ २६ ॥
+@en: Since the scriptural declaration 'That Self is Not This, Not This' negates everything previously expounded, the Unborn Self shines forth by Itself, because of being beyond all empirical grasp.
+[app.: The via negativa of Vedānta: Neti Neti strips away all objective superimpositions, leaving the self-luminous Subject intact.]
+
+[27] Birth of What Already Exists is Possible Only Through Illusion; If in Reality, What is Born Would be Born Again!
+सतो हि मायया जन्म युज्यते न तु तत्त्वतः ।
+तत्त्वतो जायते यस्य जातं तस्य हि जायते ॥ २७ ॥
+@en: Birth of that which already exists is reasonable only through illusion (Māyā), and not in reality. For he who asserts that the existing is born in ultimate reality must accept that what is already born is born again!
+[app.: Logical critique of Satkāryavāda: if the effect is already existent in the cause, 'birth' is a superfluous fiction.]
+
+[28] The Non-Existent Cannot be Born Either in Reality or Through Illusion; A Barren Woman's Son is Never Born
+असतो मायया जन्म तत्त्वतो नैव युज्यते ।
+वन्ध्यापुत्रो न तत्त्वेन मायया वापि जायते ॥ २८ ॥
+@en: The birth of the non-existent through illusion is not logically tenable in reality at all. The son of a barren woman is born neither in truth nor even through magical illusion.
+[app.: Refutes Asatkāryavāda: absolute non-existence (asat) cannot serve as a substrate for either real or illusory manifestation.]
+
+[29] As in Dream Mind Vibrates as Dual Through Māyā, So in Waking Mind Vibrates as Dual Through Māyā
+यथा स्वप्ने द्वयाभासं स्पन्दते मायया मनः ।
+तथा जाग्रद्द्वयाभासं स्पन्दते मायया मनः ॥ २९ ॥
+@en: Just as in dream the mind vibrates through Māyā as having the appearance of duality (subject and object); so in the waking state the mind vibrates through Māyā as having the appearance of duality.
+[app.: The duality of perceiver and perceived is a vibration of the mind (manaḥ-spandana).]
+
+[30] The Non-Dual Mind Appears Dual in Dream, and in Waking as Well: Without Doubt
+अद्वयं च द्वयाभासं मनः स्वप्ने न संशयः ।
+अद्वयं च द्वयाभासं तथा जाग्रन्न संशयः ॥ ३० ॥
+@en: There is no doubt that the mind, though non-dual, appears dual in dream; and without doubt, though non-dual, it appears dual in waking as well.
+[app.: Direct equation: waking reality has no more external ontological independence than the dream landscape.]
+
+[31] All Duality is Merely Perceived by Mind; When Mind Attains Amanībhāva, No Duality is Perceived
+मनोदृश्यमिदं द्वैतं यत्किञ्चित्सचराचरम् ।
+मनसो ह्यमनीभावे द्वैतं नैवोपलभ्यते ॥ ३१ ॥
+@en: All this duality, whatever is moving and unmoving, is merely an object perceived by the mind. When the mind attains the state of non-mind (Amanībhāva), duality is not experienced at all!
+[app.: The foundational verse of Amanībhāva (mind-transcendence): when thought-constructs are stilled in non-dual realization, the universe of duality vanishes.]
+
+[32] When Through Realization of the Self as Truth One Imagines No More, Mind Attains Non-Mind
+आत्मसत्यानुबोधेन न सङ्कल्पयते यदा ।
+अमनस्तां तदा याति ग्राह्याभावे तदग्रहम् ॥ ३२ ॥
+@en: When, through the realization of the absolute reality of the Self, the mind imagines no more, it then attains the state of non-mind (Amanastā). In the absence of objects to be grasped, it ceases to be an instrument of grasping.
+[app.: Mind exists only in the presence of mental objects (grāhya); when the subject-object divide collapses, mind resolves into pure consciousness.]
+
+[33] Knowledge Free from Conception and Unborn is Non-Different from the Known: Brahman is Known by the Unborn
+अकल्पकमजं ज्ञानं ज्ञेयाभिन्नं प्रचक्षते ।
+ब्रह्म ज्ञेयमजं नित्यमजेनाजं विबुध्यते ॥ ३३ ॥
+@en: The sages declare that knowledge free from all conceptual imagination and unborn is non-different from the object of knowledge (Brahman). Brahman is the Knowable, unborn and eternal; by the Unborn (knowledge), the Unborn (Brahman) is known.
+[app.: Epistemological unity of Knower, Knowledge, and Known (Tripuṭī-vilaya): in Brahman-realization, the knower does not know an external object; consciousness knows itself.]
+
+[34] The Behavior of the Controlled, Concept-Free Mind of the Wise: Different from Deep Sleep
+निगृहीतस्य मनसो निर्विकल्पस्य धीमतः ।
+प्रचारः स तु विज्ञेयः सुषुप्तेऽन्यो न तत्समः ॥ ३४ ॥
+@en: The spontaneous state of the mind that is restrained, free from imagination, and belonging to the illumined sage should be comprehended. That state in deep sleep is quite different, and by no means equal to it.
+[app.: Distinguishes Samādhi from deep sleep: sleep is enveloped in unconscious tamas; Nirvikalpa Samādhi is blazing with self-luminous wisdom.]
+
+[35] In Sleep Mind Merges; Restrained it Does Not Merge: That Alone is Fearless Brahman, All-Radiant
+लीयते हि सुषुप्ते तन्निगृहीतं न लीयते ।
+तदेव निर्भयं ब्रह्म ज्ञानालोकं समन्ततः ॥ ३५ ॥
+@en: For the mind merges into causal ignorance in deep sleep; but when restrained by knowledge, it does not merge. That alone is the fearless Brahman, the light of all-pervading consciousness radiating in every direction.
+[app.: Laya (merging into sleep) is a spiritual hazard; true restraint is wakeful abidance in the light of consciousness.]
+
+[36] Unborn, Sleepless, Dreamless, Devoid of Name and Form, Ever-Effulgent, Omniscient
+अजमनिद्रमस्वप्नं नामरूपविवर्जितम् ।
+सकृद्विभातं सर्वज्ञं नोपचारः कथञ्चन ॥ ३६ ॥
+@en: Unborn, sleepless, dreamless, devoid of name and form, ever-shining, omniscient—in this Brahman there exists no figurative formality whatsoever.
+[app.: Sakṛd-vibhāta: shining eternally once and for all, never rising or setting.]
+
+[37] Transcending All Speech and Thought: Tranquil, Once-Shining, Motionless, Fearless Samādhi
+सर्वाभिलापविगतः सर्वचिन्तासमुत्थितः ।
+सुप्रशान्तः सकृज्ज्योतिः समाधिरचलोऽभयः ॥ ३७ ॥
+@en: Beyond all descriptive speech, risen above all thought, profoundly tranquil, eternally self-luminous, immovable, fearless—such is this Samādhi (the Self).
+[app.: Samādhi here refers to the Self Itself (in which the mind is absorbed), not merely a temporary trance.]
+
+[38] Neither Acquisition Nor Rejection Where Thought Exists Not; Knowledge Stationed in Self
+ग्रहो न तत्र नोत्सर्गश्चिन्ता यत्र न विद्यते ।
+आत्मसंस्थं तदा ज्ञानमजाति समतां गतम् ॥ ३८ ॥
+@en: There is neither grasping nor letting go where thought exists not. Then knowledge, stationed in the Self, attains unborn reality and absolute equanimity.
+[app.: Beyond the dichotomy of acceptance (grahaṇa) and rejection (tyāga).]
+
+[39] Asparśa Yoga: Hard to Perceive for All Yogis; They Fear It, Seeing Fear in the Fearless
+अस्पर्शयोगो वै नाम दुर्दर्शः सर्वयोगिभिः ।
+योगिनो बिभ्यति ह्यस्मादभये भयदर्शिनः ॥ ३९ ॥
+@en: This, verily, is called Asparśa Yoga (the Yoga of Non-Contact), extremely difficult to behold for all yogis. For yogis shrink back in terror from it, perceiving fear where there is absolute fearlessness!
+[app.: One of the most famous verses in Advaita literature. 'Asparśa Yoga' means relationship-free reality: no contact of senses with objects, no contact of mind with duality. Dualistic meditators fear it as self-annihilation.]
+
+[40] For Yogis Fearlessness, End of Sorrow, Enlightenment, and Imperishable Peace Depend on Mind-Control
+मनसो निग्रहायत्तमभयं सर्वयोगिनाम् ।
+दुःखक्षयः प्रबोधश्चाप्यक्षया शान्तिरेव च ॥ ४० ॥
+@en: For all practicing yogis, fearlessness, the destruction of sorrow, the awakening to Self-knowledge, and eternal, imperishable peace depend upon the mastery of the mind.
+[app.: Mind-control (mano-nigraha) is the bridge from dualistic struggle to non-dual peace.]
+
+[41] Emptying the Ocean Drop by Drop with a Blade of Kuśa Grass: Such Should be Tireless Mind-Restraint
+उत्सेक उदधेर्यद्वत्कुशाग्रेणैकबिन्दुना ।
+मनसो निग्रहस्तद्वद्भवेदपरिखेदतः ॥ ४१ ॥
+@en: Just as the emptying of the vast ocean might be accomplished drop by drop with the tip of a single blade of kuśa grass; even so should the restraint of the mind be pursued with tireless, undaunted perseverance!
+[app.: The famous sparrow and the ocean story: illustrating titanic willpower, infinite patience, and heroic perseverance in spiritual practice.]
+
+[42] Through Skillful Means Restrain the Mind Distracted by Desires, and Also When Tranquil in Laya
+उपायेन निगृह्णीयाद्विक्षिप्तं कामभोगयोः ।
+सुप्रसन्नं लये चैव यथा कामो लयस्तथा ॥ ४२ ॥
+@en: Through skillful means, one should restrain the mind distracted by desires and enjoyments; and similarly when it is pacified in torpor (laya); for torpor is just as harmful as desire.
+[app.: Laya (sleep/stupor) is the hidden trap in meditation: it feels peaceful, but is veiled in ignorance, not illumination.]
+
+[43] Remembering All is Sorrow, Turn from Desires; Remembering All is Unborn, See Nothing Created
+दुःखं सर्वमनुस्मृत्य कामभोगान्निवर्तयेत् ।
+अजं सर्वमनुस्मृत्य जातं नैव तु पश्यति ॥ ४३ ॥
+@en: Constantly remembering that all phenomenal existence is fraught with sorrow, turn the mind back from desires and pleasures. Constantly remembering that everything is the Unborn Brahman, one perceives no created entity whatsoever.
+[app.: Vairāgya (dispassion through seeing defects in objects) combined with Jñāna (vision of unborn Brahman).]
+
+[44] Rouse the Mind in Laya, Pacify it in Vikṣepa; Know it When Tainted, and Shake it Not When Equanimous
+लये संबोधयेच्चित्तं विक्षिप्तं शमयेत्पुनः ।
+सकषायं विजानीयात्समप्राप्तं न चालयेत् ॥ ४४ ॥
+@en: In torpor (laya), awaken the mind; when distracted (vikṣepa), pacify it again; recognize it when tainted by latent attachments (kaṣāya); and when it has attained equanimity (sama), disturb it not!
+[app.: The four classic obstacles in meditation: Laya (sleepiness), Vikṣepa (restlessness), Kaṣāya (subconscious impulses), and Rasāsvāda (clinging to subtle bliss). When equanimity (Sama) is achieved, remain still.]
+
+[45] Taste Not the Subtle Bliss Therein; Remain Unattached Through Discrimination; Unify the Straying Mind
+नास्वादयेत्सुखं तत्र निःसङ्गः प्रज्ञया भवेत् ।
+निश्चलं निश्चरच्चित्तमेकीकुर्यात्प्रयत्नतः ॥ ४५ ॥
+@en: One should not taste (cling to) the subtle bliss (rasāsvāda) experienced there; remain unattached through sharp discernment. When the mind wavers or wanders outward, diligently unify it into motionless abidance.
+[app.: Warns against the subtle trap of meditative ecstasies (rasāsvāda); bliss is the nature of the Self, not an emotional high to be savored.]
+
+[46] When Mind Neither Merges Nor Distracts: Unmoving, Without Appearance, It Matures as Brahman
+यदा न लीयते चित्तं न च विक्षिप्यते पुनः ।
+अनिङ्गनमनाभासं निष्पन्नं ब्रह्म तत्तदा ॥ ४६ ॥
+@en: When the mind neither lapses into torpor nor becomes distracted again, motionless and devoid of all dual appearance—it then matures into Brahman itself!
+[app.: The culmination of Asparśa Yoga: effortless absorption where mind transcends itself and is recognized as pure Brahman.]
+
+[47] Abiding in Itself: Peaceful, Supreme Ineffable Bliss, Unborn, Known by the Unborn, Omniscient
+स्वस्थं शान्तं सनिर्वाणमकथ्यं सुखमुत्तमम् ।
+अजमजेन ज्ञेयेन सर्वज्ञं परिचक्षते ॥ ४७ ॥
+@en: Abiding in its own intrinsic nature, profoundly peaceful, identical with Nirvāṇa, ineffable, the supreme bliss, unborn, one with the unborn Knowable (Brahman)—sages proclaim it to be omniscient.
+[app.: The nature of the liberated state: Svastha (established in the Self), Śānta (peaceful), Nirvāṇa (blown out of ego-delusion).]
+
+[48] The Ultimate Truth: No Jīva is Ever Born; This is the Highest Truth Where Nothing Originates
+न कश्चिज्जायते जीवः संभवोऽस्य न विद्यते ।
+एतत्तदुत्तमं सत्यं यत्र किञ्चिन्न जायते ॥ ४८ ॥
+@en: No individual jīva is ever born; no cause of its origination exists anywhere. This is the supreme, ultimate Truth—where nothing whatsoever is ever born!
+[app.: The grand capstone of the Advaita Prakaraṇa. Ajātivāda in its purest, most uncompromising form: births, bodies, deaths, and worlds were only a dream; the Unborn alone is.]
+
+इति माण्डूक्यकारिका — तृतीयं प्रकरणम् (अद्वैतप्रकरणम्) समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Māṇḍūkya Kārikā: Caturthaṁ Prakaraṇam (Alātaśānti Prakaraṇa / Quenching of the Firebrand) ===
+## माण्डूक्यकारिका — चतुर्थं प्रकरणम् (अलातशान्तिप्रकरणम्)
+
+[1] Salutation to the Greatest of Men, Who Awakened to the Sky-Like Dharmas
+ज्ञानेनाकाशकल्पेन धर्मान्यो गगनोपमान् ।
+ज्ञेयाभिन्नेन संबुद्धस्तं वन्दे द्विपदां वरम् ॥ १ ॥
+@en: I bow down to that greatest of men (the supreme Teacher / Nārāyaṇa) who, through knowledge pure as infinite space and non-different from the Knowable, fully awakened to the entities (dharmas / jīvas) that are themselves ever spotless like the sky.
+[app.: Opening maṅgalācaraṇa of the fourth book: Gauḍapāda bows to the supreme knower of Brahman who sees all beings as sky-like pure consciousness.]
+
+[2] Salutation to Asparśa Yoga: Beneficent, Dispute-Free, and Non-Contradictory
+अस्पर्शयोगो वै नाम सर्वसत्त्वसुखो हितः ।
+अविवादोऽविरुद्धश्च देशितस्तं नमाम्यहम् ॥ २ ॥
+@en: I salute that celebrated Asparśa Yoga (the Yoga of Non-Contact), which brings supreme bliss and welfare to all living beings, which is devoid of disputes, free from inner contradiction, and revealed by scripture.
+[app.: Reverence to the path of non-dual realization itself, which fosters universal harmony because it takes no hostile stance against any finite view.]
+
+[3] Some Assert Birth of What Exists; Others of What Does Not: They Dispute Among Themselves
+भूतस्य जातिमिच्छन्ति वादिनः केचिदेव हि ।
+अभूतस्यापरे धीरा विवदन्तः परस्परम् ॥ ३ ॥
+@en: Some philosophers assert the birth of that which already exists (Satkāryavāda); other thinkers assert the birth of that which does not exist (Asatkāryavāda). Thus they dispute with one another.
+[app.: Sets the stage for the dialectical refutation of both Sāṅkhya and Nyāya-Vaiśeṣika causal theories.]
+
+[4] What Exists Cannot be Born, Nor Can What Does Not: Disputants Prove Ajāti Without Knowing It
+भूतं न जायते किञ्चिदभूतं नैव जायते ।
+विवदन्तोऽद्वया ह्येवमजातिं ख्यापयन्ति ते ॥ ४ ॥
+@en: An existing entity cannot be born, nor can a non-existing entity be born at all. Thus, mutually refuting each other, these disputants unwittingly proclaim Non-Duality and Non-Origination (Ajāti)!
+[app.: A masterstroke of dialectic: Sāṅkhya demolishes Asatkāryavāda, and Nyāya demolishes Satkāryavāda; their mutual refutation leaves Ajātivāda standing unopposed.]
+
+[5] We Approve of That Non-Origination Declared by Them; We Do Not Dispute With Them
+ख्याप्यमानामजातिं तैरनुमोदामहे वयम् ।
+विवदामो न तैः सार्धमविवादं निबोधत ॥ ५ ॥
+@en: We gladly approve that Non-Origination which is demonstrated by them! We have no quarrel with them. Understand that our doctrine is entirely beyond all dispute.
+[app.: Advaita welcomes the critical insights of all rival systems without getting bogged down in partisan dogmatism.]
+
+[6] Disputants Assert Birth of the Unborn: How Can the Unborn Immortal Ever Become Mortal?
+अजातस्यैव धर्मस्य जातिमिच्छन्ति वादिनः ।
+अजातो ह्यमृतो धर्मो मर्त्यतां कथमेष्यति ॥ ६ ॥
+@en: The disputants maintain the origination of that very entity (dharma) which is unborn. But how can that which is unborn and immortal ever undergo mortality?
+[app.: Reiterates the fundamental logical impossibility of transforming the uncreated into the created.]
+
+[7] The Immortal Cannot Become Mortal, Nor the Mortal Immortal; Nature Never Changes
+न भवत्यमृतं मर्त्यं न मर्त्यममृतं तथा ।
+प्रकृतेरन्यथाभावो न कथञ्चिद्भविष्यति ॥ ७ ॥
+@en: The immortal cannot become mortal, nor can the mortal become immortal. An alteration of inherent nature can never occur under any circumstance.
+[app.: Axiom of identity and immutability of intrinsic nature.]
+
+[8] If by Nature Immortal it Becomes Mortal, How Could Artificially Created Immortality Remain Stable?
+स्वभावेनामृतो यस्य धर्मो गच्छति मर्त्यताम् ।
+कृतकेनामृतस्तस्य कथं स्थास्यति निश्चलः ॥ ८ ॥
+@en: If, according to someone, that which is immortal by its very nature could lapse into mortality, how could an entity made immortal through artificial effort ever remain stable?
+[app.: Refutes salvation by works: if nature can change, attained mokṣa could also be lost.]
+
+[9] What is Inherent Nature? Self-Existent, Intrinsic, Uncreated, and Unalterable
+सांसिद्धिकी स्वाभाविकी सहजा अकृता च या ।
+प्रकृतिः सेति विज्ञेया स्वभावं न जहाति या ॥ ९ ॥
+@en: That which is self-established (sāṁsiddhikī), intrinsic (svābhāvikī), innate (sahajā), uncreated (akṛtā), and which never abandons its own nature—that is to be known as true Nature (Prakṛti).
+[app.: Classical definition of essential nature (Svabhāva): uncaused, natural, spontaneous, and unmodifiable.]
+
+[10] All Entities Free From Old Age and Death by Nature; Imagining Decay, They Swerve from Nature
+जरामरणनिर्मुक्ताः सर्वे धर्माः स्वभावतः ।
+जरामरणमिच्छन्तश्च्यवन्ते तन्मनीषया ॥ १० ॥
+@en: All beings (dharmas) are by their inherent nature free from old age and death. Yet, imagining for themselves old age and death, they seem to fall from their true nature through that false conception.
+[app.: Bondage and decay are purely mental superimpositions (manīṣā); in essence, all souls are eternally unaging and deathless.]
+
+[11] If Cause Becomes Effect, Cause Itself Is Born: How Can What Is Born Be Unborn and Eternal?
+कारणं यस्य वै कार्यं कारणं तस्य जायते ।
+जायमानं कथमजं भिन्नं नित्यं कथं च तत् ॥ ११ ॥
+@en: He for whom the cause itself becomes the effect, for him the cause is indeed born. How can that which is born be unborn? And how can that which is divided and modified be eternal?
+[app.: Refutes Sāṅkhya Pariṇāmavāda: if Pradhāna or Brahman transforms into the world, it loses its unbornness and eternity.]
+
+[12] If Effect Is Non-Different from Unborn Cause, How Is Cause Constant While Producing?
+कारणाद्यद्यनन्यत्वमतः कार्यमजं तव ।
+जायमानाद्धि वै कार्यात्कारणं ते कथं ध्रुवम् ॥ १२ ॥
+@en: If the effect is non-different from the cause, then according to you the effect too must be unborn! And since it is identical with a being-born effect, how can your cause remain immutable?
+[app.: A dilemma for Satkāryavāda: if effect is identical to the unborn cause, the effect was never born; if it was born, the cause itself becomes mutable.]
+
+[13] No Illustration Exists for Birth from the Unborn; If Born from the Born, Infinite Regress Follows
+अजाद्वै जायते यस्य दृष्टान्तस्तस्य नास्ति वै ।
+जाताच्च जायमानस्य न व्यवस्था प्रसज्यते ॥ १३ ॥
+@en: For him who maintains that an effect is born from the unborn, no valid illustration exists anywhere. And if what is born is produced from what is already born, an infinite regress (anavasthā) inevitably follows.
+[app.: Nothing in experience arises from an uncaused entity without undergoing change; and tracing cause to cause produces a regress ad infinitum.]
+
+[14] How Can Those Who Make Effect the Cause and Cause the Effect Claim Both Are Beginningless?
+हेतोरादिः फलं येषामादिर्हेतुः फलस्य च ।
+हेतोः फलस्य चानादिः कथं तैरुपवर्ण्यते ॥ १४ ॥
+@en: They who assert that the effect (body) is the cause of the cause (karma/merit) and the cause is the origin of the effect—how can they describe cause and effect as beginningless?
+[app.: Critiques the circular interdependence of karma and body in dualistic schools.]
+
+[15] Mutual Causality Is Like Father Being Born from Son
+हेतोरादिः फलं येषामादिर्हेतुः फलस्य च ।
+तथा जन्म भवेत्तेषां पुत्राज्जन्म पितुर्यथा ॥ १५ ॥
+@en: For those who maintain that the effect is the source of the cause and the cause is the source of the effect, origination would be just as absurd as the birth of a father from his own son!
+[app.: Reductio ad absurdum of reciprocal causation (anyonyāśraya).]
+
+[16] Temporal Sequence Required for Cause and Effect; Simultaneous Entities Lack Causal Link
+संभवे हेतुफलयोरेषितव्यः क्रमस्त्वया ।
+युगपत्संभवे यस्मादसंबन्धो विषाणवत् ॥ १६ ॥
+@en: If cause and effect are to be possible, you must admit a temporal sequence between them; for if they arise simultaneously, there is no causal connection between them, just like the two horns of a cow.
+[app.: Simultaneous co-arising precludes causal priority.]
+
+[17] A Cause Arising from Its Effect Is Unestablished and Cannot Produce Anything
+फलादुत्पद्यमानः सन्न ते हेतुः प्रसिध्यति ।
+अप्रसिद्धः कथं हेतुः फलमुत्पादयिष्यति ॥ १७ ॥
+@en: Your cause, if arising from an effect, cannot be established at all; and how can an unestablished cause possibly produce an effect?
+[app.: An effect cannot wait to be born from a cause that itself requires the effect for its establishment.]
+
+[18] If Cause Depends on Effect and Effect on Cause, Which Originated First?
+यदि हेतोः फलात्सिद्धिः फलसिद्धिश्च हेतुतः ।
+कतरत्पूर्वनिष्पन्नं यस्य सिद्धिरपेक्षया ॥ १८ ॥
+@en: If the establishment of the cause depends on the effect, and the establishment of the effect depends on the cause, which of the two came into existence first, depending upon which the other is established?
+[app.: Shows the inescapable deadlock of mutual dependence.]
+
+[19] Inability to Answer Proves Non-Origination: The Incoherence of Causality
+अशक्तिरपरिज्ञानं क्रमकोपोऽथ वा पुनः ।
+एवं हि सर्वथा बुद्धैरजातिः परिदीपिता ॥ १९ ॥
+@en: The inability to explain, ignorance of temporal order, or the breakdown of sequence—in all these ways, Non-Origination (Ajāti) has been clearly illuminated by the enlightened!
+[app.: Ajātivāda is established through the demonstrated incoherence of causal models.]
+
+[20] The Bīja-Aṅkura (Seed and Sprout) Fallacy: The Parallel Remains Unproven
+बीजाङ्कुराख्यो दृष्टान्तः सदा साध्यसमो हि सः ।
+न हि साध्यसमो हेतुः सिद्धौ साध्यस्य युज्यते ॥ २० ॥
+@en: The analogy of the seed and the sprout is always identical with the probandum (sādhya-sama, i.e., begs the question). For a reason that is itself unproven cannot be employed to establish a proposition!
+[app.: A famous logical rule: you cannot prove an unproven causal sequence by citing seed and sprout, because which came first—the seed or the sprout—is itself unproven.]
+
+[21] Ignorance of Prior and Posterior Illuminates Non-Origination
+पूर्वापरापरिज्ञानमजातेः परिदीपकम् ।
+जायमानाद्धि वै धर्मात्कथं पूर्वं न गृह्यते ॥ २१ ॥
+@en: Ignorance as to which is prior and which is posterior clearly demonstrates Non-Origination. For if a thing were truly being born, why is its antecedent cause not apprehended?
+[app.: Reinforces the critique of beginningless causal chains.]
+
+[22] The Catuṣkoṭi Negation of Origination: Neither from Self, Nor Another, Nor Both
+स्वतो वा परतो वापि न किञ्चिद्वस्तु जायते ।
+सदसत्सदसद्वापि न किञ्चिद्वस्तु जायते ॥ २२ ॥
+@en: Nothing whatsoever is born either of itself or of another; nothing whatsoever is born that is existent, non-existent, or both existent and non-existent!
+[app.: The classical fourfold dialectical negation (catuṣkoṭi) exhausting all logical possibilities of origination.]
+
+[23] A Beginningless Cause Cannot Originate, Nor Can Its Effect Have a Birth
+हेतुर्न जायतेऽनादेः फलं चापि स्वभावतः ।
+आदिर्न विद्यते यस्य तस्य ह्यादिर्न विद्यते ॥ २३ ॥
+@en: From a beginningless entity no cause can originate, nor does an effect arise by its own nature. That which has no beginning verily has no origination whatsoever.
+[app.: Refutes the idea that an eternal beginningless principle begins to produce effects.]
+
+[24] The Opponent's Objection: Cognition Must Have an External Object-Basis
+प्रज्ञप्तेः सनिमित्तत्वमन्यथा द्वयनाशतः ।
+संक्लेशस्योपलब्धेश्च परतन्त्रास्तिता मता ॥ २४ ॥
+@en: (Opponent:) Empirical concepts must have an external objective cause; otherwise both subject and object would vanish. Furthermore, because suffering is actually experienced, the dependent reality (paratantra) of empirical existence must be admitted.
+[app.: Introduces the realist/Vijñānavādin objection before Gauḍapāda resolves both into pure non-dual Ajāti.]
+
+[25] External Cause Held Only From Reasoning; From True Reality, the Cause Is No Cause
+प्रज्ञप्तेः सनिमित्तत्वमिष्यते युक्तिदर्शनात् ।
+निमित्तस्यानिमित्तत्वमिष्यते भूतदर्शनात् ॥ २५ ॥
+@en: That conceptual designation has an objective cause is admitted only from the standpoint of empirical reasoning; from the vision of Ultimate Reality (bhūtadarśana), that supposed cause is seen to be no cause at all!
+[app.: Gauḍapāda grants relative coherence at the empirical level while negating ultimate causality.]
+
+[26] Mind Never Contacts an External Object, Nor Its Mere Appearance
+चित्तं न संस्पृशत्यर्थं नार्थाभासं तथैव च ।
+अभूतो हि यतश्चार्थो नार्थाभासस्ततः पृथक् ॥ २६ ॥
+@en: The mind does not come in contact with any external object, nor with the appearance of an object. For an external object is verily non-existent, and the appearance of an object is not separate from the mind.
+[app.: Epistemological idealism deployed dialectically: mind never touches outside matter; appearances are non-separate from consciousness.]
+
+[27] Mind Never Contacts a Cause Across the Three Periods of Time
+निमित्तं न सदा चित्तं संस्पृशत्यध्वसु त्रिषु ।
+अनिमित्तो विपर्यासः कथं तस्य भविष्यति ॥ २७ ॥
+@en: At no time across the three periods of time (past, present, future) does the mind ever touch an external cause. How then can it undergo an illusory modification without a real cause?
+[app.: Even error is only an appearance, not an ontological transformation of consciousness.]
+
+[28] Neither Mind Nor Mind-Perceived World Is Born: Seeing Its Birth Is Seeing Footprints in the Sky
+तस्मान्न जायते चित्तं चित्तदृश्यं न जायते ।
+तस्य पश्यन्ति ये जातिं खे वै पश्यन्ति ते पदम् ॥ २८ ॥
+@en: Therefore the mind is not born, nor is that which is perceived by the mind born! Those who perceive its origination are like people attempting to see footprints of birds in empty space!
+[app.: A poetic and devastating metaphor: looking for the origin of consciousness is like looking for tracks in the open sky.]
+
+[29] All Dharmas Are Eternally Without Change; Non-Origination Is Their Intrinsic Nature
+अजातं जायते यस्मादजातिः प्रकृतिस्ततः ।
+प्रकृतेरन्यथाभावो न कथञ्चिद्भविष्यति ॥ २९ ॥
+@en: Since what opponents claim to be born is in truth unborn, Non-Origination (Ajāti) is its eternal Nature. An alteration of inherent nature can never occur under any circumstance.
+[app.: Reiterates the core thesis: reality is intrinsically uncreated.]
+
+[30] What Is Beginningless Cannot End, and What Has a Beginning Cannot Be Eternal
+अनादेरन्तवत्त्वं च संसारस्य न सेत्स्यते ।
+अनन्तता चादिमतो मोक्षस्य न भविष्यति ॥ ३० ॥
+@en: If empirical transmigration (saṁsāra) were truly beginningless, its termination could never be accomplished; and if liberation (mokṣa) had a beginning in time, its eternity would be impossible!
+[app.: Shows why bondage and liberation cannot be real temporal events: only illusory bondage can end, and only eternal freedom is true mokṣa.]
+
+[31] That Which Exists Neither Before Nor After Does Not Exist Even in the Present
+आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा ।
+वितथैः सदृशाः सन्तोऽवितथा इव लक्षिताः ॥ ३१ ॥
+@en: That which does not exist in the beginning and at the end does not exist even in the present. Being identical to unreal things, objects appear as though real only to the undiscerning.
+[app.: Re-invokes Kārikā 2.6 within the context of Alātaśānti to seal the refutation of realism.]
+
+[32] Pragmatic Utility Is Contradicted in Dream; Having Beginning and End, They Are Unreal
+सप्रयोजनता तेषां स्वप्ने विप्रतिपद्यते ।
+तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृताः ॥ ३२ ॥
+@en: The practical utility of waking objects is contradicted in dream. Therefore, on account of possessing a beginning and an end, they are rightly known to be verily illusory.
+[app.: Parallels Kārikā 2.7, bridging Vaitathya and Alātaśānti.]
+
+[33] All Entities in Dream Are False Because Seen Inside the Body
+सर्वे धर्मा मृषा स्वप्ने कायस्यान्तर्निदर्शनात् ।
+संवृतेऽस्मिन्प्रदेशे वै भूतानां दर्शनं कुतः ॥ ३३ ॥
+@en: All entities in dream are unreal because they are perceived within the body; in that narrow, enclosed space, how could external beings truly be seen?
+[app.: Spatial enclosure proves dream objects are mental appearances.]
+
+[34] Unregulated Time in Dream Movement Proves One Never Physically Travels There
+न युक्तं दर्शनं गत्वा कालस्यानियमाद्गतौ ।
+प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ ३४ ॥
+@en: It is unreasonable to suppose one goes there to see them, since there is no fixed rule of time in such travel; moreover, everyone upon waking finds himself nowhere in that distant region.
+[app.: Demonstrates the subjective relativity of dream space-time.]
+
+[35] Conversations and Objects Acquired in Dream Vanish Upon Awakening
+मित्राद्यैः सह संमन्त्र्य संबुद्धो न प्रपद्यते ।
+गृहीतं चापि यत्किञ्चित्प्रतिबुद्धो न पश्यति ॥ ३५ ॥
+@en: Having conversed with friends and others in dream, upon awakening one finds none of it; nor does one who has awakened behold whatever was grasped in the dream.
+[app.: Confirms the discontinuous, unsubstantial status of dream transactions.]
+
+[36] The Dream Body Is Unreal Because Another Lies Asleep; All Mind-Perceived Entities Are Unreal
+स्वप्ने चावस्तुकः कायः पृथगन्यस्य दर्शनात् ।
+यथा कायस्तथा सर्वं चित्तदृश्यमवस्तुकम् ॥ ३६ ॥
+@en: And in dream the dream-body itself is unsubstantial, because another body is seen separate from it on the bed. Just as that body is unreal, so is everything perceived by the mind unsubstantial.
+[app.: Shows that both subject-body and object-world in experience share the same ontological unsubstantiality.]
+
+[37] Dream Appears Like Waking; Waking Seems the Cause of Dream
+ग्रहणाज्जागरितवत्तद्धेतुः स्वप्न इष्यते ।
+तद्धेतुत्वाच्च तस्यैव सज्जागरितमिष्यते ॥ ३७ ॥
+@en: Because objects are grasped in dream just as in the waking state, waking is assumed to be the cause of dream; and because it is deemed the cause of dream, waking itself is taken to be real by that dreamer!
+[app.: Explains the psychological illusion by which waking experience poses as the real bedrock.]
+
+[38] Origination Being Unproven, Everything Is Declared Unborn
+उत्पादस्याप्रसिद्धत्वादजं सर्वमुदाहृतम् ।
+न च भूतादभूतस्य संभवोऽस्ति कथञ्चन ॥ ३८ ॥
+@en: Because origination can never be established, everything is declared to be unborn. Nor can the non-existent ever arise from the existent in any manner whatsoever.
+[app.: Summarizes why waking cannot cause dream or the world in reality.]
+
+[39] Seeing the Unreal in Waking and Dream: Mutual Non-Perception on Awakening
+असज्जागरिते दृष्ट्वा स्वप्ने पश्यति तन्मयः ।
+असत्स्वप्नेऽपि दृष्ट्वा च प्रतिबुद्धो न पश्यति ॥ ३९ ॥
+@en: Having perceived the unreal in the waking state, absorbed therein, one sees it again in dream; and having seen the unreal in dream as well, upon awakening one sees it no more.
+[app.: Illustrates how vāsanās carry illusory waking impressions into dream without conferring reality on either.]
+
+[40] Fourfold Impossibility of Causation Between Existent and Non-Existent
+नास्त्यसद्धेतुकमसत्सदसद्धेतुकं तथा ।
+सच्च सद्धेतुकं नास्ति सद्धेतुकमसत्कुतः ॥ ४० ॥
+@en: The non-existent does not have the non-existent as its cause, nor does the existent have the non-existent as its cause; the existent does not have the existent as its cause, and how could the non-existent have the existent as its cause?
+[app.: Exhausts all four causal permutations between Sat and Asat.]
+
+[41] As One Touches the Unthinkable in Waking Through Error, So in Dream
+विपर्यासाद्यथा जाग्रदचिन्त्यान्भूतवत्स्पृशेत् ।
+तथा स्वप्ने विपर्यासाद्धर्मांस्तत्रैव पश्यति ॥ ४१ ॥
+@en: Just as in waking, through cognitive error, one handles inconceivable appearances as if real; so in dream, through error, one perceives mental objects right there as real.
+[app.: Both waking and dream realism spring from the same root error (viparyāsa).]
+
+[42] Origination Taught Only for Those Who Fear Non-Origination
+उपलम्भात्समाचारादस्तिवस्तुत्ववादिनाम् ।
+जातिस्तु देशिता बुद्धैरजातेस्त्रसतां सदा ॥ ४२ ॥
+@en: For the sake of those who cling to the reality of objects due to perception and conventional conduct, and who ever tremble at the doctrine of Non-Origination, origination was provisionally taught by the wise.
+[app.: Compassionate pedagogical accommodation (upāya): scripture speaks of creation for seekers not yet ready for absolute Ajātivāda.]
+
+[43] For Those Who Tremble at Ajāti, Faults of Origination Are Minimal
+अजातेस्त्रसतां तेषामुपलम्भाद्वियन्ति ये ।
+जातिदोषा न सेत्स्यन्ति दोषोऽप्यल्पो भविष्यति ॥ ४३ ॥
+@en: For those who fear Non-Origination yet gradually withdraw from external object-clinging through righteous conduct, the grave faults of belief in real origination will not bind them; any remaining defect will be minimal.
+[app.: Ethical and meditative discipline purifies the seeker even before ultimate Ajāti is realized.]
+
+[44] The Illusory Elephant: Perceived and Named, Yet Void of Ultimate Reality
+उपलम्भात्समाचारान्मायाहस्ती यथोच्यते ।
+उपलम्भात्समाचारादस्ति वस्तु तथोच्यते ॥ ४४ ॥
+@en: Just as an illusory elephant conjured by magic is spoken of as real on account of perception and practical usage, so too are empirical objects said to exist merely on account of perception and convention!
+[app.: The Māyā-hastī analogy: practical interaction with an entity does not confer metaphysical reality upon it.]
+
+[45] Appearances of Birth, Motion, and Things Are Pure Unborn, Motionless Consciousness
+जात्याभासं चलाभासं वस्त्वाभासं तथैव च ।
+अजाचलमवस्तुत्वं विज्ञानं शान्तमद्वयम् ॥ ४५ ॥
+@en: Consciousness (Vijñāna), though appearing as birth, appearing as motion, and appearing as objective things, is in truth unborn, immovable, free from objective thinghood, tranquil, and non-dual!
+[app.: Reconciles dynamic phenomenal appearances with the immutable stillness of pure Awareness.]
+
+[46] Thus Mind Is Never Born and All Dharmas Are Unborn
+एवं न जायते चित्तमेवं धर्मा अजाः स्मृताः ।
+एवमेव विजानन्तो न पतन्ति विपर्यये ॥ ४६ ॥
+@en: Thus the mind is never born; thus all entities (dharmas) are declared unborn. Knowing thus alone, the wise never fall into the delusion of duality.
+[app.: Right understanding of Ajāti grants permanent immunity from saṁsāric error.]
+
+[47] The Analogy of the Whirl of the Firebrand: Alāta-Spandana
+ऋजुवक्रादिकाभासमलातस्पन्दितं यथा ।
+ग्रहणग्राहकाभासं विज्ञानस्पन्दितं तथा ॥ ४७ ॥
+@en: Just as a whirling firebrand (alāta) when moved appears as straight, curved, or circular fire-lines; so does Consciousness (Vijñāna), when in vibration, appear as the duality of perceiver and perceived.
+[app.: The central motif of the Prakaraṇa: the firebrand produces lines of light that do not exist anywhere in reality.]
+
+[48] The Firebrand When Not Whirling Is Formless and Unborn: So Consciousness When Not Agitated
+अस्पन्दमानमलातमनाभासमजं यथा ।
+अस्पन्दमानं विज्ञानमनाभासमजं तथा ॥ ४८ ॥
+@en: Just as the firebrand, when not whirling, produces no appearances and remains motionless and unborn; so too Consciousness, when not agitated by thoughts, is free from appearances and unborn.
+[app.: Stillness reveals the original nature: all manifestations are temporary vibratory disturbances.]
+
+[49] Appearances of the Whirling Firebrand Do Not Come from Elsewhere Nor Enter Into It
+अलाते स्पन्दमाने वै नाभासा अन्यतोभुवः ।
+न ततोऽन्यत्र निस्पन्दान्नालातं प्रविशन्ति ते ॥ ४९ ॥
+@en: When the firebrand is whirling, its fiery appearances do not come from anywhere outside; nor do they depart anywhere else when it is motionless, nor do they enter into the firebrand itself.
+[app.: Appearances have no physical substance: they do not arrive from outside, nor hide inside the stick.]
+
+[50] They Do Not Issue from the Firebrand, Being Without Substance: So Appearances in Consciousness
+न निर्गता अलातात्ते द्रव्यत्वाभावयोगतः ।
+विज्ञानेऽपि तथैव स्युराभासस्याविशेषतः ॥ ५० ॥
+@en: They do not issue forth from the firebrand, because they lack substantive existence. In the case of Consciousness likewise, appearances are identical in nature, being mere unoriginated semblances.
+[app.: Objects of waking consciousness lack independent substance just like lines traced in the dark by a torch.]
+
+[51] Appearances in Vibrating Consciousness Neither Come from Elsewhere Nor Enter Into It
+विज्ञाने स्पन्दमाने वै नाभासा अन्यतोभुवः ।
+न ततोऽन्यत्र निस्पन्दान्न विज्ञानं विशन्ति ते ॥ ५१ ॥
+@en: When Consciousness is in vibration, the appearances do not come from anywhere outside; when it is motionless, they do not depart anywhere else, nor do they enter into Consciousness.
+[app.: Direct application of the firebrand paradigm to consciousness: the universe neither enters nor exits Brahman.]
+
+[52] Appearances Do Not Issue from Consciousness: Causality Is Absent and Appearances Are Unthinkable
+न निर्गतास्ते विज्ञानाद्द्रव्यत्वाभावयोगतः ।
+कार्यकारणताभावाद्यतोऽचिन्त्याः सदैव ते ॥ ५२ ॥
+@en: They do not emerge from Consciousness, because they possess no substantial reality; and because causality is completely absent, these appearances are ever unthinkable.
+[app.: Appearances cannot be categorized rationally as real effects; they are beyond causal explanation (acintya).]
+
+[53] Only One Substance Could Cause Another Substance; Neither Substantiality Nor Otherness Holds
+द्रव्यं द्रव्यस्य हेतुः स्यादन्यदन्यस्य चैव हि ।
+द्रव्यत्वमन्यभावो वा धर्माणां नोपपद्यते ॥ ५३ ॥
+@en: A substance may be the cause of another substance, and one distinct thing of another; yet neither independent substantiality nor separate otherness is logically established for any entity (dharma).
+[app.: Deconstructs the Nyāya-Vaiśeṣika category of dravya (substance) as the basis for causation.]
+
+[54] Neither Do Things Arise from Mind, Nor Mind from Things: Non-Origination of Cause and Effect
+एवं न चित्तजा धर्माश्चित्तं वापि न धर्मजम् ।
+एवं हेतुफलाजातिं प्रविशन्ति मनीषिणः ॥ ५४ ॥
+@en: Thus objects are not born of the mind, nor is the mind born of objects. In this manner the wise enter into the realization of the Non-Origination of both cause and effect.
+[app.: Rejects both one-sided subjective idealism and crude materialism.]
+
+[55] As Long as One Clings to Cause and Effect, They Appear to Arise; When Clinging Ceases, They Vanish
+यावद्धेतुफलावेशस्तावद्धेतुफलोद्भवः ।
+क्षीणे हेतुफलावेशे नास्ति हेतुफलोद्भवः ॥ ५५ ॥
+@en: As long as there is obsessive belief in cause and effect, so long does the appearance of cause and effect persist. When that clinging to cause and effect is destroyed, no origination of cause and effect exists.
+[app.: Causality is a psychological projection sustained by ignorance (āveśa).]
+
+[56] When Obsession With Cause and Effect Ceases, Saṁsāra Is No More
+यावद्धेतुफलावेशः संसारस्तावदायतः ।
+क्षीणे हेतुफलावेशे संसारं न प्रपद्यते ॥ ५६ ॥
+@en: As long as there is attachment to cause and effect, so long is empirical transmigration (saṁsāra) prolonged. When attachment to cause and effect is exhausted, one no longer enters saṁsāra.
+[app.: Freedom from the wheel of rebirth follows directly from transcending causal clinging.]
+
+[57] Empirically Everything Arises, Hence Nothing Is Eternal; Essentially All Is Unborn, Hence No Annihilation
+संवृत्या जायते सर्वं शाश्वतं नास्ति तेन वै ।
+सद्भावेन ह्यजं सर्वमुच्छेदस्तेन नास्ति वै ॥ ५७ ॥
+@en: From the empirical standpoint (saṁvṛti) everything appears born, and therefore nothing worldly is eternal. From the standpoint of true Being (sadbhāva), everything is unborn, and therefore there is no annihilation!
+[app.: Steers Advaita cleanly between eternalism of phenomena (śāśvatavāda) and nihilism (ucchedavāda).]
+
+[58] Origination of Entities Is Like Illusion, and That Illusion Itself Does Not Exist
+धर्मा य इति जायन्ते जायन्ते ते न तत्त्वतः ।
+जन्म मायोपमं तेषां सा च माया न विद्यते ॥ ५८ ॥
+@en: Those entities which are said to be born are not born in ultimate reality. Their birth is comparable to magical illusion (māyā), and even that illusion itself has no real existence!
+[app.: Crucial clarification: Māyā is not a second real cosmic power alongside Brahman; 'sā ca māyā na vidyate'.]
+
+[59] As from an Illusory Seed an Illusory Sprout Arises, Neither Eternal Nor Perishable
+यथा मायामयाद्बीजाज्जायते तन्मयोऽङ्कुरः ।
+नासौ नित्यो न चोच्छेदी तद्वद्धर्मेषु योजना ॥ ५९ ॥
+@en: Just as from an illusory seed springs forth an equally illusory sprout, which is neither eternal nor destructible (since unreal); in the very same way applies the reasoning to all entities.
+[app.: Empirical causality occurs wholly within the dream/magic frame.]
+
+[60] Where Words Do Not Function, Neither Eternal Nor Non-Eternal Can Be Predicated
+नाजेषु सर्वधर्मेषु शाश्वताशाश्वताभिधा ।
+यत्र वर्णा न वर्तन्ते विवेकस्तत्र नोच्यते ॥ ६० ॥
+@en: Regarding all unborn entities, the designations 'eternal' or 'non-eternal' do not apply. Where syllables and speech cannot reach, conceptual discrimination cannot be uttered.
+[app.: Echoes Taittirīya 2.9: 'yato vāco nivartante' — ultimate truth transcends linguistic binaries.]
+
+[61] As in Dream Mind Moves as Dual Through Māyā, So in Waking Mind Moves as Dual
+यथा स्वप्ने द्वयाभासं चित्तं चलति मायया ।
+तथा जाग्रद्द्वयाभासं चित्तं चलति मायया ॥ ६१ ॥
+@en: Just as in dream the mind moves through Māyā as having the appearance of duality, so in the waking state the mind moves through Māyā as having the appearance of duality.
+[app.: Parallels Kārikā 3.29, now framed specifically around citta and empirical cognition.]
+
+[62] The Non-Dual Mind Appears Dual in Dream and Waking Alike, Without Doubt
+अद्वयं च द्वयाभासं चित्तं स्वप्ने न संशयः ।
+अद्वयं च द्वयाभासं तथा जाग्रन्न संशयः ॥ ६२ ॥
+@en: Undoubtedly the mind, though non-dual, appears dual in dream; and undoubtedly, though non-dual, it appears dual in the waking state as well.
+[app.: Confirms the structural identity of dream and waking appearances.]
+
+[63] The Dreamer Beholds Diverse Living Beings in All Ten Directions During Dream
+स्वप्नदृक्प्रचरन् स्वप्ने दिक्षु वै दशसु स्थितान् ।
+अण्डजान् स्वेदजान् वापि जीवान् पश्यति यान् सदा ॥ ६३ ॥
+@en: Whatever living creatures—born of eggs, sweat, and other wombs—the dreamer sees stationed across all ten directions while roaming about in his dream...
+[app.: First half of a two-verse argument (63–64) proving dream creatures have no existence outside the dreamer's mind.]
+
+[64] All Dream Beings Are Perceived Only by the Dreamer's Mind and Exist Not Apart from It
+स्वप्नदृक्चित्तदृश्यास्ते न विद्यन्ते ततः पृथक् ।
+तथा तद्दृश्यमेवेदं स्वप्नदृक्चित्तमिष्यते ॥ ६४ ॥
+@en: ...all those are objects of the dreamer's mind and do not exist apart from it. Likewise, this dreamer's mind itself is held to be nothing separate from what it perceives.
+[app.: Subject-mind and object-creatures in dream are mutually dependent aspects of one undivided appearance.]
+
+[65] Similarly, the Waking Subject Beholds Beings in All Ten Directions While Moving in Waking
+चरञ्जागरिते जाग्रद्दिक्षु वै दशसु स्थितान् ।
+अण्डजान् स्वेदजान् वापि जीवान् पश्यति यान् सदा ॥ ६५ ॥
+@en: Likewise, whatever living beings—born of eggs, sweat, and the rest—the waking experiencer constantly beholds across all ten directions while moving about in the waking state...
+[app.: Applies the exact same analysis from Kārikā 63 to waking experience.]
+
+[66] Waking Beings Exist Not Apart from Waking Consciousness
+जाग्रच्चित्तेक्षणीयास्ते न विद्यन्ते ततः पृथक् ।
+तथा तद्दृश्यमेवेदं जाग्रतश्चित्तमिष्यते ॥ ६६ ॥
+@en: ...all those are objects perceived by the waking mind and do not exist apart from it. Likewise, the mind of the waking person is held to be nothing separate from those perceived objects.
+[app.: Establishes non-separation of perceiver and perceived in the waking state.]
+
+[67] Mutually Perceived, Both Lack Intrinsic Marks and Are Grasped Only by Thought
+उभे ह्यन्योन्यदृश्ये ते किं तदस्तीति चोच्यते ।
+लक्षणाशून्यमुभयं तन्मतेनैव गृह्यते ॥ ६७ ॥
+@en: Since mind and its object are mutually perceived (each depending on the other for definition), how can either be said to exist independently? Both are devoid of any independent defining mark and are apprehended solely through that mind's own conception.
+[app.: Without an object, 'perceiving mind' cannot be posited; without mind, 'perceived object' cannot be posited.]
+
+[68] As a Dream-Creature Is Born and Dies, So All These Jīvas Appear and Disappear
+यथा स्वप्नमयो जीवो जायते म्रियतेऽपि च ।
+तथा जीवा अमी सर्वे भवन्ति न भवन्ति च ॥ ६८ ॥
+@en: Just as a dream-creature is born and dies as well, so do all these empirical jīvas appear to come into being and pass away.
+[app.: Birth and death of empirical individuals carry the exact status of dream biographies.]
+
+[69] As a Magician's Conjured Creature Is Born and Dies, So All Jīvas Appear and Disappear
+यथा मायामयो जीवो जायते म्रियतेऽपि च ।
+तथा जीवा अमी सर्वे भवन्ति न भवन्ति च ॥ ६९ ॥
+@en: Just as a creature produced by magic is born and dies as well, so do all these empirical jīvas appear to come into being and cease to be.
+[app.: Second parallel simile underscoring illusory embodiment.]
+
+[70] As an Artificially Created Creature Is Born and Dies, So All Jīvas Appear and Disappear
+यथा निर्मितको जीवो जायते म्रियतेऽपि च ।
+तथा जीवा अमी सर्वे भवन्ति न भवन्ति च ॥ ७० ॥
+@en: Just as a creature fashioned by yogic or magical artifice is born and dies as well, so do all these jīvas appear to come into being and cease to be.
+[app.: Completes the triad of similes (dream, illusion, artifice) leading into the grand refrain of 4.71.]
+
+[71] No Jīva Is Ever Born; This Is the Supreme Truth Where Nothing Originates
+न कश्चिज्जायते जीवः संभवोऽस्य न विद्यते ।
+एतत्तदुत्तमं सत्यं यत्र किञ्चिन्न जायते ॥ ७१ ॥
+@en: No individual jīva is ever born; no cause of its origination exists anywhere. This is the supreme, ultimate Truth—where nothing whatsoever is ever born!
+[app.: Deliberate repetition of Kārikā 3.48 as the unifying seal of both Advaita and Alātaśānti Prakaraṇas.]
+
+[72] The Duality of Subject and Object Is Mere Mind-Vibration; Mind Is Ever Objectless and Unattached
+चित्तस्पन्दितमेवेदं ग्राह्यग्राहकवद्द्वयम् ।
+चित्तं निर्विषयं नित्यमसङ्गं तेन कीर्तितम् ॥ ७२ ॥
+@en: This entire duality of perceived and perceiver is nothing but a vibration of the mind (citta-spandita). The mind (Pure Consciousness) is eternally devoid of external objects and is therefore declared unattached (asaṅga).
+[app.: Echoes Bṛhadāraṇyaka 4.3.15: 'asaṅgo hy ayaṁ puruṣaḥ'.]
+
+[73] What Exists by Imagined Convention Does Not Exist Ultimately
+योऽस्ति कल्पितसंवृत्या परमार्थेन नास्त्यसौ ।
+परतन्त्राभिसंवृत्या स्यान्नास्ति परमार्थतः ॥ ७३ ॥
+@en: That which exists by imagined convention does not exist in Ultimate Reality. Even if something is posited by another school's dependent relativity (paratantra), it still does not exist in Ultimate Reality!
+[app.: Direct Advaitic critique of Vijñānavāda's parikalpita/paratantra distinction: relative existence cannot stand as ultimate truth.]
+
+[74] Even 'Unborn' Is Conventional Language When Contrasted with Empirical Birth
+अजः कल्पितसंवृत्या परमार्थेन नाप्यजः ।
+परतन्त्राभिनिष्पत्त्या संवृत्या जायते तु सः ॥ ७४ ॥
+@en: Even the term 'Unborn' belongs to imagined conceptual convention—from the absolute standpoint, Reality is not even characterized by the relative word 'unborn'; while according to dependent relativity, it appears born only conventionally.
+[app.: Shows the self-transcending rigor of Gauḍapāda's apophatic dialectic: even 'unborn' is only a corrective pointer against 'born'.]
+
+[75] Only Persistent Attachment to the Unreal Exists; Realizing Absence of Duality, One Is Not Reborn
+अभूताभिनिवेशोऽस्ति द्वयं तत्र न विद्यते ।
+द्वयाभावं स बुद्ध्वैव निर्निमित्तो न जायते ॥ ७५ ॥
+@en: There exists only an obstinate clinging to the unreal, while duality itself does not exist there at all. Having directly realized the non-existence of duality, freed from all causal impulse, one is never born again.
+[app.: Bondage consists solely of misdirected belief (abhiniveśa); dispelling it ends rebirth immediately.]
+
+[76] When Mind Finds No High, Low, or Middling Causes, It Does Not Originate
+यदा न लभते हेतूनुत्तमाधममध्यमान् ।
+तदा न जायते चित्तं हेत्वभावे फलं कुतः ॥ ७६ ॥
+@en: When the mind no longer grasps after causes producing superior (celestial), inferior (subhuman), or middling (human) states of existence, then the mind is not born; in the absence of a cause, how could there be an effect?
+[app.: Transcending karmic fruits (meritorious, demeritorious, and mixed) uproots mental rebirth.]
+
+[77] The Unborn, Equal, Non-Dual Non-Origination of Causeless Mind
+अनिमित्तस्य चित्तस्य यानुत्पत्तिः समाद्वया ।
+अजातस्यैव सर्वस्य चित्तदृश्यं हि तद्यतः ॥ ७७ ॥
+@en: The unoriginated, uniform, non-dual stillness of the causeless mind belongs eternally to all that is unborn; for all perceived appearance is nothing other than that pure Awareness.
+[app.: Establishes non-origination as timeless equality (samatā).]
+
+[78] Realizing Causelessness and Not Grasping Separate Causes, One Attains Fearless Peace
+बुद्ध्वानिमित्ततां सत्यां हेतुं पृथगनाप्नुवन् ।
+वीतशोकं तथाकाममभयं पदमश्नुते ॥ ७८ ॥
+@en: Having realized the true causelessness of Reality and no longer pursuing separate causes, the wise one attains the state free from sorrow, free from desire, and completely fearless!
+[app.: Practical fruit of Ajāti realization: vītaśoka, akāma, abhaya.]
+
+[79] Realizing the Non-Existence of Objects, Mind Turns Back Unattached
+अभूताभिनिवेशाद्धि सदृशे तत्प्रवर्तते ।
+वस्त्वभावं स बुद्ध्वैव निःसङ्गं विनिवर्तते ॥ ७९ ॥
+@en: Solely through clinging to the unreal does the mind engage in corresponding appearances. Having realized the unsubstantiality of those objects, it turns back free from all attachment.
+[app.: Illusion dissolves not by suppression, but by seeing through its lack of substance.]
+
+[80] Unwavering Abidance of the Non-Engaged Mind: The Unborn, Non-Dual Equality Known by Sages
+निवृत्तस्याप्रवृत्तस्य निश्चला हि तदा स्थितिः ।
+विषयः स हि बुद्धानां तत्साम्यमजमद्वयम् ॥ ८० ॥
+@en: For one turned away from duality and no longer engaging in it, there abides then an immovable stillness. That indeed is the domain realized by the enlightened—that unborn, non-dual Equality (Sāmya)!
+[app.: Describes the Sahaja stillness of the awakened sage.]
+
+[81] Unborn, Sleepless, Dreamless, Self-Shining: Once-Effulgent by Nature
+अजमनिद्रमस्वप्नं प्रभातं भवति स्वयम् ।
+सकृद्विभातो ह्येवैष धर्मो धातुस्वभावतः ॥ ८१ ॥
+@en: Unborn, sleepless, dreamless, it dawns of its own accord! For this Reality (Dharma) is eternally once-effulgent by its very intrinsic essence.
+[app.: Self-luminosity (svayam-prabhāta) never needs an external lamp or cause to shine.]
+
+[82] Clinging to Any Partial Concept Veils the Lord and Uncovers Sorrow
+सुखमाव्रियते नित्यं दुःखं विव्रियते सदा ।
+यस्य कस्य च धर्मस्य ग्रहेण भगवानसौ ॥ ८२ ॥
+@en: By grasping onto any finite entity or dogma whatsoever, this radiant Lord (the Self) is easily veiled, and sorrow is perpetually uncovered!
+[app.: Even attachment to subtle philosophical categories obscures the infinite Self.]
+
+[83] The Childish Mind Veils Reality Through the Four Predications (Is, Is Not, Both, Neither)
+अस्ति नास्त्यस्ति नास्तीति नास्ति नास्तीति वा पुनः ।
+चलस्थिरोभयाभावैरावृणोत्येव बालिशः ॥ ८३ ॥
+@en: Saying 'It exists', 'It does not exist', 'It both exists and does not exist', or again 'It neither exists nor does not exist'—the immature thinker simply veils the Truth through these notions of moving, fixed, both, and neither.
+[app.: Refers to the four logical extremities (catuṣkoṭi): asti (affirmation/eternalism), nāsti (nihilism), asti-nāsti (syncretism), nāsti-nāsti (radical negation).]
+
+[84] He Who Sees the Lord Untouched by the Four Extremes Is the All-Seer
+कोट्यश्चतस्र एतास्तु ग्रहैर्यासां सदावृतः ।
+भगवानाभिरस्पृष्टो येन दृष्टः स सर्वदृक् ॥ ८४ ॥
+@en: These are the four logical extremes by whose dogmatic grasp the Self appears eternally veiled. He by whom the Lord is beheld as utterly untouched by these four—he is the true All-Seer!
+[app.: True omniscience (sarvadṛktva) is transcending the four conceptual extremes.]
+
+[85] Having Attained Complete Omniscience and the Non-Dual State, What More Could One Desire?
+प्राप्य सर्वज्ञतां कृत्स्नां ब्राह्मण्यं पदमद्वयम् ।
+अनापन्नादिमध्यान्तं किमतः परमीहते ॥ ८५ ॥
+@en: Having attained complete omniscience—that supreme state of Brahmanhood (brāhmaṇya), non-dual and untouched by beginning, middle, or end—what more beyond this could anyone ever desire?
+[app.: Echoes Kṛta-kṛtyatā (complete fulfillment of life's purpose).]
+
+[86] True Humility and Natural Tranquility of the Knowers of Brahman
+विप्राणां विनयो ह्येष शमः प्राकृत उच्यते ।
+दमः प्रकृतिदान्तत्वादेवं विद्वाञ्शमं व्रजेत् ॥ ८६ ॥
+@en: This verily is the natural discipline of the wise (vipras): it is called spontaneous tranquility (śama) and self-restraint (dama) because the Self is subdued by its very nature. Knowing thus, the wise sage attains supreme peace.
+[app.: Calmness is not forced austerity, but alignment with one's intrinsically peaceful nature.]
+
+[87] Empirical Waking (With Object & Perception) and Pure Empirical Dream (Without External Object)
+सवस्तु सोपलम्भं च द्वयं लौकिकमिष्यते ।
+अवस्तु सोपलम्भं च शुद्धं लौकिकमिष्यते ॥ ८७ ॥
+@en: The dual state involving both external objects and their perception (waking) is known as the ordinary mundane state (laukika); the state without external objects yet with perception (dream) is known as the pure mundane state (śuddha laukika).
+[app.: First two stages of knowledge corresponding to Viśva (waking) and Taijasa (dream).]
+
+[88] Supramundane Knowledge Beyond Object and Perception; The Threefold Classification of the Wise
+अवस्त्वनुपलम्भं च लोकोत्तरमिति स्मृतम् ।
+ज्ञानं ज्ञेयं च विज्ञेयं सदा बुद्धैः प्रकीर्तितम् ॥ ८८ ॥
+@en: The state devoid of both external objects and dualistic perception is remembered as the supramundane (lokottara). Thus knowledge (jñāna), what is to be known (jñeya), and what is to be deeply realized (vijñeya) are ever proclaimed by the wise.
+[app.: Maps the three levels of experience (waking, dream, deep sleep) and knowledge leading to Turiya.]
+
+[89] When Threefold Knowledge and Knowable Are Understood in Sequence, Omniscience Shines Everywhere
+ज्ञाने च त्रिविधे ज्ञेये क्रमेण विदिते स्वयम् ।
+सर्वज्ञता हि सर्वत्र भवतीह महाधियः ॥ ८९ ॥
+@en: When the threefold knowledge and its corresponding knowable have been directly realized in due sequence, universal omniscience belongs effortlessly here and everywhere to the person of exalted intellect.
+[app.: Gradual pedagogical ascent through waking, dream, and sleep to non-dual Turiya.]
+
+[90] What Is to Be Abandoned, Known, Attained, and Ripened on the Highest Path
+हेयज्ञेयाप्यपाक्यानि विज्ञेयान्यग्रयाणतः ।
+तेषामन्यत्र विज्ञेयादुपलम्भस्त्रिषु स्मृतः ॥ ९० ॥
+@en: From the standpoint of the highest vehicle (agrayāṇa), four things must be understood: what is to be abandoned (heya), what is to be known (jñeya), what is to be attained (āpya), and what is to be matured/overcome (pākya). Apart from the ultimate Knowable, perception is remembered as purely imagined in the other three.
+[app.: Synthesizes Vedāntic sādhanā: only the jñeya (Brahman) is ultimately real; abandonment, attainment, and purification belong to the relative sphere.]
+
+[91] All Entities Are Beginningless and Sky-Like by Nature; No Multiplicity Exists Anywhere
+प्रकृत्याकाशवज्ज्ञेयाः सर्वे धर्मा अनादयः ।
+विद्यते न हि नानात्वं तेषां क्वचन किञ्चन ॥ ९१ ॥
+@en: All beings (dharmas) are to be known as beginningless and like infinite space by their intrinsic nature. There exists no diversity whatsoever among them at any time or place.
+[app.: Space-like non-duality of all souls.]
+
+[92] All Dharmas Are Primordially Enlightened by Nature; He Who Realizes This Is Fit for Immortality
+आदिबुद्धाः प्रकृत्यैव सर्वे धर्माः सुनिश्चिताः ।
+यस्यैवं भवति क्षान्तिः सोऽमृतत्वाय कल्पते ॥ ९२ ॥
+@en: All entities (dharmas) are by their very nature primordially enlightened (ādibuddha) and completely settled in truth. He who attains this serene conviction is fit for immortality!
+[app.: Enlightenment is not manufactured; it is recognized as one's eternal primordial status.]
+
+[93] Primordially Peaceful, Unborn, Completely Emancipated, Equal, Non-Different, Stainless
+आदिशान्ता ह्यनुत्पन्नाः प्रकृत्यैव सुनिर्वृताः ।
+सर्वे धर्माः समाभिन्ना अजं साम्यं विशारदम् ॥ ९३ ॥
+@en: All beings are from the very beginning peaceful, unborn, and completely liberated (sunirvṛta) by their own nature. All are equal and non-different—that unborn, stainless Sameness!
+[app.: One of the most luminous verses of Gauḍapāda: souls do not become liberated; they are primordially liberated (Ādi-śānta, Nitya-mukta).]
+
+[94] No Clarity Belongs to Those Who Roam in Difference: Pitiable Are Pluralist Disputants
+वैशारद्यं तु वै नास्ति भेदे विचरतां सदा ।
+भेदनिम्नाः पृथग्वादास्तस्मात्ते कृपणाः स्मृताः ॥ ९४ ॥
+@en: Pure clarity (vaiśāradya) does not belong to those who ever wander in duality and difference. Proponents of separateness incline downward toward division; therefore they are declared pitiable (kṛpaṇa).
+[app.: Contrasts non-dual clarity with the restlessness of pluralistic debate.]
+
+[95] Those Firmly Established in Unborn Sameness Are the Great Knowers Whom the World Grasps Not
+अजे साम्ये तु ये केचिद्भविष्यन्ति सुनिश्चिताः ।
+ते हि लोके महाज्ञानास्तच्च लोको न गाहते ॥ ९५ ॥
+@en: Whosoever shall become firmly settled in that Unborn Sameness—they indeed are the great knowers of Truth in the world; and that Truth the ordinary world cannot fathom.
+[app.: True wisdom belongs solely to those anchored in the non-dual equality of all existence.]
+
+[96] Unborn Knowledge Does Not Pass Over Into Unborn Dharmas; Hence It Is Unattached
+अजेष्वजमसंक्रान्तं धर्मेषु ज्ञानमिष्यते ।
+यतो न क्रमते ज्ञानमसङ्गं तेन कीर्तितम् ॥ ९६ ॥
+@en: Knowledge is held to be unborn and non-migrating with respect to all unborn entities. Because knowledge does not pass over into objects, it is proclaimed as ever-unattached (Asaṅga).
+[app.: Pure Consciousness does not move to grasp an object; it illumines without attachment.]
+
+[97] If Even an Atom of Difference Arises for the Unwise, Non-Attachment Is Lost
+अणुमात्रेऽपि वैधर्म्ये जायमानेऽविपश्चितः ।
+असङ्गता सदा नास्ति किमुतावरणच्युतिः ॥ ९७ ॥
+@en: If even an atom of differentiation is admitted to arise by the undiscerning thinker, non-attachment (asaṅgatā) can never exist, much less the removal of the veil of ignorance!
+[app.: Warns that even subtle dualism shatters the unconditioned peace of Advaita.]
+
+[98] All Entities Are Ever Unveiled, Spotless, Primordially Enlightened, and Liberated
+अलब्धावरणाः सर्वे धर्माः प्रकृतिनिर्मलाः ।
+आदौ बुद्धास्तथा मुक्ता बुध्यन्त इति नायकाः ॥ ९८ ॥
+@en: All entities (dharmas) have never truly incurred any veil; they are spotless by nature, enlightened from the beginning, and liberated. The supreme teachers speak of them as 'awakening' only figuratively.
+[app.: Enlightenment is not a new acquisition; the veil of avidyā never truly existed.]
+
+[99] The Knower's Knowledge Does Not Pass Into Objects; Nor Was Dualism Taught by the Enlightened
+क्रमते न हि बुद्धस्य ज्ञानं धर्मेषु तायिनः ।
+सर्वे धर्मास्तथा ज्ञानं नैतद्बुद्धेन भाषितम् ॥ ९९ ॥
+@en: The knowledge of the all-pervading Awakened One never moves toward separate objects. Neither separate entities nor fragmented knowledge was ever proclaimed as ultimate by the Awakened Sage!
+[app.: In non-dual realization (Tāyin = all-pervading/eternal), there is no subject-object bridge to cross.]
+
+[100] Salutation to the Inscrutable, Unborn, Equal, Spotless State Beyond Multiplicity
+दुर्दर्शमतिगम्भीरमजं साम्यं विशारदम् ।
+बुद्ध्वा पदमनानात्वं नमस्कुर्मो यथाबलम् ॥ १०० ॥
+@en: Having realized that supreme State which is difficult to perceive, unfathomably profound, unborn, all-equal, stainless, and free from multiplicity—we offer our reverent salutations according to the best of our ability!
+[app.: The glorious concluding Kārikā of the Gauḍapādīya Kārikā. Gauḍapāda offers his final salutation to the non-dual Truth itself, leaving the seeker in awe of the Unborn.]
+
+इति माण्डूक्यकारिका — चतुर्थं प्रकरणम् (अलातशान्तिप्रकरणम्) समाप्तम् ॥ 5 ॥

@@ -631,16 +631,25 @@ export default function SimpleGranthaTree({
                           ? `${isExpanded ? "Collapse" : "Expand"} ${node.iastTitle}`
                           : node.iastTitle
                       }
-                      className={`relative -ml-[6px] w-[12px] h-[12px] rounded-full shrink-0 transition-transform duration-150 flex items-center justify-center cursor-pointer ${
+                      className={`relative -ml-[6px] w-[13px] h-[13px] rounded-full shrink-0 transition-transform duration-150 flex items-center justify-center cursor-pointer ${
                         isHovered ? "scale-125" : ""
                       } ${
-                        hasChildren && !isExpanded
+                        isReadable
+                          ? "border-2 border-[#14532D] bg-[#ECFDF5] hover:bg-[#D1FAE5]"
+                          : hasChildren && !isExpanded
                           ? "border-[1.6px] border-[#6E5434] bg-[#EFE6D5]"
                           : "border-[1.5px] border-[#8A755B] bg-[#FFFFFF] hover:border-[#7A3E00]"
                       }`}
                     >
                       {hasChildren && !isExpanded && (
-                        <span className="w-[4px] h-[4px] rounded-full bg-[#6E5434]" />
+                        <span
+                          className={`w-[4px] h-[4px] rounded-full ${
+                            isReadable ? "bg-[#14532D]" : "bg-[#6E5434]"
+                          }`}
+                        />
+                      )}
+                      {!hasChildren && isReadable && (
+                        <span className="w-[4px] h-[4px] rounded-full bg-[#14532D]" />
                       )}
                     </button>
 
@@ -668,7 +677,7 @@ export default function SimpleGranthaTree({
                       <span
                         className={`font-indic text-[13.5px] ${
                           isReadable
-                            ? "text-[#1F140A] font-medium hover:text-[#7A3E00] hover:underline decoration-[#8C6011]/60 underline-offset-2"
+                            ? "text-[#14532D] font-semibold hover:text-[#0F3D21] hover:underline decoration-[#14532D]/60 underline-offset-2"
                             : hasChildren
                             ? "text-[#2D2319] font-medium hover:text-[#7A3E00]"
                             : "text-[#4A3928] hover:text-[#1F140A]"
@@ -733,9 +742,14 @@ export default function SimpleGranthaTree({
                   · Uniform 4-branch Grantha Pāṭhanam tree
                 </span>
               </div>
-              <span className="text-[11px] text-[#735013]">
-                Drag canvas to pan · Click ○ to toggle branches · Click text title to read
-              </span>
+              <div className="flex flex-wrap items-center gap-3 text-[11px] text-[#735013]">
+                <span className="inline-flex items-center gap-1.5 text-[#14532D] font-semibold">
+                  <span className="w-2.5 h-2.5 rounded-full border-2 border-[#14532D] bg-[#ECFDF5] inline-block" />
+                  Live on Site (Click Title)
+                </span>
+                <span aria-hidden="true">·</span>
+                <span>Drag canvas to pan · Click ○ to toggle branches</span>
+              </div>
             </>
           )}
         </div>

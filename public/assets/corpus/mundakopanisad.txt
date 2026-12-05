@@ -1,0 +1,426 @@
+# Muṇḍakopaniṣad
+# Title: Muṇḍakopaniṣad (मुण्डकोपनिषद् / अथर्ववेदीया)
+# Author: Atharvaveda (Śaunaka Śākhā)
+# Date: Vedic Antiquity (Śruti Fountainhead)
+# Tradition: Vedic Śruti Root (All-Vedānta Fountainhead)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:mundakopanisad)
+
+=== CHAPTER 1: First Muṇḍaka, First Khaṇḍa: The Lineage of Brahmavidyā and Higher vs. Lower Knowledge ===
+## प्रथमं मुण्डकम् — प्रथमः खण्डः (ब्रह्मविद्यापरम्परा पराऽपरविद्याविभागश्च)
+
+[1.1] Brahmā Proclaims Brahmavidyā, the Foundation of All Sciences, to Atharvan
+ब्रह्मा देवानां प्रथमः सम्बभूव विश्वस्य कर्ता भुवनस्य गोप्ता ।
+स ब्रह्मविद्यां सर्वविद्याप्रतिष्ठामथर्वाय ज्येष्ठपुत्राय प्राह ॥ १ ॥
+@en: Brahmā arose as the first among the gods — the creator of the universe, the protector of the cosmos. He proclaimed the science of Brahman (Brahmavidyā), the ultimate foundation and bedrock of all sciences, unto his eldest son Atharvan.
+[app.: Śāṅkarabhāṣya Upodghāta & 1.1.1: Establishes the sambandha, adhikārin, viṣaya, and prayojana of the Muṇḍakopaniṣad, emphasizing that Brahmavidyā culminates in Sannyāsa because knowledge of non-dual Brahman and ritual action are mutually incompatible like light and darkness. Defines 'upaniṣad' via the root sad with upa+ni (shattering saṁsāra, leading to Brahman, destroying avidyā), and explains Brahmā's autonomous manifestation and proclamation of Sarva-vidyā-pratiṣṭhā to Atharvan.]
+
+[1.1] The Unbroken Guruparamparā from Atharvan Down to Aṅgiras
+अथर्वणे यां प्रवदेत ब्रह्माथर्वा तां पुरोवाचाङ्गिरे ब्रह्मविद्याम् ।
+स भारद्वाजाय सत्यवहाय प्राह भारद्वाजोऽङ्गिरसे परावराम् ॥ २ ॥
+@en: That Brahmavidyā which Brahmā had imparted to Atharvan, Atharvan in ancient times taught unto Aṅgir. Aṅgir transmitted it to Satyavaha, scion of Bharadvāja; and Bhāradvāja delivered this supreme knowledge, received successively by superior to inferior (parāvarām), unto Aṅgiras.
+[app.: Śāṅkarabhāṣya 1.1.2: Traces the guru-śiṣya lineage from Brahmā → Atharvan → Aṅgir → Satyavaha Bhāradvāja → Aṅgiras, explaining 'parāvarām' both as handed down successively from superior to junior and as encompassing all higher and lower knowledge.]
+
+[1.1] The Foundational Inquiry of Śaunaka: What Being Known, All Is Known?
+शौनको ह वै महाशालोऽङ्गिरसं विधिवदुपसन्नः पप्रच्छ कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति ॥ ३ ॥
+@en: Śaunaka, verily, the renowned master-householder, having approached Aṅgiras reverently according to scriptural ordinance, inquired: 'Venerable Master, what is that through whose realization all this diverse universe becomes known?'
+[app.: Śāṅkarabhāṣya 1.1.3: Notes the significance of 'vidhivat' (according to scriptural rule of approaching a Guru) for Śaunaka and subsequent seekers alike, and explains Śaunaka's concise query ('kasmin nu...') grounded in the Vedic maxim that by knowing one cause, all its effects become known.]
+
+[1.1] The Classification of the Two Knowledges: Parā and Aparā Vidyā
+तस्मै स होवाच । द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च ॥ ४ ॥
+@en: To him the sage said: 'Two kinds of knowledge must be comprehended, as declared by the knowers of the Vedas: the Higher (Parā) and the Lower (Aparā).'
+[app.: Śāṅkarabhāṣya 1.1.4: Resolves why Aṅgiras answers Śaunaka's question by introducing two vidyās: following dialectical order, Aparā Vidyā (which belongs to the realm of avidyā, dharma/adharma, and finite fruits) must first be examined and set aside before establishing the Siddhānta of Parā Vidyā.]
+
+[1.1] The Scope of Aparā Vidyā and the Definition of Parā Vidyā
+तत्रापरा, ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति ।
+अथ परा यया तदक्षरमधिगम्यते ॥ ५ ॥
+@en: Of these, the Lower Knowledge consists of the Ṛgveda, Yajurveda, Sāmaveda, and Atharvaveda, together with the six auxiliary sciences: Phonetics (Śikṣā), Ritual liturgy (Kalpa), Grammar (Vyākaraṇa), Etymology (Nirukta), Metrics (Chandas), and Astronomy (Jyotiṣa). Now, the Higher Knowledge is that by which the Imperishable (Akṣara) is directly realized.
+[app.: Śāṅkarabhāṣya 1.1.5: Clarifies that 'Veda' denotes the textual corpus (śabda-rāśi) whereas Parā Vidyā denotes the direct realization of the Imperishable revealed by the Upaniṣads—achievable not by mere textual study, but through dispassion and approaching a Guru. Also notes that attaining the Supreme (adhigama) is identical with removing avidyā.]
+
+[1.1] Characteristics of the Imperishable: The Origin of All Beings Beheld by the Wise
+यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं तदपाणिपादम् ।
+नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः ॥ ६ ॥
+@en: That which is unseeable (beyond eye), ungraspable (beyond motor organs), without origin or lineage, devoid of color or attributes, without eyes or ears, without hands or feet — eternal, all-pervading, omnipresent, infinitely subtle, undecaying, the womb and source of all beings — That the wise behold everywhere.
+[app.: Śāṅkarabhāṣya 1.1.6: Contrasts ritual knowledge (requiring future performance through causal factors) with Parā Vidyā (consummated simultaneously with hearing the Upaniṣadic sentence). Methodically glosses every apophatic epithet of the Akṣara—adreśyam, agrāhyam, agotram, avarṇam, acakṣuḥśrotram, apāṇipādam, nityam, vibhum, sarvagatam, susūkṣmam, avyayam, and bhūtayonim.]
+
+[1.1] The Three Organic Analogies of Manifestation: Spider, Herbs, and Hair
+यथोर्णनाभिः सृजते गृह्णते च यथा पृथिव्यामोषधयः सम्भवन्ति ।
+यथा सतः पुरुषात्केशलोमानि तथाक्षरात्सम्भवतीह विश्वम् ॥ ७ ॥
+@en: Just as a spider spins forth its thread and withdraws it, just as herbs spring up from the earth, just as hair grows spontaneously from a living human being — even so does this entire universe spring forth here from the Imperishable (Akṣara).
+[app.: Śāṅkarabhāṣya 1.1.7: Explains how the three analogies illustrate effortless creation and dissolution without requiring any external material or instrumental cause—demonstrating both homogeneous and heterogeneous emanation from the Akṣara.]
+
+[1.1] The Progressive Evolution of Creation through Contemplative Energy (Tapas)
+तपसा चीयते ब्रह्म ततोऽन्नमभिजायते ।
+अन्नात्प्राणो मनः सत्यं लोकाः कर्मसु चामृतम् ॥ ८ ॥
+@en: Through contemplative brooding (Tapas, meditative vision), Brahman swells with creative impulse; from That arises primal matter (Annam). From matter arises cosmic Life (Prāṇa / Hiraṇyagarbha), the Mind, the elements (Satya), the worlds, and the enduring immortal fruit of actions.
+[app.: Śāṅkarabhāṣya 1.1.8: Establishes a sequential cosmology (unlike a handful of jujube berries thrown at once): from Brahman augmented by omniscient knowledge (tapas) arises the Unmanifest (Anna), then Hiraṇyagarbha (Prāṇa), Mind, the five elements (Satya), the seven worlds, actions, and their enduring fruits (amṛtam).]
+
+[1.1] The Omniscient Lord whose Tapas is Pure Knowledge
+यः सर्वज्ञः सर्वविद्यस्य ज्ञानमयं तपः ।
+तस्मादेतद्ब्रह्म नाम रूपमन्नं च जायते ॥ ९ ॥
+@en: He who is all-knowing in general (sarvajña) and all-knowing in detail (sarvavit), whose austerity (tapas) consists of pure knowledge — from Him alone are born this qualified cosmic soul (Brahma / Hiraṇyagarbha), distinct names, outward forms, and nourishing food.
+[app.: Śāṅkarabhāṣya 1.1.9: Distinguishes sarvajña (omniscient in general) from sarvavit (omniscient in detail), defines Brahman's tapas as effortless omniscience, and reconciles this summary with the sequence of creation given in 1.1.8.]
+
+इति प्रथमं मुण्डकम् — प्रथमः खण्डः (ब्रह्मविद्यापरम्परा पराऽपरविद्याविभागश्च) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: First Muṇḍaka, Second Khaṇḍa: The Fragility of Sacrificial Works and Renunciation for Brahmavidyā ===
+## प्रथमं मुण्डकम् — द्वितीयः खण्डः (कर्मकाण्डपरीक्षा संन्यासश्च)
+
+[1.2] The Reality of Sacrificial Karma in the Vedic Mantras
+तदेतत्सत्यं मन्त्रेषु कर्माणि कवयो यान्यपश्यंस्तानि त्रेतायां बहुधा सन्ततानि ।
+तान्याचरथ नियतं सत्यकामा एष वः पन्थाः सुकृतस्य लोके ॥ १ ॥
+@en: This is the truth: the sacrificial rites which the seers beheld in the Vedic hymns were extensively elaborated in the three Vedas (or in the Tretā age). Perform them constantly, O lovers of truth; this is your path to the world of good deeds earned by righteous action.
+[app.: Śāṅkarabhāṣya 1.2.1: Contrasts the domains of Aparā Vidyā (saṁsāra—an endless river-like stream of agent, means, action, and result) and Parā Vidyā (mokṣa—cessation of saṁsāra). Explains why the Upaniṣad first presents the efficacy of Vedic rites: only after seeing their actual nature and fruits can dispassion (nirveda) arise.]
+
+[1.2] Offering Oblations in the Blazing Tongues of the Sacrificial Fire
+यदा लेलायते ह्यर्चिः समिद्धे हव्यवाहने ।
+तदाज्यभागावन्तरेणाहुतीः प्रतिपादयेत् ॥ २ ॥
+@en: When the sacrificial flame flickers actively as the fire-bearer (Agni) is fully kindled, then, between the two portions of clarified butter, let the sacrificer pour his oblations with faith.
+[app.: Śāṅkarabhāṣya 1.2.2: Highlights Agnihotra as the foremost ritual and explains the precise placement of oblations (āvāpasthāna) between the two ājyabhāgas, noting how arduous flawless ritual execution is and how many pitfalls beset it.]
+
+[1.2] The Sevenfold Neglect of Sacrificial Duties that Ruins Seven Worlds
+यस्याग्निहोत्रमदर्शमपौर्णमासमचातुर्मास्यमनाग्रयणमतिथिवर्जितं च ।
+अहुतमवैश्वदेवमविधिना हुतमासप्तमांस्तस्य लोकान्हिनस्ति ॥ ३ ॥
+@en: Whose daily fire-offering (Agnihotra) is unaccompanied by the new-moon sacrifice (Darśa), the full-moon sacrifice (Paurṇamāsa), the four-month rite (Cāturmāsya), the harvest offering (Āgrayaṇa), reception of guests, or the Vaiśvadeva rite, or is offered improperly contrary to ordinance — it destroys his hopes in all seven worlds.
+[app.: Śāṅkarabhāṣya 1.2.3: Explains each omission in the Agnihotra complex and interprets 'āsaptamān lokān hinasti' both cosmologically (the seven worlds from Bhūḥ to Satya forfeited by flawed rites) and genealogically (seven generations of ancestors and descendants deprived of ritual benefit).]
+
+[1.2] The Seven Flickering Tongues of the Sacrificial Fire
+काली कराली च मनोजवा च सुलोहिता या च सुधूम्रवर्णा ।
+स्फुलिङ्गिनी विश्वरुची च देवी लेलायमाना इति सप्त जिह्वाः ॥ ४ ॥
+@en: Kālī (the black), Karālī (the terrifying), Manojavā (swift as thought), Sulohitā (deep red), Sudhūmravarṇā (smoke-hued), Sphuliṅginī (sparkling), and the divine Viśvarucī (all-luminous) — these are the seven flickering tongues of fire.
+[app.: Śāṅkarabhāṣya 1.2.4: Identifies Kālī through Viśvarucī as the seven flickering tongues of the sacrificial fire destined to consume the offered oblations.]
+
+[1.2] Transportation by Solar Rays to the Domain of the Gods
+एतेषु यश्चरते भ्राजमानेषु यथाकालं चाहुतयो ह्याददायन् ।
+तं नयन्त्येताः सूर्यस्य रश्मयो यत्र देवानां पतिरेकोऽधिवासः ॥ ५ ॥
+@en: Whoever performs sacrifices while these flames are resplendent, offering oblations at the proper seasons — him these offerings, turning into solar rays, carry aloft to where the sole sovereign of the deities (Indra) abides.
+[app.: Śāṅkarabhāṣya 1.2.5: Explains how timely Agnihotra offerings performed in the blazing tongues of fire carry the sacrificer via solar rays to the heaven ruled over by Indra.]
+
+[1.2] The Flattering Allure of the Oblations into the Heavenly Realm
+एह्येहीति तमाहुतयः सुवर्चसः सूर्यस्य रश्मिभिर्यजमानं वहन्ति ।
+प्रियां वाचमभिवदन्त्योऽर्चयन्त्य एष वः पुण्यः सुकृतो ब्रह्मलोकः ॥ ६ ॥
+@en: 'Come hither, come hither!' the resplendent oblations say, welcoming him with sweet and flattering words, praising him: 'This is your holy world of merit won by your righteous sacrifices!' As they bear the sacrificer upwards on rays of the sun.
+[app.: Śāṅkarabhāṣya 1.2.6: Clarifies that 'brahmalokaḥ' here signifies heaven (svarga) rather than supreme Brahman, consistent with the ritual context.]
+
+[1.2] Sacrifices are Unsteady Rafts: The Return to Decay and Death
+प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म ।
+एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापि यन्ति ॥ ७ ॥
+@en: Unsteady and frail rafts, verily, are these eighteen forms of sacrifice, in which the lower ceremonial action is performed. The deluded who acclaim this ritualism as the highest good fall again and again into decay and death.
+[app.: Śāṅkarabhāṣya 1.2.7: Enumerates the eighteen sacrificial participants (sixteen priests, wife, and sacrificer) and explains why knowledge-bereft karma is inferior ('avaram'): just as milk perishes when its vessel breaks, perishable ritual instruments yield only perishable celestial stays followed by old age and death.]
+
+[1.2] The Blind Leading the Blind within the Abyss of Ignorance
+अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ।
+जङ्घन्यमानाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः ॥ ८ ॥
+@en: Dwelling in the very midst of ignorance, yet deeming themselves wise and learned, these bewildered fools wander about being repeatedly battered, just like the blind led by the blind.
+[app.: Śāṅkarabhāṣya 1.2.8: Depicts self-styled scholars immersed in avidyā who, battered by aging and disease, fall into the pits and thorns of saṁsāra like blind men led by a blind guide.]
+
+[1.2] The Conceit of the Immature and their Inevitable Downfall
+अविद्यायां बहुधा वर्तमाना वयं कृतार्था इत्यभिमन्यन्ति बालाः ।
+यत्कर्मिणो न प्रवेदयन्ति रागात्तेनातुराः क्षीणलोकाश्च्यवन्ते ॥ ९ ॥
+@en: Living multifariously in ignorance, immature minds fancy: 'We have achieved all goals!' Since the ritualists, blinded by attachment to fruits, do not attain real wisdom, they become miserable and fall down from heaven once their earned merit is exhausted.
+[app.: Śāṅkarabhāṣya 1.2.9: Explains how attachment (rāga) to ritual fruits blinds karmiṇaḥ from discerning ultimate truth, leaving them afflicted when their celestial worlds exhaust.]
+
+[1.2] Deeming Sacrificial and Philanthropic Works Supreme, They Fall into Wretched Wombs
+इष्टापूर्तं मन्यमाना वरिष्ठं नान्यच्छ्रेयो वेदयन्ते प्रमूढाः ।
+नाकस्य पृष्ठे ते सुकृतेऽनुभूत्वेमं लोकं हीनतरं वा विशन्ति ॥ १० ॥
+@en: Deeming sacrifices (iṣṭa) and public charitable works (pūrta) to be the highest, these profoundly deluded souls discern no greater good. Having enjoyed the fruits of their good deeds on the summit of heaven, they re-enter this mortal world or even lower realms.
+[app.: Śāṅkarabhāṣya 1.2.10: Defines 'iṣṭa' (Śrauta sacrifices) and 'pūrta' (Smārta public charities like wells and tanks), showing that even those who attain heaven by them return to human or subhuman realms according to residual karma.]
+
+[1.2] The Path of Tranquil Renouncers Travelling through the Solar Gate
+तपःश्रद्धे ये ह्युपवसन्त्यरण्ये शान्ता विद्वांसो भैक्षचर्यां चरन्तः ।
+सूर्यद्वारेण ते विरजाः प्रयान्ति यत्रामृतः स पुरुषो ह्यव्ययात्मा ॥ ११ ॥
+@en: Those tranquil souls who practice austerity and faith in the forest, cultivating calm self-control, living on alms, cleansed of impurities — they depart through the solar gateway to where that immortal, imperishable Puruṣa resides.
+[app.: Śāṅkarabhāṣya 1.2.11: Identifies this northern path (Uttarayāṇa / Satyaloka / Hiraṇyagarbha) as the highest goal of Aparā Vidyā—NOT ultimate mokṣa. Refutes those who mistake Hiraṇyagarbha-attainment for final liberation, showing that 'virajas' here is relative and remains within the dualistic domain of Aparā Vidyā.]
+
+[1.2] Examines Worlds Won by Karma, Dispassion Dawns: Approach the Guru
+परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन ।
+तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम् ॥ १२ ॥
+@en: Having thoroughly examined the worlds acquired through action, let a seeker of Brahman arrive at complete dispassion: 'The Uncreated (eternal Brahman) cannot be produced by created karma.' For the direct realization of That, let him, with sacrificial fuel in hand, approach a Guru alone, one who is versed in the scriptures (śrotriya) and firmly grounded in Brahman (brahmaniṣṭha).
+[app.: Śāṅkarabhāṣya 1.2.12: Classic exposition of nirveda (dispassion) after scrutinizing all karma-won worlds through all pramāṇas: karma has only four effects (utpādya, āpya, vikārya, saṁskārya), whereas liberation is uncreated (akṛta). Insists on approaching a Guru ('gurum eva'—even a scriptural scholar must not search independently) who is both śrotriya and brahmaniṣṭha (renouncing all karma).]
+
+[1.2] The Guru Imparts Brahmavidyā to the Serene, Equanimous Disciple
+तस्मै स विद्वानुपसन्नाय सम्यक्प्रशान्तचित्ताय शमान्विताय ।
+येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् ॥ १३ ॥
+@en: Unto that disciple who has duly approached him, whose mind is profoundly serene and whose senses are thoroughly subdued, the enlightened Master imparts in its full truth that very science of Brahman by which the Imperishable, True Puruṣa is directly known.
+[app.: Śāṅkarabhāṣya 1.2.13: Explains 'puruṣa' (pūrṇatvāt / puriśayanāt), 'satya', and 'akṣara', and declares that it is the bounden duty of an enlightened Ācārya to ferry a duly qualified, tranquil disciple across the ocean of avidyā.]
+
+इति प्रथमं मुण्डकम् — द्वितीयः खण्डः (कर्मकाण्डपरीक्षा संन्यासश्च) समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Second Muṇḍaka, First Khaṇḍa: The Cosmic Emanation from the Transcendent Puruṣa ===
+## द्वितीयं मुण्डकम् — प्रथमः खण्डः (अक्षरात् सर्वोत्पत्तिः विराट्स्वरूपं च)
+
+[2.1] The Analogy of Sparks from a Blazing Fire
+तदेतत्सत्यं यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः ।
+तथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चैवापियन्ति ॥ १ ॥
+@en: This is the truth: As from a blazing fire thousands of fiery sparks, alike in nature, shoot forth; so, O gentle youth, from the Imperishable are born diverse beings, and thither into Him do they also dissolve.
+[app.: Śāṅkarabhāṣya 2.1.1: Contrasts the relative truth of ritual results with the absolute truth (paramārtha-sat) of the Imperishable. Explains the fire-and-sparks simile alongside the pot-space analogy (ghaṭākāśa): jīvas arise and dissolve in the Akṣara solely due to limiting adjuncts (upādhis) of name, form, and body.]
+
+[2.1] The Transcendent, Unborn Puruṣa: Higher than the Unmanifest Akṣara
+दिव्यो ह्यमूर्तः पुरुषः सबाह्याभ्यन्तो ह्यजः ।
+अप्राणो ह्यमनाः शुभ्रो ह्यक्षरात्परतः परः ॥ २ ॥
+@en: Divine, formless is the Puruṣa; He exists both without and within, unborn, without prāṇa, without mind, pure, higher than the highest imperishable (Māyā / Avyākṛta).
+[app.: Śāṅkarabhāṣya 2.1.2: Distinguishes the unconditioned Puruṣa (nirupādhika) from the lower 'akṣara' (Avyākṛta, the unmanifest seed of name and form). Explains that just as sky appears dirty to the ignorant yet remains spotless, the Puruṣa is intrinsically devoid of prāṇa and manas because prāṇa and mind do not exist independently prior to or apart from Him.]
+
+[2.1] The Emanation of Vital Breath, Mind, Senses, and the Elements
+एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च ।
+खं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी ॥ ३ ॥
+@en: From Him are born the vital life-breath (Prāṇa), the mind (Manas), and all the organs of sense; space (ether), air, fire (light), water, and the earth that sustains all things.
+[app.: Śāṅkarabhāṣya 2.1.3: Invokes Chāndogya's 'vācārambhaṇam' to prove that prāṇa, mind, senses, and elements are unreal modifications superimposed by avidyā; just as a childless man does not become a father through a dream-son, Brahman's intrinsic transcendence of prāṇa and mind remains intact.]
+
+[2.1] The Cosmic Puruṣa: The Entire Universe as His Divine Body
+अग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः श्रोत्रे वाग्विवृताश्च वेदाः ।
+वायुः प्राणो हृदयं विश्वमस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा ॥ ४ ॥
+@en: Fire (the celestial realm of light) is His head; the sun and moon are His two eyes; the cardinal directions are His ears; the revealed Vedas are His speech; the cosmic wind is His breath; the entire universe is His heart; from His feet the earth arose. He verily is the Inner Self of all beings.
+[app.: Śāṅkarabhāṣya 2.1.4: Explains how the Cosmic Person (Virāṭ / Viṣṇu, the first embodied being with the three worlds as His body) is identical with that Puruṣa, and remarkably notes that the entire universe is a modification of the inner organ (antaḥkaraṇa-vikāra), dissolving into the mind in deep sleep and radiating from it in waking.]
+
+[2.1] The Cycle of Rains, Vegetation, and Human Procreation
+तस्मादग्निः समिधो यस्य सूर्यः सोमात्पर्जन्य ओषधयः पृथिव्याम् ।
+पुमान्रेतः सिञ्चति योषितायां बह्वीः प्रजाः पुरुषात्सम्प्रसूताः ॥ ५ ॥
+@en: From Him comes the celestial fire whereof the sun is the fuel; from the moon comes the rain-cloud (Parjanya); from the clouds spring the herbs upon the earth; from them man pours seed into woman — thus from that Supreme Puruṣa are innumerable creatures brought forth.
+[app.: Śāṅkarabhāṣya 2.1.5: Traces the transmigrating creatures of the Pañcāgni-vidyā (heaven-fire kindled by the sun → moon/Parjanya → herbs → man-fire → woman-fire) directly back to the Supreme Puruṣa.]
+
+[2.1] Origin of the Vedas, Invocations, Sacrifices, Time, and Celestial Worlds
+तस्मादृचः साम यजूंषि दीक्षा यज्ञाश्च सर्वे क्रतवो दक्षिणाश्च ।
+संवत्सरश्च यजमानश्च लोकाः सोमो यत्र पवते यत्र सूर्यः ॥ ६ ॥
+@en: From Him arise the Ṛgveda verses, the Sāman chants, the Yajus formulas, initiatory rites (dīkṣā), all offerings, animal and non-animal sacrifices (kratu), sacrificial gifts (dakṣiṇā), the cycle of the year, the sacrificer himself, and the heavenly worlds purified by the moon and illuminated by the sun.
+[app.: Śāṅkarabhāṣya 2.1.6: Defines the threefold Vedic mantras (Ṛk, Sāman with five/seven bhaktis, Yajus), dīkṣā, yajña, kratu (with sacrificial post), dakṣiṇā, time, agent, and the lunar/solar worlds reached via Dakṣiṇāyana and Uttarāyaṇa—all originating from the Puruṣa.]
+
+[2.1] Origin of Gods, Celestials, Men, Beasts, Cosmic Breaths, and Moral Virtues
+तस्माच्च देवा बहुधा सम्प्रसूताः साध्या मनुष्याः पशवो वयांसि ।
+प्राणापानौ व्रीहियवौ तपश्च श्रद्धा सत्यं ब्रह्मचर्यं विधिश्च ॥ ७ ॥
+@en: From Him also the gods are diversely brought forth, celestial beings (Sādhyas), humans, beasts, birds, the in-breath and out-breath, rice and barley, austerity (tapas), faith (śraddhā), truth (satya), chastity (brahmacarya), and moral ordinances (vidhi).
+[app.: Śāṅkarabhāṣya 2.1.7: Glosses every element of the verse: gods like Vasus, Sādhyas, qualified humans, domestic/wild animals, birds, prāṇa-apāna, rice/barley for oblations, tapas, śraddhā (faith/clarity), satya (non-harming truthfulness), brahmacarya, and vidhi (ritual procedure).]
+
+[2.1] The Seven Organs of Sense, Seven Flames, Seven Fuels, and Seven Worlds
+सप्त प्राणाः प्रभवन्ति तस्मात्सप्तार्चिषः समिधः सप्त होमाः ।
+सप्तेमे लोका येषु चरन्ति प्राणा गुहाशया निहिताः सप्त सप्त ॥ ८ ॥
+@en: From Him arise the seven sensory organs in the head (two eyes, two ears, two nostrils, one mouth); from Him their seven flames (sensory powers); their seven fuels (sense-objects); their seven oblations (sensory perceptions); and these seven fields in which the sensory faculties, resting in the heart cavity, move about seven by seven.
+[app.: Śāṅkarabhāṣya 2.1.8: Interprets the seven prāṇas as the seven sensory openings in the head, their flames as sense-illuminations, fuels as sense-objects, oblations as sensory cognitions, and the seven lokas as their bodily seats—concluding that both inner self-sacrifice and outer ritual worlds stem from the omniscient Puruṣa.]
+
+[2.1] Oceans, Mountains, Flowing Rivers, and Nourishing Sap
+अतः समुद्रा गिरयश्च सर्वेऽस्मात्स्यन्दन्ते सिन्धवः सर्वरूपाः ।
+अतश्च सर्वा ओषधयो रसश्च येनैष भूतैस्तिष्ठते ह्यन्तरात्मा ॥ ९ ॥
+@en: From Him arise all the oceans and the mountains; from Him flow the rivers of every description; from Him come all herbs and the vital sap, whereby the indwelling Self stands enclosed among the elemental body.
+[app.: Śāṅkarabhāṣya 2.1.9: Identifies 'antarātmā' here as the subtle body (liṅga-śarīra), so called because it abides intermediate between the gross physical body and the true Self, sustained by the sixfold saps among the five gross elements.]
+
+[2.1] Puruṣa Alone is All This: Untying the Knot of Ignorance
+पुरुष एवेदं विश्वं कर्म तपो ब्रह्म परामृतम् ।
+एतद्यो वेद निहितं गुहायां सोऽविद्याग्रन्थिं विकिरतीह सोम्य ॥ १० ॥
+@en: The Puruṣa alone is all this universe — action, austerity, Brahman, the Supreme Immortality! He who knows this Supreme Reality hidden in the secret cave of the heart, O gentle youth, cuts asunder even here in this life the knot of ignorance (avidyā-granthi).
+[app.: Śāṅkarabhāṣya 2.1.10: Directly answers Śaunaka's opening question (1.1.3): since every effect is merely vācārambhaṇa, realizing the Puruṣa seated in the heart as 'I am this supreme immortal Brahman' destroys the hardened knot of avidyā-impressions right here while living (jīvanmukti).]
+
+इति द्वितीयं मुण्डकम् — प्रथमः खण्डः (अक्षरात् सर्वोत्पत्तिः विराट्स्वरूपं च) समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Second Muṇḍaka, Second Khaṇḍa: The Sacred Archery of Oṅkāra and the Luminous Glory of Brahman ===
+## द्वितीयं मुण्डकम् — द्वितीयः खण्डः (प्रणवधनुर्विद्या हृदयग्रन्थिभेदश्च)
+
+[2.2] The Manifest, Deeply Present Great Abode Hidden in the Heart
+आविः संनिहितं गुहाचरं नाम महत्पदमत्रैतत्समर्पितम् ।
+एजत्प्राणन्निमिषच्च यदेतज्जानथ सदसद्वरेण्यं परं विज्ञानाद्यद्वरिष्ठं प्रजानाम् ॥ १ ॥
+@en: Luminous, intimately present, dwelling in the secret heart-cave is this Great Abode; in It all that moves, breathes, and winks is unified. Know That to be both Being and Non-being, adorable, supreme above empirical intellection, the highest and most coveted for all creatures.
+[app.: Śāṅkarabhāṣya 2.2.1: Explains how the formless Akṣara is discerned through its manifest proximity in the heart ('guhācaram') via faculties of seeing and hearing, serving as the great abode ('mahat padam') in which moving and unmoving creation rests like spokes in a hub, beyond ordinary empirical cognition ('param vijñānāt prajānām').]
+
+[2.2] Subtler than the Subtlest: The Target to be Pierced
+यदर्चिमद्यदणुभ्योऽणु च यस्मिंल्लोका निहिता लोकिनश्च ।
+तदेतदक्षरं ब्रह्म स प्राणस्तदु वाङ्मनः ।
+तदेतत्सत्यं तदमृतं तद्वेद्धव्यं सोम्य विद्धि ॥ २ ॥
+@en: That which is radiant, subtler than the subtlest, in which all worlds and their inhabitants are lodged — That is this Imperishable Brahman. That is vital breath, That is speech and mind. That is the True, That is the Immortal. That, O gentle youth, is the mark to be penetrated; strike It!
+[app.: Śāṅkarabhāṣya 2.2.2: Notes that Brahman is 'arcimat' because sun and luminaries shine by Its light, subtler than millet grains yet vaster than the earth, the inner consciousness behind prāṇa, speech, and mind—and therefore the target upon which the mind must be concentrated ('veddhavyam').]
+
+[2.2] Taking the Mighty Bow of the Upaniṣads and the Arrow of Meditation
+धनुर्गृहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं सन्दधीत ।
+आयम्य तद्भावगतेन चेतसा लक्ष्यं तदेवाक्षरं सोम्य विद्धि ॥ ३ ॥
+@en: Taking as bow that mighty weapon taught in the Upaniṣads, one should fix upon it the arrow sharpened by relentless contemplation. Drawing it with a mind wholly absorbed in the thought of That, pierce, O gentle youth, that very target which is the Imperishable!
+[app.: Śāṅkarabhāṣya 2.2.3: Explains 'upāsāniśitam' as sharpened/refined by unbroken contemplation, and 'āyamya' not as physical bow-drawing with hands, but withdrawing the mind and senses from external objects and turning them wholly toward the Imperishable target.]
+
+[2.2] The Ultimate Equation: OM is the Bow, the Soul is the Arrow, Brahman is the Target
+प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।
+अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् ॥ ४ ॥
+@en: The sacred syllable OM is the bow; the individual Self (Ātman) is the arrow; Brahman is declared to be the target. By an unswerving, vigilant seeker alone is It to be pierced; and like the arrow absorbed into its target, one becomes entirely identified with That.
+[app.: Śāṅkarabhāṣya 2.2.4: Identifies Praṇava (OM) as the bow propelling the conditioned Self (compared to the sun reflected in water, witnessing all mental cognitions) straight into the target of the Imperishable Brahman, culminating in complete identity ('tanmayatā') by discarding body-identification.]
+
+[2.2] Know that One Self Alone: The Bridge to Immortality
+यस्मिन्द्यौः पृथिवी चान्तरिक्षमोतं मनः सह प्राणैश्च सर्वैः ।
+तमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथामृतस्यैष सेतुः ॥ ५ ॥
+@en: He in whom heaven, earth, and the sky are woven, together with the mind and all the vital life-breaths — know Him alone as the one Self, and abandon all other idle speech! This is the bridge to immortality (amṛtasyaiva setuḥ).
+[app.: Śāṅkarabhāṣya 2.2.5: Explains that 'anyā vāco vimuñcatha' enjoins abandoning all Aparā Vidyā texts and the rituals with their accessories revealed therein, because Self-knowledge alone is the bridge ('amṛtasya setuḥ') across the ocean of saṁsāra.]
+
+[2.2] Meditation on OM in the Hub of the Heart: Crossing Beyond Darkness
+अरा इव रथनाभौ संहता यत्र नाड्यः स एषोऽन्तश्चरते बहुधा जायमानः ।
+ओमित्येवं ध्यायथ आत्मानं स्वस्ति वः पाराय तमसः परस्तात् ॥ ६ ॥
+@en: Where the channels of the heart (nāḍīs) meet together like spokes assembled in the hub of a chariot wheel, there within dwells this Self, manifesting in manifold ways. Meditate on that Self through the sacred syllable OM! May peace and blessing attend you in your crossing beyond the ocean of darkness!
+[app.: Śāṅkarabhāṣya 2.2.6: Explains 'bahudhā jāyamānaḥ' as the witness Self appearing to be born in manifold modes (joy, anger) owing to the adjuncts of the internal organ, and interprets the Guru's benediction 'svasti vaḥ pārāya tamasaḥ parastāt' as wishing unobstructed attainment of Brahman free from the darkness of avidyā.]
+
+[2.2] The All-Wise Lord Established in the Divine City of Brahman
+यः सर्वज्ञः सर्वविद्यस्यैष महिमा भुवि ।
+दिव्ये ब्रह्मपुरे ह्येष व्योमन्यात्मा प्रतिष्ठितः ॥ ७ ॥
+@en: He who is all-knowing (sarvajña) and all-perceiving (sarvavit), whose glory is manifest throughout this earth — this Self is verily established in the luminous city of Brahman (the heart lotus), in the subtle ether within.
+[app.: Śāṅkarabhāṣya 2.2.7: Unfolds the cosmic glory ('mahimā') whereby heaven, earth, sun, moon, rivers, seasons, and karmic order abide under the command of the Omniscient Lord, and clarifies that an all-pervading sky-like Reality appears 'established' in the heart-lotus only because Consciousness shines distinctly in mental cognitions there.]
+
+[2.2] The Wise Behold the Immortal, Blissful Form of the Self
+मनोमयः प्राणशरीरनेता प्रतिष्ठितोऽन्ने हृदयं संनिधाय ।
+तद्विज्ञानेन परिपश्यन्ति धीरा आनन्दरूपममृतं यद्विभाति ॥ ८ ॥
+@en: He is conditioned by the mind, the leader of the vital breath and physical body, seated in the physical frame having stationed Himself in the heart. By realizing Him through supreme wisdom, the wise behold everywhere that which shines forth as pure bliss and immortality.
+[app.: Śāṅkarabhāṣya 2.2.8: Clarifies that the Self is 'manomaya' because It is apprehended through mental modifications and conditioned by mind, guides the prāṇa-body to another subtle body, and is realized as all-full, sorrow-free bliss by the wise endowed with śama, dama, meditation, renunciation, and scriptural instruction.]
+
+[2.2] The Severing of Heart Knots and Dissolution of Karmas
+भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः ।
+क्षीयन्ते चास्य कर्माणि तस्मिन्दृष्टे परावरे ॥ ९ ॥
+@en: The knot of the heart is rent asunder; all doubts are completely severed; and all his accumulated actions (sañcita karmas) perish — when That Supreme and Transcendent Reality (Parāvara) is directly beheld!
+[app.: Śāṅkarabhāṣya 2.2.9: Defines 'hṛdaya-granthi' as desire rooted in avidyā-impressions residing in the intellect (not in the Self), and explains precisely which karmas perish—sañcita and āgāmi (kriyamāṇa), while prārabdha-karma continues until its momentum expires.]
+
+[2.2] The Stainless, Partless Brahman in the Supreme Golden Sheath
+हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् ।
+तच्छुभ्रं ज्योतिषां ज्योतिस्तद्यदात्मविदो विदुः ॥ १० ॥
+@en: In the supreme luminous golden sheath abides Brahman, stainless and partless. That is pure, the Light of all lights; That is what the knowers of the Self directly know.
+[app.: Śāṅkarabhāṣya 2.2.10: Explains 'hiraṇmaya kośa' as the luminous intellect-sheath—the innermost locus for apprehending the Self (like a scabbard holding a sword)—and shows that only inward-turned knowers of the witness-Self know this Light of all lights.]
+
+[2.2] Where Sun Shines Not: All Shines After His Self-Luminous Splendor
+न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।
+तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ ११ ॥
+@en: There the sun does not shine, nor the moon, nor the stars; these lightnings do not flash there, how then could this earthly fire? Everything shines only after Him who shines; by His radiant light alone does all this universe shine forth!
+[app.: Śāṅkarabhāṣya 2.2.11: Demonstrates via the analogy of water or a firebrand burning only through contact with fire that sun, moon, stars, lightning, and fire possess no independent luminosity; Brahman alone is intrinsically self-luminous ('bhārūpa'), illuminating everything else.]
+
+[2.2] Brahman Indeed is Front, Behind, and All Around: The Universal Whole
+ब्रह्मैवेदममृतं पुरस्ताद्ब्रह्म पश्चाद्ब्रह्म दक्षिणतश्चोत्तरेण ।
+अधश्चोर्ध्वं च प्रसृतं ब्रह्मैवेदं विश्वमिदं वरिष्ठम् ॥ १२ ॥
+@en: Brahman verily is this immortal expanse in front, Brahman behind, Brahman to the right and to the left, stretched out below and above. Brahman alone is this entire universe — this supreme, incomparable reality!
+[app.: Śāṅkarabhāṣya 2.2.12: Serves as the formal conclusion (nigamana) of the Second Muṇḍaka: every cognition of something other than Brahman is pure avidyā like mistaking a rope for a snake; Brahman alone is the ultimate reality.]
+
+इति द्वितीयं मुण्डकम् — द्वितीयः खण्डः (प्रणवधनुर्विद्या हृदयग्रन्थिभेदश्च) समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Third Muṇḍaka, First Khaṇḍa: The Two Birds in the Tree, Satyameva Jayate, and Spiritual Disciplines ===
+## तृतीयं मुण्डकम् — प्रथमः खण्डः (द्वासुपर्णाख्यानं सत्यमेव जयते साधनचतुष्टयं च)
+
+[3.1] The Two Inseparable Companion Birds upon the Same Cosmic Tree
+द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।
+तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्योऽभिचाकशीति ॥ १ ॥
+@en: Two birds of beautiful plumage, inseparable companions, clasping the selfsame tree. Of these two, one eats the sweet fruit (of actions), while the other looks on without eating, resplendent in witness-consciousness.
+[app.: Śāṅkarabhāṣya 3.1.1: Introduces the Third Muṇḍaka as setting forth auxiliary disciplines (satya, etc.) and restating the supreme truth through the 'Dvā Suparṇā' allegory: the body-tree (like the upside-down Aśvattha) is embraced by the kṣetrajña (conditioned by the subtle body of avidyā-kāma-karma) who tastes karma-fruits through non-discrimination, and Īśvara (the eternally pure witness) who directs solely by His mere witnessing presence, like a king.]
+
+[3.1] Immersed in Sorrow until Beholding the Glory of the Sovereign Lord
+समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः ।
+जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः ॥ २ ॥
+@en: On the selfsame tree, the individual soul sits sunken, grieving in helpless bewilderment, bound by impotence. But when he beholds that other — the adorable Lord and His sovereign glory — he becomes utterly liberated from grief.
+[app.: Śāṅkarabhāṣya 3.1.2: Vividly portrays the jīva sunken like a gourd in the sea under body-identification and helplessness ('anīśā'), wandering through births until—guided by an all-compassionate preceptor—he realizes 'I am that non-transmigrating Lord, the equal Self of all, and this universe is My glory,' becoming completely free from sorrow.]
+
+[3.1] Shaking off Merit and Demerit, the Stainless Seer Attains Supreme Equality
+यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् ।
+तदा विद्वान्पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति ॥ ३ ॥
+@en: When the seer beholds the golden-hued Creator, the Lord, the Puruṣa, the source of Brahman (or who has Brahman as source); then the illumined sage, shaking off both merit and demerit, stainless and unblemished, attains the supreme equality (with the Divine).
+[app.: Śāṅkarabhāṣya 3.1.3: Interprets 'paramam sāmyam' strictly as non-dual oneness ('advaya-lakṣaṇam'), explaining that all dualistic similarities are inferior to this unconditioned non-dual state attained once the bondage of both puṇya and pāpa is burned up.]
+
+[3.1] The Foremost of Brahman-Knowers: Sporting in the Self and Active in Righteousness
+प्राणो ह्येष यः सर्वभूतैर्विभाति विजानन्विद्वान्भवते नातिवादी ।
+आत्मक्रीड आत्मरतिः क्रियावानेष ब्रह्मविदां वरिष्ठः ॥ ४ ॥
+@en: This verily is the Life (Prāṇa / Supreme Self) that shines forth in all beings. Comprehending Him, the enlightened sage does not boast or speak of anything else. Sporting in the Self, delighting in the Self, engaged in spiritual devotion — he is the foremost among the knowers of Brahman.
+[app.: Śāṅkarabhāṣya 3.1.4: Vigorously refutes the Jñāna-Karma-Samuccaya interpretation of 'kriyāvān': one engaged in outer rituals cannot be ātmakrīḍa and ātmarati (like light and darkness); hence 'kriyāvān' refers exclusively to the sannyāsin engaged in knowledge, meditation, and dispassion.]
+
+[3.1] Attained by Truth, Austerity, Right Knowledge, and Constant Chastity
+सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग्ज्ञानेन ब्रह्मचर्येण नित्यम् ।
+अन्तःशरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाः ॥ ५ ॥
+@en: This Self is to be attained through constant adherence to Truth (Satya), through austerity (Tapas), through right vision (Samyag-jñāna), and through uninterrupted chastity (Brahmacarya). Radiant and luminous within this very body, Him do the disciplined ascetics whose blemishes have been destroyed behold.
+[app.: Śāṅkarabhāṣya 3.1.5: Prescribes the four renunciate-oriented auxiliaries for a mendicant (bhikṣu)—satya, tapas (defined as one-pointedness of mind and senses rather than fasts like cāndrāyaṇa), samyag-jñāna, and brahmacarya—applying 'nityam' (constantly) to all four.]
+
+[3.1] Truth Alone Triumphs, Not Untruth: The Divine Path of Devayāna
+सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः ।
+येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम् ॥ ६ ॥
+@en: Truth alone triumphs, not untruth! By Truth is paved the divine path called Devayāna, along which the ancient seers, their desires fully fulfilled, journey to that supreme treasure-house of Truth.
+[app.: Śāṅkarabhāṣya 3.1.6: Notes that victory belongs to the truthful person (not abstract truth alone), demonstrating both empirically and scripturally the surpassing power of truthfulness in laying open the path of the seers free from deceit and vanity.]
+
+[3.1] Vast, Divine, Inconceivable: Farther than the Far and Intimately Near
+बृहच्च तद्दिव्यमचिन्त्यरूपं सूक्ष्माच्च तत्सूक्ष्मतरं विभाति ।
+दूरात्सुदूरे तदिहान्तिके च पश्यत्स्विहैव निहितं गुहायाम् ॥ ७ ॥
+@en: Vast, self-luminous, of inconceivable form, It shines forth subtler than the subtlest. It is farther than the farthest, yet intimately near right here; in those who have eyes to see, It is seated right here within the secret cave of the heart.
+[app.: Śāṅkarabhāṣya 3.1.7: Reconciles the apparent paradox of Brahman being both 'farther than the far' (wholly inaccessible to the ignorant) and 'right here close at hand' (being the very Self of the wise, hidden in the cave of the intellect).]
+
+[3.1] Beheld through Serene Purity of Intellect in Meditation, Not Senses
+न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा ।
+ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यते निष्कलं ध्यायमानः ॥ ८ ॥
+@en: He is not grasped by the eye, nor by speech, nor by the other senses; nor by mere mortification, nor by ritual works. But when a person's inner being is purified through the serenity of spiritual knowledge, then alone, through quiet meditation, does he behold that partless Divine Self.
+[app.: Śāṅkarabhāṣya 3.1.8: Compares cognition tarnished by sensory attachment to a tarnished mirror or muddy water; only when cleansed into 'jñāna-prasāda' (lucid serenity of knowledge) does one become 'viśuddha-sattva' and behold the partless Self in one-pointed meditation.]
+
+[3.1] The Infinitesimal Self Realized in the Mind Permeated by Prāṇa
+एषोऽणुरात्मा चेतसा वेदितव्यो यस्मिन्प्राणः पञ्चधा संविवेश ।
+प्राणैश्चित्तं सर्वमोतं प्रजानां यस्मिन्विशुद्धे विभवत्येष आत्मा ॥ ९ ॥
+@en: This subtle, infinitesimal Self is to be comprehended by pure consciousness within the body where the vital life-breath has entered fivefold. The entire mind of living beings is interwoven with sensory prāṇas; when that mind is thoroughly purified, this Self shines forth in all His glory.
+[app.: Śāṅkarabhāṣya 3.1.9: Explains how the mind of all creatures is pervaded by the prāṇas and senses like milk by butter-oil or wood by fire, and how upon purification from afflictions ('kleśa'), this subtle Self manifests in Its own splendor.]
+
+[3.1] The Power of the Pure-Hearted Seer: Let Him Who Desires Prosperity Honor the Knower
+यं यं लोकं मनसा संविभाति विशुद्धसत्त्वः कामयते यांश्च कामान् ।
+तं तं लोकं जयते तांश्च कामांस्तस्मादात्मज्ञं ह्यर्चयेद्भूतिकामः ॥ १० ॥
+@en: Whatever world the person of purified nature envisions in his mind, and whatever desires he cherishes, that very world he wins and those very desires he obtains. Therefore, let anyone who desires prosperity and spiritual well-being honor the knower of the Self!
+[app.: Śāṅkarabhāṣya 3.1.10: Explains that because the Self-knower realizes identity with the All-Self, his pure resolves are unfailing ('satyasaṅkalpa'); therefore any seeker of well-being should honor him with service and reverence.]
+
+इति तृतीयं मुण्डकम् — प्रथमः खण्डः (द्वासुपर्णाख्यानं सत्यमेव जयते साधनचतुष्टयं च) समाप्तम् ॥ 5 ॥
+
+=== CHAPTER 6: Third Muṇḍaka, Second Khaṇḍa: The Dissolution of Name and Form and Identity with Supreme Brahman ===
+## तृतीयं मुण्डकम् — द्वितीयः खण्डः (ब्रह्मभावप्राप्तिः नामरूपविलयः शिरोव्रतं च)
+
+[3.2] Worship of the Desireless Puruṣa: Transcending the Seed of Rebirth
+स वेदैतत्परमं ब्रह्म धाम यत्र विश्वं निहितं भाति शुभ्रम् ।
+उपासते पुरुषं ये ह्यकामास्ते शुक्रमेतदतिवर्तन्ति धीराः ॥ १ ॥
+@en: He knows this supreme abode of Brahman wherein the entire universe is lodged and which shines forth in immaculate purity. Those wise souls who, free from worldly desires, revere that Puruṣa, transcend this human seed of rebirth.
+[app.: Śāṅkarabhāṣya 3.2.1: Explains that desireless seekers of liberation who revere such a realized knower of Brahman as the Supreme Deity Himself transcend 'śukram'—human seed, the material cause of embodied rebirth—and never enter a womb again.]
+
+[3.2] Desire Recreates Karmic Embodiment; in the Realized Soul, Desires Melt Away Right Here
+कामान्यः कामयते मन्यमानः स कामभिर्जायते तत्र तत्र ।
+पर्याप्तकामस्य कृतात्मनस्तु इहैव सर्वे प्रविलीयन्ति कामाः ॥ २ ॥
+@en: He who broods on desired objects, longing for them, is born again in various bodies through those very desires. But for him whose desires are fully satisfied in the Self, whose true Self is realized, all desires dissolve away right here in this very life!
+[app.: Śāṅkarabhāṣya 3.2.2: Shows that renunciation of desire is the chief means to liberation: brooding over objects causes rebirth entangled in desires, whereas for the 'paryāptakāma' and 'kṛtātmā' (whose false avidyā-form has been replaced by realization of the true Self), all desires dissolve right here while living.]
+
+[3.2] Not by Discourse, Nor Intellect: The Self Reveals His Form to Whom He Chooses
+नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन ।
+यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥ ३ ॥
+@en: This Self is not to be attained by eloquent discourses, nor by sharp intellect, nor by vast hearing of sacred lore. He whom this Self chooses, by him alone is He attained; unto him this Self reveals His true nature.
+[app.: Śāṅkarabhāṣya 3.2.3: Resolves 'yam evaiṣa vṛṇute': because the Self is one's own eternally attained nature, 'choosing' means the seeker's exclusive longing for the Self alone ('ātmaprārthana'), upon which the Self reveals Its true form hidden by avidyā, like light illuminating a pot.]
+
+[3.2] The Self is Not Attained by the Weak-Spirited Nor Heedless Austerities
+नायमात्मा बलहीनेन लभ्यो न च प्रमादात्तपसो वाप्यलिङ्गात् ।
+एतैरुपायैर्यतते यस्तु विद्वांस्तस्यैष आत्मा विशते ब्रह्म धाम ॥ ४ ॥
+@en: This Self cannot be attained by one devoid of spiritual strength, nor through heedlessness, nor by asceticism devoid of true renunciation (aliṅga-tapas). But when the wise seeker strives through these proper means, his Self enters the supreme abode of Brahman.
+[app.: Śāṅkarabhāṣya 3.2.4: Defines 'bala' as inner vigor born of steadfastness in the Self, 'pramāda' as heedless attachment to sons/cattle, 'tapas' as knowledge, and 'aliṅgāt' as bereft of sannyāsa—proving that knowledge without renunciation cannot yield the supreme abode.]
+
+[3.2] Seers Satiated in Wisdom, Passionless, and Harmonized, Enter the All
+सम्प्राप्यैनमृषयो ज्ञानतृप्ताः कृतात्मानो वीतरागाः प्रशान्ताः ।
+ते सर्वगं सर्वतः प्राप्य धीरा युक्तात्मानः सर्वमेवाविशन्ति ॥ ५ ॥
+@en: Having attained Him, the seers become fully satisfied in supreme wisdom, fulfilled in the Self, free from passion, and profoundly tranquil. Realizing the All-Pervading One on every side, these wise souls, ever harmonized with the Self, enter into the All itself.
+[app.: Śāṅkarabhāṣya 3.2.5: Clarifies that 'entering the All' ('sarvam evāviśanti') is not spatial travel to a region, but shedding the upādhi-limitation caused by avidyā at the fall of the body—just as space inside a broken pot merges into universal space.]
+
+[3.2] Ascertained in Vedānta, Purified through Sannyāsa, Liberated in Brahman
+वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः ।
+ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे ॥ ६ ॥
+@en: Those who have firmly ascertained the ultimate reality through the wisdom of Vedānta, and whose inner nature has been purified through the yoga of total renunciation (Sannyāsa) — all those ascetics, attaining supreme immortality in the realm of Brahman, are completely liberated at the final hour of mortal embodiment.
+[app.: Śāṅkarabhāṣya 3.2.6: Explains 'brahmalokeṣu' (plural referring to Brahman Itself owing to the plurality of aspirants), 'parāntakāle' (the final end of saṁsāra), and 'parāmṛtāḥ' (already Brahman while living), demonstrating philosophically why Brahman-attainment cannot involve spatial travel—since a spatially localized Brahman would be finite, composite, and impermanent.]
+
+[3.2] The Dissolution of the Fifteen Parts and Unity of All Karmas in the Imperishable
+गताः कलाः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु ।
+कर्माणि विज्ञानमयश्च आत्मा परेऽव्यये सर्व एकीभवन्ति ॥ ७ ॥
+@en: The fifteen constituent parts (kalās) return to their respective origins; all sensory deities merge back into their corresponding cosmic deities; and actions, together with the individual intellect-self (vijñānamaya ātmā), all become unified as one in the Supreme, Imperishable Brahman!
+[app.: Śāṅkarabhāṣya 3.2.7: Cross-references the 15 kalās of Praśnopaniṣad 6 and explains 'ekībhavanti' through the reflection and pot-space similes: just as reflected suns return to the sun when the water-vessel is removed, the jīva-reflection and its karmas lose all distinction in the Imperishable Brahman upon removal of the upādhis.]
+
+[3.2] Like Flowing Rivers Shedding Name and Form into the Ocean, the Seer Attains the Divine Puruṣa
+यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय ।
+तथा विद्वान्नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम् ॥ ८ ॥
+@en: Just as flowing rivers, running into the ocean, disappear by casting off their individual names and separate forms; even so the illumined sage, thoroughly liberated from name and form, attains that divine Puruṣa who is higher than the highest!
+[app.: Śāṅkarabhāṣya 3.2.8: Glosses 'astam gacchanti' as entering invisibility/non-differentiation ('aviśeṣātmabhāvam') upon casting off avidyā-projected name and form, attaining the Divine Puruṣa beyond the unmanifest Akṣara.]
+
+[3.2] He Who Knows Supreme Brahman Becomes Brahman Itself!
+स यो ह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति नास्याब्रह्मवित्कुले भवति ।
+तरति शोकं तरति पाप्मानं गुहाग्रन्थिभ्यो विमुक्तोऽमृतो भवति ॥ ९ ॥
+@en: Verily, whoever knows that Supreme Brahman becomes Brahman Itself! In his lineage no one ignorant of Brahman is ever born. He crosses beyond sorrow, crosses beyond sin; liberated from the knots of the secret heart, he becomes immortal!
+[app.: Śāṅkarabhāṣya 3.2.9: Refutes the objection that deities or obstacles might block the knower of Brahman from attaining liberation: because avidyā is the sole obstruction and Brahman is one's eternal Self, even the gods cannot hinder one who has become their very Self.]
+
+[3.2] The Vedic Injunction: Impart Brahmavidyā to Those Who Have Observed the Sacred Rite of the Head (Śirovrata)
+तदेतदृचाभ्युक्तम् —
+क्रियावन्तः श्रोत्रिया ब्रह्मनिष्ठाः स्वयं जुह्वत एकर्षिं श्रद्धयन्तः ।
+तेषामेवैतां ब्रह्मविद्यां वदेत शिरोव्रतं विधिवद्यैस्तु चीर्णम् ॥ १० ॥
+@en: This has been declared by the sacred Ṛg verse: 'Unto those alone who perform righteous works, who are versed in sacred lore, devoted to Brahman, who offer with faith into the Ekarṣi fire, and by whom the sacred rite of the head (Śirovrata) has been duly observed according to ordinance — unto them alone should one impart this Science of Brahman.'
+[app.: Śāṅkarabhāṣya 3.2.10: Explains the concluding rule for transmitting Brahmavidyā to qualified Atharvaṇa aspirants who have performed the Śirovrata (bearing the sacred fire on the head) and are intent upon knowing the Supreme Brahman.]
+
+[3.2] The Ancient Seer Aṅgiras Proclaimed This Truth: Salutations to the Supreme Ṛṣis!
+तदेतत्सत्यमृषिरङ्गिराः पुरोवाच नैतदचीर्णव्रतोऽधीते ।
+नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥ ११ ॥
+@en: This supreme Truth the sage Aṅgiras proclaimed in ancient times. One who has not observed the vows may not study this. Salutations to the Supreme Seers! Salutations to the Supreme Seers!
+[app.: Śāṅkarabhāṣya 3.2.11: Concludes the entire Muṇḍakopaniṣad Bhāṣya by affirming that the vow-purified seeker alone reaps the fruit of Brahmavidyā, and explaining the twofold salutation ('namaḥ parama-ṛṣibhyaḥ') as expressing supreme reverence for the seers of the lineage and marking the auspicious completion of the Upaniṣad.]
+
+इति तृतीयं मुण्डकम् — द्वितीयः खण्डः (ब्रह्मभावप्राप्तिः नामरूपविलयः शिरोव्रतं च) समाप्तम् ॥ 6 ॥

@@ -7,7 +7,7 @@ import {
   EarlyVedantaBuddhistJainaCitation
 } from "../earlyVedantaData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
-import ConnectAndShareModal from "./ConnectAndShareModal";
+import { CitationButton } from "./CitationButton";
 import {
   BookOpen,
   Search,
@@ -18,7 +18,6 @@ import {
   Scale,
   Calendar,
   Quote,
-  Share2,
   Filter,
   CheckCircle2,
   ChevronRight,
@@ -51,7 +50,6 @@ export default function EarlyVedantaFacility({
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedThinkerId, setSelectedThinkerId] = useState<string | null>(initialThinkerId || null);
   const [selectedVolumeNum, setSelectedVolumeNum] = useState<number | null>(1);
-  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
 
   const data = EARLY_VEDANTA_RESEARCH;
 
@@ -119,15 +117,11 @@ export default function EarlyVedantaFacility({
           </div>
 
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setIsShareModalOpen(true)}
-              className="px-3 py-1.5 rounded-xl border border-[#bf953f]/40 bg-[#FFFDF8] hover:bg-[#FAF1E2] text-[#8c6011] text-xs font-serif font-bold transition shadow-xs flex items-center gap-1.5 cursor-pointer"
-              title="Share Early Vedanta Monograph"
-            >
-              <Share2 className="w-3.5 h-3.5" />
-              <span>Share Research</span>
-            </button>
+            <CitationButton
+              title="A History of Early Vedānta Philosophy — Prof. Hajime Nakamura"
+              sourceText="Early Vedānta Research Archive"
+              moduleName="Early Vedānta"
+            />
 
             <a
               href={data.archiveUrl}
@@ -605,18 +599,6 @@ export default function EarlyVedantaFacility({
           </div>
         </div>
       )}
-
-      {/* Share Modal Dialog */}
-      <ConnectAndShareModal
-        isOpen={isShareModalOpen}
-        onClose={() => setIsShareModalOpen(false)}
-        title="A History of Early Vedānta Philosophy — Prof. Hajime Nakamura"
-        subtitle="Pre-Śaṅkara Masters, Upaniṣadic Stratification & Buddhist/Jaina Citations"
-        url="https://archive.org/details/AHistoryOfEarlyVedantaPhilosophyHajimeNakamura"
-        summaryText="Explore the pre-Śaṅkara Vedānta thinkers (Upavarṣa, Bodhāyana, Ṭaṅka, Dramiḍa, Bhartṛprapañca, Bhartṛhari, Gauḍapāda) reconstructed in Prof. Hajime Nakamura's seminal 4-volume monograph on vedāntatattvaṁ."
-        citationText="Nakamura, Hajime. (1983–1990). A History of Early Vedānta Philosophy (Vols 1–4). English translation by Trevor Leggett et al. Delhi: Motilal Banarsidass / Harvard-Yenching Institute."
-        onOpenSastrartha={() => onOpenSastrartha && onOpenSastrartha("Debate the pre-Śaṅkara Bhedābheda vs Advaita views")}
-      />
     </div>
   );
 }

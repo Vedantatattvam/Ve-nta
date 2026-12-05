@@ -16,7 +16,6 @@ import {
   Library,
 } from "lucide-react";
 import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
-import FooterSocialShare from "./FooterSocialShare";
 
 interface SideNavDrawerProps {
   isOpen: boolean;
@@ -220,14 +219,6 @@ export default function SideNavDrawer({
                 <ExternalLink className="w-4 h-4 text-[#8c6011] shrink-0 opacity-70 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>
             ))}
-          </div>
-
-          {/* Vedānta Connect & Share (Drawer Bottom Section) */}
-          <div className="pt-2">
-            <FooterSocialShare
-              variant="drawer"
-              currentTabName={currentTabName || "VedantaTattvam Repository"}
-            />
           </div>
         </div>
 

@@ -1,0 +1,100 @@
+{
+  "swaminarayan-upanishad-bhashyam": {
+    "url": "/assets/corpus/swaminarayan-upanishad-bhashyam.txt",
+    "editionTitle": "Upaniṣat-Svāminārāyaṇa-Bhāṣyam — Unified Critical Digital Text",
+    "languageLabel": "Classical Sanskrit (Vedic Philology & Pāṇinian Exegesis)",
+    "sizeBytes": 362851,
+    "sizeLabel": "354.3 KB",
+    "lineCount": 1858,
+    "chapterCount": 9,
+    "verseCount": 349,
+    "sections": [
+      {
+        "label": "Īśāvāsyopaniṣad (14 Entries)",
+        "sanskritLabel": "ईशावास्योपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 1: Īśāvāsyopaniṣad (14 Entries) ===",
+        "lineHint": 8,
+        "chapterId": "sb-up-isha",
+        "verseCount": 14
+      },
+      {
+        "label": "Kenopaniṣad (9 Entries)",
+        "sanskritLabel": "केनोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 2: Kenopaniṣad (9 Entries) ===",
+        "lineHint": 97,
+        "chapterId": "sb-up-kena",
+        "verseCount": 9
+      },
+      {
+        "label": "Kaṭhopaniṣad (72 Entries)",
+        "sanskritLabel": "कठोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 3: Kaṭhopaniṣad (72 Entries) ===",
+        "lineHint": 147,
+        "chapterId": "sb-up-katha",
+        "verseCount": 72
+      },
+      {
+        "label": "Praśnopaniṣad (44 Entries)",
+        "sanskritLabel": "प्रश्नोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 4: Praśnopaniṣad (44 Entries) ===",
+        "lineHint": 521,
+        "chapterId": "sb-up-prasna",
+        "verseCount": 44
+      },
+      {
+        "label": "Muṇḍakopaniṣad (32 Entries)",
+        "sanskritLabel": "मुण्डकोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 5: Muṇḍakopaniṣad (32 Entries) ===",
+        "lineHint": 746,
+        "chapterId": "sb-up-mundaka",
+        "verseCount": 32
+      },
+      {
+        "label": "Māṇḍūkyopaniṣad (13 Entries)",
+        "sanskritLabel": "माण्डूक्योपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 6: Māṇḍūkyopaniṣad (13 Entries) ===",
+        "lineHint": 943,
+        "chapterId": "sb-up-mandukya",
+        "verseCount": 13
+      },
+      {
+        "label": "Taittirīyopaniṣad (33 Entries)",
+        "sanskritLabel": "तैत्तिरीयोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 7: Taittirīyopaniṣad (33 Entries) ===",
+        "lineHint": 1016,
+        "chapterId": "sb-up-taittiriya",
+        "verseCount": 33
+      },
+      {
+        "label": "Aitareyopaniṣad (28 Entries)",
+        "sanskritLabel": "ऐतरेयोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 8: Aitareyopaniṣad (28 Entries) ===",
+        "lineHint": 1187,
+        "chapterId": "sb-up-aitareya",
+        "verseCount": 28
+      },
+      {
+        "label": "Bṛhadāraṇyakopaniṣad (104 Entries)",
+        "sanskritLabel": "बृहदारण्यकोपनिषत् — स्वामिनारायणभाष्यम्",
+        "marker": "=== CHAPTER 9: Bṛhadāraṇyakopaniṣad (104 Entries) ===",
+        "lineHint": 1332,
+        "chapterId": "sb-up-brhadaranyaka",
+        "verseCount": 104
+      }
+    ],
+    "warnings": [
+      "Ch. 1: skipped verse(s) 4 -> 6",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 2: non-monotonic 4 -> 4",
+      "Ch. 3: non-monotonic 1 -> 1",
+      "Ch. 3: skipped verse(s) 7 -> 10",
+      "Ch. 3: skipped verse(s) 11 -> 13",
+      "Ch. 3: skipped verse(s) 20 -> 24"
+    ]
+  }
+}

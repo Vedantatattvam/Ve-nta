@@ -12,6 +12,7 @@ import { getTaittiriyopanisadVanamalaTika } from "./taittiriyopanisadVanamalaDat
 import { getAitareyopanisadAnandagiriTika } from "./aitareyopanisadAnandagiriData";
 import { getChandogyopanisadAnandagiriTika } from "./chandogyopanisadAnandagiriData";
 import { getBrhadaranyakopanisadAnandagiriTika } from "./brhadaranyakopanisadAnandagiriData";
+import { getSribhashyaAdhyaya1Text } from "./sribhasyaAdhyaya1Lookup";
 
 /**
  * Curated classical Bhāṣyas (Commentaries) and Ṭīkās (Sub-Commentaries)
@@ -873,14 +874,242 @@ export function getBhashyasForVerse(
   granthaId?: string
 ): BhashyaEntry[] {
   // 1. If the verse explicitly has a custom bhashyas array, return it directly
+  // (filling in missing paramparaId for dedicated sampradāya granthas such as Śrībhāṣya)
   if (verse.bhashyas && verse.bhashyas.length > 0) {
-    return verse.bhashyas;
+    const fallbackParampara: Record<string, BhashyaEntry["paramparaId"]> = {
+      sribhasya: "visistadvaita",
+      yatindramatadipika: "visistadvaita",
+      "swaminarayan-upanishad-bhashyam": "aksarapurusottama",
+      "swaminarayan-gita-bhashyam": "aksarapurusottama",
+      "swaminarayan-brahmasutra-bhashyam": "aksarapurusottama",
+      anubhasya: "suddhadvaita",
+      "vedanta-parijata-saurabha": "dvaitadvaita",
+      "brahmasutra-saktabhasya": "saktavisistadvaita",
+    };
+    const inherited = granthaId ? fallbackParampara[granthaId] : undefined;
+    return inherited
+      ? verse.bhashyas.map((b) => (b.paramparaId ? b : { ...b, paramparaId: inherited }))
+      : verse.bhashyas;
+  }
+
+  const enrichCuratedSribhashya = (key: string, entries: BhashyaEntry[]): BhashyaEntry[] => {
+    if (key === "bs-1-1-1") return entries;
+    const verbatim = getSribhashyaAdhyaya1Text(key);
+    if (!verbatim) return entries;
+    return entries.map((b) =>
+      b.paramparaId === "visistadvaita" ? { ...b, mulaExtract: verbatim } : b
+    );
+  };
+
+  // 1b. If this grantha is itself a dedicated non-Advaita sampradāya Bhāṣya / treatise,
+  // return its own verbatim verse.bhashyaExtract attributed to its true tradition & author
+  // (never mislabeled as Śāṅkarabhāṣya).
+  const dedicatedTraditionMap: Record<
+    string,
+    {
+      name: string;
+      devanagariName: string;
+      author: string;
+      devanagariAuthor: string;
+      school: string;
+      paramparaId: BhashyaEntry["paramparaId"];
+      century: string;
+      badgeColor: string;
+      defaultNote: string;
+    }
+  > = {
+    "swaminarayan-upanishad-bhashyam": {
+      name: "Upaniṣat-Svāminārāyaṇa-Bhāṣyam (उपनिषत्-स्वामिनारायणभाष्यम्)",
+      devanagariName: "उपनिषत्-स्वामिनारायणभाष्यम्",
+      author: "MM Sādhu Bhadreśadāsa Svāmī",
+      devanagariAuthor: "महामहोपाध्यायः साधु भद्रेशदासस्वामी",
+      school: "Akṣara-Puruṣottama Darśana (अक्षरपुरुषोत्तम-दर्शनम्)",
+      paramparaId: "aksarapurusottama",
+      century: "21st Century CE",
+      badgeColor: "#9333ea",
+      defaultNote: "Classical Sanskrit commentary in the Akṣara-Puruṣottama Vedānta tradition.",
+    },
+    "swaminarayan-gita-bhashyam": {
+      name: "Śrīmad-Bhagavad-Gītā-Svāminārāyaṇa-Bhāṣyam (गीता-स्वामिनारायणभाष्यम्)",
+      devanagariName: "श्रीमद्भगवद्गीता-स्वामिनारायणभाष्यम्",
+      author: "MM Sādhu Bhadreśadāsa Svāmī",
+      devanagariAuthor: "महामहोपाध्यायः साधु भद्रेशदासस्वामी",
+      school: "Akṣara-Puruṣottama Darśana (अक्षरपुरुषोत्तम-दर्शनम्)",
+      paramparaId: "aksarapurusottama",
+      century: "21st Century CE",
+      badgeColor: "#9333ea",
+      defaultNote: "Classical Sanskrit commentary in the Akṣara-Puruṣottama Vedānta tradition.",
+    },
+    "swaminarayan-brahmasutra-bhashyam": {
+      name: "Brahmasūtra-Svāminārāyaṇa-Bhāṣyam (ब्रह्मसूत्र-स्वामिनारायणभाष्यम्)",
+      devanagariName: "ब्रह्मसूत्र-स्वामिनारायणभाष्यम्",
+      author: "MM Sādhu Bhadreśadāsa Svāmī",
+      devanagariAuthor: "महामहोपाध्यायः साधु भद्रेशदासस्वामी",
+      school: "Akṣara-Puruṣottama Darśana (अक्षरपुरुषोत्तम-दर्शनम्)",
+      paramparaId: "aksarapurusottama",
+      century: "21st Century CE",
+      badgeColor: "#9333ea",
+      defaultNote: "Classical Sanskrit commentary in the Akṣara-Puruṣottama Vedānta tradition.",
+    },
+    "swaminarayan-siddhanta-sudha": {
+      name: "Svāminārāyaṇa-Siddhānta-Sudhā (स्वामिनारायणसिद्धान्तसुधा)",
+      devanagariName: "स्वामिनारायणसिद्धान्तसुधा",
+      author: "MM Sādhu Bhadreśadāsa Svāmī",
+      devanagariAuthor: "महामहोपाध्यायः साधु भद्रेशदासस्वामी",
+      school: "Akṣara-Puruṣottama Darśana (अक्षरपुरुषोत्तम-दर्शनम्)",
+      paramparaId: "aksarapurusottama",
+      century: "21st Century CE",
+      badgeColor: "#9333ea",
+      defaultNote: "Vāda-grantha expounding Akṣara-Puruṣottama Darśana.",
+    },
+    vachanamrut: {
+      name: "Vachanāmrut Exegesis (वचनामृत-तात्पर्यम्)",
+      devanagariName: "वचनामृत-तात्पर्यम्",
+      author: "Bhagavān Svāminārāyaṇa",
+      devanagariAuthor: "भगवान् स्वामिनारायणः",
+      school: "Akṣara-Puruṣottama Darśana (अक्षरपुरुषोत्तम-दर्शनम्)",
+      paramparaId: "aksarapurusottama",
+      century: "19th Century CE",
+      badgeColor: "#9333ea",
+      defaultNote: "Foundational discourse of Bhagavān Svāminārāyaṇa.",
+    },
+    sribhasya: {
+      name: "Śrībhāṣyam (श्रीभाष्यम्)",
+      devanagariName: "श्रीभाष्यम्",
+      author: "Bhagavad Rāmānujācārya",
+      devanagariAuthor: "भगवद्रामानुजाचार्यः",
+      school: "Viśiṣṭādvaita Vedānta (विशिष्टाद्वैतम्)",
+      paramparaId: "visistadvaita",
+      century: "11th–12th Century CE",
+      badgeColor: "#c2410c",
+      defaultNote: "Master Brahmasūtra commentary of Śrī Rāmānujācārya.",
+    },
+    yatindramatadipika: {
+      name: "Yatīndramatadīpikā (यतीन्द्रमतदीपिका)",
+      devanagariName: "यतीन्द्रमतदीपिका",
+      author: "Śrīnivāsadāsa",
+      devanagariAuthor: "श्रीनिवासदासः",
+      school: "Viśiṣṭādvaita Vedānta (विशिष्टाद्वैतम्)",
+      paramparaId: "visistadvaita",
+      century: "17th Century CE",
+      badgeColor: "#c2410c",
+      defaultNote: "Classical Viśiṣṭādvaita manual.",
+    },
+    upadhikhandana: {
+      name: "Upādhikhaṇḍana-Vyākhyā (उपाधिखण्डनम्)",
+      devanagariName: "उपाधिखण्डनम्",
+      author: "Śrī Madhvācārya",
+      devanagariAuthor: "श्रीमध्वाचार्यः",
+      school: "Dvaita Vedānta (द्वैतवेदान्तः / तत्त्ववादः)",
+      paramparaId: "dvaita",
+      century: "13th Century CE",
+      badgeColor: "#0284c7",
+      defaultNote: "Classical Dvaita Tattvavāda treatise.",
+    },
+    visnutattvavinirnaya: {
+      name: "Viṣṇutattvavinirṇaya-Vyākhyā (विष्णुतत्त्वविनिर्णयः)",
+      devanagariName: "विष्णुतत्त्वविनिर्णयः",
+      author: "Śrī Madhvācārya",
+      devanagariAuthor: "श्रीमध्वाचार्यः",
+      school: "Dvaita Vedānta (द्वैतवेदान्तः / तत्त्ववादः)",
+      paramparaId: "dvaita",
+      century: "13th Century CE",
+      badgeColor: "#0284c7",
+      defaultNote: "Master prakaraṇa of Śrī Madhvācārya.",
+    },
+    nyayamrta: {
+      name: "Nyāyāmṛta-Vyākhyā (न्यायामृतम्)",
+      devanagariName: "न्यायामृतम्",
+      author: "Śrī Vyāsatīrtha",
+      devanagariAuthor: "श्रीव्यासतीर्थः",
+      school: "Dvaita Vedānta (द्वैतवेदान्तः / तत्त्ववादः)",
+      paramparaId: "dvaita",
+      century: "15th–16th Century CE",
+      badgeColor: "#0284c7",
+      defaultNote: "Dialectical Dvaita Vedānta classic.",
+    },
+    anubhasya: {
+      name: "Brahmasūtrāṇubhāṣyam (ब्रह्मसूत्राणुभाष्यम्)",
+      devanagariName: "ब्रह्मसूत्राणुभाष्यम्",
+      author: "Śrī Vallabhācārya Mahāprabhu",
+      devanagariAuthor: "श्रीमद्वल्लभाचार्यः",
+      school: "Śuddhādvaita Vedānta (शुद्धाद्वैतम् / पुष्टिमार्गः)",
+      paramparaId: "suddhadvaita",
+      century: "15th–16th Century CE",
+      badgeColor: "#d97706",
+      defaultNote: "Master Brahmasūtra commentary of Śuddhādvaita.",
+    },
+    "vedanta-parijata-saurabha": {
+      name: "Vedānta-Pārijāta-Saurabham (वेदान्तपारिजातसौरभम्)",
+      devanagariName: "वेदान्तपारिजातसौरभम्",
+      author: "Śrī Nimbārkācārya",
+      devanagariAuthor: "श्रीनिम्बार्काचार्यः",
+      school: "Dvaitādvaita Vedānta (द्वैताद्वैतम्)",
+      paramparaId: "dvaitadvaita",
+      century: "11th–12th Century CE",
+      badgeColor: "#0d9488",
+      defaultNote: "Master Brahmasūtra commentary of Nimbārka Sampradāya.",
+    },
+    caitanyacandramrtam: {
+      name: "Caitanyacandrāmṛta-Vyākhyā (चैतन्यचन्द्रामृतम्)",
+      devanagariName: "चैतन्यचन्द्रामृतम्",
+      author: "Śrī Prabodhānanda Sarasvatī",
+      devanagariAuthor: "श्रीप्रबोधानन्दसरस्वती",
+      school: "Acintya Bhedābheda (अचिन्त्यभेदाभेदः)",
+      paramparaId: "acintya",
+      century: "16th Century CE",
+      badgeColor: "#7c3aed",
+      defaultNote: "Gauḍīya Vaiṣṇava devotional treatise.",
+    },
+    siddhantaratna: {
+      name: "Siddhāntaratna-Vyākhyā (सिद्धान्तरत्नम्)",
+      devanagariName: "सिद्धान्तरत्नम्",
+      author: "Śrī Baladeva Vidyābhūṣaṇa",
+      devanagariAuthor: "श्रीबलदेवविद्याभूषणः",
+      school: "Acintya Bhedābheda (अचिन्त्यभेदाभेदः)",
+      paramparaId: "acintya",
+      century: "18th Century CE",
+      badgeColor: "#7c3aed",
+      defaultNote: "Govindabhāṣya-Pīṭhaka of Gauḍīya Vedānta.",
+    },
+    "brahmasutra-saktabhasya": {
+      name: "Brahmasūtra-Śāktabhāṣyam (ब्रह्मसूत्र-शाक्तभाष्यम्)",
+      devanagariName: "ब्रह्मसूत्र-शाक्तभाष्यम्",
+      author: "MM Pañcānana Bhaṭṭācārya Tarkaratna",
+      devanagariAuthor: "महामहोपाध्यायः पञ्चाननतर्करत्नः",
+      school: "Śāktaviśiṣṭādvaita (शाक्तविशिष्टाद्वैतम्)",
+      paramparaId: "saktavisistadvaita",
+      century: "20th Century CE (1938)",
+      badgeColor: "#e11d48",
+      defaultNote: "Classical Bhatpara Śākta-Vedānta commentary.",
+    },
+  };
+
+  if (granthaId && dedicatedTraditionMap[granthaId]) {
+    const meta = dedicatedTraditionMap[granthaId];
+    return [
+      {
+        id: `${meta.paramparaId}-bhashya-${verse.id}`,
+        name: meta.name,
+        devanagariName: meta.devanagariName,
+        author: meta.author,
+        devanagariAuthor: meta.devanagariAuthor,
+        school: meta.school,
+        paramparaId: meta.paramparaId,
+        century: meta.century,
+        badgeColor: meta.badgeColor,
+        mulaExtract: verse.bhashyaExtract || "",
+        englishExplanation: verse.commentaryNotes || meta.defaultNote,
+        commentaryNotes: verse.commentaryNotes,
+        tikas: [],
+      },
+    ];
   }
 
   // 2. Check if there are curated multi-Bhāṣyas for this verse ID or number
   const cleanId = verse.id?.toLowerCase().trim();
   if (cleanId && CURATED_MULTI_BHASHYAS[cleanId]) {
-    return CURATED_MULTI_BHASHYAS[cleanId];
+    return enrichCuratedSribhashya(cleanId, CURATED_MULTI_BHASHYAS[cleanId]);
   }
 
   const isBrahmasutra =
@@ -894,7 +1123,7 @@ export function getBhashyasForVerse(
     if (numMatch) {
       const key = `bs-${numMatch[1].replace(/\./g, "-")}`;
       if (CURATED_MULTI_BHASHYAS[key]) {
-        return CURATED_MULTI_BHASHYAS[key];
+        return enrichCuratedSribhashya(key, CURATED_MULTI_BHASHYAS[key]);
       }
     }
   }
@@ -1125,7 +1354,8 @@ export function getBhashyasForVerse(
       century: "11th-12th Century CE",
       badgeColor: "#c2410c",
       mulaExtract: isBrahmasutra
-        ? "अत्र सूत्रे परब्रह्मणः श्रीमन्नारायणस्य अशेषकल्याणगुणाकरत्वम्, चिदचितोस्तच्छरीरत्वं च प्रसाध्यते । ब्रह्मज्ञानं च भक्तिरूपापन्नानुध्यानात्मकमेव मोक्षसाधनम् ।"
+        ? (getSribhashyaAdhyaya1Text(verse.id) ||
+          "अत्र सूत्रे परब्रह्मणः श्रीमन्नारायणस्य अशेषकल्याणगुणाकरत्वम्, चिदचितोस्तच्छरीरत्वं च प्रसाध्यते । ब्रह्मज्ञानं च भक्तिरूपापन्नानुध्यानात्मकमेव मोक्षसाधनम् ।")
         : "अस्य मन्त्रस्य विशिष्टाद्वैतदृष्ट्या व्याख्या—परमात्मनः सर्वान्तर्यामित्वम्, जीवस्य च तच्छेषत्वम् ।",
       englishExplanation:
         "Śrī Rāmānuja interprets this passage as revealing Parabrahman Nārāyaṇa, endowed with infinite divine attributes, having all souls and the cosmos as His eternal body (Śarīra-Śarīrī-Bhāva).",

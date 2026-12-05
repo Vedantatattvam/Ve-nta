@@ -222,9 +222,13 @@ export default function TreeUtility({
         <TraditionDendrogramTree
           initialScopeId={initialScopeId}
           onScopeChange={onScopeChange}
-          onOpenGrantha={(granthaId, chapterId) => {
+          onOpenGrantha={(granthaId, chapterId, commentaryParamparaId) => {
             if (onNavigateToTab) {
-              onNavigateToTab("mapping", { textId: granthaId, chapterId });
+              onNavigateToTab("mapping", {
+                textId: granthaId,
+                chapterId,
+                commentaryId: commentaryParamparaId,
+              });
             } else {
               const found = PRESEEDED_GRANTHAS.find((g) => g.id === granthaId);
               if (found) {

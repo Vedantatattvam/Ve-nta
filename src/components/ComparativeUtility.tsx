@@ -5,7 +5,6 @@ import Loader from "./Loader";
 import ReactMarkdown from "react-markdown";
 import { Sparkles, Scale, Columns, ListFilter, AlertCircle } from "lucide-react";
 import { CitationButton } from "./CitationButton";
-import WorkspaceShareBar from "./WorkspaceShareBar";
 import { GlossaryHover } from "./GlossaryHover";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import { exportComparativeAnalysisToPdf } from "../utils/academicPdfExport";
@@ -228,19 +227,6 @@ export default function ComparativeUtility({ initialVerseOrSutra }: ComparativeU
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <WorkspaceShareBar
-                shareData={{
-                  title: `Sampradāya Vimarśa: "${state.verseOrSutra.substring(0, 70)}${state.verseOrSutra.length > 70 ? "..." : ""}"`,
-                  subtitle: `Comparative Hermeneutics: ${state.selectedSchools.join(", ")}`,
-                  sanskritText: state.verseOrSutra,
-                  translation: state.result ? state.result.substring(0, 180) + "..." : undefined,
-                  sourceText: "Comparative Hermeneutics (Vimarśa)",
-                  authorOrSchool: state.selectedSchools.join(" • "),
-                  type: "comparative",
-                }}
-                label="Share Study:"
-              />
-
               <AcademicPdfExportButton
                 onExportPdf={async () => {
                   if (state.result) {

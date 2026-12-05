@@ -1,0 +1,211 @@
+# Brahma Sūtras
+# Title: Brahmasūtrāṇi (श्री ब्रह्मसूत्राणि — वेदान्तदर्शनम्)
+# Author: Maharṣi Bādarāyaṇa Kṛṣṇa Dvaipāyana Veda-Vyāsa (महर्षि बादरायण वेदव्यासः)
+# Date: Classical Antiquity (Nyāya / Sūtra Prasthāna Fountainhead)
+# Tradition: Nyāya-Prasthāna (The Foundational Logical Canon of all Vedānta)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:brahmasutra)
+
+=== CHAPTER 1: Adhyāya 1: Samanvayādhyāya (The Harmonious Synthesis of all Vedānta Declarations) ===
+## प्रथमोऽध्यायः (समन्वयाध्यायः — चतुःसूत्री, स्पष्टास्पष्टब्रह्मलिङ्गवाक्यसमन्वयः, प्रकृत्यधिकरणं च)
+
+[1.1.1] Jijñāsādhikaraṇa: The Inception of Inquiry into Brahman
+ॐ अथातो ब्रह्मजिज्ञासा ॐ ॥ १.१.१ ॥
+@en: Now, therefore, the inquiry into Brahman (must be undertaken).
+[app.: The foundational opening sūtra of Uttara-Mīmāṁsā. Ādi Śaṅkara establishes that 'Atha' (Now) does not mean after the study of ritual action (Dharma-Mīmāṁsā), but immediately upon cultivating the Fourfold Qualifications (Sādhana-Catuṣṭaya: discrimination between the real and unreal, dispassion, the six virtues of mind control, and an intense yearning for liberation). 'Ataḥ' (Therefore) signifies that ritual merits yield only transient pleasures, whereas the realization of Brahman alone bestows eternal freedom.]
+
+[1.1.2] Janmādyadhikaraṇa: The Definition and Cosmic Origin of Creation
+ॐ जन्माद्यस्य यतः ॐ ॥ १.१.२ ॥
+@en: (Brahman is that Omniscient, Omnipotent Cause) from which the birth, sustenance, and dissolution of this world (proceed).
+[app.: Grounded upon Taittirīya Upaniṣad 3.1 ('Yato vā imāni bhūtāni jāyante'). This sūtra provides the Taṭastha-Lakṣaṇa (indicative cosmic definition) of Brahman: this breathtakingly ordered, mathematically intricate universe could never arise from inert matter (Pradhāna) or accidental atoms (Paramāṇu), but only from the infinite, conscious Intelligence.]
+
+[1.1.3] Śāstrayonitvādhikaraṇa: Scripture as Source and Revealer of Brahman
+ॐ शास्त्रयोनित्वात् ॐ ॥ १.१.३ ॥
+@en: (Brahman is the Supreme Cause) because Scripture is the source of Its knowledge (or because Brahman is the Author of the vast Scripture).
+[app.: Śaṅkara offers two profound interpretations: (1) Bahuvrīhi: Brahman is knowable solely through Śāstra (Śabda-Pramāṇa), since the Infinite supersensory Reality transcends empirical inference and sensory perception; (2) Ṣaṣṭhī-Tatpuruṣa: Brahman is the omniscient Source from which the breathless revelation of the four Vedas emerged ('Asya mahato bhūtasya niḥśvasitam etad yad ṛgvedaḥ').]
+
+[1.1.4] Samanvayādhikaraṇa: Harmonious Textual Convergence on Brahman
+ॐ तत्तु समन्वयात् ॐ ॥ १.१.४ ॥
+@en: That (Brahman is the sole import of all scriptures), however, is proven by the harmonious synthesis (Samanvaya) of all Vedānta texts.
+[app.: The climax of the Catussūtrī. Rejects the Pūrva-Mīmāṁsā contention that scriptures are valid only when commanding ritual action (Kāryaparavāda). Vedānta reveals an eternally existing fact (Siddha-Vastu): the ever-present, non-dual Self. Liberation is not an effect to be produced by works (Karmasādhya), but the direct removal of ignorance through self-knowledge.]
+
+[1.1.5] Īkṣatyadhikaraṇa: Refutation of Insentient Pradhāna through Cosmic Vision
+ॐ ईक्षतेर्नाशब्दम् ॐ ॥ १.१.५ ॥
+@en: On account of seeing (deliberate conscious cosmic ideation being attributed to the Cause in scripture), the insentient Pradhāna (of the Sāṅkhyas) is not the source of the universe, for it is unscriptural.
+[app.: Bādarāyaṇa demolishes the primary dualistic rival, Sāṅkhya. Chāndogya 6.2.3 states: 'Tad aikṣata bahu syāṁ prajāyeya' (It saw: May I become many, may I grow forth!). Insentient matter cannot 'see' or resolve to create; only Conscious Being possesses volition.]
+
+[1.1.12] Ānandamayādhikaraṇa: The Bliss-Filled Self as Supreme Brahman
+ॐ आनन्दमयोऽभ्यासात् ॐ ॥ १.१.१२ ॥
+@en: The Self consisting of Bliss (Ānandamaya) is the Supreme Brahman, on account of the repeated repetition (of Bliss in scripture).
+[app.: Expounding Taittirīya Upaniṣad 2.5. Although the suffix '-maya' can indicate modification (Vikāra), here it denotes abundance (Prācurya): Brahman is an inexhaustible ocean of Pure Bliss.]
+
+[1.1.22] Ākāśādhikaraṇa: Space as the Primary Cause of All Beings
+ॐ आकाशस्तल्लिङ्गात् ॐ ॥ १.१.२२ ॥
+@en: The word Space (Ākāśa in Chāndogya 1.9.1) denotes Brahman, because the unique diagnostic marks of Brahman are mentioned.
+[app.: Proves that physical elemental ether is not the ultimate origin of all things; 'Ākāśa' is used in the primary etymological sense of 'That which shines everywhere' (Ākāśanāt Ākāśaḥ).]
+
+[1.2.1] Śāṇḍilyādhikaraṇa: Brahman Celebrated Everywhere as the Heart and Cosmic Whole
+ॐ सर्वत्र प्रसिद्धोपदेशात् ॐ ॥ १.२.१ ॥
+@en: (The Person consisting of mind and vital breath is the Supreme Brahman) because that which is celebrated everywhere (in all Vedāntas as the Source of all) is taught here.
+[app.: Harmonizes the celebrated Śāṇḍilya-Vidyā of Chāndogya 3.14 ('Sarvaṁ khalv idaṁ brahma'). Even though depicted as smaller than a mustard seed within the heart, it is the infinite Lord.]
+
+[1.2.18] Antaryāmyadhikaraṇa: The Immortal Inner Ruler within Earth, Water, and Breath
+ॐ अन्तर्याम्यधिदैवादिषु तद्धर्मव्यपदेशात् ॐ ॥ १.२.१८ ॥
+@en: The Inner Controller (Antaryāmin) in the gods, elements, and bodies is the Supreme Brahman, because Its unique attributes are declared.
+[app.: Expounds Bṛhadāraṇyaka 3.7. The one who dwells within earth yet whom earth knows not, whose body is earth, who controls earth from within—this is the immortal Self.]
+
+[1.3.1] Dyubhvādyadhikaraṇa: The Anchor of Heaven and Earth
+ॐ द्युभ्वाद्यायतनं स्वशब्दात् ॐ ॥ १.३.१ ॥
+@en: The Abode of heaven, earth, and atmosphere (in Muṇḍaka 2.2.5) is the Supreme Brahman, on account of the term 'Self' (Ātman) directly denoting It.
+[app.: Refutes that the repository of heaven and earth could be insentient matter or the individual soul; Muṇḍaka explicitly calls it 'Ātman' and 'the Bridge to Immortality' (Amṛtasyaiṣa Setuḥ).]
+
+[1.3.8] Bhūmādhikaraṇa: The Infinite Reservoir of Supreme Bliss
+ॐ भूमा सम्प्रसादादध्युपदेशात् ॐ ॥ १.३.८ ॥
+@en: The Infinite (Bhūmā in Chāndogya 7.23) is the Supreme Brahman, because It is taught as higher than the vital breath (Samprasāda).
+[app.: Sanatkumāra leads Nārada step by step beyond speech, mind, and prāṇa to the Bhūmā: that state of non-dual fullness where one sees nothing else, hears nothing else, and knows nothing else.]
+
+[1.3.10] Akṣarādhikaraṇa: The Imperishable Sustainer of Unmanifest Space
+ॐ अक्षरमम्बरान्तधृतेः ॐ ॥ १.३.१० ॥
+@en: The Imperishable (Akṣara in Bṛhadāraṇyaka 3.8.8) is Brahman, because It sustains all things up to the very limits of unmanifest space (Ambara).
+[app.: Yājñavalkya reveals to Gārgī that space itself is woven upon the Akṣara, by whose supreme mighty decree the sun and moon are held in their appointed orbits.]
+
+[1.4.23] Prakṛtyadhikaraṇa: Brahman as Both Efficient and Material Cause
+ॐ प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात् ॐ ॥ १.४.२३ ॥
+@en: Brahman is also the material cause (Prakṛti/Upādāna-Kāraṇa) as well as the efficient cause, in order not to contradict the scriptural proposition and the illustrative analogies.
+[app.: One of the most consequential sūtras in Indian philosophy. Unlike Western deism or Nyāya-Vaiśeṣika which view God as a mere external architect (Nimitta-Kāraṇa) shaping pre-existing matter, Vedānta declares that Brahman is the Abhinna-Nimitta-Upādāna-Kāraṇa: the non-different efficient and material cause of the entire cosmos, just as clay is to a pot or gold is to an ornament.]
+
+इति प्रथमोऽध्यायः (समन्वयाध्यायः — चतुःसूत्री, स्पष्टास्पष्टब्रह्मलिङ्गवाक्यसमन्वयः, प्रकृत्यधिकरणं च) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Adhyāya 2: Avirodhādhyāya (The Inviolable Non-Contradiction & Dialectical Defense) ===
+## द्वितीयोऽध्यायः (अविरोधाध्यायः — स्मृतितर्कविरोधपरिहारः, तर्कपादः परमतनिराकरणं, भूतेन्द्रियजीवस्वरूपविचारश्च)
+
+[2.1.11] Tarkāpratiṣṭhānādhikaraṇa: The Inherent Instability of Dry Intellectual Speculation
+ॐ तर्काप्रतिष्ठानादपि अन्यथानुमेयमिति चेदेवमप्यनिर्मोक्षप्रसङ्गः ॐ ॥ २.१.११ ॥
+@en: On account of the instability of mere dialectical reasoning (tarka), if it be said that one should infer differently, even so there would result the impossibility of final release (for intellectual conjecture never reaches finality).
+[app.: The foundational epistemological boundary in Vedānta: Reason (Tarka) is an invaluable servant when clarifying scriptural insight (Śrutyanugṛhīta-Tarka), but independent, unanchored intellectual speculation (Śuṣka-Tarka) is inherently unstable, for what one clever logician proves today, a cleverer logician refutes tomorrow.]
+
+[2.1.14] Ārambhaṇādhikaraṇa: The Non-Difference of the Universe from Brahman (Vivartavāda)
+ॐ तदनन्यत्वमारम्भणशब्दादिभ्यः ॐ ॥ २.१.१४ ॥
+@en: The non-difference (ananyatva) of the effect (the world) from the cause (Brahman) is established from scriptural declarations such as 'originating from speech' (Chāndogya 6.1.4: Vācārambhaṇam).
+[app.: The classical cornerstone of Advaitic Vivartavāda (the doctrine of apparent manifestation). Just as clay is the sole reality in a clay pot, the pot being merely a verbal designation (Nāmadheya) for functional convenience, even so the world of name and form has no independent reality apart from Pure Being (Brahman).]
+
+[2.1.33] Līlādhikaraṇa: Cosmic Creation as Pure Spontaneous Sport
+ॐ लोकवत्तु लीलाकैवल्यम् ॐ ॥ २.१.३३ ॥
+@en: Even as in ordinary worldly life (a sovereign engages in recreation), so cosmic creation is merely spontaneous sport (līlā) for Brahman.
+[app.: Answers the eternal teleological dilemma: Why would a self-sufficient, all-complete God create a universe? Creation is not driven by unfulfilled desire (Kāma) or necessity, but overflows naturally as unmotivated cosmic play (Līlā), like an artist's joyful expression or spontaneous breathing.]
+
+[2.1.34] Vaiṣamyanairghṛṇyādhikaraṇa: Divine Impartiality and the Law of Karma
+ॐ वैषम्यनैर्घृण्ये न सापेक्षत्वात्तथा हि दर्शयति ॐ ॥ २.१.३४ ॥
+@en: Partiality (vaiṣamya) and cruelty (nairghṛṇya) cannot be attributed to the Lord, on account of His regarding (the karmic merits and demerits of each individual jīva); for so scripture demonstrates.
+[app.: Resolves the theological problem of evil and suffering. God is compared to rain: rain pours equally upon all seeds, but a mango tree grows sweet fruit and a neem tree bitter fruit depending on the nature of the seed itself. Disparities in human fortune arise from the individual jīva's beginningless karma (Anādi-Karma).]
+
+[2.2.1] Racanānupapattyadhikaraṇa: Refutation of the Unconscious Pradhāna
+ॐ रचनानुपपत्तेश्च नानुमानम् ॐ ॥ २.२.१ ॥
+@en: And on account of the impossibility of orderly cosmic design (being produced by blind insentient matter), the inferred entity (the Pradhāna of the Sāṅkhyas) cannot be the cause of the universe.
+[app.: The beginning of the celebrated Tarka-Pāda. Bādarāyaṇa uses rigorous logic: an extraordinarily complex palace, clock, or cosmos can never assemble itself spontaneously from inert wood, clay, or atoms without a guiding conscious intelligence.]
+
+[2.2.28] Nābhāvādhikaraṇa: Decisive Refutation of Buddhist Subjective Idealism (Vijñānavāda)
+ॐ नाभाव उपलब्धेः ॐ ॥ २.२.२८ ॥
+@en: The non-existence of external objects cannot be maintained, because they are directly perceived (by all cognizing subjects).
+[app.: Śaṅkara's brilliant defense of empirical realism against Yogācāra Buddhism. One cannot deny the objective reality of the perceived world during empirical life while experiencing it, any more than a man eating a meal can truthfully claim he is neither eating nor tasting food.]
+
+[2.2.29] Vaidharmyādhikaraṇa: The Irreducible Difference Between Waking and Dream States
+ॐ वैधर्म्याच्च न स्वप्नादिवत् ॐ ॥ २.२.२९ ॥
+@en: And on account of the difference in nature (between the waking and dream states), the waking world cannot be equated to a mere dream.
+[app.: Śaṅkara refutes the Buddhist contention that waking objects are purely mental hallucinations like dream objects. Dream visions are sublated upon waking, whereas waking objects possess pragmatic continuity (Vyāvahārika Satya) grounded in spatial-temporal reality.]
+
+[2.3.43] Aṁśādhikaraṇa: The Jīva as an Apparent Part / Ray of Brahman
+ॐ अंशो नानाव्यपदेशादन्यथा चापि दाशकितवादित्वमधीयत एके ॐ ॥ २.३.४३ ॥
+@en: The individual soul (Jīva) is an apparent part (aṁśa) of the Supreme Lord, on account of the declarations of difference as well as non-difference; for some Vedic recensions even sing of fishermen, gamblers, and slaves as Brahman.
+[app.: Harmonizes the polar tension between difference (Bheda) and non-difference (Abheda). Brahman, being indivisible and partless (Niravayava), cannot have physical pieces; hence the Jīva is an 'Aṁśa' only in the sense of a spark to a flame or a reflected sun in water, becoming identical with the Infinite upon the dissolution of ignorance.]
+
+[2.3.50] Ābhāsādhikaraṇa: The Soul as an Apparent Reflection (Ābhāsa) of Pure Consciousness
+ॐ आभास एव च ॐ ॥ २.३.५० ॥
+@en: And (the individual soul) is only an apparent reflection (ābhāsa) of the Supreme Self (in the lake of the mind, like the reflection of the sun in water).
+[app.: The classical formula of Pratibimbavāda / Ābhāsavāda: When the water in a bowl trembles, the reflected sun appears to tremble, yet the true solar orb in the sky remains utterly serene and motionless. So too, all suffering and limitation belong solely to the reflected ego-mind, never to the transcendent Witness.]
+
+इति द्वितीयोऽध्यायः (अविरोधाध्यायः — स्मृतितर्कविरोधपरिहारः, तर्कपादः परमतनिराकरणं, भूतेन्द्रियजीवस्वरूपविचारश्च) समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Adhyāya 3: Sādhanādhyāya (The Spiritual Means, Dream Analysis & Supreme Epistemology) ===
+## तृतीयोऽध्यायः (साधनाध्यायः — वैराग्यपादः, उभयलिङ्गपादः, गुणोपसंहारपादः, पुरुषार्थपादश्च)
+
+[3.1.1] Tadantarapratipattyadhikaraṇa: The Soul's Departure with Subtle Elements
+ॐ तदन्तरप्रतिपत्तौ रंहति सम्परिष्वक्तः प्रश्ननिरूपणाभ्याम् ॐ ॥ ३.१.१ ॥
+@en: In obtaining another body, (the departed soul) goes enveloped by the subtle elements (of matter); as is established from the question and explanation (in the Pañcāgni-Vidyā of Chāndogya 5.3).
+[app.: The beginning of the Vairāgya-Pāda. Shows that until liberation is attained, the soul never travels naked or unconditioned, but remains encased in the subtle body (Liṅga-Śarīra) bearing the karmic seeds of future rebirths, inspiring urgent spiritual dispassion.]
+
+[3.2.3] Sandhyādhikaraṇa: Dream Phenomena as Illusory Appearance (Māyāmātra)
+ॐ मायामात्रं तु कार्त्स्न्येनानभिव्यक्तस्वरूपत्वात् ॐ ॥ ३.२.३ ॥
+@en: The dream creation, however, is mere illusion (māyāmātra), because its nature is not manifested with the fullness (of spatial, temporal, and non-contradictory reality found in the waking world).
+[app.: Śaṅkara analyzes dream cognition: Within the narrow confines of the human body, one dreams of traversing vast oceans across hundreds of years. Because dreams lack genuine spatial room and temporal consistency, and are instantly sublated upon awakening, they are classified as purely illusory (Prātibhāsika).]
+
+[3.2.11] Ubhayaliṅgādhikaraṇa: Brahman's Transcendent Non-Dual Purity across all Adjuncts
+ॐ न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ॐ ॥ ३.२.११ ॥
+@en: Not even from association with limiting adjuncts (sthānataḥ) does the Supreme Brahman possess a twofold nature (simultaneously qualified and unqualified); for everywhere in scripture It is taught as solely formless and unconditioned.
+[app.: A decisive metaphysical sutra. Just as a flawless clear crystal appears red when placed beside a red hibiscus flower without actually becoming red itself, so Brahman appears endowed with names, forms, and cosmic qualities due to Upādhis, while in Its essential nature remaining eternally unconditioned, formless, and pure (Nirviśeṣa).]
+
+[3.2.22] Prakṛtaitāvattvādhikaraṇa: 'NETI, NETI' Negates Only Finite Limits, Not the Absolute
+ॐ प्रकृतैतावत्त्वं हि प्रतिषेधति ततो ब्रवीति च भूयः ॐ ॥ ३.२.२२ ॥
+@en: For (the formula 'NETI, NETI') negates only the previously described finite limitations (the gross and subtle forms of the cosmos), and thereafter declares something more (the positive, infinite substrate: 'The Truth of Truth').
+[app.: One of the most profound hermeneutical insights in Indian philosophy. The apophatic negation 'Neti Neti' (Not this, Not this) does not result in nihilistic nothingness (Śūnyatā). It negates the superimposed finite adjectives (Prakṛta-etāvattvam) in order to reveal the indestructible, non-dual Substrate upon which all appearances are projected ('Satyasya Satyam').]
+
+[3.3.1] Sarvavedāntapratyayādhikaraṇa: The Unity of Meditation Across All Vedic Branches
+ॐ सर्ववेदान्तप्रत्ययं चोदनाद्यविशेषात् ॐ ॥ ३.३.१ ॥
+@en: (The meditation on Brahman taught in different recensions) is identical across all Vedānta branches, on account of the non-difference of injunctions, names, forms, and results.
+[app.: The foundational principle of Guṇopasaṁhāra: Because the Ultimate Reality is One, the spiritual descriptions and meditative attributes revealed in the Chāndogya, Bṛhadāraṇyaka, and Taittirīya must be synthesized together by the contemplative seeker.]
+
+[3.4.1] Puruṣārthādhikaraṇa: Knowledge of Brahman Directly Bestows Liberation
+ॐ पुरुषार्थोऽतः शब्दादिति बादरायणः ॐ ॥ ३.४.१ ॥
+@en: From this (knowledge of Brahman alone) the supreme goal of human existence (liberation) is attained, on account of scriptural testimony; so holds Sage Bādarāyaṇa.
+[app.: The grand culmination of the Puruṣārtha-Pāda. Sage Jaimini argued that the soul is merely an agent subservient to Vedic ritual work; Bādarāyaṇa victoriously establishes that the Self revealed in the Upaniṣads is the unattached, unconditioned Brahman, and that direct experiential realization (Jñāna) confers the summum bonum of human life without requiring any ritual actions.]
+
+इति तृतीयोऽध्यायः (साधनाध्यायः — वैराग्यपादः, उभयलिङ्गपादः, गुणोपसंहारपादः, पुरुषार्थपादश्च) समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Adhyāya 4: Phalādhyāya (The Fruit of Liberation, Jīvanmukti, Devayāna & Eternal Non-Return) ===
+## चतुर्थोऽध्यायः (फलाध्यायः — आवृत्त्यादिपादः, उत्क्रान्तिपादः, गतिपादः, मुक्तिपादश्च 'अनावृत्तिः शब्दात्')
+
+[4.1.1] Āvṛttyadhikaraṇa: The Necessity of Repeated Contemplation Until Direct Intuition
+ॐ आवृत्तिरसकृदुपदेशात् ॐ ॥ ४.१.१ ॥
+@en: Repetition (of hearing, reflection, and meditation) is necessary, on account of the repeated instruction in scripture (until direct realization dawns).
+[app.: The opening of the Phalādhyāya. Just as grain must be threshed repeatedly until the husk falls away completely leaving pure white rice, so contemplation on 'Tat Tvam Asi' must be practiced repeatedly until the veil of ignorance drops and the self-luminous truth is directly intuited.]
+
+[4.1.3] Ātmagṛhītyadhikaraṇa: Contemplating the Supreme Lord as One's Own Indwelling Self
+ॐ आत्मेति तूपगच्छन्ति ग्राहयन्ति च ॐ ॥ ४.१.३ ॥
+@en: The ancient knowers comprehend (the Supreme Lord) as their very Self, and scriptures instruct (disciples) in the same manner ('That Thou Art').
+[app.: The foundational Advaitic meditation instruction. Brahman is never to be contemplated as an external object or distant deity, but as one's innermost Witness-Consciousness ('Ahaṁ Brahmāsmi'). He who worships God as separate from himself 'knows not, and is like a beast to the gods' (Bṛhadāraṇyaka 1.4.10).]
+
+[4.1.13] Tadadhigamādhikaraṇa: The Dissolution of Past and Future Karmas upon Illumination
+ॐ तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् ॐ ॥ ४.१.१३ ॥
+@en: Upon attaining That (the direct realization of Brahman), there occurs the non-clinging of future sins and the complete destruction of past accumulated sins; on account of that being declared in scripture.
+[app.: The guarantee of spiritual liberation. Just as water drops never cling to a lotus leaf, so future actions (Āgāmī) never cling to the liberated sage; and just as a spark of fire reduces an entire mountain of dry cotton to ashes, so the fire of Knowledge incinerates all past accumulated storehouses of karma (Sañcita).]
+
+[4.1.15] Anārabdhakāryādhikaraṇa: Prārabdha Karma and the Continuation of the Physical Body
+ॐ अनारब्धकार्ये एव तु पूर्वे तदवधेः ॐ ॥ ४.१.१५ ॥
+@en: Only those past karmas whose effects have not yet begun to bear fruit (Sañcita) are destroyed by knowledge; for the physical body continues until the momentum of began karma (Prārabdha) is exhausted.
+[app.: Explains the philosophy of Jīvanmukti (liberation while living). Just as a potter's wheel continues to spin for some time after the potter stops turning it, solely due to its past momentum, so the physical body of an enlightened sage continues to breathe and act until its Prārabdha karma runs its natural course.]
+
+[4.2.12] Pratiṣedhādhikaraṇa: For the Knower of Brahman, Prāṇas Do Not Depart Anywhere
+ॐ प्रतिषेधादिति चेन्न शारीरात् ॐ ॥ ४.२.१२ ॥
+@en: If it be objected that on account of the explicit denial in scripture, the prāṇas of the Knower of Brahman do not depart from the individual soul, we reply: No, they do not depart from the body at all (for being Brahman, he merges directly in Brahman!).
+[app.: Grounded upon Bṛhadāraṇyaka 4.4.6 ('Na tasya prāṇā utkrāmanti brahmaiva san brahmāpyeti'). Liberation is not a spatial voyage to a distant cosmic heaven; it is the immediate realization of that which is omnipresent. The enlightened sage's vital breaths dissolve right here like rivers merging into the boundless sea.]
+
+[4.4.1] Sampadyāvirbhāvādhikaraṇa: Liberation as the Manifestation of One's Native Divine Nature
+ॐ सम्पद्याविर्भावः स्वेनशब्दात् ॐ ॥ ४.४.१ ॥
+@en: Having attained the Supreme Light, there is the manifestation (āvirbhāva) of the soul's own essential nature; on account of the specific word 'in his own' (Chāndogya 8.12.3: Svena rūpeṇa).
+[app.: Liberation is not the acquisition of a new exotic body or foreign status; it is Svarūpa-Avirbhāva—the unveiling of one's pristine, eternal, ever-present divine identity, freed from the blinding veil of ignorance.]
+
+[4.4.4] Avibhāgādhikaraṇa: The Undivided Non-Dual Union with Brahman
+ॐ अविभागेन दृष्टत्वात् ॐ ॥ ४.४.४ ॥
+@en: The liberated soul abides in non-division (avibhāgena, undivided identity) with Brahman; because so it is revealed in scripture ('That Thou Art', 'I am Brahman').
+[app.: The ultimate affirmation of Advaita: The liberated soul does not stand before Brahman as a separate servant gazing at a sovereign across cosmic space; it realizes its indivisible non-difference from the Infinite, like pure water poured into pure water.]
+
+[4.4.17] Jagadvyāpāravarjādhikaraṇa: Equal Participation in Bliss Without Cosmic Creation
+ॐ जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ॐ ॥ ४.४.१७ ॥
+@en: (The sovereign glory of the liberated soul in Brahmaloka is) without the cosmic power of world-creation and governance (jagad-vyāpāra-varjam); on account of the Supreme Lord being the sole subject of creation in scripture, and on account of the souls not being proximate to that function.
+[app.: Clarifies that while the liberated soul shares fully in the infinite Bliss, illumination, and freedom of the Divine, the cosmic administration of universes (creation, sustenance, and dissolution) remains the exclusive prerogative of the Supreme Lord (Parameśvara).]
+
+[4.4.23] Anāvṛttyadhikaraṇa: The Eternal Guarantee of Non-Return to Samsāra
+ॐ अनावृत्तिः शब्दादनावृत्तिः शब्दात् ॐ ॥ ४.४.२३ ॥
+@en: THERE IS NO RETURN (TO SAMSĀRA), ON ACCOUNT OF SCRIPTURAL TESTIMONY! THERE IS NO RETURN, ON ACCOUNT OF SCRIPTURAL TESTIMONY!
+[app.: The triumphant final sūtra of the Brahma Sūtras. The repetition of 'Anāvṛttiḥ Śabdāt' marks the formal completion of the entire treatise and delivers the supreme spiritual guarantee of the Vedic canon: He who attains the state of realization never falls back into the wheel of birth, sorrow, and death. Om Tat Sat!]
+
+इति चतुर्थोऽध्यायः (फलाध्यायः — आवृत्त्यादिपादः, उत्क्रान्तिपादः, गतिपादः, मुक्तिपादश्च 'अनावृत्तिः शब्दात्') समाप्तम् ॥ 4 ॥

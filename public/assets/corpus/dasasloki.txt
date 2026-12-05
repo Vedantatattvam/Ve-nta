@@ -1,0 +1,93 @@
+# दशश्लोकी
+# Title: Daśaślokī (दशश्लोकी / चिदानन्ददशकम्)
+# Author: Ādi Śaṅkarācārya Bhagavatpāda
+# Date: 8th Century CE
+# Tradition: Śāṅkarādvaita (Unconditional Non-Dualism)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:dasasloki)
+
+=== CHAPTER 1: Daśaślokī — Ten Verses on the Non-Dual Auspicious Self ===
+## दशश्लोकी (श्लोकाः १–१०)
+
+[1.1] पञ्चभूतेन्द्रियव्यतिरेकः — Neither the Five Elements Nor the Senses: Only That One Auspicious Absolute
+न भूमिर्न तोयं न तेजो न वायु-
+र्न खं नेन्द्रियं वा न तेषां समूहः ।
+अनेकान्तिकत्वात् सुषुप्त्येकसिद्धः
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ १ ॥
+@en: I am neither earth, nor water, nor fire, nor air, nor space; neither any sense-organ nor the aggregate of them all—because all of these are variable and inconstant, whereas the Self alone remains proven in deep sleep. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Opening verse of Ādi Śaṅkarācārya's celebrated Daśaślokī (also known as Siddhāntabindu-mūla, famously commented upon by Madhusūdana Sarasvatī). Manuscript reading prints 'सुषुप्त्येकसिद्दः'.]
+
+[1.2] वर्णाश्रमाद्यध्यासहानम् — Beyond Caste, Life-Stages, and Yogic Disciplines
+न वर्णा न वर्णाश्रमाचारधर्मा
+न मे धारणाध्यानयोगादयोऽपि ।
+अनात्माश्रयाहंममाध्यासहानात्
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ २ ॥
+@en: I have no caste distinctions, no duties of social order or stages of life, nor even practices like concentration, meditation, and yoga—because the false superimposition of 'I' and 'mine' resting on the non-Self has fallen away. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Addresses adhyāsa-hāna (cessation of mutual superimposition of Self and non-Self, 'ahaṁ-mamādhyāsa').]
+
+[1.3] लौकिकवैदिकसंबन्धाभावः — Transcending Parents, Deities, Worlds, Vedas, and Sacrifices
+न माता पिता वा न देवा न लोका
+न वेदा न यज्ञा न तीर्थं ब्रुवन्ति ।
+सुषुप्तौ निरस्तातिशून्यात्मकत्वात्
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ३ ॥
+@en: The scriptures declare that in the Supreme Truth there is neither mother nor father, neither gods nor worlds, neither Vedas nor sacrifices nor places of pilgrimage—for in deep sleep, even while all these are negated, the Self is no mere void. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Direct echo of Bṛhadāraṇyaka Upaniṣad 4.3.22 ('atra pitāpitā bhavati mātāmātā lokā alokā devā adevā vedā avedāḥ'). Preserves manuscript reading 'निरस्तातिशून्यात्मकत्वात्' (with 'सुषुप्तौ' normalized from 'सुषप्तौ' and 'तीर्थं' from 'तीर्थ').]
+
+[1.4] दर्शनान्तरातीतत्वम् — Beyond Sāṅkhya, Śaiva, Pāñcarātra, Jaina, and Mīmāṁsā Systems
+न साङ्ख्यं न शैवं न तत्पाञ्चरात्रं
+न जैनं न मीमांसकादेर्मतं वा ।
+विशिष्टानुभूत्या विशुद्धात्मकत्वात्
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ४ ॥
+@en: I am not bound by the tenets of Sāṅkhya, Śaiva dualism, Pāñcarātra, Jainism, or Mīmāṁsā and the rest—for through sublime, direct realization my essence is utter Purity. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Manuscript prints 'साख्यं' for 'साङ्ख्यं'. Sets non-dual direct realization (anubhūti) above all dualistic or pluralistic doctrinal schools.]
+
+[1.5] दिकालपरिच्छेदाभावः — Space-Like All-Pervasiveness Beyond Directions and Divisions
+न चोर्ध्वं न चाधो न चान्तर्न बाह्यं
+न मध्यं न तिर्यग् न पूर्वाऽपरा दिक् ।
+वियद्व्यापकत्वादखण्डैकरूपः
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ५ ॥
+@en: I have neither above nor below, neither inside nor outside, neither middle nor across, nor east nor west; all-pervading like space, I am of one indivisible essence. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Manuscript prints 'चोर्ध्व' and 'तिर्यं', restored cleanly to 'चोर्ध्वं' and 'तिर्यग्'. Parallels Bṛhadāraṇyaka 2.5.19 ('anantaram abāhyam').]
+
+[1.6] रूपाकारवर्जितत्वम् — Beyond Colors and Shapes, Being the Pure Light of Consciousness
+न शुक्लं न कृष्णं न रक्तं न पीतं
+न कुब्जं न पीनं न ह्रस्वं न दीर्घम् ।
+अरूपं तथा ज्योतिराकारकत्वात्
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ६ ॥
+@en: I am neither white nor black, neither red nor yellow; neither crooked nor stout, neither short nor tall. Being of the very effulgence of Light (Pure Awareness), I am completely formless. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Reflects Bṛhadāraṇyaka 3.8.8 ('asthūlam anaṇu ahrasvam adīrgham alohitam...') and Kaṭha 2.2.15.]
+
+[1.7] त्रिपुटीप्रपञ्चाभावः — Neither Teacher, Scripture, Disciple, Nor Universe in Non-Dual Self-Awareness
+न शास्ता न शास्त्रं न शिष्यो न शिक्षा
+न च त्वं न चाहं न चायं प्रपञ्चः ।
+स्वरूपावबोधो विकल्पासहिष्णुः
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ७ ॥
+@en: There is neither preceptor nor scripture, neither disciple nor teaching, neither 'you' nor 'I,' nor this manifest world; the direct realization of one's own true nature tolerates no conceptual division. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Powerful expression of paramārtha where all tripuṭī (knower-knowing-known) distinctions dissolve.]
+
+[1.8] अवस्थात्रयातीततुरीयत्वम् — Transcending Waking, Dream, and Sleep (Viśva, Taijasa, Prājña) as Turīya
+न जाग्रन्न मे स्वप्नको वा सुषुप्ति-
+र्न विश्वो न वा तैजसः प्राज्ञको वा ।
+अविद्यात्मकत्वात् त्रयाणां तुरीयः
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ८ ॥
+@en: For me there is neither waking, nor dream, nor deep sleep; I am neither Viśva, nor Taijasa, nor Prājña—because all three are products of ignorance, and I am the Fourth (Turīya), their Witness. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Summarizes Māṇḍūkya Upaniṣad 3–7. Manuscript prints 'विश्वौ' and 'त्रयाणं', corrected to 'विश्वो' and 'त्रयाणाम्'.]
+
+[1.9] जगत्तुच्छत्वम् — Everything Other Than the Self Is Insubstantial
+अपि व्यापकत्वाद्धितत्वप्रयोगात्
+स्वतःसिद्धभावादनन्याश्रयत्वात् ।
+जगत्तुच्छमेतत्समस्तं तदन्यत्
+तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ९ ॥
+@en: Moreover, because the Self is all-pervading, declared in Śruti as the Supreme Good and Beloved, self-established, and independent of any other support, this entire universe apart from That is utterly insubstantial. That One remaining, Auspicious, Absolute Consciousness am I!
+[app.: Manuscript prints 'व्यापकत्वात् हितत्वप्रयोगात्' uncombined; combined cleanly in sandhi as 'व्यापकत्वाद्धितत्वप्रयोगात्'. Alludes to Bṛhadāraṇyaka 2.4.5 ('ātmanas tu kāmāya sarvaṁ priyaṁ bhavati').]
+
+[1.10] अनिर्वचनीयाद्वैतसमाप्तिः — Beyond 'One' and 'Two,' 'Void' and 'Non-Void': The Ineffable Verdict of All Vedānta
+न चैकं तदन्यद् द्वितीयं कुतः स्या-
+न्न केवलत्वं न चाकेवलत्वम् ।
+न शून्यं न चाशून्यमद्वैतत्त्वात्
+कथं सर्ववेदान्तसिद्धं ब्रवीमि ॥ १० ॥
+
+॥ इति श्रीमच्छङ्कराचार्यविरचितं दशश्लोकी समाप्तम् ॥
+@en: It is not even 'one'—how then could there be a 'second' besides It? It has neither 'aloneness' nor 'non-aloneness'; being non-dual Truth itself, It is neither 'void' nor 'non-void.' How can I speak in words of That which is established by all the Upaniṣads?  [Colophon:] Thus concludes the Daśaślokī composed by Śrīmad Ādi Śaṅkarācārya.
+[app.: Closes with the apophatic zenith of Advaita Vedānta (echoing Taittirīya 2.4.1 'yato vāco nivartante' and Nāgārjuna-like negation of catuṣkoṭi predicates only to affirm pure Advaita-tattva). Manuscript reads 'अद्वैतकत्वात्' and 'इति श्रीमद् शंकराचार्यविरचितं दशश्लोकी समाप्तं'.]
+
+इति दशश्लोकी (श्लोकाः १–१०) समाप्तम् ॥ 1 ॥

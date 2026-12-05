@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 
 interface TraditionDendrogramTreeProps {
-  onOpenGrantha: (granthaId: string, chapterId?: string) => void;
+  onOpenGrantha: (granthaId: string, chapterId?: string, commentaryParamparaId?: string) => void;
   onNavigateToTab?: (tab: TabType, payload?: any) => void;
   initialScopeId?: string;
   onScopeChange?: (scopeId: string) => void;
@@ -721,7 +721,12 @@ export default function TraditionDendrogramTree({
                       if (hasChildren) {
                         toggleExpand(node.id);
                       } else if (isDigitized && node.granthaId) {
-                        onOpenGrantha(node.granthaId, node.chapterId);
+                        const targetCommentary =
+                          node.commentaryParamparaId ||
+                          (node.paramparaId && node.paramparaId !== "vedic_root"
+                            ? node.paramparaId
+                            : undefined);
+                        onOpenGrantha(node.granthaId, node.chapterId, targetCommentary);
                       } else {
                         setSelectedRefNode(node);
                       }
@@ -765,7 +770,12 @@ export default function TraditionDendrogramTree({
                     type="button"
                     onClick={() => {
                       if (isDigitized && node.granthaId) {
-                        onOpenGrantha(node.granthaId, node.chapterId);
+                        const targetCommentary =
+                          node.commentaryParamparaId ||
+                          (node.paramparaId && node.paramparaId !== "vedic_root"
+                            ? node.paramparaId
+                            : undefined);
+                        onOpenGrantha(node.granthaId, node.chapterId, targetCommentary);
                       } else if (hasChildren) {
                         toggleExpand(node.id);
                       } else {
@@ -853,12 +863,13 @@ export default function TraditionDendrogramTree({
               {activeInspectorNode.isDigitized && activeInspectorNode.node.granthaId ? (
                 <button
                   type="button"
-                  onClick={() =>
-                    onOpenGrantha(
-                      activeInspectorNode.node.granthaId!,
-                      activeInspectorNode.node.chapterId
-                    )
-                  }
+                  onClick={() => {
+                    const n = activeInspectorNode.node;
+                    const targetCommentary =
+                      n.commentaryParamparaId ||
+                      (n.paramparaId && n.paramparaId !== "vedic_root" ? n.paramparaId : undefined);
+                    onOpenGrantha(n.granthaId!, n.chapterId, targetCommentary);
+                  }}
                   className="px-3 py-1.5 rounded-lg bg-[#14532D] hover:bg-[#0F3D21] text-white font-serif font-bold text-xs flex items-center gap-1.5 transition cursor-pointer whitespace-nowrap"
                 >
                   <BookOpen className="w-3.5 h-3.5" />

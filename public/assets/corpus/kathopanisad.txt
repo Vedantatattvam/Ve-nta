@@ -1,0 +1,602 @@
+# Kaṭhopaniṣad
+# Title: Kaṭhopaniṣad / Kāṭhaka Upaniṣad (कठोपनिषद्)
+# Author: Kṛṣṇa Yajurveda (Kaṭha Śākhā)
+# Date: Vedic Antiquity (Śruti Fountainhead)
+# Tradition: Vedic Śruti Root (All-Vedānta Fountainhead)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:kathopanisad)
+
+=== CHAPTER 1: Adhyāya 1, Vallī 1: The Three Boons & The Soul's Departure ===
+## प्रथमोऽध्यायः, प्रथमा वल्ली — नचिकेतोपाख्यानं वरत्रयं च
+
+[1.1.1] Vājaśravasa's Sacrifice and Naciketas
+उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ । तस्य ह नचिकेता नाम पुत्र आस ॥ १ ॥
+@en: Desiring fruit from the sacrifice, Vājaśravasa gave away all his possessions. He had a son named Naciketas.
+[app.: Śāṅkarabhāṣya Upodghāta & 1.1.1: Offering salutations to Yama Vaivasvata (the preceptor of Brahmavidyā) and Naciketas, Śaṅkara derives 'Upaniṣad' from upa + ni + √ṣad ('to shatter, lead to, loosen'): primarily it denotes Brahmavidyā—which destroys ignorance (the seed of saṁsāra), leads dispassionate seekers to Brahman, and loosens the cycle of rebirth—and only secondarily (like 'ghee is life') denotes the book. This etymology establishes all four prerequisites (adhikārin, viṣaya, prayojana, sambandha). On Mantra 1, he notes the narrative serves to extol Self-knowledge and explains 'uśan' (desiring the fruit of the Viśvajit sacrifice) and 'Vājaśravasa' (son of Vājaśravas).]
+
+[1.1.2] The Influx of Śraddhā (Faith) in the Boy
+तꣳ ह कुमारꣳ सन्तं दक्षिणासु नीयमानासु श्रद्धाविवेश सोऽमन्यत ॥ २ ॥
+@en: Though still a mere boy, as the sacrificial gifts (cows) were being led away, śraddhā (faith and earnest discernment) entered him, and he thought:
+[app.: Śāṅkarabhāṣya 1.1.2: Even though Naciketas was still a young boy in his earliest years, ardent faith (āstikya-buddhi) born of deep concern for his father's spiritual welfare entered his heart as the cows meant for dakṣiṇā were being apportioned and led before the priests and assembled Brāhmaṇas.]
+
+[1.1.3] The Uselessness of Decrepit Sacrificial Gifts
+पीतोदका जग्धतृणादुग्धदोहा निरिन्द्रियाः । अनन्दा नाम ते लोकास्तान्स गच्छति ता ददत् ॥ ३ ॥
+@en: Cows that have drunk their last water, eaten their last grass, given their last milk, and lost their reproductive powers—joyless indeed are the worlds to which he goes who gives such barren gifts!
+[app.: Śāṅkarabhāṣya 1.1.3: Explains each compound describing the exhausted, barren cows—past drinking, grazing, milking, or calving—and clarifies that a sacrificer who offers such useless gifts as dakṣiṇā goes to 'anandāḥ' (joyless, miserable) worlds.]
+
+[1.1.4] Naciketas Questions His Father: Given to Death
+स होवाच पितरं तत कस्मै मां दास्यसीति द्वितीयं तृतीयं तं होवाच मृत्यवे त्वा ददामीति ॥ ४ ॥
+@en: He said to his father: 'Father, to whom will you give me?' When he asked a second and a third time, the father, provoked, answered: 'To Death I give you!'
+[app.: Śāṅkarabhāṣya 1.1.4: Believing a dutiful son should ward off an undesirable karmic outcome for his father by making the sacrifice whole even through gifting himself, Naciketas persists three times until his father, irritated by such unchildlike persistence, exclaims, 'I give you to Death (Yama Vaivasvata)!']
+
+[1.1.5] Naciketas's Contemplation on His Duty
+बहूनामेमि प्रथमो बहूनामेमि मध्यमः । किं स्विद्यमस्य कर्तव्यं यन्मयाद्य करिष्यति ॥ ५ ॥
+@en: Among many I walk as the foremost; among many I walk as middle rank. Never am I the lowest! What task of Yama does my father seek to accomplish today through me?
+[app.: Śāṅkarabhāṣya 1.1.5: Reflecting privately, Naciketas notes that among sons or disciples he has always conducted himself as foremost or at least middling, never the lowest—so his father's harsh words must have sprung from anger rather than any real errand with Yama; nonetheless, he resolves that his father's word must not prove false.]
+
+[1.1.6] Man Ripens Like Corn and Is Born Again
+अनुपश्य यथा पूर्वे प्रतिपश्य तथा परे । सस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनः ॥ ६ ॥
+@en: Look back upon those who went before, and look upon those who follow now. Like grain a mortal ripens and falls, and like grain he springs up again!
+[app.: Śāṅkarabhāṣya 1.1.6: Addressing his grief-stricken, repentant father, Naciketas reminds him of the unswerving truthfulness of ancestors and righteous contemporaries: no one gains immortality by breaking a vow, for mortals ripen and fall like grain only to be born again; therefore keep truth intact and send me to Yama.]
+
+[1.1.7] A Brahmana Guest as Fire in the House
+वैश्वानरः प्रविशति अतिथिर्ब्राह्मणो गृहान् । तस्यैतां शान्तिं कुर्वन्ति हर वैवस्वतोदकम् ॥ ७ ॥
+@en: Like sacred fire a Brahmana guest enters a home. The wise appease him with hospitable water. Bring water, O son of Vivasvan (Yama)!
+[app.: Śāṅkarabhāṣya 1.1.7: Supplies the narrative transition—the father sends Naciketas, who waits three nights while Yama is away. Upon Yama's return, his ministers or wife warn him that a Brāhmaṇa guest enters a home like blazing Vaiśvānara fire and must be immediately appeased with water for washing the feet.]
+
+[1.1.8] The Peril of Neglecting an Honored Guest
+आशाप्रतीक्षे सङ्गतं सूनृतां च इष्टापूर्ते पुत्रपशूंश्च सर्वान् । एतद्वृङ्क्ते पुरुषस्याल्पमेधसो यस्यानश्नन्वसति ब्राह्मणो गृहे ॥ ८ ॥
+@en: Hopes and expectations, fellowship, pleasant speech, the merit of sacrificial rites and public works, children and cattle—all these are ruined for the foolish man in whose house a Brahmana remains unfed.
+[app.: Śāṅkarabhāṣya 1.1.8: Precisely distinguishes 'āśā' (desiring an unseen good) from 'pratīkṣā' (awaiting an expected good), 'iṣṭa' (Vedic sacrifices) from 'pūrta' (charitable tanks/gardens), and 'saṅgata' and 'sūnṛtā,' concluding that a guest must never be neglected under any circumstances.]
+
+[1.1.9] Yama Offers Three Boons for the Three Fasting Nights
+तिस्रो रात्रीर्यदवात्सीर्गृहे मे अनश्नन्ब्रह्मन्नतिथिर्नमस्यः । नमस्तेऽस्तु ब्रह्मन्स्वस्ति मेऽस्तु तस्मात्प्रति त्रीन्वरान्वृणीष्व ॥ ९ ॥
+@en: Yama said: 'O Brahmana, venerable guest! Because you have dwelt in my abode for three nights without food, reverence to you, O holy one, and peace be unto me! Therefore choose three boons, one for each night.'
+[app.: Śāṅkarabhāṣya 1.1.9: Having rendered due honors, Yama asks forgiveness for the fault of Naciketas fasting three nights in his house and, to further propitiate him, grants one boon corresponding to each night spent fasting.]
+
+[1.1.10] The First Boon: His Father's Peace and Reassurance
+शान्तसङ्कल्पः सुमना यथा स्याद्वीतमन्युर्गौतमो माभिमृत्यो । त्वत्प्रसृष्टं माभिवदेत्प्रतीत एतत्त्रयाणां प्रथमं वरं वृणे ॥ १० ॥
+@en: Naciketas said: 'That my father Gautama may be pacified in intent, joyful in mind, freed from anger towards me, and recognize and welcome me when sent back by you—this, O Death, I choose as the first of the three boons.'
+[app.: Śāṅkarabhāṣya 1.1.10: Explains 'śāntasaṅkalpaḥ' (free from anxious brooding over what will happen to his son at Yama's hands) and 'pratītaḥ' (clear-minded recognition upon his return home), showing Naciketas prioritizes his father's peace of heart as his first boon.]
+
+[1.1.11] Yama Grants the First Boon
+यथा पुरस्ताद्भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः । सुखं रात्रीः शयिता वीतमन्युस्त्वां ददृशिवान्मृत्युमुखात्प्रमुक्तम् ॥ ११ ॥
+@en: Yama replied: 'Through my favor, Auddālaki Āruṇi shall look upon you with love just as before. Having seen you released from the jaws of Death, he shall sleep peacefully through the nights, freed from all wrath.'
+[app.: Śāṅkarabhāṣya 1.1.11: Glosses 'Auddālaki Āruṇi' as Uddālaka himself, son of Aruṇa (or an affiliated son of two fathers), assuring that seeing Naciketas released from Death's jaws will restore all his father's affection and peaceful sleep.]
+
+[1.1.12] The Bliss of the Heavenly Realm
+स्वर्गे लोके न भयं किञ्चनास्ति न तत्र त्वं न जरया बिभेति । उभे तीर्त्वा अशनायापिपासे शोकातिगो मोदते स्वर्गलोके ॥ १२ ॥
+@en: Naciketas said: 'In the heavenly realm there is no fear whatsoever; you, O Death, are not there, nor does one dread old age. Crossing beyond both hunger and thirst, and leaving sorrow behind, one rejoices in heaven.'
+[app.: Śāṅkarabhāṣya 1.1.12: Clarifies that Yama does not suddenly strike in heaven as he does to aged mortals on earth, so heaven-dwellers live free of disease, hunger, thirst, and mental sorrow.]
+
+[1.1.13] The Second Boon: The Heavenly Fire (Agni)
+स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम् । स्वर्गलोका अमृतत्वं भजन्त एतद्द्वितीयेन वृणे वरेण ॥ १३ ॥
+@en: 'You, O Death, know the sacred fire that leads to heaven. Teach it to me who am full of faith, so that the dwellers in heaven may enjoy immortality. This I choose as my second boon.'
+[app.: Śāṅkarabhāṣya 1.1.13: Glosses 'amṛtatvam' here as relative immortality (divine longevity/godhood) won by sacrificers who build the heavenly Nāciketa fire-altar.]
+
+[1.1.14] Yama Agrees to Teach the Nāciketa Fire
+प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् । अनन्तलोकाप्तिमथो प्रतिष्ठां विद्धि त्वमेतं निहितं गुहायाम् ॥ १४ ॥
+@en: Yama said: 'Knowing well this fire leading to heaven, I will declare it unto you; listen carefully, O Naciketas! Know that this fire brings attainment of boundless worlds and is the cosmic foundation, hidden deep within the secret cave of the heart.'
+[app.: Śāṅkarabhāṣya 1.1.14: Explains Yama's pledge to focus the disciple's attention and identifies this Agni as the support of the universe in its Virāṭ aspect, abiding within the intellect ('guhā') of the wise.]
+
+[1.1.15] Yama Instructs Naciketas in the Fire-Altar
+लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा । स चापि तत्प्रत्यवदद्यथोक्तमथास्य मृत्युः पुनरेवाह तुष्टः ॥ १५ ॥
+@en: Yama explained to him that fire which is the origin of the worlds, describing what kind of bricks are required, how many, and how they should be arranged. Naciketas repeated it all exactly as told; well-pleased, Death spoke again.
+[app.: Śāṅkarabhāṣya 1.1.15: Notes the narrator Śruti's voice summarizing Yama's teaching of the fire-altar's bricks (kind, number, and arrangement) and Naciketas's flawless comprehension and repetition, delighting Yama into offering a fourth bonus boon.]
+
+[1.1.16] The Fire Named After Naciketas & The Garland
+तमब्रवीत्प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः । तवैव नाम्ना भवितायमग्निः सृङ्कां चेमामनेकरूपां गृहाण ॥ १६ ॥
+@en: The magnanimous Yama, delighted, said to him: 'I grant you an additional boon today: this fire shall henceforth be known by your name alone; and accept also this multifaceted jeweled garland!'
+[app.: Śāṅkarabhāṣya 1.1.16: Gives two classic glosses for 'sṛṅkām'—either a tinkling garland of variegated gems, or a noble karmic path of multifaceted ritual knowledge bestowed out of joy at the disciple's caliber.]
+
+[1.1.17] The Performer of the Tri-Nāciketa Fire
+त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू । ब्रह्मजज्ञं देवमीड्यं विदित्वा निचाय्येमां शान्तिमत्यन्तमेति ॥ १७ ॥
+@en: One who has performed the triple Nāciketa fire-rite, being united with the three (mother, father, and teacher), and performing the threefold duty (study, sacrifice, and charity), crosses beyond birth and death. Recognizing that adorable God born of Brahman, he attains everlasting peace.
+[app.: Śāṅkarabhāṣya 1.1.17: Explains 'triṇāciketaḥ' (performing or knowing the fire thrice), 'tribhiḥ sandhim' (harmony with mother, father, and guru—or Vedas/Smṛti/exemplars, or perception/inference/scripture), 'trikarmakṛt' (sacrifice, study, charity), and 'brahmajajña' (omniscient Virāṭ born from Hiraṇyagarbha), attaining cosmic peace through combined knowledge and ritual.]
+
+[1.1.18] Crossing the Bonds of Death through the Fire Sacrifice
+त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वांश्चिनुते नाचिकेतम् । स मृत्युपाशान्पुरतः प्रणोद्य शोकातिगो मोदते स्वर्गलोके ॥ १८ ॥
+@en: The wise man who, having comprehended these three aspects, builds the Nāciketa fire, casts off the snares of death even before physical demise and, rising above grief, rejoices in heaven.
+[app.: Śāṅkarabhāṣya 1.1.18: Concludes the Agni-vidyā section: knowing the threefold brick ritual and meditating on Agni as one's Self casts off the bonds of adharma, ignorance, attachment, and aversion even before the fall of the body, leading to joy in the realm of Virāṭ.]
+
+[1.1.19] Yama Invites the Third Boon
+एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण । एतमग्निं तवैव प्रवक्ष्यन्ति जनासस्तृतीयं वरं नचिकेतो वृणीष्व ॥ १९ ॥
+@en: 'This, O Naciketas, is the heavenly fire you chose as your second boon; people shall henceforth call this fire by your name. Now, Naciketas, choose your third boon!'
+[app.: Śāṅkarabhāṣya 1.1.19: Yama confirms both the second boon and the extra fourth boon (naming the fire Nāciketa), and urges Naciketas to claim the third boon so that Yama's debt of hospitality may be discharged.]
+
+[1.1.20] The Monumental Third Boon: What Survives Death?
+येयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके । एतद्विद्यामनुशिष्टस्त्वयाहं वराणामेष वरस्तृतीयः ॥ २० ॥
+@en: Naciketas said: 'This doubt that exists regarding a man who has died—some saying "He is," and others saying "He is not"—taught by you, I would know this truth! Of all boons, this is my third boon.'
+[app.: Śāṅkarabhāṣya 1.1.20: Marks the major doctrinal pivot of the Upaniṣad: the first two boons exhausted the Karma-kāṇḍa sphere of injunctions, means, and transient ends (including heaven), leaving the seeker still unfulfilled without Brahmavidyā. Hence begins the teaching of non-dual Self-knowledge to destroy the innate superimposition of action, agency, and fruit—a truth beyond perception and inference.]
+
+[1.1.21] Yama Pleads: Even the Gods Doubt This Mystery
+देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः । अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥ २१ ॥
+@en: Yama said: 'Even the gods of old were plagued by doubt on this matter; subtle indeed is this truth, not easily grasped. Choose another boon, O Naciketas! Do not press me; release me from this pledge!'
+[app.: Śāṅkarabhāṣya 1.1.21: Explains that Yama tests whether Naciketas is genuinely qualified for supreme Self-knowledge by emphasizing its extreme subtlety and begging release 'like a debtor pleading with a creditor.']
+
+[1.1.22] Naciketas Insists: No Teacher Like Death
+देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ । वक्ता चास्य त्वादृगन्यो न लभ्यो नान्यो वरस्तुल्य एतस्य कश्चित् ॥ २२ ॥
+@en: Naciketas replied: 'Even the gods doubted this, and you yourself, O Death, say it is not easily comprehended. Nor can another expounder like you be found, and no other boon is equal to this!'
+[app.: Śāṅkarabhāṣya 1.1.22: Naciketas turns Yama's excuse into the strongest reason to insist: precisely because even scholars and gods find it elusive, no teacher equal to Yama can ever be found, and every other boon yields only perishable results.]
+
+[1.1.23] Yama Offers Wealth, Progeny, and Long Life
+शतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून्हस्तिहिरण्यमश्वान् । भूमेर्महदायतनं वृणीष्व स्वयं च जीव शरदो यावदिच्छसि ॥ २३ ॥
+@en: Yama tempted him: 'Choose centenarian sons and grandsons, countless cattle, elephants, gold, and horses. Choose a vast dominion of earth, and live yourself as many autumns as you desire!'
+[app.: Śāṅkarabhāṣya 1.1.23: Yama intensifies his test by offering long-lived progeny, vast wealth, an empire, and a body with unimpaired faculties for as many years as Naciketas wishes.]
+
+[1.1.24] Yama Offers Endless Wealth and Pleasures
+एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च । महाभूमौ नचिकेतस्त्वमेधि कामानां त्वा कामभाजं करोमि ॥ २४ ॥
+@en: 'If you deem any other boon equal to this, choose it: wealth and long life! Be sovereign over this great earth, O Naciketas; I will make you the enjoyer of all desired delights!'
+[app.: Śāṅkarabhāṣya 1.1.24: Yama offers combined wealth and longevity, earthly kingship ('edhi' = become), and enjoyment of both human and celestial pleasures through his infallible divine resolve.]
+
+[1.1.25] Celestial Maidens, Chariots, and Heavenly Music
+ये ये कामा दुर्लभा मर्त्यलोके सर्वान्कामांश्छन्दतः प्रार्थयस्व । इमा रामाः सरथाः सतूर्या न हीदृशा लम्भनीया मनुष्यैः । आभिर्मत्प्रत्ताभिः परिचारयस्व नचिकेतो मरणं मानुप्राक्षीः ॥ २५ ॥
+@en: 'Whatever desires are rare in the mortal realm, ask for them at your pleasure! Look upon these heavenly damsels with their chariots and lutes—such cannot be attained by mortal men. Be attended by these whom I give you, O Naciketas; only do not ask about death!'
+[app.: Śāṅkarabhāṣya 1.1.25: Yama reaches the summit of temptation—celestial apsarases with chariots and musical instruments—while disparaging the inquiry into post-mortem survival as a futile 'examination of crow's teeth' (kākadanta-parīkṣā).]
+
+[1.1.26] Naciketas Rejects Transitory Pleasures
+श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः । अपि सर्वं जीवितमल्पमेव तवैव वाहास्तव नृत्यगीते ॥ २६ ॥
+@en: Naciketas answered: 'These things are ephemeral, O End of all! They wear away the vigor of all the senses in man. Even an entire lifetime is fleetingly short. Keep your chariots, dances, and songs for yourself!'
+[app.: Śāṅkarabhāṣya 1.1.26: Unmoved as a deep, placid lake, Naciketas rejects all sense pleasures as 'śvobhāvāḥ' (uncertain to endure even until tomorrow) that erode dharma, vigor, wisdom, and luster—noting that even Brahmā's entire lifespan is brief.]
+
+[1.1.27] Man Is Never Satisfied with Wealth
+न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा । जीविष्यामो यावदीशिष्यसि त्वं वरस्तु मे वरणीयः स एव ॥ २७ ॥
+@en: 'Man is never satisfied by wealth! Shall we possess wealth now that we have seen you? We shall live only as long as you decree. That boon alone which I requested remains my chosen boon.'
+[app.: Śāṅkarabhāṣya 1.1.27: Wealth never brings contentment; besides, having met Yama face-to-face, wealth and longevity follow effortlessly—yet Naciketas remains steadfast in choosing Self-knowledge alone.]
+
+[1.1.28] Who, Knowing the Ageless, Would Rejoice in Ephemeral Life?
+अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् । अभिध्यायन्वर्णरतिप्रमोदानतिदीर्घे जीविते को रमेत ॥ २८ ॥
+@en: 'Having approached the undecaying, immortal beings, what decaying mortal dwelling on this low earth, discerning the truth, could delight in an excessively long life while contemplating transient lusts and fleeting pleasures?'
+[app.: Śāṅkarabhāṣya 1.1.28: Gives both readings—'kvadhaḥsthaḥ' (dwelling on the lower earth beneath heaven) and 'kva tadāsthaḥ' (who would fix his longing on fleeting joys)—arguing that everyone naturally aspires upward, and no discriminating seeker who perceives the hollowness of fleeting pleasures would crave prolonged mortal existence.]
+
+[1.1.29] Naciketas Stands Resolute for the Great Secret
+यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् । योऽयं वरो गूढमनुप्रविष्टो नान्यं तस्मान्नचिकेता वृणीते ॥ २९ ॥
+@en: 'Tell us, O Death, that concerning which they doubt regarding the great transition (after death). That boon which penetrates into the deepest mystery—Naciketas chooses none other than that!'
+[app.: Śāṅkarabhāṣya 1.1.29: Naciketas asks Yama to drop all tempting distractions and impart the decisive knowledge of the Self regarding the great hereafter, while Śruti itself testifies that Naciketas would not even mentally desire any other boon. Concludes the First Vallī Bhāṣya.]
+
+इति प्रथमोऽध्यायः, प्रथमा वल्ली — नचिकेतोपाख्यानं वरत्रयं च समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Adhyāya 1, Vallī 2: Śreyas vs Preyas, Om & The Eternal Self ===
+## प्रथमोऽध्यायः, द्वितीया वल्ली — श्रेयः-प्रेयोविवेकः, प्रणवः, आत्मस्वरूपं च
+
+[1.2.1] The Good (Śreyas) and the Pleasant (Preyas)
+अन्यच्छ्रेयोऽन्यदुतैव प्रेयस्ते उभे नानार्थे पुरुषं सिनीतः । तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते ॥ १ ॥
+@en: Yama said: 'One thing is the good (śreyas), and quite another is the pleasant (preyas). Both bind man, holding different goals. Of these two, well is it with him who chooses the good; but he who chooses the pleasant falls away from his true purpose.'
+[app.: Śāṅkarabhāṣya 1.2.1: Having tested Naciketas and confirmed his fitness, Yama distinguishes Śreyas (ultimate liberation, Vidyā) from Preyas (worldly/heavenly pleasure, Avidyā). Both 'bind' humanity as ends motivating action, yet because they are diametrically opposed, one cannot pursue both simultaneously; only he who renounces Preyas and embraces Śreyas attains true blessedness.]
+
+[1.2.2] The Discernment of the Wise
+श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः । श्रेयो हि धीरोऽभि प्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते ॥ २ ॥
+@en: 'Both the good and the pleasant present themselves to man. The wise examines both closely and discriminates between them. The wise prefers the good to the pleasant; the dull-witted chooses the pleasant for the sake of bodily acquisition and preservation.'
+[app.: Śāṅkarabhāṣya 1.2.2: Although both paths lie within human choice, Śreyas and Preyas confront people intermingled in appearance. Like a swan separating milk from water, the wise person weighs their respective gravity and chooses Śreyas, whereas the dull-witted settles for Preyas out of concern for bodily acquisition and security (yogakṣema).]
+
+[1.2.3] Naciketas Renounced the Allurements of Wealth
+स त्वं प्रियान्प्रियरूपांश्च कामानभिध्यायन्नचिकेतोऽत्यस्राक्षीः । नैतां सृङ्कां वित्तमयीमवाप्तो यस्यां मज्जन्ति बहवो मनुष्याः ॥ ३ ॥
+@en: 'You, O Naciketas, after examining all desirable and lovely pleasures, have discarded them! You have not entered upon that mire of wealth wherein so many men sink and drown.'
+[app.: Śāṅkarabhāṣya 1.2.3: Yama praises Naciketas's discernment in examining both beloved worldly ties ('priyān') and alluring celestial forms ('priyarūpān') for their impermanence and hollowness, refusing the wealth-laden path ('sṛṅkā') where multitudes founder.]
+
+[1.2.4] The Wide Gulf Between Ignorance and Wisdom
+दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता । विद्याभीप्सिनं नचिकेतसं मन्ये न त्वा कामा बहवोऽलोलुपन्त ॥ ४ ॥
+@en: 'Far apart and divergent are these two: ignorance (avidyā) and what is known as knowledge (vidyā). I know you, Naciketas, to be a seeker of knowledge, since multiple temptations could not seduce you!'
+[app.: Śāṅkarabhāṣya 1.2.4: Explains why Vidyā and Avidyā diverge as light and darkness—one leading to saṁsāra and the other to mokṣa—and affirms Naciketas as a worthy vessel of knowledge because myriad allurements could not tear him from the path of Śreyas.]
+
+[1.2.5] The Blind Leading the Blind in Ignorance
+अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः । दन्द्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः ॥ ५ ॥
+@en: 'Dwelling in the midst of ignorance, yet deeming themselves wise and learned, the foolish wander staggering to and fro, like blind men led by the blind!'
+[app.: Śāṅkarabhāṣya 1.2.5: Vividly portrays worldly folk bound by hundreds of snares of craving inside dense darkness yet fancying themselves learned scholars, wandering crookedly through birth, aging, disease, and death like blind men led by a blind guide on a perilous road.]
+
+[1.2.6] The Deluded Falls Repeatedly into Death's Power
+न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् । अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे ॥ ६ ॥
+@en: 'The hereafter never dawns upon the childish, heedless fool deluded by wealth. Thinking, "This world alone exists, there is no other!", he falls again and again into my power.'
+[app.: Śāṅkarabhāṣya 1.2.6: Defines 'sāmparāyaḥ' as the scriptural means leading to the supreme hereafter ('samparāya'), which never dawns on the materialistic mind blinded by wealth and heedlessness, condemning it to endless cycles of birth and death.]
+
+[1.2.7] The Rare Teacher, Hearer, and Knower of the Self
+श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः । आश्चर्यो वक्ता कुशलोऽस्य लब्धा आश्चर्यो ज्ञाता कुशलानुशिष्टः ॥ ७ ॥
+@en: 'That Self which is not available even to be heard by many, and which many, even hearing, do not comprehend—wonderful is the teacher of It, proficient is the receiver, and wonderful is the knower instructed by a competent guide!'
+[app.: Śāṅkarabhāṣya 1.2.7: Underscores the extreme rarity of Self-realization: most never even hear of Ātman, many who hear remain unprepared to grasp It, and both an illumined preceptor and a proficient, steadfast disciple are marvels among thousands.]
+
+[1.2.8] The Self Cannot Be Understood through Inferior Minds
+न नरेणावरेण प्रोक्त एष सुविज्ञेयो बहुधा चिन्त्यमानः । अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान्ह्यतर्क्यमणुप्रमाणात् ॥ ८ ॥
+@en: 'Taught by an unillumined man, this Self cannot be easily grasped, though thought of in diverse ways. When taught by one who is non-different from It, there remains no further doubt; for It is subtler than the subtlest, beyond all logic.'
+[app.: Śāṅkarabhāṣya 1.2.8: Expounds multiple luminous interpretations of 'ananyaprokte gatir atra nāsti'—taught by an Acharya who realizes non-difference with Brahman, all conflicting mental theories cease, no other object of knowledge or rebirth remains, and non-comprehension vanishes—contrasting this certainty with dry, unguided speculation (tarka), which has no resting point.]
+
+[1.2.9] This Wisdom Cannot Be Attained by Mere Logic
+नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ । यां त्वमापः सत्यधृतिर्बतासि त्वादृङ् नो भूयान्नचिकेतः प्रष्टा ॥ ९ ॥
+@en: 'This realization cannot be attained through empirical reasoning, O dearest! It leads to direct intuitive realization only when taught by another. You have attained it, for you are steadfast in truth! May we ever find an inquirer like you, O Naciketas!'
+[app.: Śāṅkarabhāṣya 1.2.9: Explains 'āpaneyā' in both senses—neither attainable nor refutable by unaided dry logic—because this scripture-born wisdom is imparted only by an Āgama-knowing preceptor distinct from mere logicians; Yama warmly blesses that he may always have disciples as resolute as Naciketas.]
+
+[1.2.10] The Fleeting Nature of Treasures
+जानाम्यहं शेवधिरित्यनित्यं न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् । ततो मया नाचिकेतश्चितोऽग्निरनित्यैर्द्रव्यैः प्राप्तवानस्मि नित्यम् ॥ १० ॥
+@en: 'I know that worldly treasure is ephemeral, and that the Eternal cannot be won by impermanent means. Therefore did I kindle the Nāciketa fire, and by transient materials attained the lasting sovereignty of death.'
+[app.: Śāṅkarabhāṣya 1.2.10: Yama admits that knowing the Eternal cannot be won by impermanent ritual materials, he nonetheless performed the Nāciketa fire-rite with transient materials and thereby gained the relatively permanent office of Yama.]
+
+[1.2.11] Naciketas Rejects Cosmic Sovereignty with Courage
+कामस्याप्तिं जगतः प्रतिष्ठां क्रतोरनन्त्यमभयस्य पारम् । स्तोममहदुरुगायं प्रतिष्ठां दृष्ट्वा धृत्या धीरो नचिकेतोऽत्यस्राक्षीः ॥ ११ ॥
+@en: 'Beholding the fulfillment of all desire, the foundation of the world, the endless fruit of sacrifice, the shore of fearlessness, and exalted praise—you, wise Naciketas, with firm resolve have cast all this aside!'
+[app.: Śāṅkarabhāṣya 1.2.11: Contrasting himself with his disciple, Yama marvels that Naciketas looked directly upon even the highest cosmic status of Hiraṇyagarbha—with its eight yogic siddhis and vast renown—and resolutely cast it all aside in aspiration for the Supreme Absolute.]
+
+[1.2.12] The Ancient Luminous Self Realized through Adhyātma-Yoga
+तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् । अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति ॥ १२ ॥
+@en: 'That ancient deity, hard to perceive, hidden in mystery, lodged in the heart-cave, residing in the abyss—realizing Him through contemplative inward communion (adhyātma-yoga), the wise man leaves behind both joy and grief.'
+[app.: Śāṅkarabhāṣya 1.2.12: Defines 'adhyātma-yoga' as withdrawing the mind from sense objects and fixing it in contemplation upon the Self hidden within the cave of the intellect amidst worldly turmoil—realizing Whom, the sage transcends both elation and grief because the Self admits neither gain nor loss.]
+
+[1.2.13] The Abode of Truth Open to Naciketas
+एतच्छ्रुत्वा सम्परिगृह्य मर्त्यः प्रवृह्य धर्म्यमणुमेतमाप्य । स मोदते मोदनीयं हि लब्ध्वा विवृतं सद्म नचिकेतसं मन्ये ॥ १३ ॥
+@en: 'Hearing this, grasping it thoroughly, separating this righteous and subtle essence and attaining It, a mortal rejoices, having gained the supreme source of delight. I consider the abode of Brahman wide open to you, Naciketas!'
+[app.: Śāṅkarabhāṣya 1.2.13: Explains 'pravṛhya' as extricating the subtle Self from identification with the body, and 'vivṛtaṁ sadma naciketasaṁ manye' as Yama declaring the portal of Brahman-abode wide open and facing Naciketas, who is fully fit for liberation.]
+
+[1.2.14] Beyond Dharma, Adharma, Cause, and Effect
+अन्यत्र धर्मादन्यत्राधर्मादन्यत्रास्मात्कृताकृतात् । अन्यत्र भूताच्च भव्याच्च यत्तत्पश्यसि तद्वद ॥ १४ ॥
+@en: Naciketas said: 'That which you see as distinct from virtue (dharma) and distinct from vice (adharma), distinct from both cause and effect (kṛta and akṛta), and distinct from past and future—tell me That!'
+[app.: Śāṅkarabhāṣya 1.2.14: Glosses 'kṛtākṛtāt' as both effect (kṛta) and unmanifest cause (akṛta), and past/future as implicitly excluding all three divisions of time—Naciketas asks directly for that Reality transcending all empirical categories.]
+
+[1.2.15] The Syllable OM: Declared by All the Vedas
+सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति । यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् ॥ १५ ॥
+@en: Yama said: 'That goal which all the Vedas proclaim, which all austerities declare, and desiring which men lead a life of holy study (brahmacarya)—that word I tell you in brief: it is OM!'
+[app.: Śāṅkarabhāṣya 1.2.15: Identifies Oṁ as both the verbal designator (vācaka) and meditative symbol (pratīka) of that Supreme Goal unanimously proclaimed by all Vedas, austerities, and brahmacarya.]
+
+[1.2.16] OM Is the Supreme Syllable and Brahman Itself
+एतद्ध्येवाक्षरं ब्रह्म एतद्ध्येवाक्षरं परम् । एतद्ध्येवाक्षरं ज्ञात्वा यो यदिच्छति तस्य तत् ॥ १६ ॥
+@en: 'This syllable is indeed Brahman; this syllable is the Supreme. Knowing this imperishable syllable, whatever one desires is his!'
+[app.: Śāṅkarabhāṣya 1.2.16: Explains how the syllable Oṁ represents both the Higher (Para) and Lower (Apara) Brahman—yielding direct realization if meditated upon as Para, and attainment of Brahmaloka if worshipped as Apara.]
+
+[1.2.17] OM Is the Highest Support
+एतदालम्बनं श्रेष्ठमेतदालम्बनं परम् । एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते ॥ १७ ॥
+@en: 'This is the best support; this is the highest support. Knowing this support, one is revered in the realm of Brahman.'
+[app.: Śāṅkarabhāṣya 1.2.17: Confirms Oṁ as the supreme meditative support (ālambana) among all aids to Brahman, rendering its knower worshipful as Brahman itself in both the higher and lower aspects.]
+
+[1.2.18] The Unborn, Immortal, Eternal Self (Na Jāyate Mriyate Vā)
+न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् । अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥ १८ ॥
+@en: 'The conscious Self is never born, nor does It ever die; It sprang from nothing, and nothing sprang from It. Unborn, eternal, everlasting, and ancient, It is not slain when the body is slain!'
+[app.: Śāṅkarabhāṣya 1.2.18: Having taught Oṁ for beginners and middling seekers, Yama now unveils the direct nature of the Self: by denying the first and last of the six modifications of becoming (birth and death), all intermediate changes—growth, decay, etc.—are negated. Being ever-shining Consciousness ('vipaścit'), neither product nor material cause of anything else, 'purāṇa' (ever new even of old, never formed by accretion of parts), the Self abides inside the slain body utterly untouched like space.]
+
+[1.2.19] The Self Neither Slayeth Nor Is Slain
+हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् । उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ १९ ॥
+@en: 'If the slayer thinks he slays, or if the slain thinks he is slain, both of them know not the truth. This Self neither slays nor is It slain.'
+[app.: Śāṅkarabhāṣya 1.2.19: Both killer and killed mistake the body for the Self; in truth the Self, being immutable like space, neither acts nor suffers. Hence dharma, adharma, and saṁsāra apply exclusively to the ignorant, never to the knower of the Self.]
+
+[1.2.20] Subtler than the Subtle, Greater than the Great
+अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहायाम् । तमक्रतुः पश्यति वीतशोको धातुप्रसादान्महिमानमात्मनः ॥ २० ॥
+@en: 'Subtler than the subtle, greater than the great, the Self is lodged in the heart-cave of every creature. One who is free from desire beholds the majesty of the Self through the grace of the Creator and purity of his senses, freed from all sorrow.'
+[app.: Śāṅkarabhāṣya 1.2.20: Explains 'aṇor aṇīyān mahato mahīyān' via the Self's being the reality behind every atomic and vast name-and-form upādhi (without which nothing exists); and glosses 'dhātu-prasādāt' as serenity of the mind and sense-faculties ('dhātus' that sustain the body), enabling the desireless seeker ('akratuḥ') to directly realize 'I am This' and shed all grief.]
+
+[1.2.21] Sitting Still It Traverses Far; Sleeping It Travels Everywhere
+आसीनो दूरं व्रजति शयानो याति सर्वतः । कस्तं मदामदं देवं मदन्यो ज्ञातुमर्हति ॥ २१ ॥
+@en: 'Sitting still, It travels far; lying down, It goes everywhere. Who save myself is worthy to know that luminous Divine Being who rejoices and rejoices not?'
+[app.: Śāṅkarabhāṣya 1.2.21: Resolves the paradoxical pairs (sitting/going far, lying/moving everywhere, joyful/joyless) as appearances projected by limiting adjuncts—like a wish-fulfilling Cintāmaṇi jewel appearing multi-hued—so the Self seems stationary yet mobile in waking thought, and all-pervasive as pure universal consciousness when the senses subside in sleep.]
+
+[1.2.22] Bodiless among Bodies, Steadfast among the Transient
+अशरीरं शरीरेषु अनवस्थेष्ववस्थितम् । महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ २२ ॥
+@en: 'Bodiless among bodies, stable among the unstable, realizing the vast and all-pervading Self, the wise man grieves no more.'
+[app.: Śāṅkarabhāṣya 1.2.22: Points out that 'vibhum' removes any relative sense of 'mahāntam,' and 'ātmānam' shows this all-pervading, space-like, changeless Reality is none other than one's own innermost Self—leaving no room for sorrow.]
+
+[1.2.23] Attained through Grace, Not by Intellect Alone
+नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूंस्वाम् ॥ २३ ॥
+@en: 'This Self cannot be attained by instruction, nor by intellect, nor by vast sacred learning. He whom the Self chooses, by him It is attained; unto him this Self reveals Its own form!'
+[app.: Śāṅkarabhāṣya 1.2.23: Mere mastery of Vedic recitation ('pravacana'), retentive brilliance ('medhā'), or vast learning cannot unveil the Self; rather, to the desireless seeker who longs solely for the Self ('ātmānam eva vṛṇute'), the Self is attained by the Self and unveils Its own true essence.]
+
+[1.2.24] Not Attained by the Unrestrained or Uncomposed
+नाविरतो दुश्चरितान्नाशान्तो नासमाहितः । नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥ २४ ॥
+@en: 'One who has not desisted from evil conduct, who is not tranquil, who is not meditative, whose mind is not pacified, cannot attain this Self through mere intellectual comprehension.'
+[app.: Śāṅkarabhāṣya 1.2.24: Lays down the four indispensable inner qualifications for Brahmavidyā ('prajñāna'): turning away from prohibited acts, calming sensory restlessness, achieving one-pointed concentration, and transcending even craving for meditative results—together with guidance from a Guru.]
+
+[1.2.25] For Whom Death Itself Is but a Condiment
+यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः । मृत्युर्यस्योपसेचनं क इत्था वेद यत्र सः ॥ २५ ॥
+@en: 'To whom both the Brāhmaṇa and the Kṣatriya are but food, and for whom Death itself is merely a condiment—who thus can truly know where He resides?'
+[app.: Śāṅkarabhāṣya 1.2.25: Concludes Vallī 2 with a majestic image of cosmic reabsorption—even the upholders of dharma (Brāhmaṇa and Kṣatriya) are mere rice-food and all-devouring Death merely a drop of sauce to the Supreme Self, Who remains utterly unknowable to anyone lacking the qualifications just taught.]
+
+इति प्रथमोऽध्यायः, द्वितीया वल्ली — श्रेयः-प्रेयोविवेकः, प्रणवः, आत्मस्वरूपं च समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Adhyāya 1, Vallī 3: The Chariot Analogy & The Supreme Abode ===
+## प्रथमोऽध्यायः, तृतीया वल्ली — रथरूपकम्, आत्मसोपानम्, तद्विष्णोः परमं पदम्
+
+[1.3.1] The Two Dwellers in the Heart: Shadow and Light
+ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे । छायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ १ ॥
+@en: The knowers of Brahman, as well as those householders who maintain the five fires and perform the triple Nāciketa sacrifice, speak of two who drink the fruits of righteous deeds in the world, lodged in the cave of the heart in the supreme upper sphere, distinct as shadow and light (Jīva and Paramātman).
+[app.: Śāṅkarabhāṣya 1.3.1: Introduces Vallī 3 as determining the fruits of Vidyā and Avidyā through the chariot allegory, distinguishing attainer from attained (Jīva and Paramātman). Though only the Jīva actually enjoys the inevitable fruits of its own deeds ('ṛtam'), both dwellers in the cave of the intellect ('guhā') within the supreme heart-space ('parārdha') are spoken of as 'drinking' by the 'umbrella-bearers' idiom (chatri-nyāya), yet remain distinct as shadow and sunlight—bound transmigrator versus non-transmigrating Absolute.]
+
+[1.3.2] The Bridge to the Supreme Shore
+यः सेतुरीजानानामक्षरं ब्रह्म यत्परम् । अभयं तितीर्षतां पारं नाचिकेतं शकेमहि ॥ २ ॥
+@en: May we master the Nāciketa fire, which serves as a bridge for sacrificers, and know that imperishable, supreme Brahman—the fearless shore for those who seek to cross the ocean of transmigration.
+[app.: Śāṅkarabhāṣya 1.3.2: Explains 'śakemahi' ('we have been able / may we know and perform') as spanning both the lower and higher Brahman introduced in Mantra 1: the Nāciketa fire serves as a bridge for ritual sacrificers ('ījānānām') to cross sorrow, while the fearless, imperishable supreme Brahman is the ultimate refuge and shore for knowers of Brahman longing to cross saṁsāra.]
+
+[1.3.3] The Chariot Analogy: Soul, Body, Intellect, and Mind
+आत्मानं रथिनं विद्धि शरीरं रथमेव तु । बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ ३ ॥
+@en: Know the Self (Ātman) as the lord of the chariot, and the physical body as the chariot itself. Know the intellect (buddhi) as the charioteer, and the mind (manas) as the reins.
+[app.: Śāṅkarabhāṣya 1.3.3: Identifies the chariot's owner ('rathin') as the conditioned transmigratory soul qualified for either bondage or liberation: the body is the chariot pulled along by sense-horses, the determinative intellect ('buddhi') is the driver guiding bodily activity, and the deliberative mind ('manas' of saṅkalpa-vikalpa) is the bridle controlling the sense-organs.]
+
+[1.3.4] The Senses as Horses, Sense-Objects as Paths
+इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् । आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः ॥ ४ ॥
+@en: The senses, the wise say, are the horses, and the sense-objects are the paths they traverse. The Self conjoined with body, senses, and mind is called the 'enjoyer' (bhoktā) by the wise.
+[app.: Śāṅkarabhāṣya 1.3.4: Clarifies that the Self in its pure, unconditioned essence is never an experiencer ('bhoktā'); enjoyership and transmigratory agency belong solely to the Self when conjoined with body, senses, and mind ('upādhi'), as Bṛhadāraṇyaka 4.3.7 ('dhyāyatīva lelāyatīva') confirms—which is why the Self can realize its identity with Viṣṇu's supreme abode without violating its essential nature.]
+
+[1.3.5] The Uncontrolled Mind and Vicious Horses
+यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा । तस्येन्द्रियाण्यवश्यानि दुष्टाश्वा इव सारथेः ॥ ५ ॥
+@en: He who lacks discernment, whose mind is ever undisciplined, has his senses out of control, like vicious, unruly horses of an unskilled charioteer.
+[app.: Śāṅkarabhāṣya 1.3.5: Identifies 'avijñānavān' as the undiscriminating intellect-charioteer unskilled in distinguishing right action from withdrawal ('pravṛtti' and 'nivṛtti') and lacking a reined, concentrated mind—rendering the sense-horses untamed and uncontrollable.]
+
+[1.3.6] The Controlled Mind and Obedient Horses
+यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा । तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः ॥ ६ ॥
+@en: He who possesses discernment, whose mind is ever restrained, has his senses under full control, like well-trained noble steeds of an expert charioteer.
+[app.: Śāṅkarabhāṣya 1.3.6: Conversely, when the intellect-charioteer is discerning and equipped with a composed, reined mind ('samāhita-cittaḥ'), the sense-horses obey seamlessly, easily directed or withdrawn at will.]
+
+[1.3.7] The Undisciplined Mind Enters Saṁsāra
+यस्त्वविज्ञानवान्भवत्यमनस्कः सदाऽशुचिः । न स तत्पदमाप्नोति संसारं चाधिगच्छति ॥ ७ ॥
+@en: He who lacks discernment, who is mindless and ever impure, does not reach that supreme goal, but returns into the cycle of saṁsāra (birth and death).
+[app.: Śāṅkarabhāṣya 1.3.7: States the consequence for the chariot-owner led by an undiscerning intellect: lacking a reined mind and therefore forever impure, he fails to reach the Imperishable Abode and enters the round of birth and death.]
+
+[1.3.8] The Pure and Mindful Reaches Freedom from Rebirth
+यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः । स तु तत्पदमाप्नोति यस्माद्भूयो न जायते ॥ ८ ॥
+@en: He who possesses discernment, who has a controlled mind and is ever pure, reaches that destination from which one is not born again.
+[app.: Śāṅkarabhāṣya 1.3.8: The wise chariot-owner guided by an enlightened charioteer, disciplined in mind and ever pure, attains that goal from which he never falls back into rebirth.]
+
+[1.3.9] Reaching the End of the Journey: Tad Viṣṇoḥ Paramaṁ Padam
+विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः । सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥ ९ ॥
+@en: The person who has discernment as his charioteer, and who holds tight the reins of the mind, reaches the end of the journey—that supreme, all-pervading abode of Viṣṇu!
+[app.: Śāṅkarabhāṣya 1.3.9: Defines 'tad viṣṇoḥ paramaṁ padam' as the supreme state and true essence ('satattvam') of the all-pervading Supreme Self Brahman known as Vāsudeva—reaching 'the far shore of the road' means utter liberation from all bonds of saṁsāra.]
+
+[1.3.10] The Hierarchy of Subtle Principles
+इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः । मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः ॥ १० ॥
+@en: Higher than the senses are the sense-objects; higher than the sense-objects is the mind; higher than the mind is the intellect; and higher than the intellect is the Great Self (Mahat-Ātman / Cosmic Intellect).
+[app.: Śāṅkarabhāṣya 1.3.10: Explains the graded ascent from gross to ever subtler, vaster, and more inward realities so the Supreme Abode may be realized as one's innermost Self: higher than the senses are their subtle elemental causes (tanmātras/'arthāḥ'), higher are the subtle rudiments originating manas and buddhi, and higher than individual intellect is Mahān Ātmā—the first-born Cosmic Intellect of Hiraṇyagarbha.]
+
+[1.3.11] The Supreme Purusha: Beyond All Else
+महतः परमव्यक्तमव्यक्तात्पुरुषः परः । पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः ॥ ११ ॥
+@en: Higher than the Great Self is the Unmanifest (Avyakta); higher than the Unmanifest is the supreme Purusha. Higher than Purusha there is nothing: That is the culmination, That is the supreme goal!
+[app.: Śāṅkarabhāṣya 1.3.11: Defines 'Avyakta' not as an independent Sāṅkhya Prakṛti, but as the unmanifest seed-state of all name-and-form potencies woven warp-and-woof into Paramātman (like a banyan tree's power in a tiny seed). Beyond Avyakta is Purusha—pure homogeneous consciousness filling all—marking the absolute limit ('kāṣṭhā') of subtlety, vastness, and inwardness, and the supreme non-returning goal.]
+
+[1.3.12] Hidden in All Beings, Seen by Pointed Intellect
+एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते । दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥ १२ ॥
+@en: This Self, hidden in all beings, does not shine forth openly to all. But It is perceived by subtle seers through their sharp and refined intellect.
+[app.: Śāṅkarabhāṣya 1.3.12: Resolves the apparent paradox of 'going' without 'returning': because Purusha is everyone's own inner Self, realization ('avagati') itself is figuratively called motion ('gati'). Śaṅkara marvels at the inscrutable power of Māyā whereby beings, though taught they are the Supreme Self, fail to grasp it while spontaneously identifying with the visible body-mind complex—yet the Self is directly beheld by subtle seers whose intellect is purified, sharp, and one-pointed ('agryayā').]
+
+[1.3.13] The Inward Involution of the Faculties (Laya-Chintanam)
+यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि । ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि ॥ १३ ॥
+@en: The wise person should merge speech into mind, merge the mind into the intellect, merge the intellect into the Cosmic Great Self, and merge that Great Self into the Self of supreme Peace (the tranquil Absolute).
+[app.: Śāṅkarabhāṣya 1.3.13: Sets forth the contemplative method of inward resolution: withdraw all sense-organs (indicated by speech) into mind; restrain mind in the luminous intellect ('jñāna-ātmani'); refine intellect to the lucid purity of the first-born Cosmic Intellect ('mahān ātmā'); and finally resolve that into the Peaceful Self ('śānta ātmā'), the changeless witness of all mental states free of every specification.]
+
+[1.3.14] Uttiṣṭhata Jāgrata: Arise, Awake, and Learn from the Great
+उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत । क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥ १४ ॥
+@en: 'Arise! Awake! Approach the great teachers and realize the Self! Like the sharp edge of a razor, difficult to tread and hard to traverse, is that path—so declare the sages!'
+[app.: Śāṅkarabhāṣya 1.3.14: Explains Śruti's compassionate, motherly call to sleepers in beginningless ignorance: dissolving name, form, and action—projected by false cognition like mirage-water or rope-snake—into the true Self leaves one serene and fulfilled. Seekers must rise toward Self-knowledge, end the dread slumber of nescience, approach enlightened teachers ('varān'), and realize 'I am the innermost Self,' recognizing how demanding and razor-sharp the path of knowledge is due to the extreme subtlety of the truth.]
+
+[1.3.15] Soundless, Touchless, Formless: Escape the Jaws of Death
+अशब्दमस्पर्शमरूपमव्ययं तथाऽरसं नित्यमगन्धवच्च यत् । अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तन्मृत्युमुखात्प्रमुच्यते ॥ १५ ॥
+@en: Soundless, touchless, formless, undecaying, likewise tasteless, eternal, and scentless; beginningless, endless, higher than the Great, immutable—discerning That, one is delivered from the jaws of Death!
+[app.: Śāṅkarabhāṣya 1.3.15: Demonstrates Brahman's unsurpassed subtlety by stripping away the five sensory attributes (odour, taste, form, touch, sound) that progressively diminish from earth up to ether. Lacking all such modifications, Brahman is undecaying ('avyayam'), causeless ('anādi'), effectless ('ananta'), and utterly immutable ('dhruvam') rather than merely relatively permanent; knowing It as one's own Self frees one from the jaws of Death—i.e., ignorance, desire, and action.]
+
+[1.3.16] Glory of the Naciketas Dialogue
+नाचिकेतमुपाख्यानं मृत्युप्रोक्तं सनातनम् । उक्त्वा श्रुत्वा च मेधावी ब्रह्मलोके महीयते ॥ १६ ॥
+@en: Relating and hearing this eternal dialogue of Naciketas spoken by Death, the intelligent seeker is glorified in the realm of Brahman.
+[app.: Śāṅkarabhāṣya 1.3.16: Eulogizes this ancient Vedic dialogue across three Vallīs obtained by Naciketas from Yama: reciting it to worthy Brāhmaṇas and hearing it from qualified preceptors, the wise seeker is exalted in 'Brahmaloka'—meaning Brahman itself as the supreme world, becoming revered as one with Brahman.]
+
+[1.3.17] Supreme Merit of Reciting This Secret Doctrine
+य इमं परमं गुह्यं श्रावयेद्ब्रह्मसंसदि । प्रयतः श्राद्धकाले वा तदानन्त्याय कल्पते तदानन्त्याय कल्पत इति ॥ १७ ॥
+@en: Whoever, purified and devoted, recites this supreme secret before an assembly of seekers of Brahman or at the time of ancestral rites (śrāddha), procures infinite results, yea, infinite results!
+[app.: Śāṅkarabhāṣya 1.3.17: Explains that reciting both text and meaning ('granthato'rthataś ca') of this supreme secret with inner purity before an assembly of Brāhmaṇas or during śrāddha rites yields infinite merit; the closing repetition signals the completion of Adhyāya 1, ending with the traditional colophon of Ādi Śaṅkarācārya.]
+
+इति प्रथमोऽध्यायः, तृतीया वल्ली — रथरूपकम्, आत्मसोपानम्, तद्विष्णोः परमं पदम् समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Adhyāya 2, Vallī 1: The Inward Turn & The Non-Dual Reality ===
+## द्वितीयोऽध्यायः, प्रथमा वल्ली — पराञ्चि खानि, प्रत्यगात्मदर्शनम्, एतद्वै तत्
+
+[2.1.1] Outward-Turned Senses and the Inward Vision
+पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ्पश्यति नान्तरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन् ॥ १ ॥
+@en: The Self-Existent Lord pierced the apertures of the senses outwards; therefore, one looks outward, not inward into the inner Self. Some rare discerning seeker, desiring immortality, beholds the innermost Self with eyes turned inward.
+[app.: Śāṅkarabhāṣya 2.1.1: Opens Adhyāya 2 by diagnosing why the Self remains unseen despite 1.3.12: the independent Supreme Lord pierced the sense-apertures ('khāni') outward, afflicting them with a natural outward-facing tendency so beings perceive external non-Self objects rather than the indwelling Self. Only a rare discerning seeker ('dhīraḥ'), desiring immortality and turning all senses back from external objects—like reversing a river's current—beholds the innermost Self ('pratyag-ātmā'), since outward pursuit and inward Self-vision cannot coexist.]
+
+[2.1.2] The Immature Pursue External Pleasures
+पराचः कामाननुयन्ति बालास्ते मृत्योर्यन्ति विततस्य पाशम् । अथ धीरा अमृतत्वं विदित्वा ध्रुवमध्रुवेष्विह न प्रार्थयन्ते ॥ २ ॥
+@en: Childish minds pursue outward desires and fall into the wide-spread snare of Death. But the wise, knowing immortality to be eternal, do not covet stable things amidst unstable fleeting objects here.
+[app.: Śāṅkarabhāṣya 2.1.2: Identifies two obstacles to Self-vision—avidyā (habitual outward perception) and tṛṣṇā (craving for seen and unseen external enjoyments)—whereby immature souls fall into the vast snare of Death (the complex of ignorance, desire, and action binding one to endless births and sorrows). By contrast, wise seekers recognize abiding in the innermost Self as the sole immutable immortality (unlike the impermanent immortality of gods) and renounce all three worldly cravings—sons, wealth, and worlds.]
+
+[2.1.3] The Knower Behind All Perceptions: Etad Vai Tat
+येन रूपं रसं गन्धं शब्दान्स्पर्शांश्च मैथुनान् । एतेनैव विजानाति किमत्र परिशिष्यते । एतद्वै तत् ॥ ३ ॥
+@en: That by which one perceives color, taste, odor, sounds, touches, and carnal delights—by That alone one knows all things. What else remains unknown here? This indeed is That (Etad vai tat)!
+[app.: Śāṅkarabhāṣya 2.1.3: Refutes the common assumption that the body-sense aggregate is the knower: because the body itself consists of colour, form, and other objects of knowledge, it can no more be the knower than external colours and forms can know one another. Just as fire is that through which iron burns, the Self of pure Consciousness—distinct from the body—is that through which everything is known, leaving nothing outside its ken. 'Etad vai tat' identifies this very Self as the supreme reality requested by Naciketas.]
+
+[2.1.4] The Witness of Waking and Dreaming States
+स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति । महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ ४ ॥
+@en: That by which one beholds both the state of dreaming and the state of waking—realizing that great, all-pervading Self, the wise man grieves no more.
+[app.: Śāṅkarabhāṣya 2.1.4: Because the subtle witness-Self is hard to grasp, Śruti reiterates it via the states of dream and waking: knowing directly as one's own essence ('sākṣād aham asmi paramātmā') that great, all-pervading Self through whom both dream and waking objects are witnessed, the wise person transcends all sorrow.]
+
+[2.1.5] The Individual Soul and the Sovereign Lord
+य इमं मध्वदं वेद आत्मानं जीवमन्तिकात् । ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ ५ ॥
+@en: He who knows this honey-eating living soul (Jīva) closely as the ruler of past and future shrinks not away in fear or concealment. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.5: Whoever directly recognizes the 'honey-eating' Jīva (the sustainer of the vital airs) right close at hand as the Sovereign Lord of past, present, and future no longer seeks to protect or hide the Self ('na vijugupsate'), for self-preservation arises only from mistaking oneself as mortal amidst fear—never when knowing the eternal non-dual Self.]
+
+[2.1.6] He Who Was Born Before the Waters
+यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत । गुहां प्रविश्य तिष्ठन्तं यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥ ६ ॥
+@en: He who beholds that First-Born (Hiraṇyagarbha), who arose from contemplative austerity before the waters were formed, dwelling within the cave of the heart together with all elements—he sees the truth. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.6: Demonstrates that the innermost Self and Lord is also the All-Self (Sarvātmā): Hiraṇyagarbha, born first from Brahman characterized by knowledge ('tapas') prior to the five great elements (represented by 'waters'), enters the heart-cave of every creature together with the body-sense elements—and whoever beholds him beholds that very Brahman under discussion.]
+
+[2.1.7] Aditi, the Cosmic Life Matrix
+या प्राणेन सम्भवत्यदितिर्देवतामयी । गुहां प्रविश्य तिष्ठन्तीं या भूतेभिर्व्यजायत । एतद्वै तत् ॥ ७ ॥
+@en: She who manifests with the cosmic life-breath (Prāṇa) as Aditi, soul of all divinities, who entered the cave of the heart and was born with all beings—This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.7: Identifies Aditi (etymologically from √ad 'to eat/experience' sense-objects) as the universal cosmic divinity arising from Supreme Brahman in the form of Hiraṇyagarbha-Prāṇa and abiding with the elements inside the heart-cave—none other than Brahman itself.]
+
+[2.1.8] Agni Lodged in the Fire-Sticks
+अरण्योर्निहितो जातवेदा गर्भ इव सुभृतो गर्भिणीभिः । दिवे दिवे ईड्यो जागृवद्भिर्हविष्मद्भिर्मनुष्येभिरग्निः । एतद्वै तत् ॥ ८ ॥
+@en: Lodged in the two churning-sticks as an embryo carefully nurtured by pregnant mothers, the omniscient Agni is adored day by day by wakeful men bearing oblations. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.8: Interprets Agni Jātavedas both ritually ('adhiyajña', churned from the upper and lower araṇi sticks and tended daily by priests with oblations) and contemplatively ('adhyātma', cherished in the heart by vigilant yogis offering the oblations of meditation), showing that even this Fire is the very Brahman under inquiry.]
+
+[2.1.9] Where the Sun Rises and Sets: All Gods Fixed in Him
+यतश्चोदेति सूर्योऽस्तं यत्र च गच्छति । तं देवाः सर्वेऽर्पितास्तदु नात्येति कश्चन । एतद्वै तत् ॥ ९ ॥
+@en: From whom the sun rises and into whom it sets—upon Him all the gods are founded; none whatsoever can transcend Him. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.9: Connects cosmic and microcosmic faculties to Prāṇa-Ātman: from whom the sun rises and sets, in whom all cosmic deities (Agni, etc.) and individual organs (speech, etc.) are fixed like spokes in a chariot hub—none can step outside that all-inclusive Brahman.]
+
+[2.1.10] What Is Here Is There: Perceiver of Diversity Meets Death
+यदेवेह तदमुत्र यदमुत्र तदन्विह । मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ॥ १० ॥
+@en: What is here is also there; what is there is also here. He goes from death to death who sees apparent manifoldness and separation here!
+[app.: Śāṅkarabhāṣya 2.1.10: Forestalls the dualistic doubt that the embodied Jīva amidst Brahmā-to-plant adjuncts ('iha') differs from transcendent Brahman ('amutra'): what appears entangled in body-mind adjuncts to the undiscerning is in truth the very same immutable mass of pure consciousness free of all worldly attributes; seeing 'I am different from Supreme Brahman' through avidyā condemns one to repeated birth and death.]
+
+[2.1.11] Attained through the Mind: There Is No Duality
+मनसैवेदमाप्तव्यं नेह नानास्ति किञ्चन । मृत्योः स मृत्युं गच्छति य इह नानेव पश्यति ॥ ११ ॥
+@en: By the purified mind alone is this to be realized: there is no multiplicity here whatsoever! He passes from death to death who perceives diversity here.
+[app.: Śāṅkarabhāṣya 2.1.11: Explains that prior to direct non-dual realization, this homogeneous Brahman is to be attained by the mind refined through teacher and scripture ('ācāryāgama-saṁskṛtena'); once attained, avidyā vanishes and not an atom of multiplicity remains, whereas superimposing even the slightest difference binds one from death to death.]
+
+[2.1.12] The Thumb-Sized Purusha in the Heart
+अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति । ईशानो भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ १२ ॥
+@en: The Purusha of the measure of a thumb dwells within the middle of the self (in the lotus of the heart), ruler of past and future. Realizing Him, one shrinks from nothing. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.12: Reconciles the description 'thumb-sized' ('aṅguṣṭhamātraḥ') with the infinite Purusha ('by whom all is filled'): just as space inside a thumb-length bamboo joint appears thumb-sized, the infinite Self appears thumb-sized only due to the limiting adjunct of the inner organ residing within the thumb-sized cavity of the heart-lotus.]
+
+[2.1.13] The Smokeless Flame: Same Today and Tomorrow
+अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः । ईशानो भूतभव्यस्य स एवाद्य स उ श्वः । एतद्वै तत् ॥ १३ ॥
+@en: The Purusha of the size of a thumb is like a smokeless, radiant flame—the ruler of past and future. He is the same today and the same tomorrow. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.1.13: Notes the neuter 'adhūmakam' agrees with 'jyotiḥ' (smokeless light), and observes that 'He alone exists today and He tomorrow' explicitly refutes by Śruti's own word both the materialist nihilism mentioned in 1.1.20 ('He does not exist') and the Buddhist doctrine of momentariness (kṣaṇabhaṅgavāda).]
+
+[2.1.14] Dispersed Waters on Mountain Peaks: The Pluralist Wanders
+यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति । एवं धर्मान्पृथक्पश्यंस्तानेवानुविधावति ॥ १४ ॥
+@en: As rain water fallen upon a high rocky peak scatters down the mountain sides in various streams, so one who sees the manifestations (dharmas) as separate runs headlong after multiplicity.
+[app.: Śāṅkarabhāṣya 2.1.14: Censures seeing difference in Brahman: just as rainwater falling on high rugged peaks scatters and dissipates across crevices, one who imagines the Self's non-different essence to be separate across different bodies chases those distinct bodies in repeated transmigratory births.]
+
+[2.1.15] Pure Water Poured into Pure Water: The Sage's Self
+यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानत आत्मा भवति गौतम ॥ १५ ॥
+@en: As pure water poured into pure water remains identical and one, so does the Self of the discerning sage become one with Brahman, O Gautama!
+[app.: Śāṅkarabhāṣya 2.1.15: Describes the sage whose adjunct-born sense of difference is destroyed: like pure water poured into pure water, becoming single-flavored without alteration, the sage's Self shines as the one non-dual mass of pure consciousness. Śaṅkara concludes the Vallī by exhorting seekers to cast aside sophistical pluralism and nihilism and embrace the vision of Self-unity taught by the Veda, which is more benevolent than a thousand mothers and fathers.]
+
+इति द्वितीयोऽध्यायः, प्रथमा वल्ली — पराञ्चि खानि, प्रत्यगात्मदर्शनम्, एतद्वै तत् समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Adhyāya 2, Vallī 2: The City of Eleven Gates & The Light of All Lights ===
+## द्वितीयोऽध्यायः, द्वितीया वल्ली — एकादशद्वारं पुरम्, सर्वभूतान्तरात्मा, न तत्र सूर्यो भाति
+
+[2.2.1] The Eleven-Gated City of the Unborn
+पुरमेकादशद्वारमजस्यावक्रचेतसः । अनुष्ठाय न शोचति विमुक्तश्च विमुच्यते । एतद्वै तत् ॥ १ ॥
+@en: There is a city of eleven gates belonging to the unborn One of uncrooked consciousness. Meditating upon Him, one grieves no more, and being liberated from delusion, is forever released. This indeed is That!
+[app.: Śāṅkarabhāṣya 2.2.1: Initiates a fresh inquiry into Brahman via the 'city of eleven gates' (seven cranial apertures, three lower openings including the navel, and one at the crown of the head): just as any equipped city exists for an independent sovereign distinct from it, this body exists for its unborn, uncrooked-consciousness Master (avakra-cetas, shining uniformly like sunlight). Meditating on Him with right knowledge frees one from grief, breaks the bonds of ignorance-born desire and action here and now, and ensures liberation from future embodiment.]
+
+[2.2.2] The Supreme Swan (Haṁsa) in All Spheres
+हंसः शुचिषद्वसुरन्तरिक्षसद्धोता वेदिषदतिथिर्दुरोणसत् । नृषद्वरसदृतसद्व्योमसदब्जा गोजा ऋतजा अद्रिजा ऋतं बृहत् ॥ २ ॥
+@en: He is the sun moving in the clear sky; He is the air dwelling in space; He is the priest at the altar; He is the guest in the dwelling. He dwells in humans, in exalted beings, in cosmic order, in the heavens; He is born of water, born of the earth, born of truth, born of the mountains—the Great Cosmic Law and Supreme Reality!
+[app.: Śāṅkarabhāṣya 2.2.2: Shows that the Self does not inhabit one body-city alone, but dwells in all cities—as sun in the clear sky ('śucisad'), air in mid-space ('antarikṣasad'), fire on the earth-altar ('vedisad'), Soma/guest in the house ('duroṇasad'), and manifest across humans, gods, cosmic order, space, waters, earth, sacrifice, and mountain rivers. Even if the Vedic mantra primarily celebrates Āditya, because Āditya's essence is the Self, its purport establishes one all-pervading non-dual Self of the universe.]
+
+[2.2.3] The Dwarf Seated in the Center: Prāṇa and Apāna
+ऊर्ध्वं प्राणमुन्नयत्यपानं प्रत्यगस्यति । मध्ये वामनमासीनं विश्वे देवा उपासते ॥ ३ ॥
+@en: He it is who directs the upward breath (prāṇa) and drives downward the incoming breath (apāna). That dwarf-sized adorable Purusha seated in the center (the heart), all the senses and faculties adore!
+[app.: Śāṅkarabhāṣya 2.2.3: Infers the distinct inner Ruler from physiological and sensory activity: He who impels prāṇa upward and apāna downward from the heart—the adorable ('vāmana' = vananīya) Consciousness seated in the heart-lotus space—is served unceasingly by all sense-gods bringing perceptual tributes like subjects serving a king; that very Lord for whose sake all vital and sensory functions operate is thereby established as distinct from them.]
+
+[2.2.4] What Remains When the Soul Departs the Body?
+अस्य विस्रंसमानस्य शरीरस्थस्य देहिनः । देहाद्विमुच्यमानस्य किमत्र परिशिष्यते । एतद्वै तत् ॥ ४ ॥
+@en: When this embodied soul dwelling in the physical frame is unloosened and released from the body, what of the body remains? Nothing whatsoever! This indeed is That!
+[app.: Śāṅkarabhāṣya 2.2.4: Clarifies 'visraṁsamānasya' as 'being released from the body': just as citizens scatter when a city's ruler departs, the moment this Self withdraws from the body, the entire aggregate of prāṇas, body, and senses collapses powerless in an instant—nothing remains, proving the Self's distinctness.]
+
+[2.2.5] Mortal Lives Not by Prāṇa, But by the Substratum
+न प्राणेन नापानेन मर्त्यो जीवति कश्चन । इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ ॥ ५ ॥
+@en: Not by the outgoing breath nor by the incoming breath does any mortal truly live; by another principle all men live, upon which both these vital airs depend.
+
+[2.2.6] The Eternal Secret of Brahman After Death
+हन्त त इदं प्रवक्ष्यामि गुह्यं ब्रह्म सनातनम् । यथा च मरणं प्राप्य आत्मा भवति गौतम ॥ ६ ॥
+@en: 'Behold, I shall now declare unto you this eternal and secret Brahman, and also what becomes of the soul after meeting death, O Gautama!'
+
+[2.2.7] Rebirth According to Karma and Knowledge
+योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः । स्थाणुमन्येऽनुसंयन्ति यथाकर्म यथाश्रुतम् ॥ ७ ॥
+@en: Some souls enter wombs to acquire new organic bodies; others pass into stationary plants or trees—according to their deeds (karma) and according to their knowledge and inner inclinations.
+
+[2.2.8] The Wakeful Purusha in Deep Sleep: That Is Brahman
+य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः । तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते । तस्मिँल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ ८ ॥
+@en: That Purusha who stays awake while all sleep, fashioning desire after desire—That indeed is pure Light, That is Brahman, That alone is called the Immortal. In It all the worlds are established, and none can go beyond It. This indeed is That!
+
+[2.2.9] Like Fire Assuming Shapes, the Inner Self Remains One
+अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव । एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ ९ ॥
+@en: Just as fire, having entered the world as one single element, assumes diverse forms corresponding to every object it burns, so the one Inner Self of all creatures assumes varied forms according to each container, and yet exists beyond all forms.
+
+[2.2.10] Like Air Pervading All, the Inner Self Remains One
+वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव । एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ १० ॥
+@en: Just as air, having entered the world as one, takes on different shapes in diverse vessels, so the one Inner Self of all creatures takes on diverse forms according to each creature, and yet remains transcendent outside.
+
+[2.2.11] Like the Sun Untouched by Eye Defects: The Self Is Untainted
+सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः । एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः ॥ ११ ॥
+@en: Just as the sun, the eye of all the world, is not contaminated by external visual impurities seen by the eye, so the one Inner Self of all beings is never tainted by the misery of the world, being beyond all duality.
+
+[2.2.12] The Sole Sovereign: Eternal Bliss Belongs to the Discerning
+एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम् ॥ १२ ॥
+@en: The One Sovereign Ruler, the Inner Self of all beings, who makes His one form manifold—those wise ones who behold Him situated within their own being, to them belongs everlasting joy, and to none others!
+
+[2.2.13] The Eternal of the Ephemeral, Consciousness of the Conscious
+नित्योऽनित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम् ॥ १३ ॥
+@en: The Eternal among the non-eternal, the Consciousness of all conscious entities, the One who fulfills the desires of the many—those wise ones who perceive Him lodged in their own self, to them belongs eternal peace, and to none others!
+
+[2.2.14] How Can One Know That Indescribable Bliss?
+तदेतदिति मन्यन्तेऽनिर्देश्यं परमं सुखम् । कथं नु तद्विजानीयां किमु भाति विभाति वा ॥ १४ ॥
+@en: They perceive That as 'This is That'—the indescribable, supreme bliss! How then may I comprehend It? Does It shine of Itself, or does It reflect light?
+
+[2.2.15] Na Tatra Sūryo Bhāti: By His Light All Things Shine
+न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ १५ ॥
+@en: There the sun shines not, nor the moon and stars; nor do these flashes of lightning shine, much less this earthly fire! Everything shines only after that shining Reality; through Its effulgence alone all this is illumined!
+
+इति द्वितीयोऽध्यायः, द्वितीया वल्ली — एकादशद्वारं पुरम्, सर्वभूतान्तरात्मा, न तत्र सूर्यो भाति समाप्तम् ॥ 5 ॥
+
+=== CHAPTER 6: Adhyāya 2, Vallī 3: The Tree of Eternity, Yoga & Supreme Liberation ===
+## द्वितीयोऽध्यायः, तृतीया वल्ली — ऊर्ध्वमूलोऽश्वत्थः, योगविधिः, हृदयग्रन्थिभेदः
+
+[2.3.1] The Eternal Tree with Roots Above and Branches Below
+ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः । तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते । तस्मिँल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ १ ॥
+@en: Rooted above with branches pointing downward is this primeval sacred fig tree (Aśvattha). That root indeed is pure, That is Brahman, That alone is proclaimed immortal. In It all the worlds are sheltered, and beyond It none can pass. This indeed is That!
+
+[2.3.2] The Whole Universe Trembles in Prāṇa
+यदिदं किञ्च जगत्सर्वं प्राण एजति निःसृतम् । महद्भयं वज्रमुद्यतं य एतद्विदुरमृतास्ते भवन्ति ॥ २ ॥
+@en: This entire universe, emerged from Brahman, vibrates in the vital life-breath. It is a great awe-inspiring power, like an uplifted thunderbolt. Those who know this become immortal!
+
+[2.3.3] Through Awe of Him Fire Burns, Sun Shines, Death Runs
+भयादस्याग्निस्तपति भयात्तपति सूर्यः । भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः ॥ ३ ॥
+@en: From fear of Him fire burns; from fear of Him the sun shines; from fear of Him Indra, Vāyu, and Death as the fifth rush swiftly on their courses.
+
+[2.3.4] Realization Before the Dissolution of the Body
+इह चेदशकद्बोद्धुं प्राक्शरीरस्य विस्रसः । ततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥ ४ ॥
+@en: If one is able to realize Him here in this life before the fall of the body, he is freed; if not, one is conditioned to take new embodiment among the created worlds.
+
+[2.3.5] Vision of Brahman in the Self, Pitṛloka, and Brahmaloka
+यथाऽऽदर्शे तथाऽऽत्मनि यथा स्वप्ने तथा पितृलोके । यथाऽप्सु परीव ददृशे तथा गन्धर्वलोके छायातपयोरिव ब्रह्मलोके ॥ ५ ॥
+@en: As in a clear mirror, so the Self is seen distinctly within one's own purified intellect; as in a dream, so in the world of the ancestors; as in water's surface, so in the Gandharva realm; but as distinctly as light and shadow, so in the world of Brahmā (Brahmaloka).
+
+[2.3.6] The Senses Arise and Set, the Self Is Untouched
+इन्द्रियाणां पृथग्भावमुदयास्तमयौ च यत् । पृथगुत्पद्यमानानां मत्वा धीरो न शोचति ॥ ६ ॥
+@en: Knowing the distinct nature of the senses which originate separately, and their rising and setting states as distinct from the Self, the wise man grieves no more.
+
+[2.3.7] The Ascending Hierarchy of Perception
+इन्द्रियेभ्यः परं मनो मनसः सत्त्वमुत्तमम् । सत्त्वादधि महानात्मा महतोऽव्यक्तमुत्तमम् ॥ ७ ॥
+@en: Higher than the senses is the mind; higher than the mind is the intellect (sattva); higher than the intellect is the Great Cosmic Self (Mahat); higher than the Great Self is the Unmanifest (Avyakta).
+
+[2.3.8] The All-Pervading, Attributeless Purusha
+अव्यक्तात्तु परः पुरुषो व्यापकोऽलिङ्ग एव च । यं ज्ञात्वा मुच्यते जन्तुरमृतत्वं च गच्छति ॥ ८ ॥
+@en: Beyond the Unmanifest is the Purusha, all-pervading and devoid of any distinctive marks (aliṅga). Knowing Him, the mortal being is freed and attains immortality.
+
+[2.3.9] Not Seen by the Physical Eyes, Grasped in the Heart
+न सन्दृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् । हृदा मनीषा मनसाऽभिक्लृप्तो य एतद्विदुरमृतास्ते भवन्ति ॥ ९ ॥
+@en: His form stands not within the field of physical sight; none beholds Him with the eye. He is intuited by the heart, by refined intellect, by concentrated meditation. Those who know this become immortal.
+
+[2.3.10] The Supreme State: The Stillness of Senses and Mind
+यदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह । बुद्धिश्च न विचेष्टते तामाहुः परमां गतिम् ॥ १० ॥
+@en: When the five organs of sensory knowledge come to rest together with the mind, and the intellect itself stirs no more—that they call the supreme state!
+
+[2.3.11] Definition of Yoga: The Firm Restraint of the Senses
+तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम् । अप्रमत्तस्तदा भवति योगो हि प्रभवाप्ययौ ॥ ११ ॥
+@en: This steady mastery and holding back of the senses is considered Yoga. One must then be vigilant and unswerving, for Yoga is subject to arising and fading away.
+
+[2.3.12] The Affirmation of Being: Asti ('It Is!')
+नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा । अस्तीति ब्रुवतोऽन्यत्र कथं तदुपलभ्यते ॥ १२ ॥
+@en: Not by speech, not by mind, not by the eye can It be reached. How can It be comprehended otherwise than by him who affirms: 'It is!' (Asti)?
+
+[2.3.13] First Known as Existing, Then in Its Real Essence
+अस्तीत्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः । अस्तीत्येवोपलब्धस्य तत्त्वभावः प्रसीदति ॥ १३ ॥
+@en: The Self must be grasped first simply as 'He is,' and then in His essential transcendent reality. When one has grasped Him as 'He is,' His true transcendent essence shines forth.
+
+[2.3.14] When All Heart Desires Fall Away, Mortal Becomes Immortal
+यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः । अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥ १४ ॥
+@en: When all desires clinging to the heart fall completely away, then the mortal becomes immortal; here in this very life he attains Brahman!
+
+[2.3.15] Severing the Knots of the Heart (Hṛdayasya Granthayaḥ)
+यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः । अथ मर्त्योऽमृतो भवत्येतावद्धयनुशासनम् ॥ १५ ॥
+@en: When all the knots of the heart are severed here on earth, then mortal man becomes immortal! Thus far reaches the sacred instruction of all the scriptures.
+
+[2.3.16] The Hundred and One Nādīs and the Suṣumṇā
+शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका । तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति ॥ १६ ॥
+@en: A hundred and one are the subtle channels (nāḍīs) of the heart; of these, one (Suṣumṇā) passes upward to the crown of the head. Ascending through it at the time of departure, one goes to immortality; all other passages lead to rebirth in various directions.
+
+[2.3.17] Extracting the Inner Self Like Pith from a Reed
+अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये सन्निविष्टः । तं स्वाच्छरीरात्प्रवृहेन्मुञ्जादिवेषीकां धैर्येण । तं विद्याच्छुक्रममृतं तं विद्याच्छुक्रममृतमिति ॥ १७ ॥
+@en: The Purusha, of thumb-sized dimension, the inner Self, dwells ever in the hearts of men. One should patiently and firmly extract Him from one's own body, like a core stalk from a reed of Muñja grass! Know Him to be pure Light and immortal; yea, know Him to be pure and immortal!
+
+[2.3.18] Naciketas Attains Brahman; So Too Shall Any Who Realize the Self
+मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा विद्यामेतां योगविधिं च कृत्स्नम् । ब्रह्मप्राप्तो विरजोऽभूद्विमृत्युरन्योऽप्येवं यो विदध्यात्ममेव ॥ १८ ॥
+@en: Naciketas, having received this wisdom imparted by Death, and the complete method of Yoga, attained Brahman and became free from all stain of passion and free from death. So also will anyone else who thus realizes the inner Self!
+
+इति द्वितीयोऽध्यायः, तृतीया वल्ली — ऊर्ध्वमूलोऽश्वत्थः, योगविधिः, हृदयग्रन्थिभेदः समाप्तम् ॥ 6 ॥

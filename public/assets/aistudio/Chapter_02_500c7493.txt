@@ -1,0 +1,15616 @@
+============================================================
+BhG 2.1 | https://www.bhagavadgita.eu/en/?p=727
+============================================================
+BhG 2.1
+saṃjaya
+uvāca
+taṃ tathā kṛpay
+āviṣṭam aśru-pūrṇākulekṣaṇam
+viṣīdantam idaṃ vākyam
+uvāca
+madhusūdanaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+saṁjaya
+(Saṁjaya)
+uvāca
+(he spoke)
+:
+tathā
+(so)
+madhu-sūdanaḥ
+(slayer of Madhu)
+tam
+(to him)
+kṛpayā
+(with pity)
+āviṣṭam
+(filled)
+viṣīdantam
+(to the grieving one)
+aśru-pūrṇa-akula-ikṣaṇam
+(to one whose eyes are perturbed and full of tears)
+idam
+(this)
+vākyam
+(word)
+uvāca
+(he spoke)
+.
+grammar
+saṁjayaḥ
+–
+sam-jaya
+1n.1
+m.
+–
+conquest, complete victory, Saṁjaya
+(from:
+sam-
+√
+ji
+– to conquer);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+tam
+–
+tat
+sn.
+2n.1
+m.
+–
+to him
+;
+tathā
+–
+av.
+–
+in that manner, so, in like manner
+;
+kṛpayā
+–
+kṛpā
+3n.1
+f.
+–
+with grief, pity, compassion, tenderness
+(from:
+√
+kṛp
+– to lament, to pity, to long for);
+āviṣṭam
+āviṣṭa
+(
+ā-
+√
+viś
+– to approach, to enter)
+PP
+2n.1
+m.
+–
+filled
+;
+aśru-pūrṇākulekṣaṇam
+–
+aśru-pūrṇa-ākula-īkṣaṇa
+2n.1
+m.
+;
+BV
+:
+yasyāśrubhiḥ pūrṇa ākula īkṣaṇe stas tam
+–
+to one whose eyes are perturbed and full of tears
+(from:
+aśru
+– a tear;
+√
+pṝ
+–
+to fill, to nourish,
+pūrṇa
+– full;
+ākula
+– confused, perturbed;
+√
+īkṣ
+–
+to see,
+īkṣaṇa
+– a look, sight, eye);
+viṣīdantam
+–
+viṣīdant
+(
+vi-
+√
+sad
+– to grieve, to be dejected)
+PPr
+2n.1
+m.
+–
+to the grieving one
+;
+idam
+–
+idam
+sn.
+2n.1
+n.
+–
+this
+;
+vākyam
+–
+vākya
+2n.1
+n.
+–
+the speech, word
+(from:
+√
+vac
+– to speak);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+madhu-sūdana
+–
+madhu-sūdana
+8n.1
+m.
+–
+slayer of Madhu
+(from:
+madhu
+– sweet, name of a demon;
+√
+sūd
+– to put in order, to kill,
+sūdana
+– killing, destroying);
+textual variants
+aśru-pūrṇākulekṣaṇaṃ → aśru-pūrṇa-mukhekṣaṇaṃ
+(to ne with eyes and face full of tears);
+viṣīdantam → sīdamānam
+(to one sunk into grief);
+
+============================================================
+BhG 2.2 | https://www.bhagavadgita.eu/en/?p=725
+============================================================
+BhG 2.2
+śrī-bhagavān
+uvāca
+kutas
+tvā kaśmalam idaṃ
+viṣame
+samupasthitam
+anārya-juṣṭam asvargyam akīrti-karam
+arjuna
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+śrī-bhagavān
+(the glorious Lord)
+uvāca
+(he spoke)
+:
+he arjuna
+(O Arjuna!)
+,
+viṣame
+(in danger)
+idaṁ
+(this)
+anārya-juṣṭam
+(not befitting the noble ones)
+asvargyam
+(not leading to heaven)
+akīrti-karam
+(causing infamy)
+kaśmalam
+(impurity)
+kutaḥ
+(how?)
+tvā
+(to you)
+samupasthitam
+(has come)
+.
+grammar
+śrī-bhagavān
+–
+śrī-bhagavant
+1n.1
+m.
+;
+TP
+:
+śriyā yukto bhagavān iti
+–
+the Lord  united with majesty
+(from:
+śrī –
+lustre, majesty, fortune;
+√
+bhaj
+– to share, to love, to rejoice, to worship,
+bhaga
+– a share, good fortune, opulence;
+-mant / -vant
+– suffix denoting one who possesses,
+bhagavant
+– who possesses opulence);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+kutaḥ
+–
+av.
+–
+from where, how?
+(from:
+kim
+– what? indeclinable ablative with an ending
+-tas
+)
+tvā
+–
+yuṣmat
+sn.
+2n.1
+–
+to you
+(shortened form of:
+tvām
+);
+kaśmalam
+–
+kaśmala
+1n.1
+n.
+–
+impurity, weakness, despair
+;
+idam
+–
+idam
+sn.
+1n.1
+n.
+–
+this
+;
+viṣame
+–
+viṣama
+7n.1
+n.
+–
+in
+critical situation, in danger
+(from:
+vi-sama
+– not the same);
+samupasthitam
+–
+sam-upa-sthita
+(from:
+upa-
+√
+sthā
+– to stand near)
+PP
+1n.1
+n.
+–
+that approached and stood near, attained
+;
+anārya-juṣṭam
+–
+an-ārya-juṣṭa
+1n.1
+n.
+;
+TP
+:
+anāryair juṣṭam iti
+–
+not befitting the noble ones
+(from:
+ā-
+√
+ṛ
+– to go up,
+ārya
+– noble;
+√
+juṣ
+– to favour, to like, to rejoice,
+PP
+juṣṭa
+– liked)
+asvargyam
+–
+a-svargya
+1n.1
+n.
+–
+not leading to heaven
+(from:
+√
+sūr
+– to hurt, to be firm,
+sūra
+– the sun, a wise man,
+svar
+– heaven,
+svar-ga
+– leading to heaven, heaven,
+svar-gya
+– heavenly, leading to heaven);
+akīrti-karam
+–
+a-kīrti-kara
+1n.1
+n.
+;
+TP
+:
+akīrtiṁ karam iti
+–
+causing infamy
+(from:
+√
+kīrt
+– to praise, to glorify,
+kīrti
+– fame;
+√
+kṛ
+– to do,
+kara
+– a a doer, cause);
+arjuna
+–
+arjuna
+8n.1
+m.
+–
+white, clear, Arjuna
+;
+textual variants
+tvā →tvāṃ
+(to you);
+
+============================================================
+BhG 2.3 | https://www.bhagavadgita.eu/en/?p=723
+============================================================
+BhG 2.3
+klaibyaṃ
+mā sma
+gamaḥ
+pārtha naitat tvayy
+upapadyate
+kṣudraṃ hṛdaya-daurbalyaṃ
+tyaktvottiṣṭha
+paraṃtapa
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+he parantapa
+(O scorcher of enemies!)
+,
+klaibyam
+(into weakness)
+mā sma gamaḥ
+(do not go)
+,
+tvayi
+(for you)
+etat
+(this)
+na upapadyate
+(it does not befit)
+.
+kṣudram
+(mean)
+hṛdaya-daurbalyam
+(weakness of heart)
+tyaktvā
+(after abandoning)
+uttiṣṭha
+(stand up)
+.
+grammar
+klaibyam
+–
+klaibya
+2n.1
+n.
+–
+weakness, impotence, cowardice
+(from:
+√
+klīb
+– to be impotent, to be timorous,
+klība
+– impotent, timorous);
+mā sma
+–
+av.
+–
+not!
+(very strong negation with the intensifying particle:
+sma
+; mostly used with aorist deprived of  prefix ‘
+a-
+’ making the imperative –
+do not go!
+);
+[
+a
+]
+gamaḥ
+–
+√
+gam
+(to go)
+Aor.
+P
+2v.1
+agamaḥ
+–
+you went
+; used with particle
+mā
+loses prefix ‘
+a-
+’ and makes the imperative:
+do not go
+!
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+na
+–
+av.
+–
+not
+;
+etat
+–
+etat
+sn.
+1n.1
+n.
+–
+this
+;
+tvayi
+–
+yuṣmat
+sn.
+7n.1
+m.
+–
+in you
+;
+upapadyate
+–
+upa-
+√
+pad
+(to approach, to exist, to be suitable, to attain)
+Praes.
+Ā
+1v.1
+–
+it befits
+(requires locative);
+kṣudram
+kṣudra
+2n.1
+n.
+–
+tiny, low, mean
+;
+hṛdaya-daurbalyam
+–
+hṛdaya-daurbalya
+1n.1
+n.
+;
+TP
+:
+hṛdayasya daurbalyam iti –
+weakness of heart
+(from:
+hṛdaya / hṛd
+– heart;
+dur-bala
+– of little strength);
+tyaktvā
+–
+√
+tyaj
+(to abandon, to give up)
+absol.
+–
+after abandoning
+;
+uttiṣṭha
+–
+ut-
+√
+sthā
+(to stand up)
+Imperat.
+P
+2v.1
+–
+stand up
+;
+paraṁtapa
+–
+param-tapa
+8n.1
+m.
+;
+yaḥ parān tāpayati saḥ
+–
+one who torments enemies
+(from:
+para
+– another, strange;
+√
+tap
+– to scorch,
+tapas
+– heat, austerity);
+textual variants
+klaibyaṃ mā sma gamaḥ → mā klaibyaṃ gaccha kaunteya
+(O son of Kuntī, do not go into weakness);
+
+============================================================
+BhG 2.4 | https://www.bhagavadgita.eu/en/?p=721
+============================================================
+BhG 2.4
+arjuna
+uvāca
+kathaṃ
+bhīṣmam
+ahaṃ
+saṃkhye
+droṇaṃ
+ca madhusūdana
+iṣubhiḥ
+pratiyotsyāmi
+pūjārhāv
+arisūdana
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+arjunaḥ
+(Arjuna)
+uvāca
+(he spoke)
+:
+he ari-sūdana
+(O slayer of enemies!)
+,
+he madhu-sūdana
+(O slayer of Madhu!)
+,
+saṁkhye
+(in battle)
+aham
+(I)
+pūjārhau
+(two worthy of worship)
+bhīṣmam
+(Bhīṣma)
+droṇam ca
+(and Droṇa)
+katham
+(how?)
+iṣubhiḥ
+(with arrows)
+pratiyotsyāmi
+(I will fight against)
+.
+grammar
+arjunaḥ
+–
+arjuna
+1n.1
+m.
+–
+white, clear, Arjuna
+;
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+katham
+–
+av.
+–
+how?, in what manner?, w jaki sposób?
+bhīṣmam
+–
+bhīṣma
+2n.1
+m.
+–
+frightful, Bhīṣma
+(from:
+√
+bhī
+– to scare);
+aham
+–
+asmat
+sn.
+1n.1
+–
+I
+;
+saṁkhye
+–
+saṁkhya
+7n.1
+n.
+–
+in battle
+(from:
+sam-
+√
+khyā
+– to count,
+saṁkhya
+– counting, conflict);
+droṇam
+–
+droṇa
+2n.1
+m.
+–
+cloud full of rain, tree, Droṇa
+;
+ca
+–
+av.
+–
+and
+;
+madhu-sūdana
+–
+madhu-sūdana
+8n.1
+m.
+–
+O slayer of Madhu
+(from:
+madhu
+– sweet, name of a demon;
+√
+sūd
+– to put in order, to kill,
+sūdana
+– killing, destroying);
+iṣubhiḥ
+–
+iṣu
+3n.3
+m.
+–
+with arrows
+;
+pratiyotsyāmi
+–
+prati-
+√
+yudh
+(to fight against)
+Fut.
+P
+3v.1
+–
+I will fight against
+;
+pūjārhau
+–
+pūjā-arha
+2n.2
+m.
+;
+TP
+:
+pūjāyām arhāv iti
+–
+two worthy of worship
+(from:
+√
+pūj
+– to honour, to worship,
+pūjā
+–
+ritual of worship;
+√
+arh
+– to deserve, to be able to,
+arha
+– deserving, worthy);
+ari-sūdana
+–
+ari-sūdana
+8n.1
+m.
+;
+TP
+:
+arīṇām sūdana iti
+–
+the
+slayer of enemies
+(from:
+√
+rā
+–
+to give, to surrender,
+a-ri
+– hostile;
+√
+sūd
+– to put in order, to kill,
+sūdana
+– killing, destroying);
+
+============================================================
+BhG 2.5 | https://www.bhagavadgita.eu/en/?p=718
+============================================================
+BhG 2.5
+gurūn
+ahatvā
+hi
+mahānubhāvāñ
+śreyo
+bhoktuṃ
+bhaikṣam
+apīha loke
+hatv
+ā
+rtha-kāmāṃs
+tu
+gurūn
+ihaiva
+bhuñjīya
+bhogān rudhira-pradigdhān
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+mahānubhāvān
+(those who have great experience)
+gurūn
+(masters)
+ahatvā hi
+(after ot killing indeed)
+,
+iha loke
+(in this world)
+bhaikṣam api
+(even obtained from begging)
+bhoktum
+(to eat)
+śreyaḥ
+(better)
+.
+tu
+(but)
+artha-kāmān
+(those who desire benefits)
+gurūn
+(masters)
+hatvā
+(after killing)
+,
+iha eva
+(here certainly)
+rudhira-pradigdhān
+(stained with blood)
+bhogān
+(luxuries)
+bhuñjīya
+(I would enjoy)
+.
+grammar
+gurūn
+–
+guru
+2n.3
+m.
+–
+heavy ones, masters, preceptors
+;
+a-hatvā
+–
+√
+han
+(to kill, to strike, to beat)
+absol.
+–
+after not killing
+;
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+mahānubhāvān
+–
+mahā-anubhāva
+2n.3
+m.
+;
+BV
+:
+yeṣāṁ mahān anubhāvaḥ santi tān
+–
+those who have great experience
+(from:
+√
+mah
+– to magnify,
+mahant
+– great;
+anu-
+√
+bhū
+– to experience, to understand,
+anubhāva
+– experience, understanding);
+śreyaḥ
+–
+av.
+–
+better
+(from:
+śreyas
+– better, higher, perfect, the auspiciousness, the welfare; comparative of:
+śrī – śreyas, śreṣṭha
+; can be followed by
+inf.
+)
+bhoktum
+–
+√
+bhuj
+(to eat, to enjoy)
+inf.
+–
+to eat
+;
+bhaikṣam
+–
+bhaikṣa
+2n.1
+n.
+–
+obtained from begging
+(from:
+√
+bhikṣ –
+to beg,
+bhikṣā
+–
+begging);
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+iha
+–
+av.
+–
+here
+(often meaning: in this world);
+loke
+–
+loka
+7n.1
+m.
+–
+in the world
+;
+hatvā
+–
+√
+han
+(to kill, to strike, to beat)
+absol.
+–
+after killing
+;
+artha-kāmān
+–
+artha-kāma
+2n.3
+m.
+;
+BV
+:
+yeṣām arthānāṁ kāmo ‘sti tān –
+those who desire benefits
+(from:
+√
+arth
+– to strive to obtain, to desire, to request,
+artha
+– purpose, advantage, concern, object, wealth, use;
+√
+kam
+– to wish, to love, to long for,
+kāma
+– wish, desire, pleasure); or
+artha-kāmātmakān bhogān
+–
+luxuries, whose nature is desire of wealth
+;
+tu
+–
+av.
+–
+but, then, or, and
+;
+gurūn
+–
+guru
+2n.3
+m.
+–
+heavy ones, masters, preceptors
+;
+iha
+–
+av.
+–
+here
+(often meaning: in this world);
+eva
+–
+av.
+–
+certainly, just, merely
+;
+bhuñjīya
+–
+√
+bhuj
+(to eat, to enjoy)
+Pot.
+Ā
+3v.1
+–
+I would enjoy
+;
+bhogān
+–
+bhoga
+2n.3
+m.
+–
+luxuries, food, wealth
+(from:
+√
+bhuj
+– to eat, to enjoy);
+rudhira-pradigdhān
+–
+rudhira-pradigdha
+2n.3
+m.
+;
+TP
+:
+rudhireṇa pradigdhān iti
+–
+which are
+stained with blood
+(from:
+rudhira
+– blood, red;
+pra-
+√
+dih
+– to smear,
+PP
+pradigdha
+– smeared, stained);
+textual variants
+śreyo bhoktuṁ → śreyaś cartuṁ / śreyas karaṁ / śreyo bhuktaṁ
+(better to practice / better acting / better food);
+bhaikṣam → bhaikṣyam
+(that which is to be begged);
+hatvārtha-kāmāṁs tu → hatvārtha-kāmāṁś ca / hatvārtha-kāmyāṁs tu
+(and after killing those desiring wealth / but after destroying the desired wealth);
+hatvārtha-kāmāṁs tu gurūn ihaiva → na tvārtha-kāmaṁs tu gurūn nihatya
+(after not killing the masters  desiring wealth);
+bhuñjīya → bhuṁjīta
+(he would enjoy);
+rudhira-pradigdhān → rudhira-pradagdhān
+(destroyed by blood);
+
+============================================================
+BhG 2.6 | https://www.bhagavadgita.eu/en/?p=716
+============================================================
+BhG 2.6
+na c
+aitad
+vidmaḥ
+kataran
+no
+garīyo
+yad vā
+jayema
+yadi vā
+no
+jayeyuḥ
+yān
+eva
+hatvā
+na
+jijīviṣāmas
+te
+‘
+vasthitāḥ
+pramukhe
+dhārtarāṣṭrāḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yad vā
+(if)
+[
+vayam
+]
+(we)
+jayema
+(we should conquer)
+,
+yadi vā
+(or if)
+[
+ete
+]
+(they)
+naḥ
+(us)
+jayeyuḥ
+(they should conquer)
+,
+naḥ
+(for us)
+katarat
+(which of the two)
+garīyaḥ
+(better)
+[
+asti
+]
+(is)
+,
+etat ca
+(and this)
+na vidmaḥ
+(we do not know)
+.
+yān eva
+(certainly those whom)
+hatvā
+(after killing)
+,
+[
+vayam
+]
+(we)
+na jijīviṣāmaḥ
+(we will not desire to live)
+,
+te eva
+(just they)
+dhārtarāṭrāḥ
+(the sons of Dhṛtarāṣṭra)
+pramukhe
+(in front of)
+avasthitāḥ
+(they are arrayed)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+etat
+–
+etat
+sn.
+2n.1
+n.
+–
+this
+;
+vidmaḥ
+–
+√
+vid
+(to know, to understand)
+Praes.
+P
+3v.3
+–
+we know
+;
+katarat
+–
+katarat
+sn.
+2n.1
+n.
+–
+which of the two
+;
+naḥ
+–
+asmat
+sn.
+6n.3
+–
+for us
+(shortened form of:
+asmākam
+);
+garīyaḥ
+–
+garīyas
+2n.1
+n.
+–
+heavier, better
+(comparative of:
+guru
+–
+garīyas
+,
+gariṣṭha
+);
+yat vā
+–
+av.
+–
+however, or
+(from:
+yat
+– which, correlative of
+tat
+;
+vā
+– or, on the other hand, optionally);
+jayema
+–
+√
+ji
+(to conquer)
+Pot.
+P
+3v.3
+–
+we should conquer
+;
+yadi vā
+–
+av.
+–
+this or that
+(from:
+yadi
+– if, correlative of
+tarhi
+;
+vā
+– or, on the other hand, optionally);
+naḥ
+–
+asmat
+sn.
+2n.3
+–
+us
+(shortened form of:
+asmān
+);
+jayeyuḥ
+–
+√
+ji
+(to conquer)
+Pot.
+P
+1v.3
+–
+they should conquer
+;
+yān
+–
+yat
+sn.
+2n.3
+m.
+–
+those whom
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+hatvā
+–
+√
+han
+(to kill, to strike, to beat)
+absol.
+–
+after killing
+;
+na
+–
+av.
+–
+not
+;
+jijīviṣāmaḥ
+–
+√
+jīv
+(to live)
+Praes.
+des.
+P
+3v.3
+–
+we desiring to live
+(
+jīvitum icchāmaḥ
+– we desire to live);
+te
+–
+tat
+sn.
+1n.3
+m.
+–
+they
+;
+avasthitāḥ
+–
+ava-sthita
+(
+ava-
+√
+sthā
+– to stand)
+PP
+1n.3
+m.
+–
+they are arrayed
+;
+pramukhe
+–
+pra-mukha
+7n.1
+n.
+–
+in front of, facing
+(from:
+mukha
+– face);
+dhārtarāṣṭrāḥ
+–
+dhārtarāṣṭra
+1n.3
+m.
+–
+the sons of Dhṛtarāṣṭra
+(from:
+dhṛta-rāṣṭra
+– by whom the kingdom is held, from:
+√
+dhṛ
+– to hold,
+PP
+dhṛta
+– held;
+rāṣṭra –
+kingdom);
+textual variants
+na caitad vidmaḥ → naitad vidmaḥ / naitad viduḥ
+(this we do not know / this they do not know);
+te ‚vasthitāḥ → te naḥ sthitāḥ / tenāsthitāḥ
+(they standing in front of us / therefore standing);
+pramukhe dhārtarāṣṭrāḥ → praty-anīkeṣu yodhāḥ
+(warriors int he opposite ranks);
+
+============================================================
+BhG 2.7 | https://www.bhagavadgita.eu/en/?p=714
+============================================================
+BhG 2.7
+kārpaṇya-doṣopahata-svabhāvaḥ
+pṛcchāmi
+tvā
+dharma-saṃmūḍha-cetāḥ
+yac chreyaḥ
+syān
+niścitaṃ
+brūhi
+tan
+me
+śiṣyas
+te
+‘
+haṃ
+śādhi
+māṃ
+tvāṃ
+prapannam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+kārpaṇya-doṣopahata-svabhāvaḥ
+(one whose nature is afflicted with miserly weakness)
+dharma-saṁmūḍha-cetāḥ
+(one whose mind is bewildered with regard to the duty)
+[
+tādṛśaḥ aham
+]
+(this kind of me)
+tvā
+(you)
+pṛcchāmi
+(I ask)
+.
+yat
+(that which)
+niścitam
+(certainly)
+śreyaḥ
+(the best)
+syāt
+(it would be)
+,
+tat
+(this)
+me
+(to me)
+brūhi
+(speak)
+.
+aham
+(I)
+te
+(your)
+śiṣyaḥ
+(disciple)
+,
+[
+ataḥ
+]
+(therefore)
+mām
+(me)
+tvām
+(to you)
+prapannam
+(surrendered)
+śādhi
+(instruct)
+.
+grammar
+kārpaṇya-doṣopahata-svabhāvaḥ
+–
+kārpaṇya-doṣa-upahata-svabhāva
+1n.1
+m.
+;
+BV
+:
+yasya kārpaṇyasya doṣenopahataḥ svabhāvo ‘sti saḥ
+–
+one whose nature is afflicted with miserly weakness
+(from:
+√
+kṛp
+– to lament, to pity, to long for;
+kṛpā
+– grief, pity, compassion, tenderness,
+kṛpaṇa
+– pitiable, miserable, poor,
+kārpaṇya
+– weakness, poorness, compassion;
+√
+duṣ
+– to become bad, to be defiled, to perish,
+doṣa
+– evil, fault, guilt;
+upa-
+√
+han
+– to strike, to beat, to afflict,
+PP
+upahata
+– afflicted;
+sva
+– own;
+bhāva
+– being, state, nature,
+sva-bhāva
+– own nature, natural state);
+pṛcchāmi
+–
+√
+prach
+(to ask)
+Praes.
+P
+3v.1
+–
+I ask
+;
+tvā
+–
+yuṣmat
+sn.
+2n.1
+m.
+–
+you
+(shortened form of:
+tvām
+);
+dharma-saṁmūḍha-cetāḥ
+–
+dharma-saṁmūḍha-cetas
+1n.1
+m.
+;
+BV
+:
+yasya dharme sammūḍhaṁ ceto ‘sti saḥ
+–
+one whose mind is bewildered with regard to the duty
+(from:
+√
+dhṛ
+–
+to hold;
+sam-
+√
+muh
+– to become confused, bewildered, stupefied,
+PP
+sammūḍha
+– to be bewildered;
+√
+cit
+– to perceive, to think;
+cetas
+– mind, thought, heart, consciousness);
+yat
+–
+yat
+sn.
+1n.1
+n.
+–
+that
+which
+;
+śreyaḥ
+–
+śreyas
+1n.1
+n.
+–
+better, higher, perfect, the auspiciousness, the welfare
+(comparative of:
+śrī – śreyas, śreṣṭha
+);
+syāt
+–
+√
+as
+(to be)
+Pot.
+P
+1v.1
+–
+it would be
+;
+niścitam
+–
+niścita
+(
+nir-
+√
+ci
+– to ascertain, to resolve)
+PP
+1n.1
+n.
+–
+ascertained, settled
+, or
+av.
+–
+certainly, decidedly, positively
+;
+brūhi
+–
+√
+brū
+(to speak)
+Imperat.
+P
+2v.1
+–
+speak
+;
+tan
+–
+tat
+sn.
+2n.1
+m.
+–
+this
+;
+me
+–
+asmat
+sn.
+4n.1
+–
+to me
+(shortened form of:
+mahyam
+);
+śiṣyaḥ
+–
+śiṣya
+(
+√
+śās
+– to instruct)
+PF
+1n.1
+m.
+–
+disciple
+;
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+aham
+–
+asmat
+sn.
+1n.1
+–
+I
+;
+śādhi
+–
+√
+śās
+(to instruct)
+Imperat.
+P
+2v.1
+–
+instruct
+;
+mām
+–
+asmat
+sn.
+2n.1
+–
+me
+;
+tvām
+–
+yuṣmat
+sn.
+2n.1
+–
+you
+;
+prapannam
+–
+prapanna
+(
+pra-
+√
+pat
+– to fall down, to surrender)
+PP
+2n.1
+m.
+–
+surrendered, poor
+;
+textual variants
+tvā → tvaṃ
+(you);
+tvāṃ → tvaṃ
+(you);
+
+============================================================
+BhG 2.8 | https://www.bhagavadgita.eu/en/?p=711
+============================================================
+BhG 2.8
+na hi
+prapaśyāmi
+mam
+āpanudyād
+yac
+chokam ucchoṣaṇam
+indriyāṇām
+avāpya
+bhūmāv
+asapatnam ṛddhaṃ rājyaṃ
+surāṇām api c
+ādhipatyam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+bhūmau
+(on earth)
+asapatnam
+(unrivaled)
+ṛddham
+(prosperous)
+rājyam
+(kingdom)
+[
+avāpya
+]
+(after obtaining)
+,
+surāṇām ca
+(and of the divinities)
+ādhipatyam
+(supremacy)
+avāpya api
+(even after obtaining)
+,
+yat
+(that which)
+indriyāṇām
+(of the senses)
+ucchoṣaṇam
+(which is drying up)
+mama
+(my)
+śokam
+(grief)
+apanudyāt
+(it would remove)
+,
+[
+tat
+]
+(this)
+aham
+(I)
+na hi prapaśyāmi
+(just I do not see)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+prapaśyāmi
+–
+pra-
+√
+dṛś
+(to see clearly)
+Praes.
+P
+3v.1
+–
+I see
+;
+mama
+–
+asmat
+sn.
+6n.1
+–
+my
+;
+apanudyāt
+–
+apa-
+√
+nud
+(to remove)
+Pot.
+P
+1v.1
+–
+it would remove
+;
+yat
+–
+yat
+sn.
+1n.1
+m.
+–
+that which
+(correlative of:
+tat
+);
+śokam
+–
+śoka
+2n.1
+m.
+–
+sorrow, heat
+(from:
+√
+śuc
+– to grieve,  to burn);
+ucchoṣaṇam
+–
+ucchoṣaṇa
+2n.1
+m.
+–
+which is drying up
+(from:
+ut-
+√
+śuṣ
+– to dry up):
+indriyāṇām
+–
+indriya
+6n.3
+n.
+–
+of the
+senses
+(from:
+√
+ind
+– to be powerful);
+avāpya
+–
+ava-
+√
+āp
+(to obtain)
+absol.
+–
+after obtaining
+;
+bhūmau
+–
+bhūmi
+7n.1
+f.
+–
+on earth
+;
+asapatnam
+–
+a-sa-patna
+2n.1
+n.
+–
+unrivaled
+(from:
+sa-patna
+– rival;
+sa-patnī
+– co-wife);
+ṛddham
+–
+ṛddha
+(
+√
+ṛdh
+– to grow)
+PP
+2n.1
+n.
+–
+grown, prosperous, thriving
+;
+rājyam
+–
+rājya
+(
+√
+rāj
+– to reign)
+PF
+2n.1
+n.
+–
+kingdom, power
+;
+surāṇām
+–
+sura
+6n.3
+m.
+–
+of the gods, divinities
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+ca
+–
+av.
+–
+and
+;
+ādhipatyam
+–
+ādhi-patya
+2n.1
+n.
+–
+rule, supremacy
+(from:
+adhi-pati
+– ruler ober others);
+textual variants
+yat → yaḥ
+(that which);
+
+============================================================
+BhG 2.9 | https://www.bhagavadgita.eu/en/?p=709
+============================================================
+BhG 2.9
+saṃjaya
+uvāca
+evam
+uktvā
+hṛṣīkeśaṃ
+guḍākeśaḥ
+paraṃtapa
+na
+yotsya
+iti
+govindam
+uktvā
+tūṣṇīṃ
+babhūva
+ha
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+saṁjaya
+(Saṁjaya)
+uvāca
+(he spoke)
+:
+he
+paraṁtapaḥ
+(O scorcher of enemies!)
+,
+guḍākeśaḥ
+(Guḍākeśa)
+hṛṣīkeśam
+(to Hṛṣīkeśa)
+evam
+(thus)
+uktvā
+(after speaking)
+,
+[
+aham
+]
+(I)
+na yotsye iti
+(I will not fight)
+govindam
+(to Govinda)
+uktvā
+(after speaking)
+,
+tūṣṇīm babhūva ha
+(indeed he became silent)
+.
+grammar
+saṁjayaḥ
+–
+sam-jaya
+1n.1
+m.
+–
+conquest, complete victory, Saṁjaya
+(from:
+sam-
+√
+ji
+– to conquer);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+evam
+–
+av.
+–
+thus
+;
+uktvā
+–
+√
+vac
+(to speak)
+absol.
+–
+after speaking
+;
+hṛṣīkeśam
+–
+hṛṣīkeśa
+2n.1
+m.
+–
+to one with
+erect hair, to Hṛṣīkeśa
+(from:
+√
+hṛṣ
+– to be excited;
+hṛṣī
+– erect;
+keśa
+– hair) or
+TP
+:
+hṛṣīkāṇām / indriyāṇām īśa iti
+–
+to the
+lord of the senses
+(from:
+hṛṣīka
+– an organ of senses;
+√
+xīś
+– to own, to reign,
+īśa
+– ruler, lord);
+guḍākeśaḥ
+–
+guḍākeśa
+1n.1
+m.
+–
+one with thick hair, Guḍākeśa
+(from:
+guḍa
+– ball, molasses;
+keśa
+– hair) or
+TP
+:
+guḍākāyā īśa iti
+–
+lord of laziness
+(from:
+guḍākā
+– laziness, idleness, sleep;
+√
+xīś
+– to own, to reign,
+īśa
+– ruler, lord);
+paraṁtapa
+–
+param-tapa
+8n.1
+m.
+;
+yaḥ parān tāpayati saḥ
+–
+one who torments enemies
+(from:
+para
+– another, strange;
+√
+tap
+– to scorch,
+tapas
+– heat, austerity);
+na
+–
+av.
+–
+not
+;
+yotsye
+–
+√
+yudh
+(to fight)
+Fut.
+Ā
+3v.1
+–
+I will fight
+;
+iti
+–
+av.
+–
+thus
+(used to close the quotation);
+govindam
+–
+govinda
+2n.1
+m.
+;
+BV
+:
+yo gā vindati tam
+–
+to
+one who gets the cows, to Govinda
+;
+uktvā
+–
+√
+vac
+(to speak)
+absol.
+–
+after speaking
+;
+tūṣṇīm
+–
+av.
+–
+silently, quietly
+(from:
+√
+tuṣ
+– to become calm, to be pleased);
+babhūva
+–
+√
+bhū
+(to be)
+Perf.
+P
+1v.1
+–
+he became
+;
+ha
+–
+av.
+–
+indeed, assuredly
+(emphases a preceding word);
+textual variants
+paraṁtapa → paraṁtapaḥ
+(the slayer of enemies);
+na yotsya iti → na yotsyāmīti
+(I will not fight);
+tūṣṇīm → tūṣṇī
+(silent);
+
+============================================================
+BhG 2.10 | https://www.bhagavadgita.eu/en/?p=707
+============================================================
+BhG 2.10
+tam
+uvāca
+hṛṣīkeśaḥ
+prahasann
+iva bhārata
+senayor ubhayor madhye
+viṣīdantam idaṃ vacaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he bhārata
+(O descendant of Bhārata!)
+,
+ubhayoḥ
+(of both)
+senāyoḥ
+(of the two armies)
+madhye
+(in the middle)
+prahasan iva
+(as if laughing)
+hṛṣīkeśaḥ
+(Hṛṣīkeśa)
+tam
+(to him)
+viṣīdantam
+(to the grieving one)
+[
+arjunam
+]
+(to Arjuna)
+idam
+(this)
+vacaḥ
+(word)
+uvāca
+(he spoke)
+.
+grammar
+tam
+–
+tat
+sn.
+2n.1
+m.
+–
+to him
+;
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+hṛṣīkeśaḥ
+–
+hṛṣīkeśa
+1n.1
+m.
+–
+erect hair, Hṛṣīkeśa
+(from:
+√
+hṛṣ
+– to be excited;
+hṛṣī
+– erect;
+keśa
+– hair) or
+TP
+:
+hṛṣīkāṇām / indriyāṇām īśa iti
+–
+lord of the senses
+(from:
+hṛṣīka
+– an organ of senses;
+√
+xīś
+– to own, to reign,
+īśa
+– ruler, lord);
+prahasan
+–
+prahasant
+(
+pra-
+√
+has
+– to burst into laughter)
+PPr
+1n.1
+. –
+who is laughing
+;
+iva
+–
+av.
+–
+like, in the same manner as, almost, exactly
+;
+bhārata
+–
+bhārata
+8n.1
+m.
+–
+O descendant of Bhārata
+;
+senayoḥ
+–
+senā
+6n.2
+f.
+–
+of the two armies
+;
+ubhayoḥ
+–
+ubhā
+sn.
+6n.2
+f.
+–
+of both
+;
+madhye
+–
+madhya
+7n.1
+n.
+–
+in the middle, inside
+;
+viṣīdantam
+–
+viṣīdant
+(
+vi-
+√
+sad
+– to grieve, to be dejected)
+PPr
+2n.1
+m.
+–
+to the grieving one
+;
+idam
+–
+idam
+sn.
+2n.1
+n.
+–
+this
+;
+vacaḥ
+–
+vacas
+2n.1
+n.
+–
+word, the speech
+(from:
+√
+vac
+– to speak);
+textual variants
+senayor ubhayor madhye → ubhayoḥ senayor madhye
+(in the middle of the two armies);
+viṣīdantam → sīdamānam
+(to one sunk into grief);
+
+============================================================
+BhG 2.11 | https://www.bhagavadgita.eu/en/?p=704
+============================================================
+BhG 2.11
+śrī-bhagavān
+uvāca
+aśocyān
+anvaśocas
+tvaṃ
+prajñā-vādāṃś
+ca
+bhāṣase
+gatāsūn agatāsūṃś
+ca n
+ānuśocanti
+paṇḍitāḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+śrī-bhagavān
+(the glorious Lord)
+uvāca
+(he spoke)
+:
+tvam
+(you)
+aśocyān
+(things not to be grieved upon)
+anvaśocaḥ
+(you lamented)
+,
+prajñā-vādān ca
+(and words of wisdom)
+bhāṣase
+(you speak)
+.
+paṇḍitāḥ
+(the learned)
+gatāsūn
+(for those whose breaths are gone)
+agatāsūn ca
+(and for those whose breaths are gone)
+na anuśocanti
+(they do not lament)
+.
+grammar
+śrī-bhagavān
+–
+śrī-bhagavant
+1n.1
+m.
+;
+TP
+:
+śriyā yukto bhagavān iti
+–
+the Lord  united with majesty
+(from:
+śrī
+–
+lustre, majesty, fortune;
+√
+bhaj
+– to share, to love, to rejoice, to worship,
+bhaga
+– a share, good fortune, opulence;
+-mant / -vant
+– suffix denoting one who possesses,
+bhagavant
+– who possesses opulence);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+aśocyān
+–
+a-śocya
+(
+√
+śuc
+– to grieve,  to burn)
+PF
+2n.3
+m.
+–
+not to be grieved upon
+;
+anvaśocaḥ
+–
+anu-
+√
+śuc
+(to lament, to bewail)
+Imperf.
+P
+2v.1
+–
+you lamented
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+prajñā-vādān
+–
+prajñā-vāda
+2n.3
+m.
+;
+TP
+:
+prajñāyā vādān iti
+– w
+ords of wisdoom
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern,
+prajñā
+– discrimination, wisdom, judgement;
+√
+vad
+– to speak,
+vāda
+– speech, dispute, doctrine);
+ca
+–
+av.
+–
+and
+;
+bhāṣase
+–
+√
+bhāṣ
+(to speak)
+Praes.
+Ā
+2v.1
+–
+you speak
+;
+gatāsūn
+–
+gata-asu
+2n.3
+m.
+;
+BV
+:
+yeṣām asavo gatāḥ santi tān
+–
+those whose breaths are gone
+(from:
+√
+gam
+– to go,
+PP
+gata
+– gone;
+asu
+– breath, life, plural: breaths of life);
+agatāsūn
+–
+a-gata-asu
+2n.3
+m.
+;
+BV
+:
+yeṣām asavo ‘gatāḥ santi tān
+–
+those whose breaths are not gone
+(from:
+√
+gam
+– to go
+PP
+gata
+– gone;
+asu
+– breath, life, plural: breaths of life);
+ca
+–
+av.
+–
+and
+;
+na
+–
+av.
+–
+not
+;
+anuśocanti
+–
+anu-
+√
+śuc
+(to lament, to bewail)
+Praes.
+P
+1v.3
+–
+they lament
+;
+paṇḍitāḥ
+–
+paṇḍita
+1n.3
+m.
+–
+the learned, wise
+(
+paṇḍā
+–
+wisdom, knowledge);
+textual variants
+anvaśocas tvaṁ → anuśocaṁs tvaṁ / anvaśocyas tvaṁ / avaśocas tvaṁ
+(you are grieving / is being grieved, you… / you lament);
+prajñā-vādāṁś ca bhāṣase → prājñavan nābhibhāṣase / prajñāvān nābhibhāṣase
+(having kowledge you do not speak…);
+… → verse, not found in critical edition, after verse 2.11:
+tvaṁ mānuṣyeṇopahatāntarātmā viṣāda-mohābhibhavād visaṁjñaḥ
+kṛpā-gṛhītaḥ samavekṣya bandhūn abhiprapannān mukham antakasya
+You, whose inner nature is rendered helpless by humanity,
+are unconscious because of the grief and bewilderment,
+grasped by the pity after seeing your relatives,
+who got close to the lips of death.
+
+============================================================
+BhG 2.12 | https://www.bhagavadgita.eu/en/?p=702
+============================================================
+BhG 2.12
+na tv ev
+āhaṃ
+jātu n
+āsaṃ
+na
+tvaṃ
+n
+eme
+janādhipāḥ
+na caiva na
+bhaviṣyāmaḥ
+sarve vayam
+ataḥ param
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+jātu
+(never)
+aham
+(I)
+na āsam
+(I did not exist)
+,
+tvam na
+[
+āsīḥ
+]
+(you did not exist)
+,
+ime
+(these)
+janādhipāḥ
+(the rulers of men)
+na
+[
+āsan
+]
+(they did not exist)
+[
+iti
+]
+tu na eva
+(but certainly not)
+.
+ataḥ param
+(hereafter)
+sarve
+(all)
+vayam
+(we)
+na bhaviṣyṣmaḥ
+(we will not exist)
+[
+iti
+]
+na ca eva
+(and certainly not)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+tu
+–
+av.
+–
+but, then, or, and
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+aham
+–
+asmat
+sn.
+1n.1
+–
+I
+;
+jātu
+–
+av.
+–
+at all, ever, once, some day
+;
+na
+–
+av.
+–
+not
+;
+āsam
+–
+√
+as
+(to be)
+Imperf.
+P
+3v.1
+–
+I was, I existed
+;
+na
+–
+av.
+–
+not
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+na
+–
+av.
+–
+not
+;
+ime
+–
+idam
+sn.
+1n.3
+m.
+–
+these
+;
+janādhipāḥ
+–
+jana-adhipa
+1n.3
+m.
+;
+TP
+:
+janānām adhipā iti
+–
+the rulers of men
+(from:
+√
+jan
+– to be born, to produce,
+jana
+– man, people, creature;
+adhi
+– over, above,
+pa
+– ruler, in compounds shortened form of:
+pati
+,
+adhi-pa
+– ruler, king);
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+na
+–
+av.
+–
+not
+;
+bhaviṣyāmaḥ
+–
+√
+bhū
+(to be)
+Fut.
+P
+3v.3
+–
+we will be, we will exist
+;
+sarve
+–
+sarva
+sn.
+1n.3
+m.
+–
+all
+;
+vayam
+–
+asmat
+sn.
+1n.3
+–
+we
+;
+ataḥ
+–
+av.
+–
+from this, hence, therefore
+(indeclinable ablative with an ending
+-tas
+);
+param
+–
+av.
+–
+later, next, future
+(from:
+para
+– beyond, ancient, final, the best, the supreme);
+textual variants
+na tv evāhaṁ → na hy evāhaṁ / na evāhaṁ / na tv enāhaṁ
+(certainly indeed not me / certainly not me / but not this me);
+neme → nāmī
+(named, bent);
+caiva → caivaṁ
+(and thus);
+vayam ataḥ → vayam itaḥ
+(we from here);
+
+============================================================
+BhG 2.13 | https://www.bhagavadgita.eu/en/?p=700
+============================================================
+BhG 2.13
+dehino
+‘
+smin yathā dehe
+kaumāraṃ yauvanaṃ jarā
+tathā
+dehāntara-prāptir
+dhīras
+tatra na
+muhyati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yathā
+(as)
+asmin
+(in this)
+dehe
+(in the body)
+dehinaḥ
+(of the embodied one)
+kaumāram
+(childhood)
+,
+yauvanam
+(youth)
+,
+jarā
+(old age)
+[
+bhavanti
+]
+(they are)
+,
+tathā
+(so)
+dehāntara-prāptiḥ
+(obtainment of another body)
+,
+tatra
+(in this)
+dhīraḥ
+(the wise)
+na muhyati
+(he is not bewildered)
+.
+grammar
+dehinaḥ
+–
+dehin
+6n.1
+m.
+–
+of the embodied one
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body;
+dehin = dehavant = dehābhimānin
+– who possesses a body, thinking about oneself as a body);
+asmin
+–
+idam
+sn.
+7n.1
+m.
+–
+in this
+;
+yathā
+–
+av.
+–
+as
+(corelativum do:
+tathā
+);
+dehe
+–
+deha
+7n.1
+m.
+–
+in the body
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body);
+kaumāram
+–
+kaumāra
+1n.1
+n.
+–
+childhood, tenderness
+(from:
+ku
+– in compounds expresses a question– how? from where?, what type?;
+√
+mṛ
+–
+to die;
+ku-māra
+– easily dying, child);
+yauvanam
+–
+yauvana
+1n.1
+n.
+–
+youth
+(from:
+yuvan
+– young, adult, strong, healthy);
+jarā
+–
+jarā
+1n.1
+f.
+–
+old age
+(from:
+√
+jṝ
+–
+to grow old, to decay);
+tathā
+–
+av.
+–
+in that manner, so, in like manner
+;
+dehāntara-prāptiḥ
+–
+deha-antara-prāpti
+1n.1
+f.
+;
+TP
+:
+dehasya antarasya prāptir iti
+–
+obtainment of another body
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body;
+antara
+– inside, different, other;
+pra-
+√
+āp
+– to obtain, to reach,
+prāpta
+PP
+– obtained;
+prāpti
+– obtainment);
+dhīraḥ
+–
+dhīra
+1n.1
+m.
+–
+steady, calm, sober, wise
+(from:
+√
+dhṛ –
+to hold or
+√
+dhā
+–
+to put);
+tatra
+–
+av.
+–
+in that, therein
+(from:
+tat
+– indeclinable locative with an ending
+-tra
+);
+na
+–
+av.
+–
+not
+;
+muhyati
+–
+√
+muh
+(to become confused, bewildered, stupefied)
+Praes.
+P
+1v.1
+–
+is bewildered, deluded, confused
+;
+textual variants
+dhīras → vīras
+(heroic);
+
+============================================================
+BhG 2.14 | https://www.bhagavadgita.eu/en/?p=696
+============================================================
+BhG 2.14
+mātrā-sparśās
+tu kaunteya
+śītoṣṇa-sukha-duḥkha-dāḥ
+āgamāpāyino
+‘
+nityās
+tāṃs
+titikṣasva
+bhārata
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he kaunteya
+(O son of Kuntī!)
+,
+he bhārata
+(O descendant of Bhārata!)
+,
+mātrā-sparśāḥ tu
+(but material sensations)
+śītoṣṇa-sukha-duḥkha-dāḥ
+(which give [feelings of] cold and heat, pleasure and distress)
+[
+bhavanti
+]
+(they are)
+.
+[
+te
+]
+(these)
+āgamāpāyinaḥ
+(which are coming and going)
+,
+[
+ataḥ eva
+]
+(therefore indeed)
+anityāḥ
+(impermanent)
+[
+bhavanti
+]
+(they are)
+.
+[
+ataḥ
+]
+(hence)
+tān
+(them)
+titikṣasva
+(tolerate patiently)
+.
+grammar
+mātrā-sparśāḥ
+–
+mātrā-sparśa
+1n.3
+m.
+;
+TP
+:
+mātrāṇāṁ sparśā iti
+–
+material sensations
+(from:
+√
+mā
+– to measure,
+mātrā
+– measure, size, matter, substance;
+√
+spṛś
+– to touch,
+sparśa
+– touch, sensation;
+mīyante / jñāyante viṣayā ābhir iti mātrāḥ
+–
+indriya-vṛttayaḥ
+–
+[by them] from all sides the things are measured / learned about therefore they are named objects – fields of activities for the senses);
+tu
+–
+av.
+–
+but, then, or, and
+;
+kaunteya
+–
+kaunteya
+8n.1
+m.
+–
+O son of Kuntī
+(from:
+kunti
+– the people of Kunti,
+kuntī
+– Kuntī, mother of the sons of Pāṇḍu);
+śītoṣṇa-sukha-duḥkha-dāḥ
+–
+śīta-uṣṇa-sukha-duḥkha-da
+1n.3
+m.
+;
+TP
+/
+DV
+:
+ye sītaṁ ca uṣṇaṁ ca sukhaṁ ca duḥkhaṁ ca dadhati te
+–
+these which give [feelings of] cold and heat, pleasure and distress
+(from:
+śīta
+– cold, frigid;
+√
+uṣ
+– to burn,
+uṣṇa
+– hot, warm;
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave;
+su-kha
+– joy, happiness;
+dur / dus
+– prefix: difficult, bad, hard;
+duḥ-kha
+– pain, difficulty; literally: good or bad hole in the nave [of a wheel through which an axis runs] that makes the moving smooth or not; or from:
+su-
+√
+sthā
+and
+duḥ-
+√
+sthā
+;
+√
+dā
+– to give,
+da
+– suffix meaning giver);
+āgamāpāyinaḥ
+–
+āgama-apāyin
+1n.3
+m.
+;
+yeṣām āgamaś ca apāyaś ca stas te
+–
+these which are coming and going
+(from:
+ā-
+√
+gam
+– to come,
+āgama
+– arrival;
+apa-
+√
+i
+– to go away;
+apāya
+– departure,
+apāyin
+– going away, departing);
+anityāḥ
+–
+a-nitya
+1n.3
+m.
+–
+impermanent
+(from:
+nitya
+– continual, eternal);
+tān
+–
+tat
+sn.
+2n.3
+m.
+–
+them
+;
+titikṣasva
+–
+√
+tij
+(to sharpen, to tolerate)
+Imperat.
+des.
+Ā
+2v.1
+–
+you must desire to be
+firm, endevour to endure, tolerate patiently
+;
+bhārata
+–
+bhārata
+8n.1
+m.
+–
+O descendant of Bhārata
+;
+
+============================================================
+BhG 2.15 | https://www.bhagavadgita.eu/en/?p=694
+============================================================
+BhG 2.15
+yaṃ
+hi na
+vyathayanty
+ete
+puruṣaṃ
+puruṣa-rṣabha
+sama-duḥkha-sukhaṃ dhīraṃ
+so
+‘
+mṛtatvāya
+kalpate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he puruṣarṣabha
+(O bull among men!)
+,
+ete
+(these)
+[
+mātrā-sparśāḥ
+]
+(material sensations)
+yam
+(whom)
+sama-duḥkha-sukham
+(for whom pleasure and distress are equal)
+dhīram
+(the wise)
+puruṣam
+(person)
+na vyathayanti
+(they do not afflict)
+,
+saḥ
+hi
+(he indeed)
+amṛtatvāya
+(to immortality)
+kalpate
+(he is eligible)
+.
+grammar
+yam
+–
+yat
+sn.
+2n.1
+m.
+–
+whom
+;
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+na
+–
+av.
+–
+not
+;
+vyathayanti
+–
+√
+vyath
+(to tremble, to waver, to be agitated, to be afraid)
+Praes.
+caus.
+P
+1v.3
+–
+they cause to tremble, they affllict
+;
+ete
+–
+etat
+sn.
+1n.3
+m.
+–
+these
+;
+puruṣam
+–
+puruṣa
+2n.1
+m.
+–
+a person
+(from:
+√
+pur
+– to precede, to lead or
+√
+pṝ
+– to fill, to nourish,
+puru
+– abundance,
+pūru
+– people);
+puruṣa-rṣabha
+–
+puruṣa-rṣabha
+8n.1
+m.
+;
+KD
+:
+puruṣo ṛṣabha iva
+–
+man as if a bull, the best of men
+(from:
+√
+pur
+– to precede, to lead or
+√
+pṝ
+– to fill, to nourish,
+puru
+– abundance,
+pūru
+– people;
+ṛṣabha
+– bull, the best of any kind); or
+TP
+:
+puruṣāṇām ṛṣabha iti
+–
+bull among men
+;
+sama-duḥkha-sukham
+–
+sama-duḥkha-sukha
+2n.1
+m.
+;
+BV
+:
+yasya duḥkhaṁ ca sukhaṁ ca same stas tam
+–
+for whom pleasure and distress are equal
+(from:
+sama
+– the same, equal, equivalent;
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave;
+su-kha
+– joy, happiness;
+dur / dus
+– prefix: difficult, bad, hard;
+duḥ-kha
+– pain, difficulty; literally: good or bad hole in the nave [of a wheel through which an axis runs] that makes the moving smooth or not; or from:
+su-
+√
+sthā
+and
+duḥ-
+√
+sthā
+);
+dhīram
+–
+dhīra
+2n.1
+m.
+–
+steady, calm, sober, wise
+(from:
+√
+dhṛ –
+to hold or
+√
+dhā
+–
+to put);
+saḥ
+–
+tat
+sn.
+1n.1
+m.
+–
+he
+;
+amṛtatvāya
+–
+amṛtatva
+abst.
+4n.1
+n.
+–
+for immortality
+(from:
+√
+mṛ
+– to die;
+mṛta
+PP
+– dead,
+a-mṛta
+– not dead, eternal, nectar of immortality,
+amṛtatva
+– immortality, eternallity, liberation);
+kalpate
+–
+√
+kḷp
+(to be fit for, to correspond, to be able)
+Praes.
+Ā
+1v.1
+–
+he is eligible
+;
+textual variants
+puruṣaṁ puruṣa-rṣabha → puruṣāḥ puruṣa-rṣabha
+(people, O bull among men);
+sama-duḥkha-sukhaṁ → sama-sukhaṁ-duḥkha
+(equally treating pleasure and distress);
+dhīraṁ → dhīrāḥ
+(they wise);
+kalpate → kaṁpate
+(he trembles);
+
+============================================================
+BhG 2.16 | https://www.bhagavadgita.eu/en/?p=692
+============================================================
+BhG 2.16
+nāsato
+vidyate
+bhāvo
+n
+ābhāvo
+vidyate
+sataḥ
+ubhayor api
+dṛṣṭo
+‘
+ntas
+tv anayos tattva-darśibhiḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+asataḥ
+(of the unreal)
+bhāvaḥ
+(existence)
+na vidyate
+(there is not)
+.
+sataḥ
+(of the real)
+abhāvaḥ
+(non-existence)
+na vidyate
+(there is not)
+.
+tattva-darśibhiḥ tu
+(by for the seers of the truth)
+anayoḥ
+(of these two)
+ubhayoḥ
+(both)
+antaḥ
+(nature)
+dṛṣṭaḥ
+(seen)
+[
+asti
+]
+(is)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+asataḥ
+–
+a-sant
+(
+√
+as
+– to be)
+PPr
+6n.1
+n.
+–
+of the unreal, of the
+untrue
+(from:
+√
+as
+– to be;
+PPr
+sant
+– being, existing, true, the essence);
+vidyate
+–
+√
+vid
+(to be)
+Praes.
+Ā
+1v.1
+–
+there is
+; or from:
+√
+vid
+(to find)
+Praes.
+pass.
+1v.1
+–
+is found
+; or from:
+√
+vid
+(to know, to understand)
+Praes.
+pass.
+1v.1
+–
+is understood
+;
+bhāvaḥ
+–
+bhāva
+1n.1
+m.
+–
+state, existence, nature, emotions
+(from:
+√
+bhū –
+to be);
+na
+–
+av.
+–
+not
+;
+abhāvaḥ
+–
+a-bhāva
+1n.1
+m.
+–
+non-existence, lack of emotions
+(from:
+√
+bhū –
+to be,
+bhāva
+– state, existence, nature, emotions);
+vidyate
+–
+√
+vid
+(to be)
+Praes.
+Ā
+1v.1
+–
+there is
+; or from:
+√
+vid
+(to find)
+Praes.
+pass.
+1v.1
+–
+is found
+; or from:
+√
+vid
+(to know, to understand)
+Praes.
+pass.
+1v.1
+–
+is understood
+;
+sataḥ
+–
+sant
+(
+√
+as
+– to be)
+PPr
+6n.1
+n.
+–
+of the real,
+of the true
+(from:
+√
+as
+– to be;
+PPr
+sant
+– being, existing, true, the essence);
+ubhayoḥ
+–
+ubhaya
+sn.
+6n.2
+m.
+–
+of both
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+dṛṣṭaḥ
+–
+dṛṣṭa
+(
+√
+dṛś
+– to see)
+PP
+1n.1
+m.
+–
+seen
+;
+antaḥ
+–
+anta
+1n.1
+m.
+–
+end, limit, settlement, inside, nature
+;
+tu
+–
+av.
+–
+but, then, or, and
+;
+anayoḥ
+–
+idam
+sn.
+6n.2
+m.
+–
+of these two
+;
+tattva-darśibhiḥ
+–
+tattva-darśin
+3n.3
+m.
+;
+TP
+:
+tattvaṁ darśibhiḥ iti
+–
+by the seers of truth
+(from:
+tat
+– this,
+abst.
+tat-tva
+– truth, reality;
+√
+dṛś
+– to see,
+darśa
+– view, appearance,
+darśin
+– one who sees, seer);
+textual variants
+vidyate bhāvo → vidyate ’bhāvo
+(there is non-existence);
+ubhayor api → ubhayor aṁtaraṁ
+(inside of the two);
+tattva-darśibhiḥ → vastu-darśibhiḥ
+(by the seers of things);
+
+============================================================
+BhG 2.17 | https://www.bhagavadgita.eu/en/?p=690
+============================================================
+BhG 2.17
+avināśi
+tu
+tad
+viddhi
+yena
+sarvam idaṃ tatam
+vināśam
+avyayasyāsya na
+kaś-cit
+kartum
+arhati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yena tu
+(but by which)
+idam
+(this)
+sarvam
+(whole)
+tatam
+(pervaded)
+[
+asti
+]
+(it is)
+,
+tat
+(this)
+avināśi
+(indestructible)
+viddhi
+(you must know)
+.
+kaś-cit
+(someone)
+asya
+(of this)
+avyayasya
+(of the unchangeble)
+vināśam
+(destruction)
+kartum
+(to do)
+na arhati
+(he is not able)
+.
+grammar
+avināśi
+–
+a-vināśin
+2n.1
+n.
+–
+indestructible
+(from:
+vi-
+√
+naś
+– to destroy, to vanish,
+vināśin
+– perishable);
+tu
+–
+av.
+–
+but, then, or, and
+;
+tat
+–
+tat
+sn.
+1n.1
+n.
+–
+this
+;
+viddhi
+–
+√
+vid
+(to know, to understand)
+Imperat.
+P
+2v.1
+–
+you must know
+;
+yena
+–
+yat
+sn.
+3n.1
+n.
+–
+that by which, wherefore
+;
+sarvam
+–
+sarva
+sn.
+1n.1
+n.
+–
+all, whole
+(
+sarvam idam
+– mostly used to mean ‘this world’);
+idam
+–
+idam
+1n.1
+n.
+–
+this
+;
+tatam
+–
+tata
+(
+√
+tan
+– to spread, to pervade)
+PP
+1n.1
+n.
+–
+spread, pervaded, covered over
+;
+vināśam
+–
+vināśa
+2n.1
+m.
+–
+destruction
+(from:
+vi-
+√
+naś
+– to destroy, to vanish);
+avyayasya
+–
+a-vyaya
+6n.1
+n.
+–
+of the unchangeable
+(from:
+vi-
+√
+i
+– to go away, to disappear,
+vyaya
+– going away, changeable, expense);
+asya
+–
+idam
+sn.
+6n.1
+n.
+–
+of this
+;
+na
+–
+av.
+–
+not
+;
+kaś-cit
+–
+kim-cit
+sn.
+1n.1
+m.
+–
+someone
+(from:
+kim
+– what?;
+-cit
+– indefinitive particle);
+kartum
+–
+√
+kṛ
+(to do)
+inf.
+–
+to do
+;
+arhati
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+1v.1
+–
+he is able
+;
+textual variants
+kaś-cit → kiṃ-cit
+(something);
+arhati → arhasi
+(you are able);
+
+============================================================
+BhG 2.18 | https://www.bhagavadgita.eu/en/?p=688
+============================================================
+BhG 2.18
+antavanta ime dehā
+nityasy
+oktāḥ
+śarīriṇaḥ
+anāśino
+‘
+prameyasya tasmād
+yudhyasva
+bhārata
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+nityasya
+(of the eternal)
+anāśinaḥ
+(of the indestructible)
+aprameyasya
+(of the immeasurable)
+śarīriṇaḥ
+(of the embodied one)
+ime
+(these)
+dehāḥ
+(bodies)
+anta-vantaḥ
+(temporary)
+uktāḥ
+(are said)
+.
+he bhārata
+(O descendant of Bhārata!)
+,
+tasmāt
+(therefore)
+yudhyasva
+(fight)
+.
+grammar
+antavantaḥ
+–
+anta-vant
+1n.3
+m.
+–
+temporary, having an end
+(from:
+anta
+– end, limit, border;
+-mant / -vant
+– suffix denoting one who possesses);
+ime
+–
+idam
+sn.
+1n.3
+m.
+–
+these
+;
+dehāḥ
+–
+deha
+1n.3
+m.
+–
+bodies
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body);
+nityasya
+–
+nitya
+6n.1
+m.
+–
+of
+continual, eternal
+;
+uktāḥ
+–
+ukta
+(
+√
+vac
+– to speak)
+PP
+1n.3
+m.
+–
+are said, spoken
+;
+śarīriṇaḥ
+–
+śarīrin
+6n.1
+m.
+–
+of the embodied one
+(from:
+√
+śri
+– to lean on, to rest on; or from:
+√
+śṝ
+– to break, to crush,
+śarīra
+– easy to be destroyed, the body);
+anāśinaḥ
+–
+a-nāśin
+6n.1
+m.
+–
+of the indestructible
+(from:
+√
+naś
+– to destroy, to vanish,
+nāśin
+– perishable);
+aprameyasya
+–
+a-pra-meya
+(
+pra-
+√
+mā
+– to measure)
+PF
+6n.1
+m.
+–
+of the immeasurable
+;
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+yudhyasva
+–
+√
+yudh
+Imperat.
+Ā
+2v.1
+–
+fight
+;
+bhārata
+–
+bhārata
+8n.1
+m.
+–
+O descendant of Bhārata
+;
+textual variants
+anāśino → vināśino
+(destructible);
+anāśino
+‘
+prameyasya → vināśam avyayasyāsya
+(destruction of the unchangeable);
+
+============================================================
+BhG 2.19 | https://www.bhagavadgita.eu/en/?p=686
+============================================================
+BhG 2.19
+ya
+enaṃ
+vetti
+hantāraṃ
+yaś
+c
+ainaṃ
+manyate
+hatam
+ubhau tau
+na
+vijānīto
+n
+āyaṃ
+hanti
+na
+hanyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yaḥ
+(he who)
+enam
+(this)
+hantāram
+(killer)
+vetti
+(he knows)
+,
+yaḥ ca
+(and he who)
+enam
+(this)
+hatam
+(killed)
+manyate
+(he thinks)
+,
+tau
+(they two)
+ubhau
+(both)
+na vijānītaḥ
+(they do not understand)
+.
+ayam
+(he)
+na hanti
+(he does not kill)
+,
+[
+ayam
+]
+(he)
+na hanyate
+(he is not killed)
+.
+grammar
+yaḥ
+–
+yat
+sn.
+1n.1
+m.
+–
+he who
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+vetti
+–
+√
+vid
+(to know, to understand)
+Praes.
+P
+1v.1
+–
+he knows
+;
+hantāram
+–
+hantṛ
+2n.1
+m.
+–
+killer
+(from:
+√
+han
+– to strike, to beat, to kill);
+yaḥ
+–
+yat
+sn.
+1n.1
+m.
+–
+he who
+;
+ca
+–
+av.
+–
+and
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+manyate
+–
+√
+man
+(to think)
+Praes.
+Ā
+1v.1
+–
+he thinks
+;
+hatam
+–
+hata
+(
+√
+han
+– to strike, to beat, to kill)
+PP
+2n.1
+m.
+–
+killed
+;
+ubhau
+–
+ubha
+sn.
+1n.2
+m.
+–
+both
+;
+tau
+–
+tat
+sn.
+1n.2
+m.
+–
+they two
+;
+na
+–
+av.
+–
+not
+;
+vijānītaḥ
+–
+vi-
+√
+jñā
+(to distinguish, to know, to understand)
+Praes.
+P
+1v.2
+–
+they [two] understand
+;
+na
+–
+av.
+–
+not
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+hanti
+–
+√
+han
+(to kill, to strike, to beat)
+Praes.
+P
+1v.1
+–
+he kills
+;
+na
+–
+av.
+–
+not
+;
+hanyate
+–
+√
+han
+(to kill, to strike, to beat)
+Praes.
+pass.
+1v.1
+–
+he is killed
+;
+textual variants
+vetti → veda
+(he knows);
+vijānīto → vijānītau / vijānīte
+(he understands);
+
+============================================================
+BhG 2.20 | https://www.bhagavadgita.eu/en/?p=684
+============================================================
+BhG 2.20
+na
+jāyate
+mriyate
+vā kadā-cin n
+āya
+ṃ
+bhūtvā
+bhavitā
+vā na bhūyaḥ
+ajo nitya
+ḥ śāśvato
+‘
+yaṃ purāṇo
+na
+hanyate
+hanyamāne śarīre
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+ayam
+(he)
+kadā-cit
+(at any time)
+na jāyate
+(is not born)
+,
+vā
+[
+ayam
+]
+(or he)
+na mriyate
+(does not die)
+,
+vā
+(or)
+[
+ayam kadā-cit
+]
+(he at any time)
+bhūtvā
+(being)
+bhūyaḥ
+(again)
+na bhavitā
+(he will not become)
+.
+ayam
+(he)
+ajaḥ
+(unborn)
+,
+nityaḥ
+(eternal)
+,
+śāśvataḥ
+(constant)
+,
+purāṇaḥ
+(ancient)
+[
+asti
+]
+(is)
+.
+śarīre hanyamāne
+[
+api
+]
+(even when the body is being killed)
+[
+saḥ
+]
+(he)
+na hanyate
+(is not killed)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+jāyate
+–
+√
+jan
+(to be born)
+Praes.
+Ā
+1v.1
+–
+he is born
+;
+mriyate
+–
+√
+mṛ
+(to die)
+Praes.
+Ā
+1v.1
+–
+he dies
+;
+vā
+–
+av.
+–
+or, and, on the other side, but even if, however
+;
+kadā-cit
+–
+av.
+–
+whenever, at any time
+(from:
+kadā
+–
+when? at what time?;
+-cit
+– indefinitive particle);
+na
+–
+av.
+–
+not
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+bhūtvā
+–
+√
+bhū
+(to be)
+absol.
+–
+after becoming
+;
+bhavitā
+–
+√
+bhū
+(to be)
+Fut.p.
+P
+1v.1
+–
+he will become
+; or
+bhavitṛ
+1n.1
+m.
+–
+one who exists
+;
+vā
+–
+av.
+–
+or, and, on the other side, but even if, however
+;
+na
+–
+av.
+–
+not
+;
+bhūyaḥ
+–
+av.
+–
+more, again, besides
+;
+ajaḥ
+–
+a-ja
+1n.1
+m.
+–
+unborn
+(from:
+√
+jan
+– to be born;
+–
+ja
+– suffix: born);
+nityaḥ
+–
+nitya
+1n.1
+m.
+–
+continual, eternal, daily
+;
+śāśvataḥ
+–
+śāśvata
+1n.1
+m.
+–
+eternal, constant, perpetual
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+purāṇaḥ
+–
+purāṇa
+1n.1
+m.
+–
+ancient, belonging to old times
+(from:
+√
+pur
+– to precede);
+na
+–
+av.
+–
+not
+;
+hanyate
+–
+√
+han
+(to kill, to strike, to beat)
+Praes.
+pass.
+1v.1
+–
+he is killed
+;
+hanyamāne
+–
+hanyamāna
+(
+√
+han
+– to strike, to beat, to kill)
+PPr
+7n.1
+m.
+loc.abs.
+–
+when being killed
+;
+śarīre
+–
+śarīra
+7n.1
+n.
+loc.abs.
+–
+in the
+body
+(from:
+√
+śri
+– to lean on, to rest on; or from:
+√
+śṝ
+– to break, to crush,
+śarīra
+– easy to be destroyed, the body);
+textual variants
+bhavitā → ‘bhavitā
+(not becoming; one who will not exist);
+vā na bhūyaḥ → vā kadā-cit / nāvabhūyaḥ
+(or whenever / not to become);
+śarīre → atīte
+(in the dead);
+
+============================================================
+BhG 2.21 | https://www.bhagavadgita.eu/en/?p=682
+============================================================
+BhG 2.21
+ved
+ā
+vināśinaṃ nityaṃ
+ya
+enam ajam avyayam
+kathaṃ
+sa puruṣaḥ
+pārtha
+kaṃ
+ghātayati
+hanti
+kam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+yaḥ
+(which)
+puruṣaḥ
+(person)
+enam
+(this)
+nityam
+(eternal)
+,
+ajam
+(unborn)
+,
+avyayam
+(unchangeable)
+,
+avināśinam
+(indestructible)
+veda
+(he knows)
+,
+saḥ
+(he)
+katham
+(how?)
+kam
+(whom?)
+ghātayati
+(he causes to kill)
+, [
+vā
+]
+(or)
+kam
+(whom?)
+hanti
+(he kills)
+?
+grammar
+veda
+–
+√
+vid
+(to know, to understand)
+Perf.
+P
+1v.1
+(meaning
+Praes.
+) –
+he knows
+;
+avināśinam
+–
+avināśin
+2n.1
+n.
+–
+indestructible
+(from:
+vi-
+√
+naś
+– to destroy, to vanish,
+vināśin
+– perishable);
+nityam
+–
+nitya
+2n.1
+m.
+–
+eternal
+(from:
+nitya
+– continual, eternal);
+yaḥ
+–
+yat
+sn.
+1n.1
+m.
+–
+he who
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+ajam
+–
+a-ja
+2n.1
+m.
+–
+unborn
+(from:
+√
+jan
+– to be born,
+ja
+– suffix: born);
+avyayam
+–
+a-vyaya
+2n.1
+n.
+–
+unchangeable
+(from:
+vi-
+√
+i
+– to go away, to disappear,
+vyaya
+– going away, changeable, expense);
+katham
+–
+av.
+–
+how?, in what manner?, w jaki sposób?, from where, how?
+; introduces a question or implies amazement;
+saḥ
+–
+tat
+sn.
+1n.1
+m.
+–
+he
+;
+puruṣaḥ
+–
+puruṣa
+1n.1
+m.
+–
+person
+(from:
+√
+pur
+– to precede, to lead or
+√
+pṝ
+– to fill, to nourish,
+puru
+– abundance,
+pūru
+– people);
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+kaṁ
+–
+kim
+2n.1
+m.
+–
+whom?
+;
+ghātayati
+–
+√
+han
+(to kill, to strike, to beat)
+Praes.
+caus.
+P
+1v.1
+–
+he causes to kill
+;
+hanti
+–
+√
+han
+(to kill, to strike, to beat)
+Praes.
+P
+1v.1
+–
+he kills
+;
+kam
+–
+kim
+sn.
+2n.1
+m.
+–
+whom?
+;
+textual variants
+puruṣaḥ pārtha → puruṣa-vyāghra
+(O tiger among men);
+kaṁ → kim
+(what?);
+kaṁ ghātayati hanti kam → hanyate haṁti vā kathaṁ
+(in what way he is killed or kills?);
+
+============================================================
+BhG 2.22 | https://www.bhagavadgita.eu/en/?p=679
+============================================================
+BhG 2.22
+vāsāṃsi jīrṇāni
+yathā
+vihāya
+navāni
+gṛhṇāti
+naro
+‘
+parāṇi
+tathā
+śarīrāṇi
+vihāya
+jīrṇāny anyāni
+saṃyāti
+navāni
+dehī
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yathā
+(as)
+naraḥ
+(a person)
+jīrṇāni
+(worn out)
+vāsāṁsi
+(garments)
+vihāya
+(after abandoning)
+,
+aparāṇi
+(others)
+navāni
+(new)
+gṛhṇāti
+(he takes)
+,
+tathā
+(so)
+dehī
+(the embodied one)
+jīrṇāni
+(worn out)
+śarīrāṇi
+(bodies)
+vihāya
+(after abandoning)
+,
+anyāni
+(others)
+navāni
+(new)
+[
+śarīrāṇi
+]
+(bodies)
+saṁyāti
+(he attains)
+.
+grammar
+vāsāṁsi
+–
+vāsas
+2n.3
+n.
+–
+garments
+(from:
+√
+vas
+– to put on, to wear);
+jīrṇāni
+–
+jīrṇa
+(
+√
+jṝ –
+to grow old)
+PP
+2n.3
+n.
+–
+which are
+old, worn out
+;
+yathā
+–
+av.
+–
+as
+(correlative of
+tathā
+);
+vihāya
+–
+vi-
+√
+hā
+(to abandon)
+absol.
+–
+after abandoning
+;
+navāni
+–
+nava
+2n.3
+n.
+–
+new, fresh ones
+(from:
+√
+nu
+– to praise);
+gṛhṇāti
+–
+√
+grah
+(to take)
+Praes.
+P
+1v.1
+–
+he takes
+;
+naraḥ
+–
+nara
+1n.1
+m.
+–
+a man, a person
+(from:
+nṛ
+–
+man, mankind);
+aparāṇi
+–
+apara
+2n.3
+n.
+–
+other, later, inferior, different ones
+;
+tathā
+–
+av.
+–
+in that manner, so, in like manner
+;
+śarīrāṇi
+–
+śarīra
+2n.3
+n.
+–
+bodies
+(from:
+√
+śri
+– to lean on, to rest on; or from:
+√
+śṝ
+– to break, to crush,
+śarīra
+– easy to be destroyed, the body);
+vihāya
+–
+vi-
+√
+hā
+(to abandon)
+absol.
+–
+after abandoning
+;
+jīrṇāni
+–
+jīrṇa
+(
+√
+jṝ –
+to grow old)
+PP
+2n.3
+n.
+–
+which are old, worn out
+;
+anyāni
+–
+anya
+sn.
+2n.3
+n.
+–
+others
+;
+saṁyāti
+–
+sam-
+√
+yā
+(to meet, to attain)
+Praes.
+P
+1v.1
+–
+he attains
+;
+navāni
+–
+nava
+2n.3
+n.
+–
+new, fresh ones
+(from:
+√
+nu
+– to praise);
+dehī
+–
+dehin
+1n.1
+m.
+–
+the embodied one
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body;
+dehin = dehavant = dehābhimānin
+– who possesses a body, thinking about oneself as a body);
+textual variants
+gṛhṇāti → saṃyāti
+(he attains);
+
+============================================================
+BhG 2.23 | https://www.bhagavadgita.eu/en/?p=677
+============================================================
+BhG 2.23
+n
+ainaṃ
+chindanti
+śastrāṇi
+n
+ainaṃ
+dahati
+pāvakaḥ
+na c
+ainaṃ
+kledayanty
+āpo
+na
+śoṣayati
+mārutaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+śastrāṇi
+(weapons)
+enam
+(this)
+na chindanti
+(they do not cut)
+,
+pāvakaḥ
+(fire)
+enam
+(this)
+na dahati
+(it does not burn)
+,
+āpaḥ ca
+(and waters)
+enam
+(this)
+na kledayanti
+(they do not moisten)
+,
+mārutaḥ
+(wind)
+[
+enam
+]
+(this)
+na śoṣayati
+(it does not dry up)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+chindanti
+–
+√
+chid
+(to cut, to divide)
+Praes.
+P
+1v.3
+–
+they cut
+;
+śastrāṇi
+–
+śastra
+1n.3
+n.
+–
+w
+eapons which are handled
+(as opposed to weapon which is thrown –
+astra
+; from:
+√
+śas
+– to cut, to kill);
+na
+–
+av.
+–
+not
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+dahati
+–
+√
+dah
+(to burn)
+Praes.
+P
+1v.1
+–
+it burns
+;
+pāvakaḥ
+–
+pāvaka
+1n.1
+m.
+–
+pure, fire
+(from:
+√
+pū
+– to purify);
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+kledayanti
+–
+√
+klid
+(to be wet)
+Praes.
+caus.
+P
+1v.3
+–
+they cause to be wet, moisten
+;
+āpaḥ
+–
+ap
+1n.3
+f.
+–
+waters
+(declined always in plural);
+na
+–
+av.
+–
+not
+;
+śoṣayati
+–
+√
+śuṣ
+(to dry up)
+Praes.
+caus.
+P
+1v.1
+–
+it causes to dry up
+;
+mārutaḥ
+–
+māruta
+1n.1
+m.
+–
+wind, belonging to Maruta
+(
+marut
+– wind-god);
+textual variants
+kledayanty → kleśayanty
+(they torment);
+
+============================================================
+BhG 2.24 | https://www.bhagavadgita.eu/en/?p=675
+============================================================
+BhG 2.24
+acchedyo
+‘
+yam adāhyo
+‘
+yam akledyo
+‘
+śoṣya
+eva ca
+nityaḥ sarvagataḥ sthāṇur acalo
+‘
+yaṃ sanātanaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+ayam
+(he)
+acchedyaḥ
+(not to be cut)
+[
+asti
+]
+(is)
+,
+ayam
+(he)
+adāhyaḥ
+(not to be burnt)
+[
+asti
+]
+(is)
+,
+[
+ayam
+]
+(he)
+akledyaḥ
+(not to be moistened)
+[
+asti
+]
+(is)
+,
+[
+ayam
+]
+ca
+(and he)
+aśoṣyaḥ eva
+(indeed not to be dried up)
+[
+asti
+]
+(is)
+.
+ayam
+(he)
+nityaḥ
+(permanent)
+,
+sarva-gataḥ
+(all-pervading)
+,
+sthāṇuḥ
+(firm)
+acalaḥ
+(unmoving)
+,
+sanātanaḥ
+(primeval)
+[
+asti
+]
+(is)
+.
+grammar
+acchedyaḥ
+–
+a-cchedya
+(
+√
+chid
+– to cut, to divide)
+PF
+1n.1
+m.
+–
+not to be cut
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+adāhyaḥ
+–
+a-dāhya
+(
+√
+dah
+– to burn)
+PF
+1n.1
+m.
+–
+not to be burnt;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+akledyaḥ
+–
+a-kledya
+(
+√
+klid
+– to be wet)
+PF
+1n.1
+m.
+–
+not to be moistened;
+aśoṣyaḥ
+–
+a-śoṣya
+(
+√
+śuṣ
+– to dry up)
+PF
+1n.1
+m.
+–
+not to be dried up;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+ca
+–
+av.
+–
+and
+;
+nityaḥ
+–
+nitya
+1n.1
+m.
+–
+continual, eternal
+;
+sarvagataḥ
+–
+sarva-gata
+1n.1
+m.
+;
+TP
+:
+sarvatra gata iti
+–
+gone everywhere, all-pervading
+(from:
+sarva
+– all, whole;
+√
+gam
+– to go,
+PP
+gata
+– gone);
+sthāṇuḥ
+–
+sthāṇu
+1n.1
+m.
+–
+firm, stationary
+(from:
+√
+sthā
+– to stand);
+acalaḥ
+–
+a-cala
+1n.1
+m.
+–
+unmoving
+(from:
+√
+cal
+– to move, to shake,
+cala
+– moving, shaking);
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+sanātanaḥ
+–
+sanātana
+1n.1
+m.
+–
+eternal, primeval
+;
+textual variants
+sarvagataḥ  → satata-gaḥ / sarva-gata- / sarvatra-gaḥ
+(always moving / gone everywhere / going into everything);
+
+============================================================
+BhG 2.25 | https://www.bhagavadgita.eu/en/?p=673
+============================================================
+BhG 2.25
+avyakto
+‘
+yam acintyo
+‘
+yam avikāryo
+‘
+yam
+ucyate
+tasmād evaṃ
+viditv
+ai
+naṃ
+n
+ānuśocitum
+arhasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+ayam
+(he)
+avyaktaḥ
+(invisible)
+[
+asti
+]
+(is)
+,
+ayam
+(he)
+acintyaḥ
+(inconceivable)
+[
+asti
+]
+(is)
+,
+ayam
+(he)
+avikāryaḥ
+(unchangeable)
+ucyate
+(it is said)
+.
+tasmāt
+(therefore)
+enam
+evam
+(thus this)
+viditvā
+(after knowing)
+,
+[
+tvam
+]
+(you)
+śocitum
+(to lament)
+na arhasi
+(you should not)
+.
+grammar
+avyaktaḥ
+–
+a-vyakta
+(
+vi-
+√
+añj
+– to decorate, to make visible)
+PP
+1n.1
+m.
+–
+unmanifested, invisible, unevolved
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+acintyaḥ
+–
+a-cintya
+(
+√
+cint
+– to think, to consider)
+PF
+1n.1
+m.
+–
+not to be thought about, inconceivable
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+avikāryaḥ
+–
+a-vikārya
+(
+vi-
+√
+kṛ
+–
+to transform)
+PF
+1n.1
+m.
+–
+not to be transformed, unchangeable
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+ucyate
+–
+√
+vac
+(to speak)
+Praes.
+pass.
+1v.1
+–
+it is said
+;
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+evam
+–
+av.
+–
+thus
+;
+viditvā
+–
+√
+vid
+(to know, to understand)
+absol.
+–
+after knowing
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+na
+–
+av.
+–
+not
+;
+anuśocitum
+–
+anu-
+√
+śuc
+(to lament)
+inf.
+–
+to lament
+;
+arhasi
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+2v.1
+–
+you deserve
+;
+textual variants
+tasmād evaṁ → tasmād enaṁ
+(therefore this);
+viditvainaṁ → viciṁtyainaṁ / viditveha
+(after thinking of this / after knowing here);
+
+============================================================
+BhG 2.26 | https://www.bhagavadgita.eu/en/?p=671
+============================================================
+BhG 2.26
+atha c
+ainaṃ nitya-jātaṃ nityaṃ
+vā
+manyase
+mṛtam
+tathāpi
+tvaṃ
+mahābāho n
+ainaṃ
+śocitum
+arhasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he mahā-bāho
+(O mighty-armed one!)
+,
+atha ca
+(and moreover)
+enaṁ
+(this)
+nitya-jātam
+(always born)
+vā nityam
+(or always)
+mṛtam
+(dead)
+manyase
+(you think)
+,
+tathā api
+(even then)
+tvam
+(you)
+enam
+(this)
+śocitum
+(to lament)
+na arhasi
+(you should not)
+.
+grammar
+atha
+–
+av.
+–
+then, now, moreover, certainly, rather
+;
+ca
+–
+av.
+–
+and
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+nitya-jātam
+–
+nitya-jāta
+2n.1
+m.
+–
+always born
+(from:
+nitya
+– continual, eternal;
+√
+jan
+– to be born,
+jāta
+PP
+– born);
+nityam
+–
+av.
+–
+constantly, eternally
+(from:
+nitya
+– continual, eternal);
+vā
+–
+av.
+–
+or
+;
+manyase
+–
+√
+man
+(to think)
+Praes.
+Ā
+2v.1
+–
+you think
+;
+mṛtam
+–
+mṛta
+(
+√
+mṛ –
+to die)
+PP
+2n.1
+m.
+–
+dead
+;
+tathā
+–
+av.
+–
+in that manner, so, in like manner
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+mahā-bāho
+–
+mahā-bāhu
+8n.1
+m.
+;
+BV
+:
+yasya bāhū mahāntau staḥ saḥ
+–
+O you who have mighty arms
+(from:
+√
+mah
+– to magnify,
+mahant
+– great;
+√
+baṁh
+– to grow, to increase,
+bāhu
+– the arm);
+na
+–
+av.
+–
+not
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+this
+;
+śocitum
+–
+√
+śuc
+(to lament)
+inf.
+–
+to lament
+;
+arhasi
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+2v.1
+–
+you deserve
+;
+textual variants
+cainaṃ → vainaṃ
+(or this);
+nainaṁ → naivaṁ
+(certainly not);
+
+============================================================
+BhG 2.27 | https://www.bhagavadgita.eu/en/?p=668
+============================================================
+BhG 2.27
+jātasya hi
+dhruvo mṛtyur
+dhruvaṃ janma
+mṛtasya ca
+tasmād aparihārye
+‘
+rthe na
+tvaṃ
+śocitum
+arhasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+jātasya hi
+(surely of one who is born)
+mṛtyuḥ
+(death)
+dhruvaḥ
+(certain)
+[
+asti
+]
+(is)
+,
+mṛtasya ca
+(and of one who is dead)
+janma
+(birth)
+dhruvam
+(certain
+) [
+asti
+]
+(is)
+.
+tasmāt
+(therefore)
+aparihārye arthe
+(when the matter is unavoidable)
+tvam
+(you)
+śocitum
+(to lament)
+na arhasi
+(you should not)
+.
+grammar
+jātasya
+–
+jāta
+(
+√
+jan
+– to be born)
+PP
+6n.1
+m.
+–
+of one who is born
+;
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+dhruvaḥ
+–
+dhruva
+1n.1
+m.
+–
+certain, fixed
+(from:
+√
+dhṛ
+– to hold or
+√
+dhru
+– to be firm);
+mṛtyuḥ
+–
+mṛtyu
+1n.1
+m.
+–
+death
+(from:
+√
+mṛ
+– to die);
+dhruvam
+–
+dhruva
+1n.1
+n.
+–
+certain, fixed
+(from:
+√
+dhṛ
+– to hold or
+√
+dhru
+– to be firm);
+janma
+–
+janman
+1n.1
+n.
+–
+birth
+(from:
+√
+jan
+– to be born);
+mṛtasya
+–
+mṛta
+(
+√
+mṛ
+– to die)
+PP
+6n.1
+m.
+–
+of one who is dead
+;
+ca
+–
+av.
+–
+and
+;
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+aparihārye
+–
+a-parihārya
+(
+pari-
+√
+hṛ
+–
+to take round, to leave, to be avoided)
+PF
+7n.1
+m.
+loc.abs.
+–
+in an unavoidable
+;
+arthe
+–
+artha
+7n.1
+m.
+loc.abs.
+–
+in a matter
+(from:
+√
+arth
+– to strive to obtain, to desire, to request);
+na
+–
+av.
+–
+not
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+śocitum
+–
+√
+śuc
+(to lament)
+inf.
+–
+to lament
+;
+arhasi
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+2v.1
+–
+you deserve
+;
+textual variants
+jātasya hi → jātasyaiva
+(just for the one who is born);
+dhruvo → dhruvaṁ
+(certainly
+av.
+);
+aparihārye ‚rthe → aparihāryarthe
+(whe the matter is unavoidable);
+
+============================================================
+BhG 2.28 | https://www.bhagavadgita.eu/en/?p=666
+============================================================
+BhG 2.28
+avyaktādīni bhūtāni vyakta-madhyāni
+bhārata
+avyakta-nidhanāny
+eva tatra
+kā paridevanā
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he bhārata
+(O descendant of Bhārata!)
+,
+avyaktādīni
+(whose beginning is unmanifest)
+bhūtāni
+(creatures)
+[
+santi
+]
+(they are)
+,
+vyakta-madhyāni
+(whose middle is manifest)
+[
+bhūtāni
+]
+(creatures)
+[
+santi
+]
+(they are)
+,
+avyakta-nidhanāni eva
+(certainly those whose end is unmanifest)
+[
+bhūtāni
+]
+(creatures)
+[
+santi
+]
+(they are)
+.
+[
+ata eva
+]
+(hence)
+tatra
+(in this)
+kā
+(what?)
+paridevanā
+(lamentation)
+.
+grammar
+avyaktādīni
+–
+a-vyakta-ādi
+1n.3
+n.
+;
+BV
+:
+yeṣām ādir avyakto ‘sti tāni –
+whose beginning is unmanifest
+(from:
+vi-
+√
+añj
+– to decorate, to make visible,
+PP
+vyakta
+– visible, manifest;
+ādi
+– beginning, origin);
+bhūtāni
+–
+bhūta
+1n.3
+n.
+–
+beings, creatures
+(from:
+√
+bhū –
+to be,
+PP
+bhūta
+– been, real, world);
+vyakta-madhyāni
+–
+vyakta-madhya
+1n.3
+n.
+;
+BV
+:
+yeṣāṁ madhyaṁ vyaktam asti tāni –
+whose middle is manifest
+(from:
+vi-
+√
+añj
+– to decorate, to make visible,
+PP
+vyakta
+– visible, manifest;
+madhya
+– middle);
+bhārata
+–
+bhārata
+8n.1
+m.
+–
+O descendant of Bhārata
+;
+avyakta-nidhanāni
+–
+a-vyakta-nidhana
+1n.3
+n.
+;
+BV
+:
+yeṣāṁ nidhanam avyaktam asti tāni –
+whose end is unmanifest
+(from:
+vi-
+√
+añj
+– to decorate, to make visible,
+PP
+vyakta
+– visible, manifest;
+nidhana
+– end, death);
+eva
+–
+av.
+–
+certainly, just, merely
+;
+tatra
+–
+av.
+–
+in that, therein
+(from:
+tat
+– indeclinable locative with an ending
+-tra
+);
+kā
+–
+kim
+sn.
+1n.1
+f.
+–
+what?
+paridevanā
+–
+pari-devanā
+1n.1
+f.
+–
+lamentation, sorrow
+;
+textual variants
+paridevanā → parivedanā
+(consideration);
+
+============================================================
+BhG 2.29 | https://www.bhagavadgita.eu/en/?p=664
+============================================================
+BhG 2.29
+āścarya-vat
+paśyati
+kaś-cid
+enam
+āścarya-vad
+vadati
+tathaiva c
+ānyaḥ
+āścarya-vac
+c
+ainam
+anyaḥ
+śṛṇoti
+śrutvā
+py
+enaṃ
+veda
+na caiva
+kaś-cit
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+kaś-cit
+(someone)
+enam
+(him)
+āścarya-vat
+(as amazing)
+paśyati
+(he sees)
+.
+tathā ca
+(and so)
+anyaḥ eva
+(the other also)
+[
+enam
+]
+(him)
+āścaryavat
+(as amazing)
+vadati
+(he speaks)
+.
+anyaḥ ca
+(and the other)
+enam
+(him)
+āścaryavat
+(as amazing)
+śṛṇoti
+(he hears)
+.
+kaścit ca eva
+(and still the other)
+śrutvā api
+(even after hearing)
+enam
+(him)
+na veda
+(he does not know)
+.
+grammar
+āścarya-vat
+–
+av.
+–
+as amazing
+(from:
+ā-
+√
+car
+– to approach,
+āścarya
+– curious, marvellous, amazing, astonishing;
+-vat
+– suffix: as, like);
+paśyati
+–
+√
+dṛś
+(to see)
+Praes.
+P
+1v.1
+–
+he sees
+;
+kaś-cid
+–
+kim-cit
+sn.
+1n.1
+m.
+–
+someone
+(from:
+kim
+– what?;
+-cit
+– indefinitive particle);
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+him
+;
+āścarya-vat
+–
+av.
+–
+as amazing
+(from:
+ā-
+√
+car
+– to approach,
+āścarya
+– curious, marvellous, amazing, astonishing;
+-vat
+– suffix: as, like);
+vadati
+–
+√
+vad
+(to speak)
+Praes.
+P
+1v.1
+–
+he speaks
+;
+tathā
+–
+av.
+–
+in that manner, so, in like manner
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+ca
+–
+av.
+–
+and
+;
+anyaḥ
+–
+anya
+sn.
+1n.1
+m.
+–
+other
+;
+āścarya-vat
+–
+av.
+–
+as amazing
+(from:
+ā-
+√
+car
+– to approach,
+āścarya
+– curious, marvellous, amazing, astonishing;
+-vat
+– suffix: as, like);
+ca
+–
+av.
+–
+and
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+him
+;
+anyaḥ
+–
+anya
+sn.
+1n.1
+m.
+–
+other
+;
+śṛṇoti
+–
+√
+śru
+(to hear, to listen)
+Praes.
+P
+1v.1
+–
+he hears
+;
+śrutvā
+–
+√
+śru
+(to hear, to listen)
+absol.
+–
+after hearing
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+enam
+–
+etat
+sn.
+2n.1
+m.
+–
+him
+;
+veda
+–
+√
+vid
+(to know, to understand)
+Perf.
+P
+1v.1
+(meaning
+Praes.
+) –
+he knows
+;
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+kaś-cit
+–
+kim-cit
+sn.
+1n.1
+m.
+–
+someone
+(from:
+kim
+– what?;
+-cit
+– indefinitive particle);
+textual variants
+tathaiva cānyaḥ → tathainam anyaḥ / tathaivam anyaḥ
+(thus him the other / thus indeed the other);
+
+============================================================
+BhG 2.30 | https://www.bhagavadgita.eu/en/?p=662
+============================================================
+BhG 2.30
+dehī
+nityam
+avadhyo
+‘
+yaṃ
+dehe sarvasya bhārata
+tasmāt
+sarvāṇi bhūtāni
+na
+tvaṃ
+śocitum
+arhasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he bhārata
+(O descendant of Bhārata!)
+,
+sarvasya
+(of all)
+dehe
+(in the body)
+ayam
+(he)
+dehī
+(the embodied one)
+nityam
+(always)
+avadhyaḥ
+(not to be killed)
+[
+asti
+]
+(is)
+.
+tasmāt
+(therefore)
+tvam
+(you)
+sarvāṇi
+(all)
+bhūtāni
+(creatures)
+śocitum
+(to lament)
+na arhasi
+(you should not)
+.
+grammar
+dehī
+–
+dehin
+1n.1
+m.
+–
+the embodied one
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body;
+dehin = dehavant = dehābhimānin
+– who possesses a body, thinking about oneself as a body);
+nityam
+–
+av.
+–
+constantly, eternally
+(from:
+nitya
+– continual, eternal);
+avadhyaḥ
+–
+a-vadhya
+(
+√
+han
+– to kill)
+PF
+1n.1
+m.
+–
+not to be killed
+(from:
+vadhya
+– to be killed);
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+dehe
+–
+deha
+7n.1
+m.
+–
+in the body
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body);
+sarvasya
+–
+sarva
+sn.
+6n.1
+m.
+–
+of all, of everyone
+;
+bhārata
+–
+bhārata
+8n.1
+m.
+–
+O descendant of Bhārata
+;
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+sarvāṇi
+–
+sarva
+sn.
+2n.3
+n.
+–
+all
+;
+bhūtāni
+–
+bhūta
+2n.3
+n.
+–
+beings, creatures
+(from:
+√
+bhū –
+to be,
+PP
+bhūta
+– been, real, world);
+na
+–
+av.
+–
+not
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+śocitum
+–
+√
+śuc
+(to lament)
+inf.
+–
+to lament
+;
+arhasi
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+2v.1
+–
+you deserve
+;
+textual variants
+na tvaṃ śocitum → nānuśocitum / nātra śocitum
+(not to lament / here not to lament);
+
+============================================================
+BhG 2.31 | https://www.bhagavadgita.eu/en/?p=659
+============================================================
+BhG 2.31
+sva-dharmam
+api c
+āvekṣya
+na
+vikampitum
+arhasi
+dharmyād dhi yuddhāc
+chreyo
+‘
+nyat
+kṣatriyasya na
+vidyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+api ca
+(and also)
+sva-dharmam
+(own duties)
+avekṣya
+(after considering)
+vikampitum
+(to shake)
+na arhasi
+(you should not)
+.
+kṣatriyasya
+(of the warrior)
+dharmyāt
+(than the lawful)
+yuddhāt hi
+(indeed than the fight)
+anyat
+(other)
+śreyaḥ
+(benefit)
+na vidyate
+(there is not)
+.
+grammar
+sva-dharmam
+–
+sva-dharma
+2n.1
+m.
+;
+TP
+:
+svasya dharmam iti
+–
+own duties
+(from:
+sva
+– own;
+√
+dhṛ
+– to hold);
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+ca
+–
+av.
+–
+and
+;
+avekṣya
+–
+ava-
+√
+īkṣ
+(to look at, to behold, to consider)
+absol.
+–
+after considering
+;
+na
+–
+av.
+–
+not
+;
+vikampitum
+–
+vi-
+√
+kamp
+(to shake, to become changed)
+inf.
+–
+to shake
+;
+arhasi
+–
+√
+arh
+(to deserve, to be able to)
+Praes.
+P
+2v.1
+–
+you deserve
+;
+dharmyāt
+–
+dharmya
+5n.1
+m.
+–
+than the lawful
+(from:
+√
+dhṛ
+– to hold,
+dharma
+– the law);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+yuddhāt
+–
+yuddha
+5n.1
+n.
+–
+than a fight
+(from:
+√
+yudh
+– to fight);
+śreyaḥ
+–
+śreyas
+2n.1
+n.
+–
+better, higher, perfect, the auspiciousness, the welfare
+(comparative of:
+śrī – śreyas, śreṣṭha
+);
+anyat
+–
+anya
+sn.
+1n.1
+n.
+–
+other
+;
+kṣatriyasya
+–
+kṣatriya
+6n.1
+m.
+–
+of the warrior
+(from:
+√
+kṣi
+– to own, to reign or
+√
+kṣi
+– to destroy);
+na
+–
+av.
+–
+not
+;
+vidyate
+–
+√
+vid
+(to be, to exist)
+Praes.
+Ā
+1v.1
+–
+there is
+;
+textual variants
+vikampitum → tvaṃ kampitum / prakampitum
+(you to shake / to shake);
+dharmyād dhi → dharmād dhi
+(indeed than the duty);
+
+============================================================
+BhG 2.32 | https://www.bhagavadgita.eu/en/?p=657
+============================================================
+BhG 2.32
+yadṛcchayā c
+opapannaṃ svarga-dvāram apāvṛtam
+sukhinaḥ kṣatriyāḥ
+pārtha
+labhante
+yuddham īdṛśam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+sukhinaḥ ca
+(and happy men)
+kṣatriyāḥ
+(warriors)
+yadṛcchayā
+(by chance)
+upapannam
+(attained)
+,
+apāvṛtam
+(opened)
+svarga-dvāram
+(door to heaven)
+,
+īdṛśam
+(like this)
+yuddham
+(a fight)
+labhante
+(they obtain)
+.
+grammar
+yad-ṛcchayā
+–
+av.
+–
+by chance
+(from:
+yad-ṛcchā
+– accident, chance
+3n.1
+f.
+);
+ca
+–
+av.
+–
+and
+;
+upapannam
+–
+upa-panna
+(
+upa-
+√
+pad
+– to approach, to exist, to be suitable, to attain)
+PP
+2n.1
+n.
+–
+attained
+;
+svarga-dvāram
+–
+svarga-dvāra
+2n.1
+n.
+;
+TP
+:
+svargasya dvāram iti
+–
+door to heaven
+(from:
+√
+sūr
+– to hurt, to be firm,
+sūra
+– the sun, a wise man,
+svar
+– heaven,
+svar-ga
+– leading to heaven, heaven;
+√
+dvṛ
+– to obstruct, to cover,
+dvāra
+– gate, entrance, passage);
+apāvṛtam
+–
+apā-vṛta
+(
+apa-ā-
+√
+vṛ
+– to uncover)
+PP
+2n.1
+n.
+–
+opened, uncovered
+;
+sukhinaḥ
+–
+sukhin
+1n.3
+m.
+–
+happy men
+(from:
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave;
+su-kha
+– joy, happiness, literally: good hole in the nave [of a wheel through which an axis runs] that makes the moving smooth; or from:
+su-
+√
+sthā
+; opposite to:
+duḥkha
+– pain, difficulty);
+kṣatriyāḥ
+–
+kṣatriya
+1n.3
+m.
+–
+the warriors
+(from:
+√
+kṣi
+– to own, to reign or
+√
+kṣi
+– to destroy);
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+labhante
+–
+√
+labh
+(to obtain)
+Praes.
+Ā
+1v.3
+–
+they obtain
+;
+yuddham
+–
+yuddha
+2n.1
+n.
+–
+a fight
+(from:
+√
+yudh
+– to fight);
+īdṛśam
+–
+īdṛśa
+2n.1
+n.
+–
+of this kind, like this
+;
+textual variants
+copapannaṃ → copanataṃ
+(and having led close);
+sukhinaḥ → sukṛtāt
+(because of the virtues);
+
+============================================================
+BhG 2.33 | https://www.bhagavadgita.eu/en/?p=655
+============================================================
+BhG 2.33
+atha cet
+tvam
+imaṃ dharmyaṃ saṃgrāmaṃ
+na
+kariṣyasi
+tataḥ
+sva-dharmaṃ kīrtiṃ
+ca
+hitvā
+pāpam
+avāpsyasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+atha
+(moreover)
+cet
+(if)
+tvam
+(you)
+imam
+(this)
+dharmyam
+(lawful)
+saṁgrāmam
+(battle)
+na kariṣyasi
+(you will not do)
+,
+tataḥ
+(then)
+sva-dharmam
+(own duties)
+kīrtim ca
+(and fame)
+hitvā
+(after abandoning)
+,
+pāpam
+(sin)
+avāpsyasi
+(you will obtain)
+.
+grammar
+atha
+–
+av.
+–
+then, now, moreover, certainly, rather
+;
+cet
+–
+av.
+–
+if
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+imam
+–
+idam
+sn.
+2n.1
+m.
+–
+this
+;
+dharmyam
+–
+dharmya
+2n.1
+m.
+–
+lawful, righteous
+(from:
+√
+dhṛ
+– to hold,
+dharma
+– the law);
+saṁgrāmam
+–
+saṁ-grāma
+2n.1
+m.
+–
+assembly of people, army, battle
+;
+na
+–
+av.
+–
+not
+;
+kariṣyasi
+–
+√
+kṛ
+(to do)
+Fut.
+P
+2v.1
+–
+you will do
+;
+tataḥ
+–
+av.
+–
+then, after that, from that, for that reason
+(from:
+tat
+– indeclinable ablative with an ending
+-tas
+);
+sva-dharmam
+–
+sva-dharma
+2n.1
+m.
+;
+TP
+:
+svasya dharmam iti
+–
+own duties
+(from:
+sva
+– own;
+√
+dhṛ
+– to hold);
+kīrtim
+–
+kīrti
+2n.1
+f.
+–
+fame, glory
+(from:
+√
+kīrt
+– to praise, to glorify);
+ca
+–
+av.
+–
+and
+;
+hitvā
+–
+√
+hā
+(to leave, to abandon)
+absol.
+–
+after abandoning
+;
+pāpam
+–
+pāpa
+1n.1
+n.
+–
+evil, sin
+;
+avāpsyasi
+–
+ava-
+√
+āp
+(to obtain)
+Fut.
+P
+2v.1
+–
+you will obtain
+;
+textual variants
+tvam imaṃ dharmyaṃ → tvam imaṃ dharmaṃ / tvam dharmyaṃ imaṃ
+(you this law / you lawful this);
+sva-dharmaṁ → su-dharmaṁ / sva-dharmyam
+(right law / own lawful);
+
+============================================================
+BhG 2.34 | https://www.bhagavadgita.eu/en/?p=653
+============================================================
+BhG 2.34
+akīrtiṃ
+cāpi
+bhūtāni
+kathayiṣyanti
+te
+‘
+vyayām
+saṃbhāvitasya c
+ākīrtir
+maraṇād
+atiricyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+bhūtāni ca
+(and people)
+te
+(your)
+avyayām
+(imperishable)
+akīrtim api
+(even infamy)
+kathayiṣyanti
+(they will tell)
+.
+sambhāvitasya ca
+(and of one who is honoured)
+akīrtiḥ
+(infamy)
+maraṇāt
+(than death)
+atiricyate
+(it is superior)
+.
+grammar
+akīrtim
+–
+a-kīrti
+2n.1
+f.
+–
+infamy, disgrace
+(from:
+√
+kīrt
+– to praise, to glorify);
+ca
+–
+av.
+–
+and
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+bhūtāni
+–
+bhūta
+1n.3
+n.
+–
+creatures, people
+(from:
+√
+bhū –
+to be,
+PP
+bhūta
+– been, real, world);
+kathayiṣyanti
+–
+√
+kath
+(to tell, to narrate)
+Fut.
+P
+1v.3
+–
+they will tell
+;
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+avyayām
+–
+a-vyayā
+2n.1
+f.
+–
+imperishable, unchangeable
+(from:
+vi-
+√
+i
+– to go away, to disappear,
+vyaya
+– going away, changeable, expense);
+saṁbhāvitasya
+–
+saṁ-bhāvita
+6n.1
+m.
+–
+of one who is honoured
+(from:
+sam-
+√
+bhū
+–
+to come together, to be born, to be adequate,
+PP
+caus.
+sam-
+bhāvita
+– honoured, considered, adequate);
+ca
+–
+av.
+–
+and
+;
+akīrtiḥ
+–
+a-kīrti
+1n.1
+f.
+–
+infamy, disgrace
+(from:
+√
+kīrt
+– to praise, to glorify);
+maraṇāt
+–
+maraṇa
+5n.1
+n.
+–
+than death
+(from:
+√
+mṛ
+–
+to die);
+atiricyate
+–
+ati-
+√
+ric
+(to surpass, to predominate)
+Praes.
+pass.
+1v.1
+–
+it is superior
+;
+textual variants
+te
+‘
+vyayām → te vyayām
+(your perishable);
+cākīrtir → sākīrtir
+(this infamy);
+
+============================================================
+BhG 2.35 | https://www.bhagavadgita.eu/en/?p=651
+============================================================
+BhG 2.35
+bhayād raṇād
+uparataṃ
+maṃsyante
+tvāṃ
+mahā-rathāḥ
+yeṣāṃ ca
+tvaṃ
+bahu-mato
+bhūtvā
+yāsyasi
+lāghavam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+mahā-rathāḥ
+(great warriors)
+tvām
+(of you)
+bhayāt
+(out of fear)
+raṇāt
+(from the battle)
+uparatam
+(as desisted)
+maṁsyante
+(they will think)
+.
+yeṣām ca
+(and for whom)
+tvam
+(you)
+bahu-mataḥ
+(highly esteemed)
+bhūtvā
+(after being)
+, [
+teṣām
+]
+(among them)
+lāghavam
+(insignificance)
+yāsyasi
+(you will attain)
+.
+grammar
+bhayāt
+–
+bhaya
+5n.1
+n.
+–
+out of fear
+(from:
+√
+bhī
+– to scare);
+raṇāt
+–
+raṇa
+5n.1
+m.
+–
+from the battle
+(from:
+√
+raṇ
+– to rejoice,
+raṇa
+– delight, fight, battle);
+uparatam
+–
+upa-rata
+(
+upa-
+√
+ram
+– to desist)
+PP
+2n.1
+m.
+–
+desisted, withdrawn
+;
+maṁsyante
+–
+√
+man
+(to think)
+Fut.
+Ā
+1v.3
+–
+they will think
+;
+tvām
+–
+yuṣmat
+sn.
+2n.1
+–
+of
+you
+;
+mahā-rathāḥ
+–
+mahā-ratha
+1n.3
+m.
+;
+BV
+:
+yeṣāṁ rathā mahāntaḥ santi te
+–
+those
+who have great chariots
+(from:
+√
+mah
+– to magnify,
+mahant
+– great;
+ratha
+– chariot);
+yeṣām
+–
+yat
+sn.
+6n.3
+m.
+–
+of whom
+;
+ca
+–
+av.
+–
+and
+;
+tvam
+–
+yuṣmat
+sn.
+1n.1
+–
+you
+;
+bahu-mataḥ
+–
+bahu-mata
+1n.1
+m.
+–
+bahu mata iti
+–
+highly esteemed
+(from:
+bahu
+av.
+– much, great;
+√
+man
+– to think,
+PP
+mata
+– regarded, esteemed);
+bhūtvā
+–
+√
+bhū
+(to be)
+absol.
+–
+after being
+;
+yāsyasi
+–
+√
+yā
+(to go, to attain)
+Fut.
+P
+2v.1
+–
+you will attain
+;
+lāghavam
+–
+lāghava
+2n.1
+n.
+–
+lightness, insignificance
+(from:
+laghu
+– light, small);
+textual variants
+maṃsyante → manyaṃte
+(they think);
+tvāṁ → tvā
+(you);
+yeṣāṁ → eṣāṁ / keṣāṁ
+(of those / of whom?);
+
+============================================================
+BhG 2.36 | https://www.bhagavadgita.eu/en/?p=649
+============================================================
+BhG 2.36
+avācya-vādāṃś
+ca
+bahūn
+vadiṣyanti
+tav
+āhitāḥ
+nindantas
+tava
+sāmarthyaṃ
+tato
+duḥkha-taraṃ
+nu kim
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+tava
+(your)
+ahitāḥ
+(enemies)
+tava
+(your)
+sāmarthyam
+(ability)
+nindantaḥ
+(who are criticizing)
+,
+bahūn ca
+(and many)
+avācya-vādān
+(bad words)
+vadiṣyanti
+(they will speak)
+.
+nu
+(indeed)
+tataḥ
+(than that)
+duḥkha-taram
+(more painful)
+kim
+(what)
+?
+grammar
+avācya-vādān
+–
+avācya-vāda
+2n.3
+m.
+;
+TP
+: avācyān vādān iti
+–
+words not to be spoken
+(from:
+√
+vac
+– to speak;
+PF
+vacya
+– to be spoken;
+√
+vad
+– to speak,
+vāda
+– speech, dispute, doctrine);
+ca
+–
+av.
+–
+and
+;
+bahūn
+–
+bahu
+2n.3
+m.
+–
+many
+;
+vadiṣyanti
+–
+√
+vad
+(to speak)
+Fut.
+P
+1v.3
+–
+they will speak
+;
+tava
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+;
+ahitāḥ
+–
+a-hita
+1n.3
+m.
+–
+enemies
+(from:
+√
+dhā
+– to put,
+PP
+hita
+– set, beneficial, friendly);
+nindantaḥ
+–
+nindant
+(
+√
+nind
+– to criticize)
+PPr
+1n.3
+m.
+–
+who are criticizing
+;
+tava
+–
+yuṣmat
+sn.
+6n.1
+m.
+–
+your
+;
+sāmarthyam
+–
+sāmarthya
+2n.1
+n.
+–
+ability, eficacy, strength
+(from:
+sam-
+√
+arth
+– to make ready,
+samartha
+– suitable, capable, competent);
+tataḥ
+–
+av.
+–
+than that
+(from:
+tat
+– indeclinable ablative with an ending
+-tas
+);
+duḥkha-taram
+–
+duḥkha-tara
+1n.1
+n.
+–
+more painful
+(from:
+dur / dus
+– prefix: difficult, bad, hard;
+kha
+– cavity, hole, nave;
+duḥ-kha
+– pain, difficulty; literally: bad hole in the nave [of a wheel through which an axis runs] that makes the moving not smooth; or from:
+duḥ-
+√
+sthā
+; opposite to:
+sukha
+– joy, happiness;
+-tara –
+comparative);
+nu
+–
+av.
+–
+now, just, indeed
+(emphasis);
+kim
+–
+kim
+sn.
+2n.1
+n.
+–
+what
+?
+textual variants
+avācya-vādāṃś → avācya-vācāṃś
+(niestosowne słowa);
+nindantas → viṁdaṁtas
+(znajdujący);
+
+============================================================
+BhG 2.37 | https://www.bhagavadgita.eu/en/?p=646
+============================================================
+BhG 2.37
+hato
+vā
+prāpsyasi
+svargaṃ
+jitvā
+vā
+bhokṣyase
+mahīm
+tasmād
+uttiṣṭha
+kaunteya yuddhāya
+kṛta-niścayaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he kaunteya
+(O son of Kuntī!)
+,
+[
+tvam yuddhe
+]
+(you in battle)
+hataḥ vā
+(or killed)
+svargam
+(heaven)
+prāpsyasi
+(you will obtain)
+.
+[
+śatrūn
+]
+(enemies)
+jitvā vā
+(or after conquering)
+mahīm
+(the earth)
+bhokṣyase
+(you will enjoy)
+.
+tasmāt
+(therefore)
+yuddhāya
+(for the fight)
+kṛta-niścayaḥ
+(determined)
+uttiṣṭha
+(stand up)
+.
+grammar
+hataḥ
+–
+hata
+(
+√
+han
+– to kill)
+PP
+1n.1
+m.
+–
+killed
+;
+vā
+–
+av.
+–
+or, and, on the other side, but even if, however
+;
+prāpsyasi
+–
+pra-
+√
+āp
+(to obtain)
+Fut.
+P
+2v.1
+–
+you will obtain
+;
+svargam
+–
+svarga
+2n.1
+m.
+–
+heaven
+(from:
+√
+sūr
+– to hurt, to be firm,
+sūra
+– the sun, a wise man,
+svar
+– heaven,
+svar-ga
+– leading to heaven);
+jitvā
+–
+√
+ji
+(to conquer)
+absol.
+–
+after conquering
+;
+vā
+–
+av.
+–
+or, and, on the other side, but even if, however
+;
+bhokṣyase
+–
+√
+bhuj
+(to eat, to enjoy)
+Fut.
+2v.1
+–
+you will enjoy
+;
+mahīm
+–
+mahī
+2n.1
+f.
+–
+the earth, the powerful
+;
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+uttiṣṭha
+–
+ut-
+√
+sthā
+(to stand up)
+Imperat.
+P
+2v.1
+–
+stand up
+;
+kaunteya
+–
+kaunteya
+8n.1
+m.
+–
+O
+son of Kuntī
+(from:
+kunti
+– the people of Kunti,
+kuntī
+– Kuntī, mother of the sons of Pāṇḍu);
+yuddhāya
+–
+yuddha
+4n.1
+n.
+–
+for the fght
+(from:
+√
+yudh
+– to fight);
+kṛta-niścayaḥ
+–
+kṛta-niścaya
+1n.1
+m.
+;
+BV
+:
+yena niścayaḥ kṛto ‘sti saḥ
+–
+by whom a decision is made, determined
+(from:
+√
+kṛ
+– to do,
+PP
+kṛta
+– done, made;
+niś-
+√
+ci
+– to ascertain, to determine,
+niś-caya
+– certainty, fixed opinion);
+textual variants
+prāpsyasi →prāpsyase
+(you will obtain);
+mahīm → bhuvam
+(space);
+kṛta-niścayaḥ → kṛta-niścayam
+(certainty);
+
+============================================================
+BhG 2.38 | https://www.bhagavadgita.eu/en/?p=644
+============================================================
+BhG 2.38
+sukha-duḥkhe same
+kṛtvā
+lābhālābhau jayājayau
+tato yuddhāya
+yujyasva
+naivaṃ
+pāpam
+avāpsyasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+tataḥ
+(then)
+[
+tvam
+]
+(you)
+sukha-duḥkhe
+(pleasure and distress)
+,
+lābhālābhau
+(gain and loss)
+,
+jayājayau
+[
+ca
+]
+(and victory and defeat)
+same
+(both the same)
+kṛtvā
+(after doing)
+,
+yuddhāya
+(for the fight)
+yujyasva
+(be engaged)
+.
+evam
+(thus)
+pāpam
+(sin)
+na avāpsyasi
+(you will not obtain)
+.
+grammar
+sukha-duḥkhe
+–
+sukha-duḥkha
+2n.2
+n.
+;
+DV
+:
+sukhaṁ ca duḥkhaṁ ceti
+–
+pleasure and distress
+(from:
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave;
+su-kha
+– joy, happiness;
+dur / dus
+– prefix: difficult, bad, hard;
+duḥ-kha
+– pain, difficulty; literally: good or bad hole in the nave [of a wheel through which an axis runs] that makes the moving smooth or not; or from:
+su-
+√
+sthā
+and
+duḥ-
+√
+sthā
+);
+same
+–
+sama
+sn.
+2n.2
+n.
+–
+both the same, equal
+;
+kṛtvā
+–
+√
+kṛ
+(to do)
+absol.
+–
+after doing
+;
+lābhālābhau
+–
+lābha-a-lābha
+2n.2
+m.
+;
+DV
+:
+lābhaṁ ca alābhaṁ ceti
+–
+gain and loss
+(from:
+√
+labh
+– to obtain, to gain;
+lābha
+– gain, profit);
+jayājayau
+–
+jaya-a-jaya
+2n.2
+m.
+;
+DV
+:
+jayaṁ ca ajayaṁ ceti
+–
+victory and defeat
+(from:
+√
+ji
+– to conquer,
+jaya
+– victory);
+tataḥ
+–
+av.
+–
+then, after that, from that, for that reason
+(from:
+tat
+– indeclinable ablative with an ending
+-tas
+);
+yuddhāya
+–
+yuddha
+4n.1
+n.
+–
+for the fight
+(from:
+√
+yudh
+– to fight);
+yujyasva
+–
+√
+yuj
+(to yoke, to join, to engage)
+Imperat.
+pass.
+2v.1
+–
+join, engage
+;
+na
+–
+av.
+–
+not
+;
+evam
+–
+av.
+–
+thus
+;
+pāpam
+–
+pāpa
+2n.1
+n.
+–
+evil, sin
+;
+avāpsyasi
+–
+ava-
+√
+āp
+(to obtain)
+Fut.
+P
+2v.1
+–
+you will obtain
+;
+textual variants
+yujyasva → yudhyasva
+(you must fight);
+naivaṁ → nainaṁ
+(not that);
+
+============================================================
+BhG 2.39 | https://www.bhagavadgita.eu/en/?p=642
+============================================================
+BhG 2.39
+eṣā
+te
+‘
+bhihitā
+sāṃkhye
+buddhir
+yoge tv
+imāṃ
+śṛṇu
+buddhyā
+yukto
+yayā pārtha
+karma-bandhaṃ
+prahāsyasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+sāṁkhye
+(in sāṁkhya)
+eṣā
+(this)
+buddhiḥ
+(intelligence)
+te
+(to you)
+abhihitā
+(is described)
+.
+yoge tu
+(but in yoga)
+imām
+(of this [intelligence])
+śṛṇu
+(you must listen)
+.
+yayā
+(by which)
+buddhyā
+(by intelligence)
+yuktaḥ
+(endowed with)
+[
+san
+]
+(being)
+karma-bandham
+(bondage of action)
+prahāsyasi
+(you will abandon)
+.
+grammar
+eṣā
+–
+etat
+sn.
+1n.1
+f.
+–
+this
+;
+te
+–
+yuṣmat
+sn.
+4n.1
+–
+to you
+(shortened form of:
+tubhyam
+);
+abhihitā
+–
+abhihitā
+(
+abhi-
+√
+dhā
+–
+to name, to speak)
+PP
+1n.1
+f.
+–
+named, spoken
+;
+sāṁkhye
+–
+sāṁkhya
+7n.1
+n.
+–
+in sāṁkhya
+(from:
+sam-
+√
+khyā
+– to count,
+sāmkhya
+– relating to number, rational, one of the schools of Hindu philosophy);
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+yoge
+–
+yoga
+7n.1
+m.
+–
+in yoga
+(from:
+√
+yuj
+– to yoke, to join, to engage,
+yoga
+– yoga, yoking, application, a means, one of the schools of Hindu philosophy);
+tu
+–
+av.
+–
+but, then, or, and
+;
+imām
+–
+idam
+sn.
+2n.1
+f.
+–
+this
+;
+śṛṇu
+–
+√
+śru
+(to hear, to listen)
+Imperat.
+P
+2v.1
+–
+you must listen
+;
+buddhyā
+–
+buddhi
+3n.1
+f.
+–
+with intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+yuktaḥ
+–
+yukta
+(
+√
+yuj
+– to yoke, to join, to engage)
+PP
+1n.1
+m.
+–
+yoked, endowed with
+;
+yayā
+–
+yat
+sn.
+3n.1
+f.
+–
+that by which
+;
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+karma-bandham
+–
+karma-bandha
+2n.1
+m.
+;
+TP
+:
+karmaṇo bandham iti
+–
+bondage of action
+(from:
+√
+kṛ
+– to do,
+karman
+– activity and its result;
+√
+bandh
+– to bind, to fetter,
+bandha
+– bondage, fetters);
+prahāsyasi
+–
+pra-
+√
+hā
+(to leave, to abandon)
+Fut.
+P
+2v.1
+–
+you will abandon
+;
+textual variants
+yayā → yathā
+(as);
+
+============================================================
+BhG 2.40 | https://www.bhagavadgita.eu/en/?p=640
+============================================================
+BhG 2.40
+neh
+ābhikrama-nāśo
+‘
+sti
+pratyavāyo
+na
+vidyate
+svalpam
+apy asya dharmasya
+trāyate
+mahato bhayāt
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+iha
+(here)
+[
+yoge
+]
+(in yoga)
+abhikrama-nāśaḥ
+(the loss of endeavour)
+na asti
+(there is not)
+,
+pratyavāyaḥ
+(diminution)
+na vidyate
+(there is not)
+.
+asya
+(of this)
+dharmasya
+(of dharma)
+sv-alpam api
+(even very little)
+mahataḥ
+(from great)
+bhayāt
+(from fear)
+trāyate
+(it protects)
+.
+grammar
+na
+–
+av.
+–
+not
+;
+iha
+–
+av.
+–
+here
+(in yoga);
+abhikrama-nāśaḥ
+–
+abhi-krama-nāśa
+1n.1
+m.
+;
+TP
+:
+abhikramasya karmaṇo nāśaḥ iti
+–
+the loss of undertaken activities
+(from:
+abhi-
+√
+kram
+– to go near, to attack, to undertake,
+abhikrama
+– approach, undertaking;
+√
+naś
+– to disappear, to be lost,
+nāśa
+– destruction, loss);
+asti
+–
+√
+as
+(to be)
+Praes.
+P
+1v.1
+–
+there is
+;
+pratyavāyaḥ
+–
+pratyavāya
+1n.1
+m.
+–
+diminution, reversal, opposite, offence, sin
+(from:
+prati-ava-
+√
+i
+– to go down again, to reverse);
+na
+–
+av.
+–
+not
+;
+vidyate
+–
+√
+vid
+(to be, to exist)
+Praes.
+Ā
+1v.1
+–
+there is
+;
+svalpam
+–
+sv-alpa
+1n.1
+n.
+–
+very little
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+asya
+–
+idam
+sn.
+6n.1
+m.
+–
+of this
+;
+dharmasya
+–
+dharma
+6n.1
+m.
+–
+of the law, of dharma
+(from:
+√
+dhṛ
+– to hold);
+trāyate
+–
+√
+trai
+(to protect)
+Praes.
+Ā
+1v.1
+–
+it protects
+;
+mahataḥ
+–
+mahant
+5n.1
+m.
+–
+from great
+(
+√
+mah
+– to magnify);
+bhayāt
+–
+bhaya
+5n.1
+n.
+–
+from fear
+(from:
+√
+bhī
+– to scare);
+textual variants
+nehābhikrama-nāśo → nehātikrama-nāśo
+(not here the loss in overcoming);
+vidyate → dṛśyate
+(is seen);
+
+============================================================
+BhG 2.41 | https://www.bhagavadgita.eu/en/?p=638
+============================================================
+BhG 2.41
+vyavasāyātmikā buddhir
+eke
+ha kuru-nandana
+bahu-śākhā
+hy
+anantāś
+ca
+buddhayo
+‘
+vyavasāyinām
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he kuru-nandana
+(O delight of the Kurus!)
+,
+iha
+(here)
+vyavasāyātmikā
+(resolute)
+buddhiḥ
+(intelligence)
+ekā
+(one)
+[
+asti
+]
+(is)
+.
+[
+kiṁtu
+]
+(but)
+avyavasāyinām
+(of those who are irresolute)
+buddhayaḥ hi
+(indeed the thoughts)
+anantāḥ
+(infinitive)
+bahu-śākhāḥ ca
+(many-branched)
+[
+santi
+]
+(they are)
+.
+grammar
+vyavasāyātmikā
+–
+vyavasāya-ātmikā
+1n.1
+f.
+–
+resolute,
+whose essence is determination
+(from:
+vi-ava-
+√
+so
+– to settle down, to determine,
+vyavasāya
+– strenuous effort, determination, resolve;
+ātmaka
+– in compounds: being of this nature,
+f.
+ātmikā
+);
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+ekā
+–
+ekā
+sn.
+1n.1
+f.
+–
+one
+;
+iha
+–
+av.
+–
+here
+(in yoga);
+kuru-nandana
+–
+kuru-nandana
+8n.1
+m.
+;
+TP
+:
+kurūṇāṁ nandaneti
+–
+O delight of the Kurus
+(from:
+kuru
+– Kuru, the Kurus – the descendants of Kuru;
+√
+nand
+– to delight,
+nandana
+– delight, gladness);
+bahu-śākhāḥ
+–
+bahu-śākhā
+1n.3
+f.
+;
+BV
+:
+yāsāṁ bahvaḥ śākhāḥ santi tāḥ
+–
+which has many branches
+(from:
+bahu
+– many, great;
+śākhā
+– branch, part, division);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+anantāḥ
+–
+an-antā
+1n.3
+f.
+–
+without end, infinitive
+(from:
+anta
+– the end, limit, boundary, death);
+ca
+–
+av.
+–
+and
+;
+buddhayaḥ
+–
+buddhi
+1n.3
+f.
+–
+intelligences, thoughts, understandings, knowledges, ideas, opinions
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+avyavasāyinām
+–
+avyavasāyin
+6n.3
+m.
+–
+of those who are irresolute
+(from:
+vi-ava-
+√
+so
+– to settle down, to determine,
+vyavasāya
+– strenuous effort, determination, resolve);
+textual variants
+vyavasāyātmikā → vyavasāyātmakā / vyavasāyātikā
+(whose essence is certainty);
+ekeha → ekaiva
+(one indeed);
+
+============================================================
+BhG 2.42-44 | https://www.bhagavadgita.eu/en/?p=636
+============================================================
+BhG 2.42-44
+y
+ām imāṃ puṣpitāṃ vācaṃ
+pravadanty
+avipaścitaḥ
+veda-vāda-ratāḥ
+pārtha n
+ānyad
+astī
+ti
+vādinaḥ
+kāmātmānaḥ
+svarga-parā
+j
+anma-karma-phala-pradām
+kriyā-viśeṣa-bahulāṃ bhogaiśvarya-gatiṃ
+prati
+bhogaiśvarya-prasaktānāṃ tayāpahṛta-cetasām
+vyavasāyātmikā buddhiḥ
+samādhau na
+vidhīyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+[
+ye
+]
+(those who)
+avipaścitaḥ
+(unwise)
+veda-vāda-ratāḥ
+(who delight in the words of the Vedas)
+„anyat
+(other)
+na asti” iti
+(there is not)
+vādinaḥ
+(those who declare)
+.
+[
+te
+]
+(those)
+kāmātmānaḥ
+(whose nature is desire)
+svarga-parāḥ
+(who consider heaven the supreme goal)
+,
+yām
+(that which)
+imām
+(this)
+janma-karma-phala-pradām
+(giving birth and the results of action)
+kriyā-viśeṣa-bahulām
+(abounding ith peculiar rites)
+bhogaiśvarya-gatim
+(the goal of luxuries and power)
+prati
+(towards)
+puṣpitām
+(flowery)
+vācam
+(speech)
+pravadanti
+(they declare)
+.
+tayā
+(by that)
+[
+puṣpitayā vācā
+]
+(by flowery speech)
+apahṛta-cetasām
+(of those whose minds are attracted)
+bhogaiśvarya-prasaktānām
+(of those who are attached to luxury and power)
+vyavasāyātmikā
+(resolute)
+buddhiḥ
+(intelligence)
+samādhau
+(in concentration)
+na vidhīyate
+(it is not made)
+.
+grammar
+yām
+–
+yat
+sn.
+2n.1
+f.
+–
+that which
+;
+imām
+–
+idam
+sn.
+2n.1
+f.
+–
+this
+;
+puṣpitām
+–
+puṣpitā
+2n.1
+f.
+–
+flowery
+(from:
+√
+puṣ
+– to flourish,
+puṣpa
+– flower);
+vācam
+–
+vāk
+2n.1
+f.
+–
+speech
+(from:
+√
+vac
+– to speak);
+pravadanti
+–
+pra-
+√
+vad
+(to speak, to declare)
+Praes.
+P
+1v.3
+–
+they declare
+;
+avipaścitaḥ
+–
+a-vipaścit
+1n.3
+m.
+–
+who are
+unwise
+(from:
+vip
+– excited, inspired;
+cit
+– piled up or
+cit
+– thought, heart;
+vipaścit
+– wise, learned);
+veda-vāda-ratāḥ
+–
+veda-vāda-rataḥ
+1n.3
+m.
+;
+TP
+:
+vedānāṁ vāde ratā iti
+–
+who have delight in the words of the Vedas
+(from:
+√
+vid
+– to know, to understand,
+veda
+– the Vedas;
+√
+vad
+– to speak,
+vāda
+– speech, dispute, doctrine;
+√
+ram
+– to delight,
+PP
+rata
+– delighted);
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+na
+–
+av.
+–
+not
+;
+anyat
+–
+anya
+sn.
+1n.1
+n.
+–
+other
+;
+asti
+–
+√
+as
+(to be)
+Praes.
+P
+1v.1
+–
+there is
+;
+iti
+–
+av.
+–
+thus
+(used to close the quotation);
+vādinaḥ
+–
+vādin
+1n.3
+m.
+–
+those who declare
+(from:
+√
+vad
+– to speak, to declare)
+*******
+kāmātmānaḥ
+–
+kāma-ātman
+1n.3
+m.
+;
+BV
+:
+yeṣām ātmā kāmo ‘sti te
+–
+those who are full of desires
+(from:
+√
+kam
+– to wish, to love, to long for,
+kāma
+– desire, love, pleasure;
+ātman
+– self);
+svarga-parāḥ
+–
+svarga-para
+1n.3
+m.
+;
+BV
+:
+yeṣāṁ svargaḥ paro ‘sti te
+–
+those for whom heaven is most important
+(from:
+√
+sūr
+– to hurt, to be firm,
+sūra
+– the sun, a wise man,
+svar
+– heaven,
+svar-ga
+– leading to heaven, heaven;
+para
+– beyond, ancient, final, the best, the supreme);
+janma-karma-phala-pradām
+–
+janma-karma-phala-pradā
+2n.1
+f.
+–
+janmāni ca karmaṇāṁ phalāni ca pradātāram
+–
+giving birth and the results of action
+(from:
+√
+jan
+– to be born,
+janman
+– birth;
+√
+kṛ
+– to do,
+karman
+– activity and its result;
+√
+phal –
+to ripen;
+phala
+– fruit, result;
+pra-da
+– suffix: giver =
+pradātṛ
+);
+kriyā-viśeṣa-bahulāṁ
+–
+kriyā-viśeṣa-bahulā
+2n.1
+f.
+;
+BV
+:
+yasyāḥ kriyā-viśeṣāṇāṁ bahulo ‘sti tāṁ
+–
+abounding with peculiar rites
+(from:
+√
+kṛ
+– to do,
+kriyā
+– act, work, especially religious one;
+√
+śiṣ
+– to leave,
+viśeṣa
+– distinction, peculiarity;
+bahula
+– abundant, numerous);
+bhogaiśvarya-gatiṁ
+–
+bhoga-aiśvarya-gati
+2n.1
+f.
+;
+TP
+:
+bhogasya caiśvaryasya ca gatim iti
+–
+the refuge for luxuries and power
+(from:
+√
+bhuj
+– to eat, to enjoy,
+bhoga
+– enjoyment, luxuries, wealth;
+√
+xīś
+– to own, to reign,
+īśa /
+īśvara
+– ruler, lord,
+aiśvarya
+– supremacy, dominion, power;
+√
+gam
+– to go,
+gati
+– moving, passage, means, refuge, goal);
+prati
+–
+av.
+–
+towards, against
+;
+*******
+bhogaiśvarya-prasaktānām
+–
+bhoga-aiśvarya-prasakta
+6n.3
+m.
+;
+TP
+:
+bhoga aiśvarye ca prasaktānām iti
+–
+of those who are attached to luxury and power
+(from:
+√
+bhuj
+– to eat, to enjoy,
+bhoga
+– enjoyment, luxuries, wealth;
+√
+xīś
+– to own, to reign,
+īśa /
+īśvara
+– ruler, lord,
+aiśvarya
+– supremacy, dominion, power;
+pra-
+√
+sañj
+– to attach, to stick, to embrace,
+PP
+prasakta
+– attached, adhering to, engaged in);
+tayā
+–
+tat
+sn.
+3n.1
+f.
+–
+by that
+;
+apahṛta-cetasām
+–
+apahṛta-cetas
+6n.3
+m.
+;
+BV
+:
+yeṣāṁ ceto ‘pahṛtam asti teṣām
+–
+of those whose minds are stolen
+(from:
+apa-
+√
+hṛ
+–
+to carry away,
+PP
+apahṛta
+– carried away, stolen;
+√
+cit
+– to perceive, to think,
+cetas
+– mind, thought, heart, consciousness);
+vyavasāyātmikā
+–
+vyavasāya-ātmikā
+1n.1
+f.
+–
+of fixed nature, resolute
+(from:
+vi-ava-
+√
+so
+– to settle down, to determine,
+vyavasāya
+– strenuous effort, determination, resolve;
+ātmaka
+– in compounds: being of this nature,
+f.
+ātmikā
+);
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+samādhau
+–
+samādhi
+7n.1
+m.
+–
+in union, in concentration, in harmony
+(from:
+sam-ā-
+√
+dhā
+– to put, to fix, to compose, to concentrate);
+na
+–
+av.
+–
+not
+;
+vidhīyate
+–
+vi-
+√
+dhā
+(to bestow, to arrange, to make)
+Praes.
+pass.
+1v.1
+–
+it is made
+;
+textual variants
+avipaścitaḥ
+→ vipaścitaḥ
+(those who are wise);
+veda-vāda-ratāḥ → veda-vāda-parāḥ
+(those who consider the speech of the Vedas the supreme);
+janma-karma-phala-pradām → janma-karma-phalepsavaḥ / janma-karma-phala-pradāḥ
+(desiring to attain the birth and the results of action / giving the birth and the results of action);
+kriyā-viśeṣa-bahulāṁ → kriyā-viśeṣa-bahulā / kriyā-viśeṣa-bahulo
+(doing numerous peculiar rites);
+bhogaiśvarya-gatiṁ → bhogaiśvarya-gatīḥ / bhogaiśvarya-gatiḥ
+(those who obtain luxuries and power as a result);
+tayāpahṛta-cetasām → tathāpahṛta-cetasām / tayāpahata-cetasām / tayā ca hṛta-cetasām / tayāpakṛta-cetasām
+(thus of stolen minds / of minds hit by that / and of mind stolen by that / of minds made wrong by that);
+vyavasāyātmikā → vyavasāyātmakā
+(of fixed nature);
+
+============================================================
+BhG 2.45 | https://www.bhagavadgita.eu/en/?p=634
+============================================================
+BhG 2.45
+traiguṇya-viṣayā vedā
+nistraiguṇyo
+bhavā
+rjuna
+nirdvaṃdvo nitya-sattva-stho niryoga-kṣema ātmavān
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he arjuna
+(O Arjuna)
+,
+vedāḥ
+(the Vedas)
+trai-guṇya-viṣayāḥ
+(whose subject is the three guṇas)
+[
+santi
+]
+(they are)
+.
+[
+tvam tu
+]
+(but you)
+nis-trai-guṇyaḥ
+(without relation to the three guṇas)
+,
+nir-dvandvaḥ
+(without opposites)
+,
+nitya-sattva-sthaḥ
+(who always stays in sattva)
+,
+nir-yoga-kṣemaḥ
+(without [desire for] gain and comfort)
+,
+ātmavān
+(composed)
+bhava
+(be)
+.
+grammar
+traiguṇya-viṣayāḥ
+–
+traiguṇya-viṣaya
+1n.3
+m.
+;
+BV
+:
+yeṣām trayāṇāṁ guṇānāṁ viṣayo ‘sti te
+–
+whose subject is the three guṇas
+(from:
+tri
+– three;
+√
+grah
+– to take,
+guṇa
+– quality, virtue, thread,
+traiguṇya
+– from:
+tri-guṇa
+– related to the three qualities;
+√
+viṣ
+– to be active, to perform;
+viṣa
+– active, poison,
+viṣaya
+– sphere, territory, scope, sense object, subject);
+vedāḥ
+–
+veda
+1n.3
+m.
+–
+the Vedas
+(
+√
+vid
+– to know, to understand);
+nistraiguṇyaḥ
+–
+nistraiguṇya
+1n.1
+m.
+–
+without relation to the three guṇas
+(from:
+nis
+– out of, away from, without – mostly as prefix;
+tri
+– three;
+√
+grah
+– to take,
+guṇa
+– quality, virtue, thread,
+traiguṇya
+– from:
+tri-guṇa
+– related to the three qualities);
+bhava
+–
+√
+bhū
+(to be)
+Imperat.
+P
+2v.1
+–
+be
+;
+arjuna
+–
+arjuna
+8n.1
+m.
+–
+white, clear, Arjuna
+;
+nirdvaṁdvaḥ
+–
+nirdvaṁdva
+1n.1
+m.
+–
+without opposites
+(from:
+nis
+– out of, away from, without – mostly as prefix;
+dva
+– two,
+dvaṁdva
+– two-two, pair of opposites);
+nitya-sattva-sthaḥ
+–
+nitya-sattva-stha
+1n.1
+m.
+–
+yo nityaṁ sattve tiṣṭhati saḥ
+–
+one who always stays in sattva
+(from:
+nitya
+– continual, eternal;
+√
+as
+– to be,
+PPr
+sant
+– being, existing, true, the essence,
+abst.
+sattva
+– being, essence, wisdom, spirit, one of the three guṇas;
+√
+sthā
+– to stand,
+stha
+– suffix: being in);
+niryoga-kṣemaḥ
+–
+niryoga-kṣema
+1n.1
+m.
+;
+BV
+:
+yasya yogaḥ ca kṣemaḥ ca nāsti saḥ
+–
+one who is without [desire for] gain and comfort
+(from:
+nis
+– out of, away from, without – mostly as prefix;
+√
+yuj
+– to yoke, to join, to engage,
+yoga
+– yoga, yoking, application, a means, one of the schools of Hindu philosophy;
+kṣema
+– safety, peace, comfortable state);
+ātmavān
+–
+ātmavant
+1n.1
+m.
+–
+having the self, composed
+(from:
+ātman
+– self;
+-mant / -vant
+– suffix denoting one who possesses);
+textual variants
+traiguṇya-viṣayā → traiguṇyo viṣayā / traiguṇa-viṣayā / tri-guṇya-viṣayā
+(whose scope is the state of three guṇas / whose scope is the three guṇas);
+nistraiguṇyo → nistraiguṇye
+(in the state of lack of relation to the three guṇas);
+nirdvaṁdvo → nirdvaṁdve
+(in the lack of opposites);
+niryoga-kṣema → niryogaḥ kṣema
+(without gain, comfort);
+ātmavān → ātmanaḥ
+(of the self);
+
+============================================================
+BhG 2.46 | https://www.bhagavadgita.eu/en/?p=632
+============================================================
+BhG 2.46
+yāvān artha
+udapāne sarvataḥ saṃplutodake
+tāvān
+sarveṣu vedeṣu brāhmaṇasya vijānataḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+udapāne
+(in a well)
+yāvān
+(as much)
+arthaḥ
+(value)
+[
+siddhaḥ bhavati
+]
+(is gained)
+,
+sarvataḥ
+(from all sides)
+saṁplutodake
+(in inundating water)
+tāvān
+(that much)
+[
+arthaḥ siddhaḥ bhavati
+]
+(value is gained)
+.
+[
+tadvat
+]
+(similarly)
+sarveṣu
+(in all)
+vedeṣu
+(in the Vedas)
+[
+yāvān arthaḥ siddhaḥ bhavati
+]
+(as much value is gained)
+,
+[
+tavan arthaḥ
+]
+(that much value)
+vijānataḥ
+(of one who understands)
+brāhmaṇasya
+(of a brāhmaṇa)
+[
+siddhaḥ bhavati
+]
+(is gained)
+.
+grammar
+yāvān
+–
+yāvat
+1n.1
+m.
+–
+as much, to which extent
+(correlative of:
+tāvat
+);
+arthaḥ
+–
+artha
+1n.1
+m.
+–
+purpose, advantage, concern, object, wealth
+(from:
+√
+arth
+– to strive to obtain, to desire, to request);
+udapāne
+–
+uda-pāna
+7n.1
+n.
+–
+in a well, in a pond
+(from:
+uda
+– in compounds: water =
+udaka
+;
+pāna
+– drinking, drinking vessel);
+sarvataḥ
+–
+av.
+from all sides, everywhere, entirely
+(from:
+sarva
+– all, whole; indeclinable ablative with an ending
+-tas
+);
+saṁplutodake
+–
+saṁpluta-udaka
+7n.1
+n.
+–
+in an overflowing water, in a big lake
+(from:
+sam-
+√
+plu
+– to inundate,
+PP
+saṁpluta
+– flooded over, filled with, flowed together;
+udaka
+– water);
+tāvān
+–
+tāvat
+1n.1
+m.
+–
+that much, to that extent
+;
+sarveṣu
+–
+sarva
+sn.
+7n.3
+m.
+–
+in all
+;
+vedeṣu
+–
+veda
+7n.3
+m.
+–
+in the Vedas
+(
+√
+vid
+– to know, to understand);
+brāhmaṇasya
+–
+brāhmaṇa
+6n.1
+m.
+–
+of a brāhmaṇa
+(from:
+√
+bṛh
+– to increase,
+brahman
+– spirit, the Vedas);
+vijānataḥ
+–
+vijānant
+(
+vi-jñā
+– to understand)
+PPr
+6n.1
+m.
+–
+of one who understands
+;
+textual variants
+udapāne → udak-pāne
+(in a drink flowing north or upwards);
+vedeṣu → bhuteṣu
+(in creatures);
+brāhmaṇasya → brāhmaṇyasya
+(suitable for a brāhmaṇa, collection of brahmaṇas);
+
+============================================================
+BhG 2.47 | https://www.bhagavadgita.eu/en/?p=630
+============================================================
+BhG 2.47
+karmaṇy ev
+ādhikāras
+te mā phaleṣu kadācana
+mā
+karma-phala-hetur
+bhūr
+mā te
+saṅgo
+‘
+stv
+akarmaṇi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+karmaṇi eva
+(just in activity)
+te
+(your)
+adhikāraḥ
+(privilege)
+[
+astu
+]
+(it should be)
+,
+kadācana
+(at any time)
+phaleṣu
+(in results)
+[
+adhikāraḥ
+]
+(privilege)
+mā
+[
+astu
+]
+(it should not be!)
+,
+[
+tvaṁ
+]
+(you)
+karma-phala-hetuḥ
+(the cause of the fruitive work)
+mā bhūḥ
+(do not be!)
+,
+akarmaṇi
+(in inactivity)
+te
+(your)
+saṅgaḥ
+(attachment)
+mā astu
+(it should not be!)
+.
+grammar
+karmaṇi
+–
+karman
+7n.1
+n.
+–
+in activity
+(from:
+√
+kṛ
+– to do);
+eva
+–
+av.
+–
+certainly, just, merely
+;
+adhikāraḥ
+–
+adhikāra
+1n.1
+m.
+–
+authority, right, privilege
+(from:
+adhi-
+√
+kṛ
+– to place at the head, to appoint);
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+mā
+–
+av.
+–
+not!
+(very strong negation mostly used with aorist deprived of  prefix ‘
+a-
+’);
+phaleṣu
+–
+phala
+7n.3
+n.
+–
+in fruits, in results
+(from:
+√
+phal –
+to ripen);
+kadā-cana
+–
+av.
+–
+whenever, at any time
+(from:
+kadā
+– when? at what time?
+-cana
+– indefinitive particle);
+mā
+–
+av.
+–
+not!
+(very strong negation; mostly used with aorist deprived of  prefix ‘
+a-
+’);
+karma-phala-hetuḥ
+–
+karma-phala-hetu
+1n.1
+m.
+;
+BV
+:
+yasya karmaṇaḥ phalānāṁ hetur asti saḥ
+–
+whose work is a cause of results
+(from:
+√
+kṛ
+– to do,
+karman
+– activity and its result;
+√
+phal –
+to ripen;
+phala
+– fruit, result;
+hetu
+– cause, motive, reason);
+bhūḥ
+–
+√
+bhū
+(to be)
+Aor.
+P
+2v.1
+– used with particle
+mā
+loses prefix ‘
+a-
+’ and makes the imperative:
+do not be!
+mā
+–
+av.
+–
+not!
+(very strong negation; mostly used with aorist deprived of  prefix ‘
+a-
+’);
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+saṅgaḥ
+–
+saṅga
+1n.1
+m. –
+clinging, contact, relation, desire, attachment
+(from:
+sam-
+√
+gam
+– come together or
+√
+sañj
+– to attach, to stick, to embrace);
+astu
+–
+√
+as
+(to be)
+Imperat.
+P
+1v.1
+–
+it should be
+;
+akarmaṇi
+–
+a-karman
+7n.1
+n.
+–
+in inactivity
+(from:
+√
+kṛ
+– to do);
+textual variants
+karmaṇy evādhikāras te → karmaṇy astv adhikāras te
+(in activity is your privilege);
+
+============================================================
+BhG 2.48 | https://www.bhagavadgita.eu/en/?p=628
+============================================================
+BhG 2.48
+yoga-sthaḥ
+kuru
+karmāṇi saṅgaṃ
+tyaktvā
+dhanaṃjaya
+siddhy-asiddhyoḥ
+samo
+bhūtvā
+samatvaṃ
+yoga
+ucyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he dhanaṁjaya
+(O winner of wealth!)
+,
+[
+tvam
+]
+(you)
+yoga-sthaḥ
+(who stays in yoga)
+saṅgaṁ
+(attachment)
+tyaktvā
+(after abandoning)
+,
+siddhy-asiddhyoḥ
+(in success and failure)
+samaḥ
+(equal)
+bhūtvā
+(being)
+,
+karmāṇi
+(activities)
+kuru
+(do)
+.
+[
+etat
+]
+(that)
+samatvaṁ
+(equal disposition)
+yogaḥ
+(yoga)
+ucyate
+(it is called)
+.
+grammar
+yoga-sthaḥ
+–
+yoga-stha
+1n.1
+m.
+–
+yo yoge tiṣṭhati saḥ
+–
+who stays in yoga
+(from:
+√
+yuj
+– to yoke, to join, to engage,
+yoga
+– yoga, yoking, application, a means, one of the schools of Hindu philosophy;
+–
+√
+sthā
+– to stand,
+-stha
+– suffix: being in);
+kuru
+–
+√
+kṛ
+(to do) Imperat
+P
+2v.1
+–
+do
+;
+karmāṇi
+–
+karman
+2n.3
+n.
+–
+activities
+(from:
+√
+kṛ
+– to do);
+saṅgam
+–
+saṅga
+2n.1
+m. –
+clinging, contact, relation, desire, attachment
+(from:
+sam-
+√
+gam
+– come together or
+√
+sañj
+– to attach, to stick, to embrace);
+tyaktvā
+–
+√
+tyaj
+(to abandon, to give up)
+absol.
+–
+after abandoning
+;
+dhanaṁjaya
+–
+dhanaṁ-jaya
+8n.1
+m.
+–
+O winner of wealth, O Dhanaṁjaya
+(
+yo dhanaṁ jayati saḥ
+– one who wins wealth;
+dhana
+– booty, prey, riches;
+√
+ji
+– to conquer,
+jaya
+– victory);
+siddhy-asiddhyoḥ
+–
+siddhy-asiddhi
+7n.2
+f.
+;
+DV
+:
+siddhyāṁ ca asiddhyāṁ ca iti
+–
+in success and failure
+(from:
+√
+sidh
+– to succeed, to become perfect,
+siddhi
+– success, perfection);
+samaḥ
+–
+sama
+sn.
+1n.1
+m.
+–
+the same, equal, equivalent
+;
+bhūtvā
+–
+√
+bhū
+(to be)
+absol.
+–
+after becoming
+;
+samatvam
+–
+samatva
+abst.
+1n.1
+n.
+–
+equality, tranquility
+(
+sama
+– the same, equal, equivalent);
+yogaḥ
+–
+yoga
+1n.1
+m.
+–
+yoga, yoking, application, a means, one of the schools of Hindu philosophy
+(from:
+√
+yuj
+– to yoke, to join, to engage);
+ucyate
+–
+√
+vac
+(to speak)
+Praes.
+pass.
+1v.1
+–
+it is said
+;
+textual variants
+samatvaṁ → samarthaṁ
+(suitability, capability);
+…
+→ verse, not found in critical edition, after verse 2.48:
+yasya sarve samārambhā nirāśīr-bandhanās tv iha
+tyāge yasya hutaṁ sarvaṁ sa tyāgī sa ca buddhimān
+But whose all undertakings in this world are devoid of desires and bonds,
+whose every oblation [is offered] in austerity, that one is an ascetic and a wise man.
+
+============================================================
+BhG 2.49 | https://www.bhagavadgita.eu/en/?p=626
+============================================================
+BhG 2.49
+dūreṇa hy
+avaraṃ karma
+buddhi-yogād dhanaṃjaya
+buddhau śaraṇam
+anviccha
+kṛpaṇāḥ phala-hetavaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he dhanaṁjaya
+(O winner of wealth!)
+,
+hi
+(indeed)
+buddhi-yogāt
+(than yoga evolved from intelligence)
+karma
+(activity)
+dūreṇa
+(by far)
+avaram
+(inferior)
+[
+asti
+]
+(is)
+,
+[
+tasmāt
+]
+(therefore)
+[
+tvam
+]
+(you)
+buddhau
+(in intelligence)
+śaraṇam
+(shelter)
+anviccha
+(seek)
+,
+phala-hetavaḥ
+(who are the cause of the results)
+[
+narāḥ
+]
+(people)
+kṛpaṇāḥ
+(pitiable)
+[
+santi
+]
+(they are)
+.
+grammar
+dūreṇa
+–
+av.
+–
+by far
+(from:
+dūra
+– distant, far, great);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+avaram
+–
+avara
+1n.1
+n.
+–
+low, mean, younger, inferior
+(from:
+ava
+– down or from:
+√
+vṛ
+– to choose, to like,
+vara
+– chosen, the best, most excellent);
+karma
+–
+karman
+1n.1
+n.
+–
+activity and its result
+(from:
+√
+kṛ
+– to do);
+buddhi-yogād
+–
+buddhi-yoga
+5n.1
+m.
+;
+TP
+:
+buddhyā kṛtād yogād iti
+–
+than yoga evolved from intelligence
+(from:
+√
+budh
+– to wake, to perceive, to understand;
+buddhi
+– intelligence, thought, understanding, knowledge, idea, opinion;
+√
+yuj
+– to yoke, to join, to engage,
+yoga
+– yoga, yoking, application, a means, one of the schools of Hindu philosophy);
+dhanaṁjaya
+–
+dhanaṁ-jaya
+8n.1
+m.
+–
+O winner of wealth, O Dhanaṁjaya
+(
+yo dhanaṁ jayati saḥ
+– one who wins wealth;
+dhana
+– booty, prey, riches;
+√
+ji
+– to conquer,
+jaya
+– victory);
+buddhau
+–
+buddhi
+7n.1
+f.
+–
+in intelligence, in thought, in understanding, in knowledge, in an idea
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+śaraṇam
+–
+śaraṇa
+2n.1
+n.
+–
+shelter, refuge, protection
+(from:
+√
+śri
+– to turn towards, to lean on, to rest on, to resort);
+anviccha
+–
+anu-
+√
+iṣ
+(to desire, to seek)
+Imperat.
+P
+2v.1
+–
+seek, desire
+;
+kṛpaṇāḥ
+–
+kṛpaṇa
+1n.3
+m.
+–
+who are
+pitiable, miserable, poor
+(from:
+√
+kṛp
+– to lament, to pity, to long for;
+kṛpā
+– grief, pity, compassion, tenderness);
+phala-hetavaḥ
+–
+phala-hetu
+1n.3
+m.
+;
+BV
+:
+yeṣāṁ phalānāṁ hetur asti te
+–
+who are the cause of the results
+(from:
+√
+phal –
+to ripen;
+phala
+– fruit, result;
+hetu
+– cause, motive, reason);
+textual variants
+hy avaraṁ → hy aparaṁ
+(indeed inferior);
+anviccha → anvicchan
+(seeking, desiring);
+
+============================================================
+BhG 2.50 | https://www.bhagavadgita.eu/en/?p=623
+============================================================
+BhG 2.50
+buddhi-yukto
+jahātī
+ha
+ubhe sukṛta-duṣkṛte
+tasmād yogāya
+yujyasva
+yogaḥ
+karmasu
+kauśalam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+iha
+(here)
+buddhi-yuktaḥ
+(engaged by intelligence)
+sukṛta-duṣkṛte
+(good and bad deeds)
+ubhe
+(both)
+jahāti
+(he abandons)
+.
+tasmāt
+(therefore)
+yogāya
+(for yoga)
+yujyasva
+(be ready)
+.
+[
+yat
+]
+(what)
+karmasu
+(in activities)
+kauśalam
+(skilfulness)
+[
+asti
+]
+(is)
+,
+[
+tat
+]
+(this)
+yogaḥ
+(yoga)
+[
+asti
+]
+(is)
+.
+grammar
+buddhi-yuktaḥ
+–
+buddhi-yukta
+1n.1
+m.
+;
+TP
+:
+buddhyā yukta iti
+–
+engaged by intelligence / endowed with intelligence
+(from:
+√
+budh
+– to wake, to perceive, to understand,
+buddhi
+–– intelligence, thought, understanding, knowledge, idea, opinion;
+√
+yuj
+– to yoke, to join, to engage,
+PP
+yukta
+– yoked, endowed with);
+jahāti
+–
+√
+hā
+(to leave, to abandon)
+Praes.
+P
+1v.1
+–
+he abandons
+;
+iha
+–
+av.
+–
+here
+(often meaning: in this world);
+ubhe
+–
+ubha
+sn.
+2n.2
+n.
+–
+both
+;
+sukṛta-duṣkṛte
+–
+sukṛta-duṣkṛta
+2n.2
+n.
+;
+DV
+:
+sukṛtaṁ ca duṣkṛtaṁ ceti
+–
+good and bad deeds
+(from:
+√
+kṛ
+– to do,
+PP
+kṛta
+– done, made;
+su
+– prefix: good, excellent, beautiful, virtuous;
+dur / dus
+– prefix: difficult, bad, hard;
+su-kṛta
+– well done, merit, benefit, virtue, fortune;
+duṣ-kṛta
+– wrongly done, evil action, sin);
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+yogāya
+–
+yoga
+4n.1
+m.
+–
+for yoking, for yoga
+(from:
+√
+yuj
+– to yoke, to join, to engage);
+yujyasva
+–
+√
+yuj
+(to yoke, to join, to engage)
+Imperat.
+pass.
+2v.1
+–
+be joined, be yoked
+(with dative
+– be ready for
+);
+yogaḥ
+–
+yoga
+1n.1
+m.
+–
+yoga, yoking, application, a means, one of the schools of Hindu philosophy
+(from:
+√
+yuj
+– to yoke, to join, to engage);
+karmasu
+–
+karman
+7n.3
+n.
+–
+in activities
+(from:
+√
+kṛ
+– to do);
+kauśalam
+–
+kauśala
+1n.1
+n.
+–
+skilfulness, expertise, well-being
+(from:
+kuśala
+– right, good, skilful);
+textual variants
+buddhi-yukto → buddhyā yukto
+(yoked by intelligence);
+jahātīha → jahātīme
+(he abandons these two);
+yogaḥ karmasu → yoga-karmasu
+(in the activities of yoga);
+
+============================================================
+BhG 2.51 | https://www.bhagavadgita.eu/en/?p=621
+============================================================
+BhG 2.51
+karma-jaṃ
+buddhi-yuktā
+hi
+phalaṃ
+tyaktvā
+manīṣiṇaḥ
+janma-bandha-vinirmuktāḥ
+padaṃ
+gacchanty
+anāmayam
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+buddhi-yuktāḥ hi
+(indeed yoked by intelligence)
+karma-jaṁ
+(born from activity)
+phalaṁ
+(fruit)
+tyaktvā
+(after abandoning)
+,
+[
+ataḥ eva
+]
+(then)
+manīṣiṇaḥ
+(wise men)
+[
+bhūtvā
+]
+(being)
+janma-bandha-vinirmuktāḥ
+(liberated from the bondage of birth)
+anāmayaṁ
+(to a free from disease)
+padaṁ
+(to the abode)
+gacchanti
+(they go)
+.
+grammar
+karma-jam
+–
+karma-ja
+2n.1
+n.
+–
+born from activity
+(from:
+√
+kṛ
+– to do,
+karman
+– activity and its result;
+√
+jan
+– to be born,
+–
+ja
+– suffix: born);
+buddhi-yuktāḥ
+–
+buddhi-yukta
+1n.3
+m.
+;
+TP
+:
+buddhyā yukta iti
+–
+yoked by intelligence / endowed with intelligence
+(from:
+√
+budh
+– to wake, to perceive, to understand,
+buddhi
+– intelligence, thought, understanding, knowledge, idea, opinion;
+√
+yuj
+– to yoke, to join, to engage,
+PP
+yukta
+– yoked, endowed with);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+phalam
+–
+phala
+2n.1
+n.
+–
+fruit, result
+(from:
+√
+phal –
+to ripen);
+tyaktvā
+–
+√
+tyaj
+(to abandon, to give up)
+absol.
+–
+after abandoning
+;
+manīṣiṇaḥ
+–
+manīṣin
+1n.3
+m.
+–
+who are thoughtful, wise
+(from:
+√
+man
+– to think, to believe);
+janma-bandha-vinirmuktāḥ
+–
+janma-bandha-vinirmukta
+1n.3
+m.
+;
+TP
+:
+ye janmanām bandhād vinirmuktās te
+–
+who are liberated from the bondage of birth
+(from:
+√
+jan
+– to be born,
+janman
+– birth;
+√
+bandh
+– to bind, to fetter,
+bandha
+– bondage, fetters;
+vi-nir-
+√
+muc
+– to liberate, to release,
+PP
+mukta
+– liberated);
+padam
+–
+pada
+2n.1
+n.
+–
+step, pace, footmark, site, part, portion, word
+(from:
+√
+pad
+– to fall, to go, to apply to);
+gacchanti
+–
+√
+gam
+(to go)
+Praes.
+P
+1v.3
+–
+they go
+;
+anāmayam
+–
+an-āmaya
+2n.3
+n.
+–
+free from disease, harmless
+(
+āmaya
+– sickness);
+textual variants
+buddhi-yuktā hi → buddhi-yuktātmā
+(whose self is yoked by intelligence);
+janma-bandha-vinirmuktāḥ → karma-bandha-vinirmuktāḥ
+(liberated from the bondage of action);
+
+============================================================
+BhG 2.52 | https://www.bhagavadgita.eu/en/?p=618
+============================================================
+BhG 2.52
+yadā te
+moha-kalilaṃ
+buddhir
+vyatitariṣyati
+tadā
+gantāsi
+nirvedaṃ
+śrotavyasya śrutasya ca
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yadā
+(when)
+te
+(your)
+buddhiḥ
+(intelligence)
+moha-kalilaṁ
+(thicket fo bewilderment)
+vyatitariṣyati
+(it will cross)
+,
+tadā
+(then)
+śrotavyasya
+(of what is to be heard)
+śrutasya ca
+(and of what is heard)
+nirvedaṁ
+(indifference)
+gantāsi
+(you will go)
+.
+grammar
+yadā
+–
+av.
+–
+when
+(correlative of:
+tadā
+– at that time, then);
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+moha-kalilam
+–
+moha-kalila
+2n.1
+n.
+;
+TP
+:
+mohasya kalilam iti
+–
+thicket of bewilderment
+(from:
+√
+muh
+– to become confused, bewildered, stupefied,
+moha
+– perplexity, loss of consciousness, bewilderment, error;
+√
+kal
+– to carry, to do,
+kalila
+– full of, covered, thicket, confusion);
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+vyatitariṣyati
+–
+vi-ati-
+√
+tṝ
+(to cross over)
+Fut.
+P
+1v.1
+–
+it will cross
+;
+tadā
+–
+av.
+–
+at that time, then
+;
+gantāsi
+–
+√
+gam
+(to go)
+Fut.p.
+P
+2v.1
+–
+you will go
+;
+nirvedam
+–
+nir-veda
+2n.1
+m.
+–
+indifference, disgust
+(from:
+nir-
+√
+vid
+– to get rid of, be disgusted with;
+or veda – the Vedas,
+nir-veda
+–
+infidel, not having the Vedas
+);
+śrotavyasya
+–
+śrotavya
+(
+√
+śru
+– to hear, to listen)
+PF
+.
+6n.1
+n.
+–
+of what is to be heard
+;
+śrutasya
+–
+śruta
+(
+√
+śru
+– to hear, to listen)
+PP
+.
+6n.1
+n.
+–
+of what is heard
+;
+ca
+–
+av.
+–
+and
+;
+textual variants
+vyatitariṣyati → vyavatariṣyati / vyvatariṣyasi / vyatitariṣyate / vyavakariṣyati
+(it will cross / you will cross / it will cross / it will scatter);
+
+============================================================
+BhG 2.53 | https://www.bhagavadgita.eu/en/?p=616
+============================================================
+BhG 2.53
+śruti-vipratipannā
+te yadā
+sthāsyati
+niścalā
+samādhāv
+acalā
+buddhis
+tadā
+yogam
+avāpsyasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yadā
+(when)
+te
+(your)
+śruti-vipratipannā
+(perplexed by the Vedas)
+buddhiḥ
+(intelligence)
+,
+samādhau
+(in concentration)
+niścalā
+(firm)
+acalā
+(motionless)
+[
+satī
+]
+(being
+)
+s
+thāsyati
+(it will stay)
+,
+tadā
+(then)
+yogam
+(yoga)
+avāpsyasi
+(you will obtain)
+.
+grammar
+śruti-viprati-pannā
+–
+śruti-vi-prati-panna
+1n.1
+f.
+;
+TP
+:
+yā śrutibhir / śrutiṣu vipratipannā tā
+–
+which is perplexed by the Vedas or regarding the Vedas
+(from:
+√
+śru
+– to hear, to listen,
+śruti
+– hearing, the Vedas;
+vi-prati-
+√
+pad
+– to go in opposite directions, to waver, to be perplexed,
+PP
+vipratipanna
+– uncertain, perplexed);
+te
+–
+yuṣmat
+sn.
+6n.1
+–
+your
+(shortened form of:
+tava
+);
+yadā
+–
+av.
+–
+when
+(correlative of:
+tadā
+– at that time, then);
+sthāsyati
+–
+√
+sthā
+(to stand)
+Fut.
+P
+1v.1
+–
+it will stay
+;
+niścalā
+–
+niś-cala
+1n.1
+f.
+–
+motionless, invariable, firm
+(from:
+√
+cal
+– to move, to shake,
+cala
+– moving, shaking);
+samādhau
+–
+samādhi
+7n.1
+m.
+–
+in union, in concentration, in harmony
+(from:
+sam-ā-
+√
+dhā
+– to put, to fix, to compose, to concentrate);
+acalā
+–
+a-cala
+1n.1
+f.
+–
+motionless
+(from:
+√
+cal
+– to move, to shake,
+cala
+– moving, shaking);
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+tadā
+–
+av.
+–
+at that time, then
+;
+yogam
+–
+yoga
+2n.1
+m.
+–
+yoga, yoking, application, a means, yoga
+(from:
+√
+yuj
+– to yoke, to join, to engage);
+avāpsyasi
+–
+ava-
+√
+āp
+(to obtain)
+Fut.
+P
+2v.1
+– you will obtain;
+textual variants
+yadā → yathā
+(as);
+niścalā → niścitā / niṣphalā / niścalaṁ
+(certain / without fruit / motionless [yoga]);
+avāpsyasi → avāpsyati
+(it will obain);
+
+============================================================
+BhG 2.54 | https://www.bhagavadgita.eu/en/?p=614
+============================================================
+BhG 2.54
+arjuna
+uvāca
+sthita-prajñasya
+kā bhāṣā
+samādhi-sthasya keśava
+sthita-dhīḥ
+kiṃ
+prabhāṣeta
+kim
+āsīta
+vrajeta
+kim
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+arjuna
+(Arjuna)
+uvāca
+(he spoke)
+:
+he keśava
+(O Keśava!)
+,
+sthita-prajñasya
+(of one who has firm wisdom)
+samādhi-sthasya
+(of one situated in concentration)
+kā bhāṣā
+(what is the description?)
+.
+sthita-dhīḥ
+(one who has a steady thought)
+kim prabhāṣeta
+(how he would speak?)
+,
+kim āsīta
+(how he would sit?)
+,
+kim vrajeta
+(how he would walk?)
+.
+grammar
+arjunaḥ
+–
+arjuna
+1n.1
+m.
+–
+white, clear, Arjuna
+;
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+sthita-prajñasya
+–
+sthita-prajña
+6n.1
+m.
+;
+BV
+:
+yasya prajñā sthitāsti tasya
+–
+of one whose wisdom is firm
+(from:
+√
+sthā
+– to stand,
+PP
+sthita
+– standing, situated, firm;
+pra-
+√
+jñā
+– to know, to understand, to discern,
+prajñā
+– discrimination, wisdom, judgement);
+kā
+–
+kim
+sn.
+1n.1
+f.
+–
+what?
+bhāṣā
+–
+bhāṣā
+1n.1
+f.
+–
+spech, language, description, definition
+(from:
+√
+bhāṣ
+– to speak);
+samādhi-sthasya
+–
+samādhi-stha
+6n.1
+m.
+–
+yaḥ samādhau tiṣṭhati tasya
+–
+of one situated in concentration
+(from:
+sam-ā-
+√
+dhā
+– to put, to fix, to compose, to concentrate,
+samādhi
+– union, concentration, harmony;
+√
+sthā
+– to stand,
+stha
+– suffix: being in);
+keśava
+–
+keśa-va
+8n.1
+m.
+–
+who has [beautiful] hair
+(from:
+keśa
+– hair;
+-va
+=
+-vant
+– owner);
+or
+ka-īśa-va
+–
+the lord of Brahmā and Śiva
+(from:
+ka
+– Brahmā;
+√
+xīś
+– to own, to reign,
+īśa
+– ruler, lord, Śiva;
+-va
+=
+-vant
+– owner);
+sthita-dhīḥ
+–
+sthita-dhī
+1n.1
+m.
+;
+BV
+:
+yasya dhīḥ sthitāsti saḥ
+–
+who has a steady thought
+(from:
+√
+sthā
+– to stand,
+PP
+sthita
+– standing, situated, firm;
+√
+dhī
+– to think, to reflect,
+dhī
+– thought, intelligence);
+kim
+–
+av.
+–
+whether? how? why? wherefrom?
+(from:
+kim
+– what?);
+prabhāṣeta
+–
+pra-
+√
+bhāṣ
+(to speak)
+Pot.
+Ā
+1v.1
+–
+he would speak
+;
+kim
+–
+av.
+–
+whether? how? why? wherefrom?
+(from:
+kim
+– what?);
+āsīta
+–
+√
+ās
+(to sit, to exist)
+Pot.
+Ā
+1v.1
+–
+he would sit
+;
+vrajeta
+–
+√
+vraj
+(to go, to walk)
+Pot.
+Ā
+1v.1
+–
+he would walk
+;
+kim
+–
+av.
+–
+whether? how? why? wherefrom?
+(from:
+kim
+– what?);
+textual variants
+sthita-prajñasya → sthira-prajñasya
+(of one whose wisdom is fixed);
+sthitadhīḥ → sthiradhīḥ
+(who has a fixed thought);
+prabhāṣeta
+→ vibhāṣeta
+(he would speak);
+vrajeta
+→ vrajec ca
+(and he would walk);
+kim āsīta vrajeta kim → samāseta vrajeta kāṁ
+(he would sit together, he would walk, what);
+
+============================================================
+BhG 2.55 | https://www.bhagavadgita.eu/en/?p=612
+============================================================
+BhG 2.55
+śrī-bhagavān
+uvāca
+prajahāti
+yadā
+kāmān sarvān
+pārtha
+mano-gatān
+ātmany evātmanā
+tuṣṭaḥ
+sthita-prajñas
+tad
+ocyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+śrī-bhagavān
+(the glorious Lord)
+uvāca
+(he spoke)
+:
+he pārtha
+(O son of Pṛthā!)
+,
+yadā
+(when)
+ātmanā
+(by the self)
+ātmani eva
+(in the self only)
+tuṣṭaḥ
+(satisfied)
+[
+san
+]
+(being)
+sarvān
+(all)
+mano-gatān
+(these which exist in the mind)
+kāmān
+(desires)
+prajahāti
+(he abandons)
+,
+tadā
+(then)
+sthita-prajñaḥ
+(one who has a firm wisdom)
+ucyate
+(it is called)
+.
+grammar
+śrī-bhagavān
+–
+śrī-bhagavant
+1n.1
+m.
+;
+TP
+:
+śriyā yukto bhagavān iti
+–
+the Lord united with majesty
+(from:
+śrī –
+lustre, majesty, fortune;
+√
+bhaj
+– to share, to love, to rejoice, to worship,
+bhaga
+– a share, good fortune, opulence;
+bhagavant
+– who possesses opulence,
+-mant / -vant
+– suffix denoting one who possesses);
+uvāca
+–
+√
+vac
+(to speak)
+Perf.
+P
+1v.1
+–
+he spoke
+;
+prajahāti
+–
+pra-
+√
+hā
+(to leave, to abandon)
+Praes.
+P
+1v.1
+–
+he abandons
+;
+yadā
+–
+av.
+–
+when
+(correlative of:
+tadā
+– at that time, then);
+kāmān
+–
+kāma
+2n.3
+m.
+–
+wishes, desires, pleasures
+(from:
+√
+kam
+– to wish, to love, to long for);
+sarvān
+–
+sarva
+sn.
+2n.3
+m.
+–
+all
+;
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+mano-gatān
+–
+mano-gata
+2n.3
+m.
+;
+TP
+:
+manasi gatān iti
+–
+which are gone to the mind, exist in the mind
+(from:
+√
+man
+– to think,
+manas
+– the mind;
+√
+gam
+– to go,
+PP
+gata
+– gone);
+ātmani
+–
+ātman
+7n.1
+m.
+–
+in the self
+;
+eva
+–
+av.
+–
+certainly, just, merely
+;
+ātmanā
+–
+ātman
+3n.1
+m.
+–
+by the self
+;
+tuṣṭaḥ
+–
+tuṣṭa
+(
+√
+tuṣ
+– to become calm, to be satisfied)
+PP
+1n.1
+m.
+–
+calm, satisfied, pleased
+;
+sthita-prajñaḥ
+–
+sthita-prajña
+1n.1
+m.
+;
+BV
+:
+yasya prajñā sthitāsti saḥ
+–
+one whose wisdom is firm
+(from:
+√
+sthā
+– to stand,
+PP
+sthita
+– standing, situated, firm;
+pra-
+√
+jñā
+– to know, to understand, to discern,
+prajñā
+– discrimination, wisdom, judgement);
+tadā
+–
+av.
+–
+at that time, then
+;
+ucyate
+–
+√
+vac
+(to speak)
+Praes.
+pass.
+1v.1
+–
+it is said
+;
+textual variants
+śrī-bhagavān → śrī-kṛṣṇa / bhagavān
+(the glorious Kṛṣṇa / the Lord);
+mano-gatān → mano-harān
+(those which have stolen the mind);
+tuṣṭaḥ → tuṣṭiḥ
+(satisfaction);
+sthita-prajñas → sthira-prajñas / sthitaḥ prajñas
+(one who has fixed wisdom / steady, wise);
+tadocyate → tathocyate
+(thus it is called);
+
+============================================================
+BhG 2.56 | https://www.bhagavadgita.eu/en/?p=610
+============================================================
+BhG 2.56
+duḥkheṣv
+anudvigna-manāḥ
+sukheṣu
+vigata-spṛhaḥ
+vīta-rāga-bhaya-krodhaḥ
+sthita-dhīr
+munir
+ucyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+duḥkheṣu
+(in miseries)
+anudvigna-manāḥ
+(one with an undisturbed mind)
+[
+san
+]
+(being)
+,
+sukheṣu
+[
+ca
+]
+(and in pleasures)
+vigata-spṛhaḥ
+(whose hankering is gone)
+[
+san
+]
+(being)
+.
+vīta-rāga-bhaya-krodhaḥ
+(without passion, fear and anger)
+muniḥ
+(sage)
+sthita-dhīḥ
+(who has a steady thought)
+ucyate
+(it is called)
+.
+grammar
+duḥkheṣu
+–
+duḥ-kha
+7n.3
+n.
+–
+in miseries, in difficulties
+(from:
+dur / dus
+– prefix: difficult, bad, hard;
+kha
+– cavity, hole, nave; literally: bad hole in the nave [of a wheel through which an axis runs] that makes the moving not smooth; or from:
+duḥ-
+√
+sthā
+; opposite to:
+sukha
+);
+anudvigna-manāḥ
+–
+an-ud-vigna-manas
+1n.1
+m.
+;
+BV
+:
+yasya mana udvigno nāsti saḥ
+–
+whose mind is undisturbed
+(from:
+ud-
+√
+vij
+– to be agitated, to tremble, to fear
+PP
+udvigna
+– trembling, agitated, disturbed;
+√
+man
+– to think,
+manas
+– the mind);
+sukheṣu
+–
+su-kha
+7n.3
+n.
+–
+in pleasures, in comforts
+(from:
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave; literally: good hole in the nave [of a wheel through which an axis runs] that makes the moving smooth;
+or from:
+su-
+√
+sthā
+; opposite to:
+duḥkha
+);
+vigata-spṛhaḥ
+–
+vigata-spṛha
+1n.1
+m.
+;
+BV
+:
+yasya spṛhā vigatāsti saḥ
+–
+whose desires are gone, who is free from hankering
+(from:
+vi-
+√
+gam
+– to go away,
+PP
+vigata
+– gone;
+√
+spṛh
+– to desire to obtain, to long for,
+spṛhā
+– eager desire, longing);
+vīta-rāga-bhaya-krodhaḥ
+–
+vīta-rāga-bhaya-krodha
+1n.1
+m.
+;
+DV
+/
+BV
+:
+yasya rāgaś ca bhayaṁ ca krodhaś ca vitāḥ santi saḥ
+–
+whose passion, fear and anger are gone
+(from:
+vi-
+√
+i
+– to go away,
+PP
+vīta
+– gone;
+√
+rañj
+– to be dyed, be excited, be delighted,
+rāga
+– colour, passion, affection, love, beauty;
+√
+bhī
+– to scare,
+bhaya
+– fear;
+√
+krudh
+– to be angry,
+krodha
+– anger, wrath);
+sthita-dhīḥ
+–
+sthita-dhī
+1n.1
+m.
+;
+BV
+:
+yasya dhīḥ sthitāsti saḥ
+–
+who has a steady thought
+(from:
+sthā
+– to stand,
+PP
+sthita
+– standing, situated, firm;
+√
+dhī
+– to think, to reflect;
+dhī
+– thought, intelligence);
+muniḥ
+–
+muni
+1n.1
+m.
+–
+sage, saint, seer
+(from:
+√
+man
+– to think, to imagine);
+ucyate
+–
+√
+vac
+(to speak)
+Praes.
+pass.
+1v.1
+–
+it is called
+;
+textual variants
+sthitadhīr → sthiradhīr
+(who’s thought is fixed);
+
+============================================================
+BhG 2.57 | https://www.bhagavadgita.eu/en/?p=607
+============================================================
+BhG 2.57
+yaḥ
+sarvatr
+ānabhisnehas
+tat tat
+prāpya
+śubhāśubham
+n
+ābhinandati
+na
+dveṣṭi
+tasya
+prajñā pratiṣṭhitā
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yaḥ
+(he who)
+sarvatra
+(everywhere)
+anabhisnehaḥ
+(who is unaffected)
+[
+san
+]
+(being)
+tat tat
+(that and that)
+śubhāśubhaṁ
+(good and evil)
+prāpya
+(after obtaining)
+na abhinandati
+(he does not praises)
+,
+na dveṣṭi
+(he does not hate)
+,
+[
+tadā
+]
+(then)
+tasya
+(his)
+prajñā
+(wisdom)
+pratiṣṭhitā
+(steady)
+[
+asti
+]
+(is)
+.
+grammar
+yaḥ
+–
+yat
+sn.
+1n.1
+m.
+–
+he who
+;
+sarvatra
+–
+av.
+–
+everywhere, in every case
+(from:
+sarva
+– every; indeclinable locative with an ending
+–tra
+);
+anabhisnehaḥ
+–
+an-abhi-sneha
+1n.1
+m.
+–
+who is unaffected
+(from:
+√
+snih
+– to be adhesive, be fixed, be attached,
+sneha
+– oil, viscidity, affection, fondness);
+tat tat
+–
+tat
+sn.
+2n.1
+n.
+–
+that and that
+(distributive use – each respectively);
+prāpya
+–
+pra-
+√
+āp
+(to obtain)
+absol.
+–
+after obtaining
+;
+śubhāśubham
+–
+śubha-aśubha
+2n.1
+n.
+;
+DV
+:
+śubhaṁ ca aśubhaṁ ceti
+–
+good and evil
+(from:
+√
+śubh
+– to shine,
+śubha
+– splendid, pleasant, auspicious, good);
+na
+–
+av.
+–
+not
+;
+abhinandati
+–
+abhi-
+√
+nand
+(to please, to praise)
+Praes.
+P
+1v.1
+–
+he rejoices, he praises
+;
+na
+–
+av.
+–
+not
+;
+dveṣṭi
+–
+√
+dviṣ
+(to hate)
+Praes.
+P
+1v.1
+–
+he hates
+;
+tasya
+–
+tat
+sn.
+6n.1
+m.
+–
+his
+;
+prajñā
+–
+prajñā
+1n.1
+f.
+–
+discrimination, wisdom, judgement
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern);
+pratiṣṭhitā
+–
+pratiṣṭhita
+(
+prati-
+√
+sthā
+– to stand firmly)
+PP
+1n.1
+f.
+–
+fixed, firm, steady
+;
+textual variants
+tasya prajñā pratiṣṭhitā → sthita-prajñas tadocyate
+(then he is called one with a steady wisdom);
+
+============================================================
+BhG 2.58 | https://www.bhagavadgita.eu/en/?p=605
+============================================================
+BhG 2.58
+yadā
+saṃharate
+c
+āyaṃ
+kūrmo
+‘
+ṅgānī
+va sarvaśaḥ
+indriyāṇī
+ndriyārthebhyas tasya
+prajñā pratiṣṭhitā
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yadā ca
+(and when)
+ayam
+(he)
+indriyārthebhyaḥ
+(from the sense objects)
+indriyāṇi
+(the senses)
+sarvaśaḥ
+(completely)
+saṁharate
+(he withdraws)
+,
+kūrmaḥ iva
+(like tortoise)
+aṅgāni
+(limbs)
+[
+saṁharate
+]
+(it withdraws)
+,
+[
+tadā
+]
+(then)
+tasya
+(his)
+prajñā
+(wisdom)
+pratiṣṭhitā
+(steady)
+[
+asti
+]
+(is)
+.
+grammar
+yadā
+–
+av.
+–
+when
+(correlative of:
+tadā
+– at that time, then);
+saṁharate
+–
+sam-
+√
+hṛ
+(to bring together, to unite, to carry away)
+Praes.
+Ā
+1v.1
+–
+he withdraws
+;
+ca
+–
+av.
+–
+and
+;
+ayam
+–
+idam
+sn.
+1n.1
+m.
+–
+he
+;
+kūrmaḥ
+–
+kūrma
+1n.1
+m.
+–
+tortoise
+;
+aṅgāni
+–
+aṅga
+2n.3
+n.
+–
+limbs, members, divisions
+;
+iva
+–
+av.
+–
+like, in the same manner as, almost, exactly
+;
+sarvaśaḥ
+–
+av.
+–
+completely, entirely, altogether, on all sides
+(from:
+sarva
+– all, whole);
+indriyāṇi
+–
+indriya
+2n.3
+n.
+–
+the senses
+(from:
+√
+ind
+– to be powerful);
+indriyārthebhyaḥ
+–
+indriya-artha
+5n.3
+m.
+;
+TP
+:
+indriyāṇām arthebhya iti
+–
+from the sense objects
+(from:
+√
+ind
+– to be powerful,
+indriya
+– the senses;
+√
+arth
+– to strive to obtain, to desire, to request,
+artha
+– purpose, advantage, concern, object, wealth);
+tasya
+–
+tat
+sn.
+6n.1
+m.
+–
+his
+;
+prajñā
+–
+prajñā
+1n.1
+f.
+–
+discrimination, wisdom, judgement
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern);
+pratiṣṭhitā
+–
+pratiṣṭhita
+(
+prati-
+√
+sthā
+– to stand firmly)
+PP
+1n.1
+f.
+–
+fixed, firm, steady
+;
+textual variants
+‘
+ṅgānīva → ‘ṅgāni ca
+(and limbs);
+sarvaśaḥ → sarvataḥ
+(everywhere);
+tasya prajñā pratiṣṭhitā → sthita-prajñas tadocyate
+(then he is called one with a steady wisdom);
+
+============================================================
+BhG 2.59 | https://www.bhagavadgita.eu/en/?p=603
+============================================================
+BhG 2.59
+viṣayā
+vinivartante
+nirāhārasya dehinaḥ
+rasa-varjaṃ
+raso
+‘
+py asya
+paraṃ
+dṛṣṭvā
+nivartate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+nirāhārasya
+(of one who fasts)
+dehinaḥ
+(of the embodied)
+viṣayāḥ
+(objects)
+vinivartante
+(they stop to act)
+,
+[
+kintu
+]
+(but)
+rasa-varjaṁ
+(except the taste)
+.
+param
+(the supreme)
+dṛṣṭvā
+(after seeing)
+,
+asya
+(of this)
+rasaḥ api
+(even the taste)
+nivartate
+(it stops to act)
+.
+grammar
+viṣayāḥ
+–
+viṣaya
+1n.3
+m.
+–
+sphere, territory, scope, sense object, subject
+(from:
+√
+viṣ
+– to be active, to perform);
+vinivartante
+–
+vi-ni-
+√
+vṛt
+(to stop, to turn back)
+Praes.
+Ā
+1v.3
+–
+they stop to act, they turn away
+;
+nirāhārasya
+–
+nir-āhara
+6n.1
+m.
+–
+of one who does not fetch, of one who fasts
+(from:
+niḥ
+– out of, away from, without;
+ā-
+√
+hṛ
+– to fetch, to carry near,
+āhāra
+– carrying near, fetching, taking food);
+dehinaḥ
+–
+dehin
+6n.1
+m.
+–
+of the embodied one
+(from:
+√
+dih
+– to anoint, to smear,
+deha
+– a form, shape, body;
+dehin = dehavant = dehābhimānin
+– who possesses a body, thinking about oneself as a body);
+rasa-varjam
+–
+av.
+–
+rasaṁ varjayitvā iti
+–
+except the taste
+(from:
+√
+ras
+– to taste, to relish, to love,
+rasa
+– juice, nectar, taste;
+√
+vṛj
+– to exclude, to avoid,
+varja
+– free from, devoid of, left,
+varjam
+–
+av.
+suffix: without, excluding);
+rasaḥ
+–
+rasa
+1n.1
+m.
+–
+juice, nectar, taste
+(from:
+√
+ras
+– to taste, to relish, to love);
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+asya
+–
+idam
+sn.
+6n.1
+n.
+–
+of this
+;
+param
+–
+para
+2n.1
+n.
+–
+beyond, ancient, final, the best, the supreme
+;
+dṛṣṭvā
+–
+√
+dṛś
+(to see)
+absol.
+–
+after seeing
+;
+nivartate
+–
+ni-
+√
+vṛt
+(to stop, to turn back)
+Praes.
+Ā
+1v.1
+–
+it stops to act
+;
+textual variants
+rasa-varjaṃ → rasa-varjyaṃ
+(except the taste);
+
+============================================================
+BhG 2.60 | https://www.bhagavadgita.eu/en/?p=601
+============================================================
+BhG 2.60
+yatato hy api kaunteya puruṣasya vipaścitaḥ
+indriyāṇi pramāthīni
+haranti
+prasabhaṃ
+manaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he kaunteya
+(O son of Kuntī!)
+,
+yatataḥ hi
+(surely of one who is endeavouring)
+vipaścitaḥ api
+(even of the learned)
+puruṣasya
+(of a person)
+pramāthīni
+(tormenting)
+indriyāṇi
+(the senses)
+prasabhaṁ
+(forcibly)
+manaḥ
+(the mind)
+harant
+i
+(they carry away)
+.
+grammar
+yatataḥ
+–
+yatant
+(
+√
+yat
+– to endeavour)
+PPr
+6n.1
+m.
+–
+of one who is endeavouring, who is striving
+;
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+kaunteya
+–
+kaunteya
+8n.1
+m.
+–
+O
+son Kunti
+(from:
+kunti
+– the people of Kunti,
+kuntī
+– Kuntī, mother of the sons of Pāṇḍu);
+puruṣasya
+–
+puruṣa
+6n.1
+m.
+–
+of a person
+(from:
+√
+pur
+– to precede, to lead or
+√
+pṝ
+– to fill, to nourish,
+puru
+– abundance,
+pūru
+– people);
+vipaścitaḥ
+–
+vipaś-cit
+6n.1
+m.
+–
+of the
+wise, learned
+(from:
+vip
+– excited, inspired, or
+vi-
+√
+paś
+– to see in detail, to perceive, to know;
+√
+cit
+– to perceive, to think,
+cit
+– piled up or
+cit
+– thought, heart);
+indriyāṇi
+–
+indriya
+1n.3
+n.
+–
+the senses
+(from:
+√
+ind
+– to be powerful);
+pramāthīni
+–
+pra-māthin
+1n.3
+n.
+–
+tormenting
+(from:
+pra-
+√
+math
+– to stir, to drag away, to torment);
+haranti
+–
+√
+hṛ
+(to carry away)
+Praes.
+P
+1v.3
+–
+they carry away
+;
+prasabham
+–
+av.
+–
+forcibly, violently
+;
+manaḥ
+–
+manas
+2n.1
+n.
+–
+the mind
+(from:
+√
+man
+– to think);
+textual variants
+yatato hy api → yattasyapi hi / yatatopi hi / yatayo hyapi
+(indeed even of one who is endeavouring);
+puruṣasya → narasya tu
+(but of a person);
+puruṣasya vipaścitaḥ → puruṣasyāvipaścitaḥ
+(of a person who lacks thought);
+
+============================================================
+BhG 2.61 | https://www.bhagavadgita.eu/en/?p=599
+============================================================
+BhG 2.61
+tāni sarvāṇi
+saṃyamya
+yukta
+āsīta
+mat-paraḥ
+vaśe hi yasy
+endriyāṇi
+tasya
+prajñā
+pratiṣṭhitā
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yuktaḥ
+(one who is engaged)
+tāni
+(them)
+sarvāṇi
+(all)
+[
+indriyāṇi
+]
+(the senses)
+saṁyamya
+(after restraining)
+,
+mat-paraḥ
+(devoted to me)
+[
+san
+]
+(being)
+āsīta
+(he should be)
+.
+yasya
+hi
+(indeed of whom)
+indriyāṇi
+(the senses)
+vaśe
+(under control)
+[
+t
+iṣṭhanti
+]
+(they are)
+,
+t
+asya
+(his)
+prajñā
+(wisdom)
+pratiṣṭhitā
+(steady)
+[
+asti
+]
+(is)
+.
+grammar
+tāni
+–
+tat
+sn.
+2n.3
+n.
+–
+them
+;
+sarvāṇi
+–
+sarva
+sn.
+2n.3
+n.
+–
+all
+;
+saṁyamya
+–
+sam-
+√
+yam
+(to restrain)
+absol.
+–
+after restraining
+;
+yuktaḥ
+–
+yukta
+(
+√
+yuj
+– to yoke, to join, to engage)
+PP
+1n.1
+m.
+–
+yoked, endowed with, engaged, suitable
+;
+āsīta
+–
+√
+ās
+(to sit)
+Pot.
+Ā
+1v.1
+–
+he should sit, he should be
+;
+mat-paraḥ
+–
+mat-para
+1n.1
+m.
+–
+yasyāhaṁ paro ‘smi saḥ
+–
+for whom I am the supreme, devoted to me
+(from:
+mat
+– the basic form of a personal ponoun „I” singular used in compounds;
+para
+– beyond, ancient, final, the best, the supreme; suffix:
+para
+– devoted, engaged in,
+mat-para
+– devoted to me);
+vaśe
+–
+vaśa
+7n.1
+m.
+–
+subject to, under control
+(from:
+√
+vaś
+– to desire, to subjugate, to command);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+yasya
+–
+yat
+sn.
+6n.1
+m.
+–
+whose
+;
+indriyāṇi
+–
+indriya
+1n.3
+n.
+–
+the senses
+(from:
+√
+ind
+– to be powerful);
+tasya
+–
+tat
+sn.
+6n.1
+m.
+–
+h
+is
+;
+prajñā
+–
+prajñā
+1n.1
+f.
+–
+discrimination, wisdom, judgement
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern);
+pratiṣṭhitā
+–
+pratiṣṭhita
+(
+prati-
+√
+sthā
+– to stand firmly)
+PP
+1n.1
+f.
+–
+fixed, firm, steady
+;
+textual variants
+saṁyamya → saṁgamya
+(after joining together);
+tāni sarvāṇi saṁyamya → tāni saṁyamya manasā
+(them with the mind after restraining);
+yukta → yata
+(restrained, controlled);
+mat-paraḥ → tat-paraḥ
+(devoted to that);
+tasya prajñā pratiṣṭhitā → sthita-prajñaḥ sa ucyate
+(he is called the one with fixed wisdom);
+
+============================================================
+BhG 2.62 | https://www.bhagavadgita.eu/en/?p=573
+============================================================
+BhG 2.62
+dhyāyato
+viṣayān
+puṃsaḥ
+saṅgas
+teṣ
+ūpajāyate
+saṅgāt
+saṃjāyate
+kāmaḥ
+kāmāt
+krodho
+‘
+bhijāyate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+viṣayān
+(sense objects)
+dhyāyataḥ
+(of one who is contemplating)
+puṁsaḥ
+(of a person)
+teṣu
+(to them)
+[
+viṣayeṣu
+]
+(to objects)
+saṅgaḥ
+(attachment)
+upajāyate
+(it arises)
+,
+saṅgāt
+(from attachment)
+kāmaḥ
+(desire)
+saṁjāyate
+(it arises together)
+,
+kāmāt
+(from desire)
+krodhaḥ
+(anger)
+abhijāyate
+(it arises)
+.
+grammar
+dhyāyataḥ
+–
+dhyāyant
+(
+√
+dhyai
+– to think)
+PPr
+6n.1
+m.
+–
+of one who is contemplating
+;
+viṣayān
+–
+viṣaya
+2n.3
+m.
+–
+spheres, territories, scopes, sense objects, subjects
+(from:
+√
+viṣ
+– to be active, to perform);
+puṁsaḥ
+–
+puṁs
+(
+pumān
+)
+6n.1
+m.
+–
+of a person
+;
+saṅgaḥ
+–
+saṅga
+1n.1
+m. –
+clinging, contact, relation, desire, attachment
+(from:
+sam-
+√
+gam
+– come together or
+√
+sañj
+– to attach, to stick, to embrace);
+teṣu
+–
+tat
+sn.
+7n.3
+m.
+–
+in them
+;
+upajāyate
+–
+upa-
+√
+jan
+(to be born, to arise)
+Praes.
+Ā
+1v.1
+–
+it arises
+;
+saṅgāt
+–
+saṅga
+5n.1
+m. –
+from clinging, contact, relation, desire, attachment
+(from:
+sam-
+√
+gam
+– come together or
+√
+sañj
+– to attach, to stick, to embrace);
+saṁjāyate
+–
+sam-
+√
+jan
+(to be born together)
+Praes.
+Ā
+1v.1
+–
+it arises together
+;
+kāmaḥ
+–
+kāma
+1n.1
+m.
+–
+wish, desire, pleasure
+(from:
+√
+kam
+–to wish, to love, to long for);
+kāmāt
+–
+kāma
+5n.1
+m.
+–
+from wish, desire, pleasure
+(from:
+√
+kam
+– to wish, to love, to long for);
+krodhaḥ
+–
+krodha
+1n.1
+m.
+–
+anger, wrath
+(from:
+√
+krudh
+– to be angry);
+abhijāyate
+–
+abhi-
+√
+jan
+(to be born, to arise)
+Praes.
+Ā
+1v.1
+–
+it arises
+;
+textual variants
+saṅgas teṣūpajāyate → saṅgas teṣv abhijāyate / saṅgas teṣv apajāyate
+(attachment to them is born);
+krodho
+‘
+bhijāyate → krodho
+‘
+pi jāyate
+(moreover anger arises);
+
+============================================================
+BhG 2.63 | https://www.bhagavadgita.eu/en/?p=571
+============================================================
+BhG 2.63
+krodhād
+bhavati
+saṃmohaḥ
+saṃmohāt
+smṛti-vibhramaḥ
+smṛti-bhraṃśād
+buddhi-nāśo
+buddhi-nāśāt
+praṇaśyati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+krodhāt
+(from anger)
+sammohaḥ
+(bewilderment)
+bhavati
+(it becomes)
+,
+saṁmohāt
+(from bewilderment)
+smṛti-vibhramaḥ
+(confusion of memory)
+[
+bhavati
+]
+(it becomes)
+,
+smṛti-bhraṁśāt
+(from loss of memory)
+buddhi-nāśaḥ
+(destruction of intelligence)
+[
+bhavati
+]
+(it becomes)
+,
+buddhi-nāśāt
+(from destruction of intelligence)
+[
+pumān
+]
+(a person)
+praṇaśyati
+(he perishes)
+.
+grammar
+krodhāt
+–
+krodha
+5n.1
+m.
+–
+from anger, from wrath
+(from:
+√
+krudh
+– to be angry);
+bhavati
+–
+√
+bhū
+(to be)
+Praes.
+P
+1v.1
+–
+it becomes
+;
+saṁmohaḥ
+–
+saṁ-moha
+1n.1
+m.
+–
+bewilderment, confusion
+(from:
+sam-
+√
+muh
+– to become confused, bewildered, stupefied);
+saṁmohāt
+–
+saṁ-moha
+5n.1
+m.
+–
+from bewilderment, from confusion
+(from:
+sam-
+√
+muh
+– to become confused, bewildered, stupefied);
+smṛti-vibhramaḥ
+–
+smṛti-vibhrama
+1n.1
+m.
+;
+TP
+:
+smṛter vibhrama iti
+–
+confusion of memory
+(from:
+√
+smṛ
+– to think, to remember,
+smṛti
+– remembrance, tradition, sacred texts of tradition;
+vi-
+√
+bhram
+– to wander, to roam,
+vibhrama
+– agitation, error, confusion);
+smṛti-bhraṁśāt
+–
+smṛti-bhraṁśa
+5n.1
+m.
+;
+TP
+:
+smṛter bhraṁśāt iti
+–
+from loss of memory
+(from:
+√
+smṛ
+– to think, to remember,
+smṛti
+– remembrance, tradition, sacred texts of tradition;
+√
+bhraṁś
+– to fall, to decay, to be lost,
+bhraṁśa
+– falling, decay, loss);
+buddhi-nāśaḥ
+–
+buddhi-nāśa
+1n.1
+m.
+;
+TP
+:
+buddher nāśa iti
+–
+destruction of intelligence
+(from:
+√
+budh
+– to wake, to perceive, to understand,
+buddhi
+– intelligence, thought, understanding, knowledge, idea, opinion;
+√
+naś
+– to disappear, to be lost,
+nāśa
+– destruction, loss);
+buddhi-nāśāt
+–
+buddhi-nāśa
+5n.1
+m.
+;
+TP
+:
+buddher nāśād iti
+–
+from destruction of intelligence
+(from:
+√
+budh
+– to wake, to perceive, to understand,
+buddhi
+– intelligence, thought, understanding, knowledge, idea, opinion;
+√
+naś
+– to disappear, to be lost,
+nāśa
+– destruction, loss);
+praṇaśyati
+–
+pra-
+√
+naś
+(to disappear, to be lost)
+Praes.
+P
+1v.1
+–
+he perishes
+;
+textual variants
+smṛti-vibhramaḥ → vismṛti-bhramaḥ
+(confusion of forgetfulness);
+praṇaśyati → viṇaśyati
+(he perishes);
+
+============================================================
+BhG 2.64 | https://www.bhagavadgita.eu/en/?p=569
+============================================================
+BhG 2.64
+rāga-dveṣa-viyuktais tu
+viṣayān
+indriyaiś
+caran
+ātma-vaśyair
+vidheyātmā
+prasādam
+adhigacchati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+rāga-dveṣa-viyuktaiḥ
+(by these which are disjoined form passion and hatred)
+ātma-vaśyaiḥ
+(by those being under the control of the self)
+indriyaiḥ
+(by the senses)
+viṣayān
+(to the objects)
+caran
+(going)
+vidheyātmā tu
+(but one whose self is controlled)
+prasādam
+(satisfaction)
+adhigacchati
+(he obtains)
+.
+grammar
+rāga-dveṣa-viyuktaiḥ
+–
+rāga-dveṣa-viyukta
+3n.3
+m.
+;
+TP
+:
+ye rāgena ca dveṣena ca viyukto ‘sti taiḥ
+–
+by these which are disjoined form passion and hatred
+(from:
+√
+rañj
+– to be dyed, be excited, be delighted,
+rāga
+– colour, passion, affection, love, beauty;
+√
+dviṣ
+– to hate,
+dveṣa
+– hatred, enmity;
+vi-
+√
+yuj
+– to disjoin, to abandon,
+viyukta
+– disjoined);
+tu
+–
+av.
+–
+but, then, or, and
+;
+viṣayān
+–
+viṣaya
+2n.3
+m.
+–
+spheres, territories, scopes, sense objects, subjects
+(from:
+√
+viṣ
+– to be active, to perform);
+indriyaiḥ
+–
+indriya
+3n.3
+n.
+–
+by
+the senses
+(from:
+√
+ind
+– to be powerful);
+caran
+–
+carant
+(
+√
+car
+– to move, to go)
+PPr
+1n.1
+m.
+–
+moving, going
+;
+ātma-vaśyaiḥ
+–
+ātma-vaśya
+3n.3
+n.
+;
+TP
+:
+ātmano vaśyair iti
+–
+by those being under the control of the self
+(from:
+ātman
+– self;
+√
+vaś
+– to desire, to subjugate, to command,
+vaśya
+– subject to, under control, tamed);
+vidheyātmā
+–
+vidheya-ātman
+1n.1
+m.
+;
+BV
+:
+yasyātmā vidheyo ‘sti saḥ
+–
+whose self is controlled
+(from:
+vi-
+√
+dhā
+– to make, to put,
+PF
+vidheya
+– to be put, submissive;
+ātman
+– self);
+prasādam
+–
+prasāda
+2n.1
+m.
+–
+satisfaction, favour, calmness, clearness, success, kindness
+(from:
+pra-
+√
+sad
+– to settle down, to be pleased, to be successful);
+adhigacchati
+–
+adhi-
+√
+gam
+(to cross over, to obtain)
+Praes.
+P
+1v.1
+–
+he obtains
+;
+textual variants
+rāga-dveṣa-viyuktas tu → rāga-dveṣa-vimuktais tu / rāga-dveṣa-vimuktas tu / rāga-dveṣa-viyuktaiś ca
+(but by these free from passion and hatred / but free from passion and hatred / and by these free from passion and hatred);
+viṣayān indriyaiś caran → viṣayāṇīndriyaiś caran
+(going with the senses to the objects);
+
+============================================================
+BhG 2.65 | https://www.bhagavadgita.eu/en/?p=567
+============================================================
+BhG 2.65
+prasāde sarva-duḥkhānāṃ
+hānir
+asy
+opajāyate
+prasanna-cetaso hy āśu
+buddhiḥ
+paryavatiṣṭhate
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+prasāde
+[
+sati
+]
+(in satisfaction)
+asya
+(of this)
+[
+puruṣasya
+]
+(of a person)
+sarva-duḥkhānāṁ
+(of all the distresses)
+hāniḥ
+(disappearance)
+upajāyate
+(it arises)
+.
+prasanna-cetasaḥ hi
+(indeed of one whose mind is satisfied)
+buddhiḥ
+(intelligence)
+āśu
+(quickly)
+paryavatiṣṭhate
+(it becomes steady)
+.
+grammar
+prasāde
+–
+prasāda
+7n.1
+m.
+loc.abs.
+–
+in satisfaction
+(from:
+pra-
+√
+sad
+– to settle down, to be pleased, to be successful,
+prasāda
+– satisfaction, favour, calmness, clearness, success, kindness);
+sarva-duḥkhānām
+–
+sarva-duḥkha
+6n.3
+n.
+;
+sarvāṇāṁ duḥkhānām iti
+–
+of all the distresses
+(from:
+sarva
+– all, whole;
+dur / dus
+– prefix: difficult, bad, hard;
+kha
+– cavity, hole, nave;
+duḥ-kha
+– pain, difficulty; literally: bad hole in the nave [of a wheel through which an axis runs] that makes the moving not smooth; or from:
+duḥ-
+√
+sthā
+; opposite to:
+sukha
+– joy, happiness);
+hāniḥ
+–
+hāni
+1n.1
+f.
+–
+abandonment, loss, disappearance
+(from:
+√
+han
+– to strike, to beat, to kill to destroy or from:
+√
+hā
+– to leave, to abandon);
+asya
+–
+idam
+sn.
+6n.1
+n.
+–
+of this
+;
+upajāyate
+–
+upa-
+√
+jan
+(to be born, to arise)
+Praes.
+Ā
+1v.1
+–
+it arises
+;
+prasanna-cetasaḥ
+–
+prasanna-cetas
+6n.1
+m.
+;
+BV
+:
+yasya cetas prasannam asti tasya
+–
+of one whose mind is satisfied
+(from:
+pra-
+√
+sad
+– to settle down, to be pleased, to be successful,
+PP
+prasanna
+– clear, pleased, soothed;
+√
+cit
+– to perceive, to think,
+cetas
+– mind, thought, heart, consciousness);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+āśu
+–
+av.
+–
+quickly, immediately, directly
+;
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+paryavatiṣṭhate
+–
+pari-ava-
+√
+sthā
+(to be steady)
+Praes.
+Ā
+1v.1
+–
+it becomes steady
+;
+textual variants
+paryavatiṣṭhate → paryavatiṣṭhati
+(it becomes steady);
+
+============================================================
+BhG 2.66 | https://www.bhagavadgita.eu/en/?p=565
+============================================================
+BhG 2.66
+n
+āsti
+buddhir
+ayuktasya na cāyuktasya
+bhāvanā
+na cābhāvayataḥ
+śāntir
+aśāntasya kutaḥ
+sukham
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+ayuktasya
+(of one who is not yoked)
+buddhiḥ
+(intelligence)
+na asti
+(there is not)
+,
+ayuktasya ca
+(and of one who is not yoked)
+bhāvanā
+(concentration)
+na
+[
+asti
+]
+(there is not)
+,
+abhāvayataḥ ca
+(and of one who is not concentrating)
+śāntiḥ
+(peace)
+na
+[
+asti
+]
+(there is not)
+,
+aśāntasya
+(of one without peace)
+sukhaṁ
+(happiness)
+kutaḥ
+(from where, how?)
+grammar
+na
+–
+av.
+–
+not
+;
+asti
+–
+√
+as
+(to be)
+Praes.
+P
+1v.1
+–
+it is
+;
+buddhiḥ
+–
+buddhi
+1n.1
+f.
+–
+intelligence, thought, understanding, knowledge, idea, opinion
+(from:
+√
+budh
+– to wake, to perceive, to understand);
+ayuktasya
+–
+a-yukta
+(
+√
+yuj
+– to yoke, to join, to engage)
+PP
+6n.1
+m.
+–
+not yoked, not endowed with, not suited
+;
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+ayuktasya
+–
+a-yukta
+(
+√
+yuj
+– to yoke, to join, to engage)
+PP
+6n.1
+m.
+–
+not yoked, not endowed with, not suited
+;
+bhāvanā
+–
+bhāvanā
+1n.1
+f.
+–
+forming in the mind, conception, imgination, meditation, concentration
+(from:
+√
+bhū –
+to be,
+bhāva
+– state, existence, nature, emotions);
+na
+–
+av.
+–
+not
+;
+ca
+–
+av.
+–
+and
+;
+abhāvayataḥ
+–
+a-bhāvayant
+(
+√
+bhū
+– to be)
+PPr
+6n.1
+m.
+–
+of one who is not imagining, not meditating, not concentrating
+;
+śāntiḥ
+–
+śānti
+1n.1
+f.
+–
+tranquility, peace, satisfaction, end, death
+(from:
+√
+śam
+– to calm, to put to an end, to destroy);
+aśāntasya
+–
+a-śānta
+6n.1
+m.
+–
+of one without peace
+(from:
+√
+śam
+– to calm, to put to an end, to destroy,
+PP
+śānta
+– calm, tranquil);
+kutaḥ
+–
+av.
+–
+from where, how?
+(from:
+kim
+– what? indeclinable ablative with an ending:
+-tas
+);
+sukham
+–
+sukha
+2n.1
+n.
+–
+pleasure, comfort
+(from:
+su
+– prefix: good, excellent, beautiful, virtuous;
+kha
+– cavity, hole, nave;
+su-kha
+–joy, happiness, literally: good hole in the nave [of a wheel through which an axis runs] that makes the moving smooth;
+or from:
+su-
+√
+sthā
+; opposite to:
+duḥkha
+– pain, difficulty);
+
+============================================================
+BhG 2.67 | https://www.bhagavadgita.eu/en/?p=563
+============================================================
+BhG 2.67
+indriyāṇāṃ hi caratāṃ
+yan
+mano
+‘
+nuvidhīyate
+tad
+asya
+harati
+prajñāṃ
+vāyur
+nāvam
+ivāmbhasi
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+ambhasi
+(on water)
+vāyuḥ iva
+(like the wind)
+nāvam
+(a boat)
+[
+harati
+]
+(it carries away)
+,
+[
+tadvat
+]
+(similarly)
+caratām
+(of the moving)
+indriyāṇāṁ
+(of the senses)
+yat
+(that to which)
+[
+indriyam
+]
+(to a sense)
+manaḥ
+(the mind)
+anuvidhīyate
+(it is directed to)
+,
+tat
+(that)
+[
+indriyam
+]
+hi
+(the sense indeed)
+asya
+(his)
+prajñām
+(wisdom)
+harati
+(it carries away)
+.
+grammar
+indriyāṇām
+–
+indriya
+6n.3
+n.
+–
+of the senses
+(from:
+√
+ind
+– to be powerful);
+hi
+–
+av.
+–
+because, just, indeed, surely
+;
+caratām
+–
+carant
+(
+√
+car
+– to move, to go)
+PPr
+6n.3
+m.
+–
+of these which are moving, wandering
+;
+yat
+–
+yat
+sn.
+2n.1
+n.
+–
+that on which
+;
+manaḥ
+–
+manas
+1n.1
+n.
+–
+the mind
+(from:
+√
+man
+– to think);
+anuvidhīyate
+–
+anu-vi-
+√
+dhā
+(to order, to regulate, to put)
+Praes.
+pass.
+1v.1
+–
+it is hold, it is directed to, it is trained to follow the rules
+;
+tat
+–
+tat
+sn.
+1n.1
+n.
+–
+that
+;
+asya
+–
+idam
+sn.
+6n.1
+n.
+–
+his
+;
+harati
+–
+√
+hṛ
+(to carry away)
+Praes.
+P
+1v.1
+–
+it carries away
+;
+prajñām
+–
+prajñā
+2n.1
+f.
+–
+discrimination, wisdom, judgement
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern);
+vāyuḥ
+–
+vāyu
+1n.1
+m.
+–
+the wind
+(from:
+√
+vā
+– to blow);
+nāvam
+–
+nau
+2n.1
+f.
+–
+ship, boat
+;
+iva
+–
+av.
+–
+like, in the same manner as, almost, exactly
+;
+ambhasi
+–
+ambhas
+7n.1
+n.
+–
+on water
+;
+textual variants
+hi caratāṁ → vicaratāṁ
+(of those which are moving apart);
+harati → harate / harataṁ
+(it carries away);
+
+============================================================
+BhG 2.68 | https://www.bhagavadgita.eu/en/?p=561
+============================================================
+BhG 2.68
+tasmād yasya mahā-bāho
+nigṛhītāni
+sarvaśaḥ
+indriyāṇī
+ndriyārthebhyas tasya
+prajñā
+pratiṣṭhitā
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he mahābāho
+(O mighty-armed one!)
+,
+tasmāt
+(therefore)
+yasya
+(he whose)
+indriyāṇi
+(the senses)
+indriyārthebhyaḥ
+(from the objects of the senses)
+sarvaśaḥ
+(completely)
+nigṛhītāni
+(withdrawn)
+[
+santi
+]
+(they are)
+,
+tasya
+(his)
+prajñā
+(wisdom)
+pratiṣṭhitā
+(steady)
+[
+asti
+]
+(it is)
+.
+grammar
+tasmāt
+–
+av.
+–
+therefore
+(from:
+tat
+sn.
+5n.1
+m.
+– from that);
+yasya
+–
+yat
+sn.
+6n.1
+m.
+–
+he whose
+(correlative of:
+tasya
+);
+mahā-bāho
+–
+mahā-bāhu
+8n.1
+m.
+;
+BV
+:
+yasya bāhū mahāntau staḥ saḥ
+–
+O you who have mighty arms
+(from:
+√
+mah
+– to magnify,
+mahant
+– great;
+√
+baṁh
+– to grow, to increase,
+bāhu
+– the arm);
+nigṛhītāni
+–
+nigṛhīta
+(
+ni-
+√
+grah
+– to hold, to restrain)
+PP
+2n.3
+n.
+–
+withdrawn
+;
+sarvaśaḥ
+–
+av.
+–
+completely, entirely, altogether, on all sides
+(from:
+sarva
+– all, whole);
+indriyāṇi
+–
+indriya
+2n.3
+n.
+–
+the senses
+(from:
+√
+ind
+– to be powerful);
+indriyārthebhyaḥ
+–
+indriya-artha
+5n.3
+m.
+;
+TP
+:
+indriyāṇām arthebhya iti
+–
+from the objects of the senses
+(from:
+√
+ind
+– to be powerful,
+indriya
+– the senses;
+√
+arth
+– to strive to obtain, to desire, to request,
+artha
+– purpose, advantage, concern, object, wealth);
+tasya
+–
+tat
+sn.
+6n.1
+m.
+–
+his
+;
+prajñā
+–
+prajñā
+1n.1
+f.
+–
+discrimination, wisdom, judgement
+(from:
+pra-
+√
+jñā
+– to know, to understand, to discern);
+pratiṣṭhitā
+–
+prati-ṣṭhita
+(
+prati-
+√
+sthā
+– to stand firmly)
+PP
+1n.1
+f.
+–
+fixed, firm, steady
+;
+textual variants
+sarvaśaḥ → sarvataḥ
+(from all, completely);
+tasya prajñā pratiṣṭhitā → sthita-prajñā ca sa smṛtā
+(he is known as the one with steady wisdom);
+
+============================================================
+BhG 2.69 | https://www.bhagavadgita.eu/en/?p=559
+============================================================
+BhG 2.69
+yā niśā
+sarva-bhūtānāṃ tasyāṃ
+jāgarti
+saṃyamī
+yasyāṃ
+jāgrati
+bhūtāni
+sā niśā
+paśyato muneḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yā
+(that which)
+sarva-bhūtānām
+(of all the creatures)
+niśā
+(night)
+[
+asti
+]
+(it is)
+,
+tasyām
+(in that)
+saṁyamī
+(one who is restrained)
+jāgarti
+(he is awake)
+.
+yasyām
+(that in which)
+bhūtāni
+(creatures)
+jāgrati
+(they are awake)
+,
+sā
+(that)
+paśyataḥ
+(of one who is seeing)
+muneḥ
+(of a sage)
+niśā
+(night)
+[
+asti
+]
+(it is)
+.
+grammar
+yā
+–
+yat
+sn.
+1n.1
+f.
+–
+that which
+;
+niśā
+–
+niśā
+1n.1
+f.
+–
+night, dream
+;
+sarva-bhūtānām
+–
+sarva-bhūta
+6n.3
+m.
+;
+sarvāṇāṁ bhūtānām iti
+–
+of all the creatures
+(from:
+sarva
+– all, whole;
+√
+bhū –
+to be,
+PP
+bhūta
+– been, real, world);
+tasyām
+–
+tat
+sn.
+7n.1
+f.
+–
+in that
+;
+jāgarti
+–
+√
+jāgṛ
+(to be awake, be aware)
+Praes.
+P
+1v.1
+–
+he is awake
+;
+saṁyamī
+–
+saṁyamin
+1n.1
+m.
+–
+one who is restrained
+(from:
+sam-
+√
+yam
+– to hold together, to restrain,
+saṁyama
+– restraint, control);
+yasyām
+–
+yat
+sn.
+7n.1
+f.
+–
+that in which
+;
+jāgrati
+–
+√
+jāgṛ
+(to be awake, be aware)
+Praes.
+P
+1v.3
+–
+they are awake
+;
+bhūtāni
+–
+bhūta
+(
+√
+bhū –
+to be)
+PP
+1n.3
+n.
+–
+beings, creatures
+;
+sā
+–
+tat
+sn.
+1n.1
+f.
+–
+that
+;
+niśā
+–
+niśā
+1n.1
+f.
+–
+night, dream
+;
+paśyataḥ
+–
+paśyant
+(
+√
+dṛś
+– to see)
+PPr
+6n.1
+–
+of one who is seeing
+;
+muneḥ
+–
+muni
+6n.1
+m.
+–
+of a sage, of a saint, of a seer
+(from:
+√
+man
+– to think, to imagine);
+textual variants
+jāgarti → jāgrati
+(they are awake);
+yasyāṁ → tasyāṁ
+(in that);
+jāgrati → jāgarti / jāgraṁti
+(is awake / are awake);
+niśā → rātriḥ
+(night);
+
+============================================================
+BhG 2.70 | https://www.bhagavadgita.eu/en/?p=557
+============================================================
+BhG 2.70
+āpūryamāṇam acala-pratiṣṭhaṃ samudram
+āpaḥ
+praviśanti
+yadvat
+tadvat
+kāmā
+yaṃ
+praviśanti
+sarve
+sa
+śāntim
+āpnoti
+na
+kāma-kāmī
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yadvat
+(as)
+āpaḥ
+(waters)
+āpūryamāṇam
+(which is being filled)
+acala-pratiṣṭham
+(whose position is unmoved)
+samudram
+(the ocean)
+praviśanti
+(they enter)
+,
+tadvat
+(so)
+sarve
+(all)
+kāmāḥ
+(desires)
+yaṁ
+(he whom)
+praviśanti
+(they enter)
+,
+saḥ
+(he)
+śāntim
+(peace)
+āpnoti
+(he obtains)
+,
+kāma-kāmī
+(one who loves pleasure)
+[
+śāntim
+]
+(peace)
+na
+[
+āpnoti
+]
+(he does not obtain)
+.
+grammar
+āpūryamāṇam
+–
+āpūryamāṇa
+(
+ā-
+√
+pṝ
+– to fill up)
+PPr
+2n.1
+m.
+–
+which is being filled
+;
+acala-pratiṣṭham
+–
+acala-pratiṣṭha
+2n.1
+m.
+;
+BV
+:
+yasya pratiṣṭhācalāsti tam
+–
+whose position is unmoved
+(from:
+√
+cal
+– to move, to shake,
+cala
+– moving, shaking,
+a-cala
+– motionless;
+prati-
+√
+sthā
+– to stand firmly,
+pratiṣṭhā
+– base, foundation, position);
+samudram
+–
+sam-udra
+2n.1
+m.
+–
+gathered waters,
+the ocean
+(from:
+udra
+– water);
+āpaḥ
+–
+ap
+1n.3
+f.
+–
+waters
+;
+praviśanti
+–
+pra-
+√
+viś
+(to enter)
+Praes.
+P
+1v.3
+–
+they enter
+;
+yadvat
+–
+av.
+–
+in which way, as
+(correlative of
+tadvat
+);
+tadvat
+–
+av.
+–
+like that, so
+;
+kāmāḥ
+–
+kāma
+1n.3
+m.
+–
+wishes, desires, pleasures
+(from:
+√
+kam
+–to wish, to love, to long for);
+yam
+–
+yat
+sn.
+2n.1
+m.
+–
+he whom
+;
+praviśanti
+–
+pra-
+√
+viś
+(to enter)
+Praes.
+P
+1v.3
+–
+they enter
+;
+sarve
+–
+sarva
+sn.
+1n.3
+m.
+–
+all
+;
+saḥ
+–
+tat
+sn.
+1n.1
+m.
+–
+he
+;
+śāntim
+–
+śānti
+2n.1
+f.
+–
+tranquility, peace, satisfaction, end, death
+(from:
+√
+śam
+– to calm, to put to an end, to destroy);
+āpnoti
+–
+√
+āp
+(to obtain)
+Praes.
+P
+1v.1
+–
+he obtains, he achieves
+;
+na
+–
+av.
+–
+not
+;
+kāma-kāmī
+–
+kāma-kāmin
+1n.1
+m.
+;
+TP
+:
+kāmānāṁ kāmī
+–
+one who loves pleasure
+(from:
+√
+kam
+–to wish, to love, to long for,
+kāma
+– desire, love, pleasure,
+kāmin
+– desiring, longing after, loving);
+textual variants
+āpūryamāṇam → āpūrvamāṇam
+(which is primeval);
+acala-pratiṣṭhaṁ → acalaṁ pratiṣṭhaṁ / acala-pratiṣṭhitaṁ
+(unmoved, position / standing and unmoved);
+
+============================================================
+BhG 2.71 | https://www.bhagavadgita.eu/en/?p=555
+============================================================
+BhG 2.71
+vihāya
+kāmān
+yaḥ
+sarvān
+pumāṃś
+carati
+niḥspṛhaḥ
+nirmamo nirahaṃkāraḥ sa
+śāntim
+adhigacchati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+yaḥ
+(he who)
+pumān
+(a person)
+sarvān
+(all)
+kāmān
+(desires)
+vihāya
+(after abandoning)
+,
+niḥspṛhaḥ
+(without longings)
+nirmamaḥ
+(unselfish)
+nirahaṁkāraḥ
+(without egotism)
+[
+san
+]
+(being)
+carati
+(he lives)
+,
+saḥ
+(he)
+śāntim
+(peace)
+adhigacchati
+(he obtains)
+.
+grammar
+vihāya
+–
+vi-
+√
+hā
+(to abandon)
+absol.
+–
+after abandoning
+;
+kāmān
+–
+kāma
+2n.3
+m.
+–
+wishes, desires, pleasures
+(from:
+√
+kam
+–to wish, to love, to long for);
+yaḥ
+–
+yat
+sn.
+1n.1
+m.
+–
+he who
+;
+sarvān
+–
+sarva
+sn.
+2n.3
+m.
+–
+all
+;
+pumān
+–
+puṁs
+(
+pumān
+)
+1n.1
+m.
+–
+person
+;
+carati
+–
+√
+car
+(to move, to go)
+Praes.
+P
+1v.1
+–
+he moves, he lives
+;
+niḥspṛhaḥ
+–
+nir-spṛha
+1n.1
+m.
+–
+without longings
+(from:
+niḥ
+– out of, away from, without;
+√
+spṛh
+– to desire to obtain, to long for,
+spṛhā
+– eager desire, longing, envy);
+nirmamaḥ
+–
+nir-mama
+1n.1
+m.
+–
+without [the notion of] ‘mine’, unselfish, uninterested
+(from:
+niḥ
+– out of, away from, without;
+mama
+– my, mine);
+nirahaṁkāraḥ
+–
+nir-ahaṁ-kāra
+1n.1
+m.
+–
+without egoism, unselfish, not proud
+(from:
+aham
+– I;
+√
+kṛ
+– to do,
+kāra
+– a doer;
+ahaṁ-kāra
+– ego, egotism, pride);
+saḥ
+–
+tat
+sn.
+1n.1
+m.
+–
+he
+;
+śāntim
+–
+śānti
+2n.1
+f.
+–
+tranquility, peace, satisfaction, end, death
+(from:
+√
+śam
+– to calm, to put to an end, to destroy);
+adhigacchati
+–
+adhi-
+√
+gam
+(to cross over, to obtain)
+Praes.
+P
+1v.1
+–
+he obtains
+;
+textual variants
+niḥspṛhaḥ → nispṛhaḥ
+(without longings);
+sa śāntim → sa śāntam
+(he peace);
+adhigacchati → abhigacchati
+(he obtains);
+
+============================================================
+BhG 2.72 | https://www.bhagavadgita.eu/en/?p=546
+============================================================
+BhG 2.72
+eṣā brāhmī sthitiḥ
+pārtha
+naināṃ
+prāpya
+vimuhyati
+sthitvā
+syām anta-kāle
+‘
+pi
+brahma-nirvāṇam
+ṛcchati
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+syntax
+he pārtha
+(O son of Pṛthā!)
+,
+eṣā
+(this)
+brāhmī
+(related to
+brahman
+)
+sthitiḥ
+(state)
+[
+asti
+]
+(it is)
+.
+enāṁ
+(this)
+prāpya
+(after obtaining)
+[
+naraḥ
+]
+(a person)
+na vimuhyati
+(he s not bewildered)
+.
+anta-kāle api
+(even at the time of death)
+asyām
+(in this)
+sthitvā
+(after standing)
+,
+brahma-nirvāṇam
+(final liberation in
+brahman
+)
+ṛcchati
+(he reaches)
+.
+grammar
+eṣā
+–
+etat
+sn.
+1n.1
+f.
+–
+this
+;
+brāhmī
+–
+brāhmī
+1n.1
+f.
+–
+related to
+brahman
+(from:
+√
+bṛh
+– to increase,
+brahman
+– spirit, the Vedas);
+sthitiḥ
+–
+sthiti
+1n.1
+f.
+–
+staying, state, condition, existence
+(from:
+√
+sthā
+– to stand);
+pārtha
+–
+pārtha
+8n.1
+m.
+–
+O son of Pṛthā
+(from:
+√
+pṛth
+– to extend,
+pṛthā
+– Kuntī, mother of the sons of Pāṇḍu);
+na
+–
+av.
+–
+not
+;
+enām
+–
+etat
+sn.
+2n.1
+f.
+–
+this
+;
+prāpya
+–
+pra-
+√
+āp
+(to obtain)
+absol.
+–
+after obtaining
+;
+vimuhyati
+–
+vi-
+√
+muh
+(to become confused, bewildered, stupefied)
+Praes.
+P
+1v.1
+–
+he is bewildered, confused, stupefied
+;
+sthitvā
+–
+√
+sthā
+(to stand)
+absol.
+–
+after standing
+;
+asyām
+–
+idam
+sn.
+7n.1
+f.
+–
+in this
+;
+anta-kāle
+–
+anta-kāla
+7n.1
+m.
+;
+TP
+:
+antasya kālaiti
+–
+at the end of time, at the time of death
+(from:
+anta
+– the end, limit, boundary, death;
+√
+kal
+– to count,
+kāla
+– time);
+api
+–
+av.
+–
+although, moreover, besides, even
+;
+brahma-nirvāṇam
+–
+brahma-nirvāṇa
+2n.1
+n.
+;
+TP
+:
+brahmaṇi nirvāṇam iti
+–
+final liberation in
+brahman
+(from:
+√
+bṛh
+– to increase,
+brahman
+– spirit, the Vedas;
+nir-
+√
+vā
+– to blow out, to extinguish, to soothe,
+nirvāṇa
+– extinction, perfect calm, death, final liberation);
+ṛcchati
+–
+√
+ṛ
+(to go, to reach) or
+√
+ṛcch
+(to become stiff, to go)
+Praes.
+P
+1v.1
+–
+he goes, he reaches
+;
+textual variants
+brāhmī → brahmī
+(sacred);
+vimuhyati
+→ vimuhyasi / vimucyati / na muhyati
+(you get bewildered / it liberates / he is not bewildered);
+anta-kāle
+‘
+pi → anta-kāle tu
+(but at the time of death);
+brahma-nirvāṇam
+→ brahma-niryāṇam
+(going away into
+brahman
+);
+ṛcchati → ṛcchasi / icchati / ṛcchatu
+(you reach / he wants / he should reach);
+
+============================================================
+atha dvitīyo ‘dhyāyaḥ – sāṃkhya-yoga | https://www.bhagavadgita.eu/en/?p=1327
+============================================================
+atha dvitīyo ‘dhyāyaḥ – sāṃkhya-yoga
+Now the second chapter: “Sāṁkhya-yoga”
+
+============================================================
+BhG 2.colophon | https://www.bhagavadgita.eu/en/?p=550
+============================================================
+BhG 2.colophon
+iti śrī-mahābhārate bhiṣma-parvaṇi caturviṃśo ‘dhyāyaḥ
+To play the media you will need to either update your browser to a recent version or update your
+Flash plugin
+.
+analysis
+translation
+Thus [ends] the twenty-fourth chapter in
+Bhīṣma-parvan
+in the venerable
+Mahābhārata
+.
+textual variants
+iti śrī-mahābhārate śata-sāhasryāṃ saṃhitāyāṃ vaiyāsakyāṃ bhīṣma-parvaṇi*
+In the venerable
+Mahābhārata
+, [which is] Vyāsa’s saṁhitā [composed] of one hundred thousand [verses], in
+Bhīṣma-parvan
+śrīmad-bhagavad-gītāsu upaniṣatsu brahma-vidyāyāṃ yoga-śāstre śrī-kṛṣṇārjuna-
+saṃvāde sāṃkhya-yogo / indriya-saṃyama-yogo nāma dvitīyo ‘dhyāyaḥ
+in glorious songs of the Lord, in the upaniṣads, in the knowledge of brahman, in the science of yoga, in the dialogue of Śrī Kṛṣṇa and Arjuna thus [ends] the second chapter entitled: The Yoga of Sāṁkhya / The Yoga of Restraining the Senses.
+* This part of a colophon comes from:
+Śrīmad-Bhagavad-gītā
+(Bengali script), commentary of: Śrīdhara Svāmipāda “
+Subodhinī
+”, Bengali translation: Nārāyaṇa-dāsa Bhakti-sudhā-kara, Gaudīya mission Kalkuta 1996r.

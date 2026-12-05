@@ -1,0 +1,414 @@
+# Advaitarasamañjarī
+# Title: Advaitarasamañjarī (अद्वैतरसमञ्जरी — पराद्वैतप्रकरणम्)
+# Author: Śrī Sadāśiva Brahmendra Sarasvatī (श्रीसदाशिवब्रह्मेन्द्रसरस्वतीविरचिता)
+# Date: 18th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:advaitarasamanjari)
+
+=== CHAPTER 1: Prakaraṇa 1: Prastāvanā & Jagat-Mithyātva-Nirūpaṇa (Invocations & Cosmic Unreality) ===
+## प्रथमः विभागः — प्रस्तावना जगन्मिथ्यात्वनिरूपणं च (श्लोकाः १–२०)
+
+[1.1] आत्मस्तव-अशक्यत्वम् — The Ineffability of the Self
+अखण्डसत्यज्ञानानन्दामृतस्यात्मनस्तव ।
+स्तवादिकं कथं कुर्यां करणागोचरत्वतः ॥ (१)
+@en: How could I ever compose a hymn of praise unto Thee, the Self, who art indivisible, absolute Truth, Consciousness, Bliss, and Immortality, beyond the reach of all senses and organs of speech?
+[app.: Śrī Sadāśiva Brahmendra begins with humble contemplation of the transcendental ineffability of Ātman. All praise involves sensory and mental instruments (karaṇa), yet the Self is the presupposition of all instruments.]
+
+[1.2] श्रीललिता-नमस्कारः — Homage to Divine Mother Śrī Lalitā
+स्वभक्तलोकानुजिघृक्षयैव या समस्तलोकानुगता विराजते ।
+अकादिरूपेण शुकादिवन्दितां नमामि तां श्रीललितां स्वदेवताम् ॥ (२)
+@en: Solely out of desire to shower grace upon Her devotees, She who pervades and illumines all the worlds in the form of all letters from 'A' to 'Kṣa', adored by sage Śuka and the seers—unto that Supreme Sovereign Goddess Śrī Lalitā, my chosen Deity, I offer prostrations.
+[app.: Homage to the Divine Mother Śrī Lalitā Mahātripurasundarī as Mātṛkā-svarūpiṇī (the matrix of all sonic and cosmic manifestation) and transcendent Cit-Śakti.]
+
+[1.3] श्रीविघ्नराज-ध्यानम् — Vision of Lord Gaṇapati Uniting Man and Divine
+गजमुखमुपरिष्टान्मानवाङ्गं त्वधस्ता-
+न्नरपरपरमैक्यज्ञापनायाभ्युपेत्य ।
+परिलसति परस्तान्मोहजालान्महो य-
+त्तदिह मम पुरस्तादस्तु वस्तु प्रशस्तम् ॥ (३)
+@en: Assuming an elephant head above and a human body beneath in order to reveal the supreme non-dual identity between man and the Transcendent (Nara and Para), that supreme Radiance which shines far beyond the snare of delusion—may that most auspicious Reality be ever present before me!
+[app.: A magnificent esoteric philosophical interpretation of Lord Gaṇeśa: the elephant head represents the infinite Brahman (Para) and the human form represents the individual (Nara), embodying in one divine figure the Mahāvākya identity.]
+
+[1.4] श्रीदक्षिणामूर्ति-स्मरणम् — Meditation on Śrī Dakṣiṇāmūrti Under the Banyan Tree
+वटतरुनिकटे श्रीदक्षिणामूर्तिरूपं
+यदधिवसति सच्चिन्मुद्रया भद्रमर्थम् ।
+परमममृतमन्तेवासिनां सम्प्रदातुं
+तदिह वरदमेकं भावये भावशून्यम् ॥ (४)
+@en: That benign Reality which dwells beneath the sacred banyan tree in the form of Śrī Dakṣiṇāmūrti, revealing through the auspicious Chin-Mudrā the supreme, immortal, blessed truth unto disciples—on that one boon-bestower, free from all objective mental projections, I meditate here.
+[app.: Adoration to Lord Dakṣiṇāmūrti, the primal Guru of Advaita Vedānta, who expounds the silence of Brahman and grants liberation through the Chin-Mudrā.]
+
+[1.5] ग्रन्थप्रतिज्ञा — Dedication of the Blossom of Non-Dual Nectar
+यतीन्द्रमण्डलं ध्यायन्नखण्डरसमण्डलम् ।
+अद्वैतरसमञ्जर्याः कुर्वेऽद्य सुविकासिनीम् ॥ (५)
+@en: Meditating upon the assembly of supreme ascetics, who embody the unbroken sphere of non-dual bliss, I now bring forth this full blossoming of the 'Cluster of Non-Dual Nectar' (Advaitarasamañjarī).
+[app.: Declares the title of the work: Advaitarasamañjarī. Sadāśiva Brahmendra envisions the verses as fragrant blossoms clustering together to exude the nectar of non-dual realization.]
+
+[1.6] सत्कृपादृष्टिप्रार्थना — Humility and Appeal to Noble Sages
+अबद्धाऽपि सुबद्धैषा सता बद्धसुदृष्टिना ।
+भवेत्सन्तोषवन्तो हि सन्तस्सन्ति समेक्षणाः ॥ (६)
+@en: Even if this work should have any shortcomings, it will become well-understood through the discerning vision of noble souls; for the wise, who behold all with equal vision, are ever filled with gracious contentment.
+[app.: Classical poetic modesty (Kavi-dainya) appealing to the equal-minded benevolence of realized mahātmās.]
+
+[1.7] सौहार्दप्रार्थना — Seeking Forbearance for Bold Endeavor
+पादशून्यपतगायितस्य मे खे रत्वमतिदुर्लभं खलु ।
+तद्विदोऽपि तदवाप्तुमिच्छत- स्साहसं सहतु सौहृदीजनः ॥ (७)
+@en: For me, resembling a wingless bird, soaring freely in the boundless sky of pure Truth is indeed exceedingly difficult. May benevolent well-wishers forgive the daring boldness of one who, knowing this, yet yearns to attain that supreme flight!
+[app.: The poet compares the attempt to capture Brahman in words to a wingless bird trying to fly across the heavens, pleading with friends of the spirit to pardon his audacity.]
+
+[1.8] विघ्नराजप्रार्थना — Invocation of Gaṇeśa to Reveal Flawless Non-Duality
+अद्वैतमेव परमार्थतया विवेक्तु-
+मङ्गीकृतद्विपनराकृतिसन्निवेशः ।
+अद्वैतगोचरमशेषविदोषमन्त-
+राविष्करोतु वरदो मम विघ्नराजः ॥ १ ॥
+@en: In order to establish non-duality alone as the ultimate Truth, He who graciously assumed the combined form of elephant and human—may that boon-bestowing Lord of Obstacles (Vighnarāja) reveal within my heart the completely flawless realm of Non-Duality!
+[app.: First kārikā of the treatise. Re-emphasizes that non-duality is the sole ultimate truth (Paramārtha), invoking Lord Gaṇapati's composite form as living proof of the unity of all apparent dualities.]
+
+[1.9] अज्ञानगृहाभ्यन्तरभ्रमः — The Child Trapped in a Hall of Mirrors
+अज्ञानविस्फुरदनेकविधात्मभेद-
+मज्ञानमाश्रितवतस्सुलभा न मुक्तिः ।
+आदर्शगेहमभितः प्रतिबिम्बितान्त-
+र्द्वारं गतस्य न बहिर्गतिरर्भकस्य ॥ २ ॥
+@en: For one who clings to primal ignorance, which projects myriad divisions within the one Self, liberation is never easily attained—just as a bewildered child trapped inside a palace of mirrors, where false doors reflect on every wall, cannot find the way outside.
+[app.: Striking simile of the hall of mirrors (Ādarśa-geha): An innocent child sees thousands of reflected doorways all around and constantly bumps against glass, unable to locate the true exit. Similarly, the jīva sees endless pluralities of selves and objects and remains bewildered in saṁsāra.]
+
+[1.10] सद्गुरुवाक्यम् — The Way Home Led by the Expert Guide
+शान्त्यादिसाधनवता पुरुषोत्तमेन
+सम्प्राप्यते निजपदं वरदेशिकोक्त्या ।
+चोरैरण्यसरिणीं गमितेन पुंसा
+देशो निजो हि तदभिज्ञगिरैव गम्यः ॥ ३ ॥
+@en: By the noble seeker endowed with virtues such as tranquility (śama, dama, etc.), the true native abode of the Self is attained through the instruction of the exalted spiritual Teacher—just as a traveler led blindfolded into a dense jungle by robbers can find his homeland again only through the guidance of someone who knows the path.
+[app.: Direct allusion to the famous parable of the man of Gandhāra in the Chāndogya Upaniṣad (6.14.1-2, 'Ācāryavān puruṣo veda'). Robbed by ignorance, one requires an enlightened guide to return to one's native state.]
+
+[1.11] राजात्मजदृष्टान्तः — The Prince Discovering His Royal Lineage
+भूमा भवानिति गुरूपनिषद्वचोभिः
+कर्त्रात्मता गलति सिद्ध्यति भूमभावः ।
+राजात्मजस्य निजतत्वनिबोधनेन
+व्याधात्मताविगलनादिव राजभावः ॥ ४ ॥
+@en: Through the sacred words of the Guru and Upaniṣads declaring 'Thou art the Infinite (Bhūmā)', the false identity of being a finite doer drops away and one's true infinite nature is realized—just as a prince raised among forest hunters sheds his hunter identity and regains his royal status upon being reminded of his true birth.
+[app.: The classical Rājaputra-dṛṣṭānta: A prince kidnapped in infancy and raised among forest tribes believes he is a huntsman. When a trusted minister informs him, 'You are the king's son!', he does not become a prince newly—he merely discovers what he has always been.]
+
+[1.12] बन्धमोक्षयोर्विभ्रमत्वम् — Bondage and Liberation as Illusions
+कूटस्थनित्यसुखबोधतनोः प्रतीचो
+बन्धो विमोचनमिति भ्रमदुर्विलासः ।
+वन्ध्यासुतस्य वपुरादिगुणप्रपञ्च-
+स्तत्पञ्चताऽपि सुतरां परिकल्पनैव ॥ ५ ॥
+@en: For the innermost Self, which is immutable, eternal Consciousness and Bliss, notions of 'bondage' and 'liberation' are merely the playful deceptions of illusion. To speak of its bondage or freedom is like fabricating the handsome body of a barren woman's son and then lamenting his death!
+[app.: Ajātivāda and absolute Kevalādvaita stance: The barren woman's son (Vandhyā-putra) does not exist; hence attributing birth, youth, or death (pañcatā) to him is a total fiction. Similarly, the unconditioned Self was never bound and hence never liberated.]
+
+[1.13] जगदसत्त्वम् — The World Dissolves under Inquiring Light
+आपाततः प्रतिभया जगदस्तिवादः
+सत्यं निरूपणविधौ न हि किञ्चिदस्ति ।
+भीरोर्विभाति परितस्तिमिरं पिशाच-
+स्तत्रैव दीपकलिकाऽऽनयते किमस्ति ॥ ६ ॥
+@en: The claim that the world exists is valid only upon casual, unexamined observation; upon rigorous philosophical inquiry, nothing of it truly remains! To a terrified person, the surrounding darkness appears as a fearsome ghost; but bring a flame of light there, and what ghost is found?
+[app.: Investigates the reality of the world: It appears real only so long as it is unanalyzed (āpāta-pratīti). Once the lamp of Vicāra is brought near, the phantom of the world disappears just like a ghost imagined in dark shadows.]
+
+[1.14] रज्जुसर्पदृष्टान्तः — The Snake Is Nothing Other than the Rope
+चिज्ज्योतिरेव जगदात्मतया चकास्ति
+वस्त्वन्तरं किमपि नास्ति विचार्यमाणे ।
+रज्ज्वौ भ्रमाधिकरणादपि रज्जुसर्प-
+स्तत्त्वान्तरं भवितुमर्हति किं कथञ्चित् ॥ ७ ॥
+@en: Upon discrimination, it is the light of Pure Consciousness alone that shines forth in the guise of the universe; there is no other substance whatsoever. Can the serpent imagined upon a rope ever be a substance different from the rope that is the substratum of the illusion?
+[app.: The quintessential Rajju-Sarpa simile: The illusory snake has no independent existence, weight, or reality apart from the rope. Even so, the entire world has no substance apart from Consciousness.]
+
+[1.15] शुक्तिरजतदृष्टान्तः — No One Gets Rich from Shell-Silver
+विश्वं समस्तमपि विभ्रममात्रमेत-
+दात्मैव संन्नयनन्यसुखप्रकाशः ।
+स्फूर्त्यैव विश्वमपि सत्यमितीर्यते चेत्
+को नाम शुक्तिरजतेन धनी न भावि ॥ ८ ॥
+@en: This entire cosmos is merely a deceptive appearance; the Self alone is the real, peerless light of bliss. If it be argued that the world must be real simply because it appears to consciousness, then who on earth would not have become a wealthy man from the silver seen in mother-of-pearl?
+[app.: Refutes the realist objection that mere appearance entails reality: An oyster shell glitters and appears as silver, but one cannot buy grain with it. Mere cognition does not confer ontological reality.]
+
+[1.16] महेन्द्रजालम् — The Cosmic Magic Show of Maya
+नास्ति प्रतीत्यवसरे न पुरा न पश्चा-
+दाश्चर्यमेतदवभाति तथाऽपि विश्वम् ।
+यद्वा किमद्भुतमिहेह महेन्द्रजालं
+मायाविकल्पितमिति प्रतिभासते हि ॥ ९ ॥
+@en: It exists not at the moment of perception, nor was it there before, nor will it be hereafter; yet mysteriously this universe appears! Or what wonder is there in this? For like a magician's grand illusion (mahendrajāla), it is projected by Māyā and thus merely seems to be.
+[app.: Articulates Māyāvāda: What does not exist in the beginning and end cannot truly exist in the middle (Māṇḍūkya Kārikā 2.6: 'Ādāv ante ca yan nāsti vartamāne'pi tat tathā'). It is an extraordinary magic show (Indrajāla).]
+
+[1.17] द्विचन्द्रदर्शनदृष्टान्तः — Two Moons Seen through Defective Eyes
+एकोऽपि सन्नयमनेकतया विभाति
+भूमा स्वकल्पिततमः पटलानुषङ्गात् ।
+इन्दुर्द्वितीयरहितोऽपि च सद्वितीय-
+भावेन भाति पुरुषस्य निजाक्षिदोषात् ॥ १० ॥
+@en: Though single and non-dual, this Infinite Reality appears as manifold through association with the veil of darkness (ignorance) projected by itself—just as the moon, though utterly solitary in the sky, appears as two to a person afflicted with an eye disorder (timira).
+[app.: The Dvicandra-dṛṣṭānta: An eye defect causes a person to see two moons where only one exists. The second moon has no objective reality; the fault lies in the perceiver's instrument.]
+
+[1.18] अलातचक्रदृष्टान्तः — The Whirling Firebrand Forming an Illusory Circle
+आलोक्यते भुवनचक्रमलातचक्र-
+मत्यन्तविभ्रमविजृम्भितमस्थिरं च ।
+दैवाद्भ्रमस्य विरतौ समुपस्थितायां
+नालोक्यते किल पुरैव पुनस्तदेव ॥ ११ ॥
+@en: The unfolding sequence of cosmic worlds is perceived like the circle created by a whirling firebrand (alāta-cakra)—unstable and born entirely of swift illusory movement. When, by divine grace, the dizzying whirling ceases, that illusory circle is seen no more, returning to what it was before.
+[app.: Invokes Gauḍapāda's famous Alātaśānti chapter in Māṇḍūkya Kārikā: When a single glowing spark is whirled, it appears as circles, lines, and figures. The moments it stops, only the single spark remains.]
+
+[1.19] विद्युदात्मविद्या — The Flash of Lightning Dissolving Gandharva Cities
+गन्धर्वपत्तनमिदं जगदव्यवस्थं
+चैतन्यनामनि विहायसि नश्चकास्ति ।
+विद्योतते यदि च विद्युदिवात्मविद्या
+सद्यस्तिरोभवति सर्वमिदं तदैव ॥ १२ ॥
+@en: This unstable universe appears to us in the sky of Consciousness like an illusory city of Gandharvas. But if the lightning-flash of Self-Knowledge shines forth, the entire world dissolves instantly that very moment!
+[app.: The phantom city in the clouds is shattered in a single flash of light. Self-knowledge (Ātma-vidyā) is instantaneous: when true knowledge dawns, no residual time is needed to destroy illusion.]
+
+[1.20] गन्धद्विपदृष्टान्तः — The Solitary Victorious Elephant of Pure Mind
+आरोपितस्य जगतः प्रविलापनेन
+चित्तं शिवात्मकतया परिशिष्यते नः ।
+शत्रून्निहत्य हतयिन्तरधोनिपातात्
+गन्धद्विपो भवति केवलमद्वितीयः ॥ १३ ॥
+@en: Through the complete dissolution of the superimposed universe, our mind remains alone as the very essence of Śiva (Pure Consciousness)—just as a majestic scent-elephant, having slain all enemy armies and cast off its mahout, stands alone and without a second on the battlefield.
+[app.: Magnificent martial metaphor: The mind, purified of mental impressions and the superimposed world, realizes its identity with Śiva (Brahman), free from all duality and control.]
+
+[1.21] घटाकाशदृष्टान्तः — Body May Fall Today or Last Eons, Space Suffers Nothing
+अद्यास्तमेतु वपुरा शितारमास्तां
+कस्तावतापि मम चिद्वपुषो विशेषः ।
+कुम्भेऽपि नश्यति चिरं समवस्थिते वा
+कुम्भांबरस्य नहि कोऽपि विशेषलेशः ॥ १४ ॥
+@en: Let this physical body perish today or remain until the end of the cosmic age—what difference does that make to Me, whose body is Pure Consciousness? Whether the clay pot is smashed to pieces or endures for ages, not the slightest change ever touches the pot-space within!
+[app.: One of the boldest utterances of Jīvanmukti: The realized sage is utterly indifferent to the physical sheath. Whether the pot breaks now or later, the sky inside was never confined and is never destroyed.]
+
+[1.22] काल्पनिकवनिता — Delusion of the World Like an Imagined Woman
+सङ्कल्पमात्रसविकल्पितमूर्ति विश्वं
+विश्वं च सत्यमिति मूर्च्छितमन्दबुद्धिः ।
+चिन्ताप्रकर्षजनितां वनितां विदित्वा
+सैवेति वल्गति यथा चिरविप्रयुक्तः ॥ १५ ॥
+@en: The universe is an apparition fabricated solely by mental volition (saṅkalpa); yet the dull-witted, swooning in ignorance, declare 'this world is real!'—just as a man long separated from his beloved imagines her form through intense longing and cries out 'she is here!', dancing before a phantom of his own mind.
+[app.: Deep psychological analysis of illusion: An intense mental longing creates a vivid hallucination that the deluded take to be real. The worldly man does the same with cosmic forms projected by mental desire.]
+
+[1.23] अस्थानचित्रम् — An Unsupported Painting Projected on the Self
+स्वस्थे मयि स्वरससत्यसुखावबोधे
+व्यामोहनाज्जगदिति व्यपदिश्यते यत् ।
+अन्यत्र कुत्रचिददृष्टमरूपरूप-
+मस्थानचित्रमिति निश्चिनुमस्तदेतत् ॥ १६ ॥
+@en: While I abide tranquil in my innate nature as Truth, Bliss, and Consciousness, that which is called 'the world' due to delusion—unseen anywhere else, a formless form—we ascertain to be an impossible painting floating without any canvas (asthāna-citra)!
+[app.: Asthāna-citra: A painting drawn without a wall or canvas, a sheer impossibility. The universe is a marvel of non-existent forms appearing upon the formless Self.]
+
+[1.24] चित्रपटदृष्टान्तः — Painted Cloth Never Forfeits Its True Nature as Cloth
+आध्यासिकस्फुरणभेदतिरोहितोऽपि
+चिद्धातुरेकरसतां न जहाति जातु ।
+नानाचराचरविचित्रविचित्रितोऽपि
+चित्रः पटो न पटभावमपास्यति स्वम् ॥ १७ ॥
+@en: Even when concealed behind the superimposed diversities of manifested appearances, the mineral ore of Consciousness never relinquishes its homogeneous essence—just as a cloth painted with manifold moving and static scenes never loses its true nature as cloth.
+[app.: Parallel to the Citradīpa of Pañcadaśī: Paints, figures, and colors are added to canvas, but the canvas remains nothing but canvas throughout. The Self remains undivided awareness despite all cosmic portrayals.]
+
+[1.25] अविद्वद्विपर्यासः — The Ignorant Clings to Body as 'I'
+सच्चित्सुखात्मकमखण्डितमात्मतत्त्वं
+मन्येत कश्चिदहमित्यतिनिश्चितार्थम् ।
+देहेन्द्रियादकमपि विभ्रमवासनाभि-
+र्व्याप्तो ममाहमितियद्वदविद्वदात्मा ॥ १८ ॥
+@en: Just as an unenlightened person, permeated by the residual impressions of delusion, unshakeably identifies with the body and senses as 'I' and 'mine'—even so does the rare enlightened sage know with unwavering certainty: 'I am that unbroken Truth of Existence, Consciousness, and Bliss!'
+[app.: The symmetry of certainty: Just as the ignorant person has zero doubt that 'I am this body', the Jñānī has zero doubt that 'I am pure Brahman'.]
+
+[1.26] मरीचिजलनिरसनम् — Forsaking the Mirage for the Celestial Ganga
+विश्वं मृषा विरसमित्यवधार्य धैर्या-
+दास्वाद्यते मुनिभिरन्तरसौ रसात्मा ।
+सन्तापजं मरुमरीचिरसं निरस्य
+संसेव्यते सुमतिभिस्सुरसिन्धुपूरः ॥ १९ ॥
+@en: Resolving with spiritual fortitude that the world is false and devoid of taste, sages savor within themselves that nectar of supreme Selfhood—just as wise travelers, turning away from the scorched illusion of desert mirages, drink deeply from the flooding torrent of the celestial Gaṅgā!
+[app.: Contrast between Maru-marīcikā (desert mirage of sense pleasures) and Sura-sindhu (the celestial river of Brahmānanda). One brings thirst and burning; the other quenches all suffering eternally.]
+
+[1.27] घूकदृष्टान्तः — Owls Cannot Gaze upon the Radiant Sun
+एकान्तसन्निहितमीदृशमात्मतत्त्वं
+लोका विमूढमतयो बत नाद्रियन्ते ।
+आकाशगोचरमशेषजगत्प्रकाशं
+घूका न भास्करमुदीक्षितुमुत्सहन्ते ॥ २० ॥
+@en: Alas! Deluded people pay no heed to this Self-truth, which is supremely intimate and ever near—just as nocturnal owls cannot bear to gaze upon the blazing sun shining in the open sky and illuminating the entire world!
+[app.: The tragedy of ignorance: The sun shines brilliantly, yet the owl (ghūka) is blinded by light and hides in darkness. Likewise, Brahman is closer than one's breath, yet ordinary worldly minds overlook it completely.]
+
+इति प्रथमः विभागः — प्रस्तावना जगन्मिथ्यात्वनिरूपणं च (श्लोकाः १–२०) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Prakaraṇa 2: Sākṣi-Asaṅgatva & Jīvanmukti-Mahimā (Untouched Witness & Glory of Liberation) ===
+## द्वितीयः विभागः — साक्ष्यसङ्गत्वं जीवन्मुक्तिमहिमा च (श्लोकाः २१–४४)
+
+[2.1] प्रदीपच्छायादृष्टान्तः — Mistaking One's Own Projected Shadow for Another
+आनन्दविस्फुरणरूपमपि प्रपञ्च-
+मन्यं विभाव्य परितापमुपैति मुग्धः ।
+दीपादिषु स्ववपुषः परिदृश्यमानां
+छायां विगाह्य परिमुह्यति किं न बालः ॥ २१ ॥
+@en: Even though the manifested world is nothing other than the effulgence of the Blissful Self, the deluded person imagines it to be something apart from himself and falls into sorrow—does not a little child become terrified upon seeing the shadow of his own body cast by a lamp?
+[app.: Illustrates how fear and grief arise solely from taking one's own projection to be an external other ('dvitīyād vai bhayaṁ bhavati'). Once recognized as an appearance in the Self, all distress vanishes.]
+
+[2.2] पुष्करपलाशदृष्टान्तः — Untainted by Maya Like a Lotus Leaf by Water Drops
+माया स्वकीयवियदादिविकारजालै-
+र्नात्मानमन्यथयितुं प्रभवत्यसङ्गम् ।
+आधारपुष्करपलाशकमम्बुधारा
+स्वीयैः किमार्द्रयितुमर्हति शीकरौघैः ॥ २२ ॥
+@en: Māyā, with all her intricate network of modifications beginning with space (ākāśa), can never alter the unattached Self—can a downpour of water ever wet with its own spray the broad lotus leaf that rests upon it?
+[app.: Echoes Chāndogya Upaniṣad 4.14.3 ('Yathā puṣkara-palāśa āpo na śliṣyante'). Even though Māyā is rooted in Brahman as its substratum (ādhāra), none of its cosmic transformations stick to or moisten pure Consciousness.]
+
+[2.3] वियदन्तरालदृष्टान्तः — Cosmic Appearances Cannot Stain Pure Awareness
+आभासमात्रतनवो जगतीविकल्पा
+मां न स्पृश्यन्त्यपि विमुक्तसमस्तसङ्गम् ।
+आरोपिता मलिनतादिविचित्रधर्मा
+लिम्पन्ति किं नु विमलं वियदन्तरालम् ॥ २३ ॥
+@en: The diverse fabrications of this world, whose very body is mere appearance, cannot even touch Me who am free from all attachment. Do the various qualities of grime, darkness, or blue hue superimposed upon the sky ever stain the spotless expanse of space?
+[app.: Illustrates the principle that superimposed appearances (āropita-dharma) cannot contaminate their stainless substratum (adhiṣṭhāna), just as dust, clouds, or blueness attributed to the sky never soil ākāśa.]
+
+[2.4] निर्मोकदृष्टान्तः — The Three States as Cast-off Sloughs on the Witness
+स्वप्नः सुषुप्तिरथ जाग्रदिति ह्यवस्था-
+स्तिस्रोऽपि शश्वदुदयास्तमयैरुपेताः ।
+निर्मोकराजय इवोरगराजभोगे
+मय्येव साक्षिणि विभान्त्यनुवर्तमाने ॥ २४ ॥
+@en: Dream, deep sleep, and waking—all three states, ever accompanied by rising and subsiding—appear upon Me alone, the continuously persisting Witness, like discarded rows of shed skins lying upon the coils of a mighty serpent king.
+[app.: A vivid classical Upaniṣadic metaphor (Bṛhadāraṇyaka 4.4.7: 'Tadyathāhinirlvayanī...'): Just as a serpent sheds old sloughs without being diminished, the three alternating states come and go upon the unchanging Witness (Turīya).]
+
+[2.5] मायामयत्वसाम्यम् — Waking, Dream, Inner, and Outer Are Mere Verbal Labels
+स्वप्नः प्रजाग्रदिति शब्दकृतो विशेषो
+मायामयत्वमुभयोरपि तुल्यमेव ।
+प्रत्यक्परागिति नामकृतो विकल्पः
+सत्यावबोधसुखता तु तयोः स्वरूपम् ॥ २५ ॥
+@en: 'Dream' and 'waking' are distinctions created merely by words—both alike are wrought of Māyā! Likewise, 'inner' (pratyak) and 'outer' (parāk) are merely verbal constructs—the true essence of both is solely Truth, Pure Consciousness, and Bliss.
+[app.: Synthesizes Gauḍapāda's teaching of the ontological equivalence of dream and waking with non-dual identity of subject and object: beneath the nominal split of inner vs outer lies one undivided Sat-Cit-Ānanda.]
+
+[2.6] जाग्रत्सुषुप्तिः — Experiencing Deep Sleep's Peace Even While Awake
+सर्वेन्द्रियोपरमशान्तजगद्विकल्पाः
+स्वानन्दमात्रपरिशेषितचैत्यबोधे ।
+ते जाग्रतोऽप्यनुभवन्ति सुषुप्त्यवस्थां
+क्रीडन्ति ये सततमात्मनि सत्यबोधे ॥ २६ ॥
+@en: Those for whom all worldly concepts have subsided with the quieting of the senses, and who ever revel in the Self of True Consciousness—where awareness of objects dissolves into Self-bliss alone—even while wide awake, they abide in the effortless peace of dreamless sleep!
+[app.: Describes Jāgrat-suṣupti (waking sleep / sahaja-samādhi): Unlike ordinary deep sleep veiled by tamas, the sage enjoys complete freedom from dualistic mental noise with full, luminous wakefulness.]
+
+[2.7] चलाम्बुदचन्द्रदृष्टान्तः — Motion of Body Attributed to the Self Like Clouds Moving Past the Moon
+कर्तेति कायिकविचेष्टितदर्शिनो मां
+गृह्णन्ति चेत् किमु यथैव तथा भवामि ।
+पारिप्लवोऽयमिति पामरधीगृहीत-
+श्चन्द्रस्तथा नहि चलाम्बुदसन्निकृष्टः ॥ २७ ॥
+@en: If onlookers observing bodily activities take Me to be an active doer, do I thereby become what they suppose? Surely the moon, seen behind swiftly drifting clouds and mistaken by foolish eyes to be racing through the sky, does not actually move!
+[app.: The Candra-megha-dṛṣṭānta (moon and clouds analogy): The clouds race across the night sky; an unobservant viewer feels the moon itself is rushing backward. Likewise, physical senses and prāṇa act, while the Self remains motionless.]
+
+[2.8] स्वाप्नगजदृष्टान्तः — No Fear When Recognizing the World as a Dream
+मिथ्या समुल्लसतु नाम जगद्विचित्र-
+मेतावता विमलतत्त्वविदो न हानिः ।
+स्वप्ने भयङ्करगजादिनिरीक्षणेऽपि
+न स्वाप्नकत्वमनुसन्दधतोऽस्ति भीतिः ॥ २८ ॥
+@en: Let this variegated universe continue its illusory play as much as it pleases! By that alone, no harm whatsoever comes to the knower of stainless Truth. Even while beholding terrifying elephants or beasts in a dream, one who lucidly recognizes it as a dream feels no fear.
+[app.: Lucid non-duality (Bādhitānuvṛtti): The enlightened sage does not need the physical world to vanish from sight; knowing its illusory status (mithyātva) strips it of all power to cause sorrow or fear.]
+
+[2.9] मुकुरदृष्टान्तः — Empirical Interaction Despite Knowing Worldly Unreality
+अत्यन्तमेतदसदित्यपि चाव्यवस्थं
+मय्यात्मदृष्टिरनुवर्तत एव लोकम् ।
+नास्त्यत्र वक्त्रमिति निश्चितवानपि द्रा-
+गादत्त एव मुकुरं मुखदर्शनाय ॥ २९ ॥
+@en: Even knowing that this transient world is utterly unreal, one whose vision rests in the Self still conforms effortlessly to conventional worldly conduct—just as a man who knows with certainty that no real face exists inside a mirror promptly picks up a mirror to inspect his face!
+[app.: Answers the common objection: 'If the sage knows the world is unreal, why does he still eat, speak, or move in it?' Just as knowing a mirror-image is a mere reflection does not stop anyone from using a mirror practically (vyāvahārika utility).]
+
+[2.10] निद्रालसशिशुदृष्टान्तः — Acting Outwardly Yet Never Deviating from Inner Bliss
+उद्बोधितोऽपि कबले कबले जनन्या
+निद्रालसः शिशुरिवाविदितान्यभावः ।
+आलोकयन्नपि बहिर्जगदिन्द्रजाल-
+मन्तः कयापि कलया न परिच्युतोऽस्मि ॥ ३० ॥
+@en: Like a drowsy little child who, though gently awakened at every morsel fed by his mother, remains oblivious to anything else around him—so too, even while outwardly beholding the magic show of this world, inward I never swerve by even a hair's breadth from my Self!
+[app.: One of the tenderest verses in Vedāntic literature: the sleepy child swallows food gently placed in his mouth by his loving mother while staying immersed in sleep; similarly, the Jīvanmukta moves through daily life effortlessly sustained by cosmic grace while remaining unbrokenly absorbed in Ātman.]
+
+[2.11] द्वीपान्तरदृष्टान्तः — Mutual Exclusion of Worldly Perception and the Infinite
+दृश्ये स्फुटीभवति नेक्ष्यत एव भूमा
+भूम्नि स्फुटीभवति नेक्ष्यत एव दृश्यम् ।
+द्वीपान्तरे स्फुरति भूमिरियं न दृश्या
+भूमण्डले स्फुरति तच्च तथा न दृश्यम् ॥ ३१ ॥
+@en: When the objective world shines prominently in awareness, the Infinite (Bhūmā) is not perceived; and when the Infinite shines forth vividly, the objective world vanishes from view—just as when a distant island looms clear, this mainland is unseen, and when this land stands before the eyes, that island is unseen.
+[app.: Illustrates the perceptual exclusivity between Avidyā-vṛtti (seeing multiplicity) and Brahmākāra-vṛtti (realizing the Infinite, cf. Chāndogya 7.24.1: 'Yatra nānyat paśyati... sa bhūmā').]
+
+[2.12] चन्द्रकलादृष्टान्तः — Gradual Dissolution of Delusion as Wisdom Waxes
+बोधे शनैरुपचयं प्रतिपद्यमाने
+विच्छिद्यते हृदि तदा विमलं भ्रमोऽपि ।
+चन्द्रे कलाभिरनुवासरमेधमाने
+मन्दीभवत्यपि यथैव महान्धकारः ॥ ३२ ॥
+@en: As spiritual wisdom gradually matures and grows within, delusion is cleanly severed from the heart—just as dense nocturnal darkness steadily wanes day by day while the waxing moon increases digit by digit.
+[app.: Encourages sādhakas through Nididhyāsana: although realization of Truth is unitary, the removal of habitual vāsanās (vāsanā-kṣaya) and doubt deepens progressively like the bright lunar fortnight (Śukla-pakṣa).]
+
+[2.13] रसायनपानदृष्टान्तः — Ritual Prescriptions Recede Before Direct Realization
+ब्रह्मानुभूतिरसनिर्भरिते मुनीन्द्रे
+कर्मानुबन्धविधयो विमुखीभवन्ति ।
+सिद्धोपदर्शितरसायनपानतृप्ते
+किं नु व्यपाकविषया विधयः क्रमन्ते ॥ ३३ ॥
+@en: When the supreme sage brims over with the nectar of direct Brahman-experience, all binding injunctions of ritual karma turn away of their own accord—for one satiated by drinking the elixir of immortality prescribed by a Siddha, do ordinary rules about indigestion and diet apply any longer?
+[app.: Illustrates Nitya-tṛpti (infinite fulfillment) and Karmātyaya: ritual rules exist to purify seekers still subject to hunger and desire; once the immortal nectar (rasāyana) of Ātmānubhūti is tasted, prescriptive obligations lapse naturally.]
+
+[2.14] चतुरङ्गलीलादृष्टान्तः — Sage Abiding in Samādhi Like a Sovereign King Playing Chess
+सर्वात्मतामुपगतोऽपि मुनिः समाधिं
+पूर्वानुवृत्तमयते समयापनुत्त्यै ।
+पर्याप्तसर्वविभवः क्षितिपोऽपि काल-
+निर्यापणाय जुषते चतुरङ्गलीलाम् ॥ ३४ ॥
+@en: Even after attaining the realization of being the Self of all, the sage resorts to the accustomed practice of samādhi merely as a pleasant way to pass time while awaiting prārabdha's end—just as a monarch endowed with complete sovereign wealth delights in a game of chess (caturaṅga) simply to pass the hours!
+[app.: Explains why realized Jīvanmuktas still sit in meditation: not out of any unfulfilled craving or lack of knowledge, but out of ingrained spiritual habit (abhyāsa-vāsanā) and serene enjoyment of repose (dṛṣṭa-duḥkha-śamana / līlā).]
+
+[2.15] निषेधप्रीतिः — Vedic Prohibitions Delight the Effortless Sage
+आत्मज्ञमस्तमितसर्वविधिप्रवृत्ति-
+मानन्दयन्ति निगमाभिमता निषेधाः ।
+व्यापारमात्रविमुखस्य महालसस्य
+माशब्दकव्यवहृतानि मनोहराणि ॥ ३५ ॥
+@en: To the Self-knower in whom all impulse toward prescribed actions has set, the Vedic prohibitions ('do not do this, do not pursue that') bring immense delight—for to an intensely indolent soul averse to all busywork, commands beginning with 'Do not!' are music to the ears!
+[app.: Delightful spiritual humor typical of Sadāśiva Brahmendra: While worldly people find 'Don't!' restrictive, the sage who has ceased all egoic striving welcomes every prohibition of action as an invitation to rest effortlessly in Being.]
+
+[2.16] स्वच्छन्दव्यवहारः — The Sovereign Sage Is Unanswerable to Any Rule
+तत्त्वानुचिन्तनपरो मुनिसार्वभौमः
+स्वच्छन्दतो व्यवहरन्नपि नानुयोज्यः ।
+साम्राज्यमेत्य हि यथारुचि वर्तमानो
+राजा प्रजाभिरनुयोक्तुमशक्य एव ॥ ३६ ॥
+@en: The emperor among sages, absorbed in contemplation of Truth, cannot be called to account even when acting freely at will—for once a monarch has ascended the imperial throne and moves according to his royal pleasure, he can never be cross-examined by his subjects!
+[app.: Echoes the Upaniṣadic Svārājya ideal and Vidyāraṇya's Pañcadaśī: The liberated sage operates from non-egoic spontaneity above conventional social scrutiny, though his nature is intrinsically pure and compassionate.]
+
+[2.17] प्रारब्धभोगः — Experiencing Prārabdha Like a Snake Held by a Charmer
+प्रारब्धजामधिकसम्पदमापदं वा
+भुञ्जान एव पुरुषः परिशुद्धिमेति ।
+किं वाऽऽहितुण्डिकगृहीततनुर्भुजङ्ग-
+स्तत्क्लृप्तदण्डनविधिं परिहर्तुमीष्टे ॥ ३७ ॥
+@en: Only by exhausting through experience either abundant prosperity or adversity born of Prārabdha karma does an embodied person reach final bodily release—can a serpent whose body is firmly gripped by a snake-charmer ever evade the disciplinary routine devised for it?
+[app.: Prārabdha-bhoga-nyāya: Even for the realized knower, the arrow already loosed from the bow (prārabdha) completes its flight ('bhogena tv itare kṣapayitvā sampadyate', Brahma Sūtra 4.1.19), though without causing inner agitation.]
+
+[2.18] ऊषरभूमिदृष्टान्तः — Actions Cannot Affect the Seer Like Rain or Heat on Barren Soil
+पूर्वोत्तरार्जितशुभाशुभकर्मभिः स्व-
+सम्पद्विपच्च न भवेत् परमार्थदृष्टेः ।
+जात्योषरस्य घनवर्षजलाभिषेकै-
+रत्युष्मणा च नहि सस्यविवृद्धिहानी ॥ ३८ ॥
+@en: By good or evil deeds accumulated before or after awakening, neither spiritual gain nor loss can accrue to the seer of Supreme Reality—just as neither drenching downpours from heavy rainclouds nor scorching summer heat can cause crops to flourish or wither upon inherently barren saline soil!
+[app.: Illustrates Karma-alepakatva (Muṇḍaka 2.2.8 & Chāndogya 4.14.3): Just as barren saline soil produces no harvest regardless of weather, a mind devoid of egoic seed-desire yields no rebirth from karmas.]
+
+[2.19] अध्वनीनदृष्टान्तः — Enduring Residual Hardship Knowing the Journey's End
+प्रारब्धकर्मपरिपाकवशंवदो न
+क्लिश्नाति निश्चितपरावधिरात्मवेदी ।
+ग्रामान्तमार्गपरिमाणविदध्वनीनो
+मध्येपथं न हि विषीदति दुःखितोऽपि ॥ ३९ ॥
+@en: Even when subjected to the ripening fruits of Prārabdha karma, the knower of the Self—who knows with certainty the final limit of this embodiment—never despairs; for a traveler who knows the exact remaining distance to his destination village does not lose heart midway on the road, even though footsore and weary!
+[app.: Chāndogya 6.14.2 ('Tasya tāvad eva ciraṁ yāvan na vimokṣye, atha sampatsye'): Knowing that liberation at body-fall is assured gives the sage quiet endurance through any remaining physical trial.]
+
+[2.20] योद्धृदृष्टान्तः — Unshaken Steadfastness Amid Calamities Like a Warrior Eyeing Victory
+अन्तर्बहिश्च परमार्थतयानुपश्यन्
+न क्लिश्यति व्यसनमुत्कटमप्युपेतः ।
+धीरः किलाहवमुखे विजयैकदृष्टिः
+प्रत्यर्थिभिः प्रमथितोऽपि न विक्लवः स्यात् ॥ ४० ॥
+@en: Beholding the supreme Reality both within and without, the sage is never distressed even when confronted by fierce calamity—for a heroic warrior on the front line of battle whose gaze is fixed solely upon victory never falters, even when battered on all sides by adversaries!
+[app.: Heroic spiritual fortitude (Dhīratva): Just as the warrior ignores wounds because his eye is locked onto triumph, the sage ignores worldly upheavals because his vision is anchored in non-dual Brahman.]
+
+[2.21] स्त्रीवेषपुरुषदृष्टान्तः — Worldly Splendor Cannot Captivate One Who Sees Its True Nature
+प्रापञ्चिकस्तु विभवः परमाद्भुतोऽपि
+धीरं न रञ्जयति दृष्टतदीयतत्त्वम् ।
+स्त्रीवेषभूषिततनुः पुरुषो विलासै-
+स्तज्ज्ञं युवानमपि मोहयितुं हि नालम् ॥ ४१ ॥
+@en: Even the most astonishing worldly splendors cannot allure the wise sage who has seen through their underlying essence—for a male actor decked out in feminine attire and graceful gestures can never infatuate even a young man who knows his true identity!
+[app.: Sharp, witty analogy of Vairāgya born of Vivekā: Renunciation for the wise is not painful repression; once you see through the costume of Māyā, infatuation simply becomes impossible.]
+
+[2.22] लब्धनिधिदृष्टान्तः — Having Found the Treasure of the Self, Craving Ceases Forever
+अन्तर्निरन्तरनिगूढनिजात्मतत्त्वो
+न प्रागिव व्यसनितां विषयेषु धत्ते ।
+भाग्यात् कुतश्चिदपि लब्धनिधिर्मनस्वी
+किं पूर्ववत् कृपणतामुररीकरोति ॥ ४२ ॥
+@en: One in whose heart the truth of one's own Self is deeply and unbrokenly enshrined no longer clings desperately to sense objects as before—does a noble soul who by great good fortune has discovered a hidden treasure ever return to his former miserliness and begging?
+[app.: Contrast between pūrva-daśā (the poverty of egoic craving) and uttara-daśā (the infinite wealth of Brahmānanda). Possessing the supreme treasure naturally extinguishes pettiness.]
+
+[2.23] शुभगुणप्रवेशः — Virtues Attend the Wise Like Courtiers Seeking the King's Favorite
+अध्यास्थितस्वमहिमानमलङ्क्रियाव-
+दाध्यात्मिकाः शुभगुणाः स्वयमाविशन्ति ।
+स्वाधीनिते सुहृदि राजनि तस्य भृत्या
+एतेऽपि च स्वयमुपेत्य तमाश्रयन्ते ॥ ४३ ॥
+@en: Into one who abides firmly in his own innate glory, all auspicious spiritual virtues enter of their own accord like natural ornaments—for once the sovereign king himself has become one's devoted friend, all his royal attendants too come forward spontaneously and serve one!
+[app.: Resolves the relation between ethics and Self-realization: For the Jīvanmukta, compassion, serenity, truthfulness, and non-violence are not strained disciplines; they flock spontaneously around Self-abidance like courtiers around the king's beloved.]
+
+[2.24] केवलाद्वैतोपसंहारः — Neither Ignorance Nor World Exists; I Alone Am Full Brahman
+अज्ञानमेव न कुतो जगतः प्रसङ्गो
+जीवेशदेशिकविकल्पकथाऽपि दूरे ।
+एकान्तनिर्मलचिदेकरसस्वरूपं
+ब्रह्मैव केवलमहं परिपूर्णमस्मि ॥ ४४ ॥
+@en: Ignorance itself does not exist—whence then could there be any question of a world? Even talk of distinctions between individual soul, Lord, and Teacher stands far removed. Solely the indivisible, utterly spotless, homogeneous essence of Pure Consciousness—all-full non-dual Brahman alone am I!  [Colophon: Thus concludes the Advaita-Rasamañjarī composed by the illustrious Paramahaṁsa Parivrājaka Śrī Sadāśiva Brahmendra.]
+[app.: The authentic crowning verse and colophon (इति श्रीमत्परमहंसपरिव्राजकसदाशिवब्रह्मेन्द्रविरचिता अद्वैतरसमञ्जरी सम्पूर्णा ॥). Reaching the summit of Ajātivāda, even the provisional teaching triad of Guru, Śiṣya, and Īśvara dissolves into the sole fullness of Pure Consciousness.]
+
+इति द्वितीयः विभागः — साक्ष्यसङ्गत्वं जीवन्मुक्तिमहिमा च (श्लोकाः २१–४४) समाप्तम् ॥ 2 ॥

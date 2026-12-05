@@ -2,7 +2,6 @@ import { useState, useEffect, useMemo, useRef } from "react";
 import { GranthaChapter, GranthaVerse, TabType, TextEntry } from "../types";
 import { GlossaryHover } from "./GlossaryHover";
 import { CitationButton } from "./CitationButton";
-import WorkspaceShareBar from "./WorkspaceShareBar";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { StudyNoteAnnotation, HIGHLIGHT_COLOR_CONFIG } from "../types/studyNotes";
@@ -20,6 +19,13 @@ import {
 import { AnnotateModal } from "./AnnotateModal";
 import { StudyNotesDrawer } from "./StudyNotesDrawer";
 import { BookmarksDrawer } from "./BookmarksDrawer";
+import {
+  LibraryToolsDrawer,
+  LibraryToolsTrigger,
+  LibraryToolPanel,
+  writeSessionPanel,
+} from "./LibraryToolsDrawer";
+import type { PassageCitationRef } from "../lib/citationFormatter";
 import { exportTextReaderToPdf } from "../utils/academicPdfExport";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import VedicChantButton from "./VedicChantButton";
@@ -94,6 +100,7 @@ interface TextReaderViewProps {
   onOpenFacilitiesDrawer?: () => void;
   initialChapterId?: string;
   initialVerseId?: string;
+  initialCommentaryId?: string;
   isFocusedReadingMode?: boolean;
   onToggleFocusedReadingMode?: (active?: boolean) => void;
 }
@@ -110,6 +117,7 @@ export default function TextReaderView({
   onOpenFacilitiesDrawer,
   initialChapterId,
   initialVerseId,
+  initialCommentaryId,
   isFocusedReadingMode,
   onToggleFocusedReadingMode,
 }: TextReaderViewProps) {
@@ -267,6 +275,13 @@ export default function TextReaderView({
   // Study Notes & Annotation State
   const [notesVersion, setNotesVersion] = useState(0);
   const [isStudyNotesDrawerOpen, setIsStudyNotesDrawerOpen] = useState(false);
+  // Hidden-by-default Digital Library Tools Drawer (always starts closed)
+  const [libraryToolPanel, setLibraryToolPanel] = useState<LibraryToolPanel>(null);
+  const [citePassageRef, setCitePassageRef] = useState<PassageCitationRef | null>(null);
+  const handleLibraryPanelChange = (panel: LibraryToolPanel) => {
+    setLibraryToolPanel(panel);
+    writeSessionPanel(grantha.id, panel);
+  };
   const [activeAnnotateModal, setActiveAnnotateModal] = useState<{
     isOpen: boolean;
     verse: GranthaVerse;
@@ -1099,6 +1114,12 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
             </span>
           </button>
 
+          {/* Digital Library Tools (hidden by default; reveals Chapters, Scan Text, Metadata, Cite & Export) */}
+          <LibraryToolsTrigger
+            activePanel={libraryToolPanel}
+            onSelectPanel={(panel) => handleLibraryPanelChange(panel)}
+          />
+
           {/* Academic PDF Export Button */}
           <AcademicPdfExportButton
             onExportPdf={handleExportChapterPdf}
@@ -1762,21 +1783,6 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                             <span className="sm:hidden">Annotate</span>
                           </button>
 
-                          {/* Academic Share Bar with WhatsApp, FB, X, Copy Link */}
-                          <WorkspaceShareBar
-                            shareData={{
-                              title: `${grantha.title} — ${verse.number}${verse.title ? ` (${verse.title})` : ""}`,
-                              subtitle: `${grantha.author} • ${grantha.school}`,
-                              sanskritText: effectiveMulaSanskrit,
-                              translation: effectiveEnglish,
-                              sourceText: `${grantha.title} ${verse.number}`,
-                              authorOrSchool: `${grantha.author} (${grantha.school})`,
-                              type: "verse",
-                              url: typeof window !== "undefined" ? `${window.location.origin}/#mapping?text=${grantha.id}&verse=${verse.id}` : undefined,
-                            }}
-                            variant="inline"
-                          />
-
                           {/* Copy verse & translation */}
                           <button
                             onClick={(e) => {
@@ -1799,6 +1805,25 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                                 <span className="sm:hidden">Copy</span>
                               </>
                             )}
+                          </button>
+
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setCitePassageRef({
+                                chapterLabel: currentChapter.chapterTitle,
+                                verseRef: verse.number,
+                                verseTitle: verse.title,
+                                excerpt: effectiveMulaSanskrit,
+                              });
+                              handleLibraryPanelChange("cite");
+                            }}
+                            type="button"
+                            className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/30 bg-[#FFFDF8] hover:bg-[#FAF1E2] text-[#735013] font-medium flex items-center gap-1 transition cursor-pointer shadow-xs"
+                            title="Cite this passage (APA, MLA, Chicago, BibTeX, RIS, CSL-JSON, Dublin Core)"
+                          >
+                            <span className="hidden sm:inline">Cite / Export</span>
+                            <span className="sm:hidden">Cite</span>
                           </button>
 
                           {onNavigateToTab && (
@@ -2007,6 +2032,7 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                       <BhashyaTikaSelector
                         verse={effectiveVerse}
                         granthaId={grantha.id}
+                        preferredBhashyaId={initialCommentaryId}
                         isFocused={isFocused}
                         focusedLineSpacing={focusedLineSpacing}
                         onAnnotate={handleOpenAnnotate}
@@ -2479,6 +2505,45 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
         onClose={() => setIsBookmarksDrawerOpen(false)}
         onSelectBookmark={handleSelectBookmark}
         currentGranthaId={grantha.id}
+      />
+
+      {/* Hidden-by-Default Digital Library Tools Slide-Over Drawer */}
+      <LibraryToolsDrawer
+        grantha={grantha}
+        activePanel={libraryToolPanel}
+        onChangePanel={handleLibraryPanelChange}
+        currentChapterId={selectedChapterId}
+        selectedPassage={citePassageRef}
+        onClearSelectedPassage={() => setCitePassageRef(null)}
+        onJumpToChapter={(chapterId, chapterIndex) => {
+          const target = chapters.find((c) => c.id === chapterId) || chapters[chapterIndex];
+          if (target) {
+            setSelectedChapterId(target.id);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        }}
+        onJumpToPassage={(chapterId, chapterIndex, verseRef) => {
+          const targetCh = chapters.find((c) => c.id === chapterId) || chapters[chapterIndex];
+          if (targetCh) {
+            setSelectedChapterId(targetCh.id);
+            const norm = verseRef.trim().toLowerCase();
+            const matchVerse = targetCh.verses.find((v) => {
+              const m = String(v.number || "").match(/(\d+(?:\.\d+)*)/);
+              return (
+                v.id.toLowerCase() === norm ||
+                String(v.number || "").toLowerCase() === norm ||
+                (m && m[1] === norm)
+              );
+            });
+            if (matchVerse) {
+              setSelectedVerseId(matchVerse.id);
+              setTimeout(() => {
+                const el = document.getElementById(`verse-${matchVerse.id}`);
+                if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+              }, 160);
+            }
+          }
+        }}
       />
     </div>
   );

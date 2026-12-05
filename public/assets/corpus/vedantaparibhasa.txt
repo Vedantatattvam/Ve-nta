@@ -1,0 +1,200 @@
+# Vedāntaparibhāṣā
+# Title: Vedāntaparibhāṣā (वेदान्तपरिभाषा — धर्मराजाध्वरीन्द्रविरचिता)
+# Author: Śrī Dharmarāja Adhvarīndra (धर्मराजाध्वरीन्द्रः)
+# Date: 17th Century CE
+# Tradition: Advaita Vedānta (Vivaraṇa Prasthāna & Navya-Nyāya Epistemic Synthesis)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:vedantaparibhasa)
+
+=== CHAPTER 1: Pariccheda 1: Pratyakṣa-Pramāṇa (Direct Perception & Epistemic Consciousness) ===
+## प्रथमः परिच्छेदः — प्रत्यक्षप्रमाणम्
+
+[1] Invocatory Verses & Purpose of the Treatise
+यदविद्याविलासेन भूतभौतिकसृष्टयः ।
+तं नौमि परमात्मानं सच्चिदानन्दविग्रहम् ॥ १ ॥
+यदन्तेवासिपञ्चास्यैर्निरस्ता भेदिfeedवारणाः ।
+तं प्रणौमि नृसिंहाख्यं यतीन्द्रं परमं गुरुम् ॥ २ ॥
+श्रीमद्वेङ्कटनाथाख्यान् वेलाङ्गुडिनिवासिनः ।
+जगद्गुरूनहं वन्दे सर्वतन्त्रप्रवर्तकान् ॥ ३ ॥
+येन चिन्तामणौ टीका दशटीकाविभञ्जिनी ।
+तर्कचूडामणिर्नाम कृता विद्वन्मनोरमा ॥ ४ ॥
+टीका शशधरस्यापि बालव्युत्पत्तिदायिनी ।
+पदयोजनया पञ्चपादिका व्याकृता तथा ॥ ५ ॥
+तेन बोधाय मन्दानां वेदान्तार्थावलम्बिनी ।
+धर्मराजाध्वरीन्द्रेण परिभाषा वितन्यते ॥ ६ ॥
+@en: I bow unto that Supreme Self whose embodiment is Existence-Consciousness-Bliss, through the playful display of whose unbeginning Avidyā this entire cosmos of elements and elemental bodies is manifested. Bowing to his preceptors Nṛsiṁha and Veṅkaṭanātha, the master Dharmarāja Adhvarīndra composes this Vedāntaparibhāṣā for the illumination of earnest inquirers.
+[app.: Opening six kārikās of Vedāntaparibhāṣā outlining the lineage of Dharmarāja Adhvarīndra and the epistemological intent of setting Advaita metaphysics on rigorous dialectical foundations.]
+
+[1.2] Definition of Valid Cognition (Pramā) and Its Scope
+इह खलु धर्मार्थकाममोक्षाख्येषु चतुर्विधपुरुषार्थेषु मोक्ष एव परमपुरुषार्थः... स च ब्रह्माज्ञानादिति ब्रह्म तज्ज्ञानं तत्प्रमाणञ्च सप्रपञ्चं निरूप्यते ।
+तत्र प्रमाकरणं प्रमाणम् ।
+तत्र स्मृतिव्यावृत्तं प्रमात्वम् — अनधिगताबाधितार्थविषयकज्ञानत्वम् ।
+स्मृतिसाधारणन्तु — अबाधितार्थविषयकज्ञानत्वम् ।... 'अबाधित'-पदेन संसारदशायामबाधितत्वं विवक्षितम्, इति न घटादिप्रमायामव्याप्तिः ॥
+@en: A Pramāṇa is the unique instrumental cause (Karaṇa) of valid cognition (Pramā). Excluding memory (Smṛti), valid cognition is strictly defined as cognition whose object is both previously unacquired (Anadhigata, novel) and uncontradicted (Abādhita). Broadly defined to include memory, it is simply cognition of an uncontradicted object. By 'uncontradicted', Advaita means uncontradicted during the empirical state of worldly transacting (Saṁsāra-daśā); hence empirical perceptions of jars and fabrics are fully valid prior to the dawn of final Brahman-realization.
+[app.: Establishes the two criteria of truth in Advaita epistemology: novelty (anadhigatatva) to exclude recollection, and empirical non-sublation (abādhitatva) to exclude sensory hallucinations while accommodating empirical reality.]
+
+[1.3] The Tripartite Division of Epistemic Consciousness (Viṣaya, Pramāṇa, and Pramātṛ Caitanya)
+तथाहि त्रिविधं चैतन्यम् — विषयचैतन्यं प्रमाणचैतन्यं प्रमातृचैतन्यं चेति ।
+तत्र घटाद्यवच्छिन्नं चैतन्यं विषयचैतन्यम् । अन्तःकरणवृत्त्यवच्छिन्नं चैतन्यं प्रमाणचैतन्यम् । अन्तःकरणावच्छिन्नं चैतन्यं प्रमातृचैतन्यम् ।
+तत्र यथा तडागोदकं छिद्रान्निर्गत्य कुल्यात्मना केदारान् प्रविश्य तद्वदेव चतुष्कोणाद्याकारं भवति, तथा तैजसमन्तःकरणमपि चक्षुरादिद्वारा निर्गत्य घटादिविषयदेशं गत्वा घटादिविषयाकारेण परिणमते । स एव परिणामो वृत्तिरित्युच्यते ।
+तथा च 'अयं घटः' इति प्रत्यक्षस्थले घटादेस्तदाकारवृत्तेश्च बहिरेकत्र देशे समवधानात् तदुभयावच्छिन्नं चैतन्यमेकमेव भवति ॥
+@en: Pure Consciousness (Caitanya) is conditioned into three functional modes in cognition: 1) Viṣaya-caitanya: Consciousness conditioned by the external object (such as a jar); 2) Pramāṇa-caitanya: Consciousness conditioned by the mental modification (Antaḥkaraṇa-vṛtti); and 3) Pramātṛ-caitanya: Consciousness conditioned by the internal organ itself (the knowing subject/ego). Just as the water of a reservoir issues through an aperture, flows through channels into agricultural plots, and assumes a quadrangular or other shape, so too the luminous inner organ (Antaḥkaraṇa), issuing forth through sensory pathways such as the eyes, reaches the locus of the object and transforms into the exact form of that object. That very modification is called Vṛtti. In the perception 'This is a jar', because the object and the mental mode coincide in the same outer space, the consciousness conditioned by both becomes identical—and this coalescence constitutes perceptual immediacy (Pratyakṣatva).
+[app.: The classical Vivaraṇa model of perception: perception occurs not by physical photons hitting an inert mind, but by the outgoing mental modification (vṛtti) lifting the veiling ignorance (āvaraṇa) over the object so that the object-consciousness and subject-consciousness coalesce into one luminous flash.]
+
+[1.4] Savikalpaka vs. Nirvikalpaka Perception & Akhaṇḍārtha of 'Tat Tvam Asi'
+तच्च प्रत्यक्षं द्विविधम् — सविकल्पक-निर्विकल्पकभेदात् ।
+तत्र सविकल्पकं वैशिष्ट्यावगाहि ज्ञानम्, यथा 'घटमहं जानामि' इत्यादिज्ञानम् ।
+निर्विकल्पकन्तु संसर्गानवगाहि ज्ञानम्, यथा 'सोऽयं देवदत्तः', 'तत्त्वमसि' इत्यादिवाक्यजन्यं ज्ञानम् ॥
+ननु वाक्यजन्यज्ञानस्य पदार्थसंसर्गावगाहितया कथं निर्विकल्पकत्वम् ?
+उच्यते — वाक्यजन्यज्ञानविषयत्वे हि न पदार्थसंसर्गत्वं तन्त्रम्... किन्तु तात्पर्यविषयत्वम् ।
+प्रकृते च 'सदेव सोम्येदमग्र आसीत्' इत्युपक्रम्य 'तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो' इत्युपसंहारेण विशुद्धे ब्रह्मणि वेदान्तानां तात्पर्यमवसितमिति कथं तात्पर्याविषयं संसर्गमवबोधयेत् ? इदमेव 'तत्त्वमसि' इत्यादिवाक्यानामखण्डार्थत्वं यत् संसर्गानवगाहियथार्थज्ञानजनकत्वमिति ॥
+@en: Direct perception is twofold: Determinate (Savikalpaka) and Indeterminate (Nirvikalpaka). Determinate perception is cognition that grasps relational attributes (such as 'I know the jar'). Indeterminate perception is cognition that grasps pure, unmediated identity without any relational syntactical contact (Saṁsarga), as exemplified by the recognition 'This is that same Devadatta' or the Upanishadic Mahāvākya 'That Thou Art' (Tat Tvam Asi). If it be asked how a verbal proposition can produce non-relational perception, we reply: propositionality is determined not by relational connection, but by communicative purport (Tātparya). Beginning with 'Being alone, auspicious one, existed in the beginning' and culminating in 'That is Truth, That is the Self, That Thou Art, O Śvetaketu', the entire Vedic revelation intends the unconditioned, attribute-free Brahman. This constitutes the indivisible non-relational purport (Akhaṇḍārthatva) of the Mahāvākyas.
+[app.: Dharmarāja demonstrates that verbal testimony (Śabda) can produce direct, immediate perception (Pratyakṣa) when the object is already immediate to the subject, as in 'You are the tenth man' or 'Tat Tvam Asi'.]
+
+[1.5] Jīva-Sākṣī vs. Īśvara-Sākṣī & The Production of Indescribable Illusory Silver
+तच्च प्रत्यक्षं पुनर्द्विविधम् — जीवसाक्षी ईश्वरसाक्षी चेति ।
+तत्र जीवो नाम अन्तःकरणावच्छिन्नं चैतन्यम्, तत्साक्षी तु अन्तःकरणोपहितं चैतन्यम् । विशेषणत्वोपाधित्वाभ्यामनयोर्भेदः ।... ईश्वरसाक्षी तु मायोपहितं चैतन्यम् । तच्चैकम्, तदुपाधिभूतमायाया एकत्वात् ॥
+परिणामो नाम उपादानसमसत्ताककार्यापत्तिः ।
+विवर्तो नाम उपादानविषमसत्ताककार्यापत्तिः ।
+प्रातिभासिकरजतञ्चाविद्यापेक्षया परिणाम इति, चैतन्यापेक्षया विवर्त इति चोच्यते ॥
+@en: The witnessing Consciousness is twofold: the Individual Witness (Jīva-sākṣī) and the Cosmic Divine Witness (Īśvara-sākṣī). The Jīva is consciousness qualified by the mind (where the mind acts as an internalizing attribute, Viśeṣaṇa); the Jīva-sākṣī is consciousness conditioned by the mind as a limiting adjunct (Upādhi) without entering into its actions. The Cosmic Witness (Īśvara-sākṣī) is consciousness conditioned by cosmic Māyā; and because cosmic Māyā is one, the Cosmic Witness is one. Furthermore, a transformation (Pariṇāma) is an effect possessing the same ontological status as its material cause; whereas an apparent transfiguration (Vivarta) is an effect possessing a different, lower status of reality than its substratum. Thus, the illusory silver appearing in mother-of-pearl is a material transformation (Pariṇāma) with respect to subjective ignorance (Avidyā), but an illusory projection (Vivarta) with respect to foundational pure Consciousness (Caitanya).
+[app.: The classic Vivarta/Pariṇāma dual-lens definition of Anirvacanīya-khyāti formulated with mathematical precision by Dharmarāja.]
+
+इति प्रथमः परिच्छेदः — प्रत्यक्षप्रमाणम् समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Pariccheda 2: Anumāna-Pramāṇa (Inference, Vyāpti, and the Falsity of the World) ===
+## द्वितीयः परिच्छेदः — अनुमानपरिच्छेदः
+
+[2.1] Definition of Inference & Invariable Concomitance (Vyāpti)
+अथानुमानं निरूप्यते । अनुमितिकरणमनुमानम् । अनुमितिश्च व्याप्तिज्ञानत्वेन व्याप्तिज्ञानजन्या ।... व्याप्तिश्चाशेषसाधनाश्रयाश्रितसाध्यसामानाधिकरण्यरूपा । सा च व्यभिचारादर्शने सति सहचारदर्शनेन गृह्यते । तच्च सहचारदर्शनं भूयोदर्शनं सकृद्दर्शनं वेति विशेषो नादरणीयः, सहचारदर्शनस्यैव प्रयोजकत्वात् ॥
+@en: Now Inference is defined: Anumāna is the instrumental cause of inferential cognition (Anumiti). Inferential cognition is generated directly by the cognition of invariable concomitance (Vyāpti) through its subconscious impression. Invariable concomitance (Vyāpti) is defined as the coexistence of the probandum (Sādhya, e.g., fire) in all loci residing in the probans (Sādhana, e.g., smoke). This invariable relation is apprehended by the observation of concurrence between the two, provided no instance of divergence (Vyabhicāra) is observed. Whether that concurrence is observed repeatedly or even once is immaterial, as the decisive factor is non-deviating concomitance.
+[app.: Rejects the Naiyāyika third consideration (Tṛtīya-liṅga-parāmarśa) as redundant, establishing that perception of the mark coupled with the awakened latent memory of Vyāpti directly yields inference.]
+
+[2.2] The Three-Membered Syllogism & The Proof of the Cosmic Falsity (Mithyātva)
+तच्चानुमानं स्वार्थपरार्थभेदेन द्विविधम् ।... परार्थन्तु न्यायसाध्यम् । न्यायो नामावयवसमुदायः । अवयवाश्च त्रय एव — प्रतिज्ञाहेतूदाहरणरूपाः, उदाहरणोपनयनिगमनरूपा वा, न तु पञ्च, अवयवत्रयेणैव व्याप्तिपक्षधर्मतयोरुपदर्शनसम्भवेनाधिकावयवद्वयस्य व्यर्थत्वात् ॥
+एवमनुमाने निरूपिते तस्माद् ब्रह्मभिन्ननिखिलप्रपञ्चस्य मिथ्यात्वसिद्धिः । तथा हि — ब्रह्मभिन्नं सर्वं मिथ्या, ब्रह्मभिन्नत्वात्, यदेवं तदेवं, यथा शुक्तिरूप्यम् ॥
+मिथ्यात्वं च स्वाश्रयत्वेनाभिमतयावन्निष्ठात्यन्ताभावप्रतियोगित्वम् ॥
+यद्वा त्रिविधं सत्त्वम् — पारमार्थिकं व्यावहारिकं प्रातिभासिकं चेति । पारमार्थिकं सत्त्वं ब्रह्मणः, व्यावहारिकं सत्त्वमाकाशादेः, प्रातिभासिकं सत्त्वं शुक्तिरजतादेः ॥
+@en: Inference is twofold: for oneself (Svārtha) and for others (Parārtha). Inference for others employs a formal syllogism (Nyāya), which consists of only three propositions (either Thesis, Reason, Example [Pratijñā, Hetu, Udāharaṇa], or Example, Application, Conclusion [Udāharaṇa, Upanaya, Nigamana]), not the five members claimed by the Naiyāyikas; for these three suffice to establish concomitance and presence in the subject. Through this syllogism, the falsity (Mithyātva) of all phenomena distinct from Brahman is established: 'Everything distinct from Brahman is illusory (Mithyā), because it is distinct from Brahman; whatever is so is illusory, like mother-of-pearl silver.' Falsity (Mithyātva) is defined as being the counter-positive (Pratiyogin) of an absolute non-existence residing in all loci conceived as its substratum. Furthermore, Reality is three-tiered: 1) Pāramārthika (Absolute Reality, belonging to Brahman alone); 2) Vyāvahārika (Empirical Reality, belonging to space, time, and the physical universe until enlightenment); and 3) Prātibhāsika (Apparent/Subjective Reality, belonging to dream objects and shell-silver).
+[app.: The locus classicus of Advaita dialectics: establishes the ontological status of the world as non-real (Mithyā / Sadasadanirvacanīya) without lapsing into Buddhist nihilism, by anchoring empirical transactions in Vyāvahārika-sattā.]
+
+इति द्वितीयः परिच्छेदः — अनुमानपरिच्छेदः समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Pariccheda 3: Upamāna-Pramāṇa (Analogy and the Cognition of Similarity) ===
+## तृतीयः परिच्छेदः — उपमानपरिच्छेदः
+
+[3.1] Definition and Independence of Upamāna (Analogy)
+अथोपमानं निरूप्यते । तत्र सादृश्यप्रमाकरणमुपमानम् ।
+तथा हि — नगरेषु दृष्टगोपिण्डस्य पुरुषस्य वनं गतस्य गवयेन्द्रियसन्निकर्षे सति भवति प्रतीतिः 'अयं पिण्डो गोसदृशः' इति । तदनन्तरं च भवति निश्चयः 'अनेन सदृशी मदीया गौः' इति ।
+तत्रान्वयव्यतिरेकाभ्यां गवयनिष्ठगोसादृश्यज्ञानं करणम्, गोनिष्ठगवयसादृश्यज्ञानं फलम् ॥
+न चेदं प्रत्यक्षेण सम्भवति, गोपिण्डस्य तदेन्द्रियासन्निकर्षात् ।
+नाप्यनुमानेन, गवयनिष्ठगोसादृश्यस्य अतल्लिङ्गत्वात्... 'उपमिनोमि' इत्यनुव्यवसायाच्च । तस्मादुपमानं मानान्तरम् ॥
+@en: Now Comparison/Analogy (Upamāna) is elucidated: Upamāna is the unique instrumental cause of valid cognition of similarity (Sādṛśya). For instance: a person who has observed a domestic cow in a town travels to the forest. Upon sensory contact with a wild forest ox (Gavaya), the perception arises: 'This wild creature resembles a cow.' Immediately thereafter, there arises the distinct cognitive certitude: 'My domestic cow resembles this wild ox.' By the method of agreement and difference, the cognition of similarity to the cow existing in the wild ox is the instrumental cause, and the cognition of similarity to the wild ox existing in the remembered domestic cow is the resultant knowledge (Upamiti). This cannot be direct perception, because the distant cow is not in contact with the senses; nor is it inference, because no universal concomitance was previously grasped; furthermore, reflective introspection confirms: 'I am comparing/assimilating (Upaminomi)'. Therefore, Upamāna is an autonomous, independent means of valid knowledge.
+[app.: Contrasts the Advaita view of Upamāna (grounded in the Bhāṭṭa Mīmāṁsā tradition) with the Nyāya view: Nyāya claims Upamāna teaches the meaning of a new word (Saṁjñā-saṁjñi-sambandha), whereas Advaita proves it yields immediate structural knowledge of similarity in an unperceived object.]
+
+इति तृतीयः परिच्छेदः — उपमानपरिच्छेदः समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Pariccheda 4: Āgama-Pramāṇa (Verbal Testimony, Semantic Relations, & Vedic Inerrancy) ===
+## चतुर्थः परिच्छेदः — आगमपरिच्छेदः
+
+[4.1] The Four Causes of Sentential Comprehension (Ākāṅkṣā, Yogyatā, Āsatti, Tātparya)
+अथागमो निरूप्यते । यस्य वाक्यस्य तात्पर्यविषयीभूतसंसर्गो मानान्तरेण न बाध्यते तद्वाक्यं प्रमाणम् । वाक्यजन्यज्ञाने च आकाङ्क्षायोग्यताऽऽसत्तयस्तात्पर्यज्ञानं च इति चत्वारि कारणानि ॥
+तत्र पदार्थानां परस्परजिज्ञासाविषयत्वयोग्यत्वमाकाङ्क्षा ।... योग्यता तात्पर्यविषयसंसर्गाबाधः । 'वह्निना सिञ्चति' इत्यादौ तादृशसंसर्गबाधान्न योग्यता ॥
+आसत्तिश्चाव्यवधानेन पदजन्यपदार्थोपस्थितिः । मानान्तरोपस्थापितपदार्थस्यानन्वयबोधाभावात् 'पदजन्या' इति ॥
+तत्प्रतीतिजननयोग्यत्वं तात्पर्यम् ।... तच्च तात्पर्यं वेदे मीमांसापरिशोधितन्यायादेवावधार्यते, लोके तु प्रकरणादिना ॥
+@en: Now Verbal Testimony (Āgama) is expounded: A sentence is valid whose intended relational purport is uncontradicted by any other valid means of knowledge. In sentential comprehension (Śābdabodha), four causal factors operate: 1) Syntactic Expectancy (Ākāṅkṣā: the capacity of words mutually to require one another to complete sense, as between action and agent); 2) Semantic Compatibility (Yogyatā: non-contradiction of the intended relation, missing in statements like 'He sprinkles with fire'); 3) Spatial-Temporal Proximity (Āsatti: uninterrupted phonetic or semantic presentation of word-meanings); and 4) Purport (Tātparya: the fitness of an utterance to produce that specific cognition, determined in the Veda by the hermeneutical canons of Mīmāṁsā, and in worldly speech by context).
+[app.: Lays down the classical linguistic philosophy of Advaita: language is a direct instrument of truth provided syntactic, semantic, auditory, and purposive parameters are coherent.]
+
+[4.2] Primary Meaning (Śakti), Secondary Indication (Lakṣaṇā), & Apauruṣeyatva
+पदार्थश्च द्विविधः — शक्यो लक्ष्यश्चेति । तत्र शक्तिर्नाम पदानामर्थेषु मुख्या वृत्तिः । सा च जातेरेव, न व्यक्तेः, व्यक्तीनामानन्त्येन गुरुत्वात् ।... लक्षणा च त्रिविधा — जहल्लक्षणा, अजहल्लक्षणा, जहदजहल्लक्षणा चेति ॥
+वयन्तु ब्रूमः — 'सोऽयं देवदत्तः', 'तत्त्वमसि' इत्यादौ विशिष्टवाचकपदानामेकदेशपरत्वेऽपि न लक्षणा, शक्त्युपस्थितविशिष्टयोरभेदान्वयानुपपत्तौ विशेष्ययोः शक्त्युपस्थितयोरेवाभेदान्वयाविरोधात् ॥
+ननु वेदानां नित्यसर्वज्ञपरमेश्वरप्रणीतत्वेन प्रामाण्यमिति नैयायिकाः... अस्माकं तु मते वेदो न नित्यः उत्पत्तिमत्त्वात् ।... किन्तु सजातीयोच्चारणानपेक्षोच्चारणविषयत्वं पौरुषेयत्वम् । तथा च सर्गाद्यकाले परमेश्वरः पूर्वसर्गसिद्धवेदानुपूर्वीसमानानुपूर्वीकं वेदं विरचितवान्... इति न सजातीयोच्चारणानपेक्षोच्चारणविषयत्वमिति वेदानाम् अपौरुषेयत्वम् ॥
+@en: Word-meaning is twofold: primary (Śakya) and indicated (Lakṣya). Primary expressive potency (Śakti) belongs strictly to the Universal (Jāti), not to infinite individuals. Secondary implication (Lakṣaṇā) is threefold: Exclusive (Jahal-lakṣaṇā, as in 'Eat poison'), Inclusive (Ajahal-lakṣaṇā, as in 'The white horse gallops'), and Quasi-inclusive / Part-renouncing (Jahad-ajahal-lakṣaṇā). Yet our definitive Siddhānta declares: In 'This is that Devadatta' and 'That Thou Art', there is strictly no need to resort to Lakṣaṇā! For when the contradictory qualifying attributes presented by primary potency are unsuited for identity, the substantives (pure Consciousness) presented by the very same primary potency can unite directly without figurative distortion! Finally, against the Naiyāyika theory that the Vedas were freshly authored by God, we declare that the Vedas are not eternal like Brahman (since they emanate at cosmic dawn), yet they are strictly Apauruṣeya (authorless/trans-personal). For at the dawn of creation, the Supreme Lord reproduces the Vedas with the exact same phonetic sequence (Ānupūrvī) established in all previous cosmic cycles.
+[app.: A brilliant, original stroke of Dharmarāja's epistemology: defending the primary directness of the Mahāvākyas while resolving the metaphysics of Vedic authorlessness (Apauruṣeyatva) via cyclical phonetic invariance.]
+
+इति चतुर्थः परिच्छेदः — आगमपरिच्छेदः समाप्तम् ॥ 4 ॥
+
+=== CHAPTER 5: Pariccheda 5: Arthāpatti-Pramāṇa (Postulation / Presumption) ===
+## पञ्चमः परिच्छेदः — अर्थापत्तिपरिच्छेदः
+
+[5.1] Definition of Arthāpatti & Division into Dṛṣṭa and Śruta
+इदानीमर्थापत्तिर्निरूप्यते । तत्रोपपाद्यज्ञानेनोपपादककल्पनमर्थापत्तिः । तत्रोपपाद्यज्ञानं करणम्, उपपादकज्ञानं फलम् । येन विना यदनुपपन्नं तत् तत्रोपपाद्यम् । यस्याभावे यस्यानुपपत्तिः तत् तत्रोपपादकम् ॥
+यथा रात्रिभोजनेन विना दिवाऽभुञ्जानस्य पीनत्वमनुपपन्नम् इति तादृशं पीनत्वमुपपाद्यम्; रात्रिभोजनमुपपादकम् ॥
+सा चार्थापत्तिर्द्विविधा — दृष्टार्थापत्तिः श्रुतार्थापत्तिश्चेति ।
+तत्र दृष्टार्थापत्तिर्यथा — 'इदं रजतम्' इति पुरोवर्तिनि प्रतिपन्नस्य रजतस्य 'नेदं रजतम्' इति तत्रैव निषिध्यमानत्वं सत्यत्वेऽनुपपन्नम् इति रजतस्य मिथ्यात्वं कल्पयति ॥
+श्रुतार्थापत्तिर्यथा — 'तरति शोकमात्मवित्' इत्यत्र श्रुतस्य शोकशब्दवाच्यबन्धजातस्य ज्ञाननिवर्त्यत्वस्यान्यथानुपपत्त्या बन्धस्य मिथ्यात्वं कल्प्यते ॥
+@en: Now Presumption (Arthāpatti) is expounded: Arthāpatti is the postulation of an explanatory fact (Upapādaka) through the knowledge of an otherwise inexplicable fact (Upapādya). The knowledge of the inexplicable fact is the instrument; the resultant certitude of the explanatory fact is the fruit. For instance, the plumpness of Devadatta who does not eat during the day is inexplicable without nocturnal eating; hence nocturnal eating is postulated. Arthāpatti is twofold: 1) Based on perception (Dṛṣṭārthāpatti), as when the perception of silver on mother-of-pearl is subsequently negated by 'This is not silver'—since an absolutely real object can never be negated, we postulate its inexplicable falsity (Mithyātva); and 2) Based on scripture (Śrutārthāpatti), as when the Upanishad declares 'The knower of the Self crosses beyond sorrow' (Chāndogya 7.1.3)—since only an illusion can be terminated merely by knowing truth, we postulate that the entire cosmic bondage of Saṁsāra is illusory (Mithyā).
+[app.: Arthāpatti is an essential engine of Advaitic ontology: it proves that the world cannot be real (or knowledge could not destroy it) nor absolute non-existence (or it could not be experienced), but is Anirvacanīya.]
+
+इति पञ्चमः परिच्छेदः — अर्थापत्तिपरिच्छेदः समाप्तम् ॥ 5 ॥
+
+=== CHAPTER 6: Pariccheda 6: Anupalabdhi-Pramāṇa (Non-Apprehension & The Four Abhāvas) ===
+## षष्ठः परिच्छेदः — अनुपलब्धिपरिच्छेदः
+
+[6.1] Definition of Anupalabdhi, Yogyānupalabdhi, and the Four Forms of Non-Existence
+इदानीं षष्ठं प्रमाणं निरूप्यते । ज्ञानकरणाजन्याभावानुभवासाधारणकारणमनुपलब्धिरूपं प्रमाणम् ॥
+अनुपलब्धेर्योग्यता च तर्कितप्रतियोगिसत्त्वप्रसञ्जितप्रतियोगिकत्वम् । तथाहि — स्फीतालोकवति भूतले यदि घटः स्यात् तदा घटोपलम्भः स्यादित्यापादनसम्भवात् तादृशभूतले घटाभावोऽनुपलब्धिगम्यः ॥
+स चाभावश्चतुर्विधः — प्रागभावः, प्रध्वंसाभावः, अत्यन्ताभावः, अन्योन्याभावश्चेति ॥
+तत्र मृत्पिण्डादौ कारणे कार्यस्य घटादेरुत्पत्तेः पूर्वं योऽभावः स प्रागभावः ।
+तत्रैव घटस्य मुद्गरपातानन्तरं योऽभावः स प्रध्वंसाभावः । ध्वंसस्यापि स्वाधिकरणकपालनाशे नाश एव, अधिष्ठानावशेषो हि नाशः कल्पितवस्तुनः ॥
+यत्राधिकरणे यस्य कालत्रयेऽप्यभावः सोऽत्यन्ताभावः, यथा वायौ रूपात्यन्ताभावः ॥
+'इदमिदं न' इति प्रतीतिविषयोऽन्योन्याभावः । अयमेव विभागो भेदः पृथक्त्वं चेति व्यवह्रियते ॥
+@en: Now the sixth means of valid knowledge is defined: Non-Apprehension (Anupalabdhi) is the unique instrumental cause of the direct experience of non-existence (Abhāva) not generated through an epistemic instrument. Its capacity (Yogyatā) is defined as: when the existence of the counter-positive is hypothesized in a locus, its perception would necessarily be entailed. Thus, on a well-lit floor, if a jar were present, it would certainly be perceived; because it is not perceived, its non-existence is apprehended via Anupalabdhi. Non-existence is fourfold: 1) Antecedent Non-existence (Prāgabhāva: the non-existence of a jar in clay prior to production); 2) Destructive Non-existence (Pradhvaṁsābhāva: the non-existence of the jar after a hammer stroke—where its final destruction is nothing other than the bare substratum itself); 3) Absolute Non-existence (Atyantābhāva: the non-existence of color in air throughout past, present, and future); and 4) Mutual Non-existence (Anyonyābhāva: difference or distinctness, expressed in the judgment 'A jar is not a cloth').
+[app.: Refutes the Naiyāyika theory that non-existence is grasped through sense-contact (Sannikarṣa): senses grasp presence; absence requires the autonomous operation of capable non-apprehension.]
+
+[6.2] The Doctrine of Intrinsic Validity (Svataḥ-Prāmāṇya) and Extrinsic Error
+एवमुक्तानां प्रमाणानां प्रामाण्यं स्वत एवोत्पद्यते ज्ञायते च ।
+तथा हि — स्मृत्यनुभवसाधारणं संवादिप्रवृत्त्यनुकूलं तद्वति तत्प्रकारकज्ञानत्वं प्रामाण्यम् । तच्च ज्ञानसामान्यसामग्रीप्रयोज्यम्, न त्वधिकं गुणमपेक्षते, प्रमामात्रेऽनुगतगुणाभावात् ॥
+ज्ञायते च प्रामाण्यं स्वतः — दोषाभावे सति यावत्स्वाश्रयग्राहकसामग्रीग्राह्यत्वम् । स्वाश्रयो वृत्तिज्ञानम्, तद्ग्राहकं साक्षी ॥
+अप्रामाण्यन्तु न ज्ञानसामान्यसामग्रीप्रयोज्यम्, किन्तु दोषप्रयोज्यम् । विसंवादिप्रवृत्त्यादिलिङ्गकानुमितिविषय इति परत एवाप्रामाण्यमुत्पद्यते ज्ञायते च ॥
+@en: The validity (Prāmāṇya) of all these epistemic instruments is generated intrinsically (Svataḥ Utpatti) and known intrinsically (Svataḥ Jñapti). Validity—the property of apprehending an object as it truly is—is generated solely by the common causal factors producing cognition, without requiring any extraneous positive 'virtue' (Guṇa), for no single virtue exists across all valid perceptions, inferences, and verbal cognitions. Validity is known intrinsically because the very witness-consciousness (Sākṣī) that grasps the mental cognition simultaneously grasps its truth, provided no defect is present. Invalidity (Aprāmāṇya), however, is generated extrinsically by defects (Doṣas) and is known extrinsically through subsequent unavailing activity (Visaṁvādi-pravṛtti) and inferential falsification.
+[app.: The foundational Mīmāṁsā-Advaita epistemological canon: truth is self-certifying and self-evident from the outset; error alone requires external investigation and refutation.]
+
+इति षष्ठः परिच्छेदः — अनुपलब्धिपरिच्छेदः समाप्तम् ॥ 6 ॥
+
+=== CHAPTER 7: Pariccheda 7: Viṣaya-Pariccheda (Brahman's Definitions, Cosmogony, & Reflection Theories) ===
+## सप्तमः परिच्छेदः — विषयपरिच्छेदः
+
+[7.1] Svarūpa-Lakṣaṇa and Taṭastha-Lakṣaṇa of Brahman
+तत्र लक्षणं द्विविधम् — स्वरूपलक्षणं तटस्थलक्षणं चेति ।
+तत्र स्वरूपमेव लक्षणं स्वरूपलक्षणम्, यथा सत्यादिकं ब्रह्मस्वरूपलक्षणम् — 'सत्यं ज्ञानमनन्तं ब्रह्म', 'आनन्दो ब्रह्मेति व्यजानात्' इत्यादिश्रुतेः ॥
+तटस्थलक्षणं नाम यावल्लक्ष्यकालमनवस्थितत्वे सति यद् व्यावर्तकं तदेव... प्रकृते च जगज्जन्मादिकारणत्वम् ॥
+यद्वा निखिलजगदुपादानत्वं ब्रह्मणो लक्षणम् । उपादानत्वं च जगदध्यासाधिष्ठानत्वम्, जगदाकारेण परिणममानमायाधिष्ठानत्वं वा ॥
+अस्ति भाति प्रियं रूपं नाम चेत्यंशपञ्चकम् ।
+आद्यं त्रयं ब्रह्मरूपं जगद्रूपं ततो द्वयम् ॥
+@en: Definition is twofold: Essential Definition (Svarūpa-lakṣaṇa) and Marginal Definition (Taṭastha-lakṣaṇa). An Essential Definition is the very intrinsic reality itself acting as the defining mark: such as 'Brahman is Truth, Knowledge, and Infinity' (Taittirīya 2.1) and 'He knew Bliss to be Brahman' (Taittirīya 3.6). A Marginal Definition is an accidental attribute that differentiates the entity without remaining coextensive with its eternal nature: in Brahman, this is being the supreme source of cosmic origination, sustenance, and dissolution. Alternatively, Brahman is the material cause (Upādāna) of the cosmos—where causality means acting as the immutable conscious substratum upon which cosmic Māyā transforms. In all entities, five factors appear: Is-ness (Asti), Luminosity (Bhāti), Dearness/Bliss (Priyam), Name (Nāma), and Form (Rūpa); the first three belong to Brahman, while name and form constitute the transient world.
+[app.: The foundational Advaitic classification of definitions: Svarūpa-lakṣaṇa reveals Brahman in its transcendent non-dual purity; Taṭastha-lakṣaṇa guides the cosmological seeker back to the ground of creation.]
+
+[7.2] Cosmological Theories: Reflection Theory (Pratibimbavāda) vs. Limitation Theory (Avacchedavāda)
+तदेवं स्वरूपतटस्थलक्षणलक्षितं 'तत्'-पदवाच्यमीश्वरचैतन्यं बिम्बचैतन्यम्, प्रतिबिम्बत्वाक्रान्तं जीवचैतन्यम् — इति बिम्बप्रतिबिम्बवादः ।
+उपाधिकृतदोषाश्च प्रतिबिम्बे जीव एव वर्तन्ते, न तु बिम्बे परमेश्वरे, उपाधेः प्रतिबिम्बपक्षपातित्वात् ।
+गगनसूर्यस्य जलादौ भासमानप्रतिबिम्बसूर्यस्येव जीवपरयोर्भेदः ॥
+अवच्छेदवादे तु — एकस्यैवाकाशस्य घटाद्युपाधिभेदेन यथा भेदः, तथा ब्रह्मणोऽन्तःकरणोपाधिभेदाज्जीवभेदः ॥
+सर्वथापि 'तत्त्वमसि' वाक्येन तयोः पारमार्थिकमद्वैतमेव प्रतिपाद्यते ॥
+@en: In the Reflection Theory (Pratibimba-vāda of the Vivaraṇa tradition), the unconditioned pure Consciousness as the Original is Īśvara, and the reflection in the internal organ is the Jīva. All limitations, griefs, and impurities caused by the mirror belong exclusively to the reflection (the Jīva) and never touch the pristine Original (Īśvara), just as tremors in water tremble the reflected sun but never the sun in the sky. In the Limitation Theory (Avaccheda-vāda of the Bhāmatī tradition), just as one indivisible space appears divided into room-space and pot-space through enclosing walls and vessels, so the one unconditioned Brahman appears delimited as the Jīva through the internal organ. Under both methodologies, the Upanishadic Mahāvākya 'That Thou Art' dismantles the false conditioning and reveals indivisible, supreme Non-Duality.
+[app.: Harmonizes the two great post-Śaṅkara scholastic traditions (Vivaraṇa and Bhāmatī), proving that their cosmological models are mere pedagogical devices (Prakriyās) leading to the identical non-dual realization.]
+
+इति सप्तमः परिच्छेदः — विषयपरिच्छेदः समाप्तम् ॥ 7 ॥
+
+=== CHAPTER 8: Pariccheda 8: Prayojana-Pariccheda (The Supreme Fruit: Liberation as Attained Bliss) ===
+## अष्टमः परिच्छेदः — प्रयोजनपरिच्छेदः
+
+[8.1] Definition of Prayojana & Liberation as Prāpta-Prāpti
+इदानीं प्रयोजनं निरूप्यते । यदवगतं सत् स्ववृत्तितया इष्यते तत् प्रयोजनम् । तच्च द्विविधम् — मुख्यं गौणं चेति । तत्र सुखदुःखाभावौ मुख्ये प्रयोजने, तदन्यतरसाधनं गौणं प्रयोजनम् ॥
+निरतिशयं सुखं च ब्रह्मैव, 'आनन्दो ब्रह्मेति व्यजानात्', 'विज्ञानमानन्दं ब्रह्म' इत्यादिश्रुतेः ।
+आनन्दात्मकब्रह्मावाप्तिश्च मोक्षः, शोकनिवृत्तिश्च, 'ब्रह्म वेद ब्रह्मैव भवति', 'तरति शोकमात्मवित्' इत्यादिश्रुतेः ॥
+लोकेऽपि प्राप्तप्राप्ति-परिहृतपरिहारयोः प्रयोजनत्वं दृष्टमेव । यथा हस्तगतविस्मृतसुवर्णादौ 'तव हस्ते सुवर्णम्' इत्याप्तोपदेशाद् अप्राप्तमिव प्राप्नोति; यथा वा वलयितचरणायां स्रजि सर्पत्वभ्रमवतः 'नायं सर्पः' इत्याप्तवाक्यात् परिहृतस्यैव सर्पस्य परिहारः ।
+एवं प्राप्तस्याप्यानन्दस्य प्राप्तिः, परिहृतस्याप्यनर्थस्य निवृत्तिर्मोक्षः प्रयोजनं च ॥
+@en: Now the Purpose (Prayojana) is expounded: That which, when known, is desired as belonging to oneself is Prayojana. It is twofold: Primary and Secondary. Primary purposes are happiness and the total absence of sorrow; secondary purposes are the means to them. Unexcelled, absolute Bliss is Brahman Itself, as declared by the Śruti: 'He knew Bliss to be Brahman' (Taittirīya 3.6). Liberation (Mokṣa) is the attainment of this Blissful Brahman and the absolute cessation of sorrow: 'The knower of Brahman becomes Brahman Itself' (Muṇḍaka 3.2.9) and 'The knower of the Self crosses beyond sorrow' (Chāndogya 7.1.3). In ordinary life, we observe the purposefulness of attaining what is already attained (Prāpta-prāpti) and eliminating what is already eliminated (Parihṛta-parihāra). For example, a person wearing a gold necklace around his neck forgets it and searches frantically, but when a trustworthy friend says 'The gold is right on your neck', he attains what he already possessed! Or when one stepping on a garland fears a serpent, the words 'This is not a serpent' remove a serpent that was never there! Even so, liberation is the experiential attainment of the eternally attained Bliss, and the cessation of a cosmic sorrow that never fundamentally existed.
+[app.: The quintessential Advaitic doctrine of Mokṣa: liberation is neither a production (Utpatti), modification (Vikāra), attainment of a distant realm (Āpti), nor purification (Saṁskāra)—it is the unveiling of one's own eternal, ever-present non-dual nature.]
+
+[8.2] The Epistemic Means (Śravaṇa, Manana, Nididhyāsana) & Closing Culmination
+स च ज्ञानैकसाध्यः... 'आत्मा वा अरे द्रष्टव्यः' इति दर्शनमनूद्य तत्साधनत्वेन 'श्रोतव्यो मन्तव्यो निदिध्यासितव्यः' इति श्रवणमनननिदिध्यासनानां विधानात् ॥
+श्रवणं नाम वेदान्तानामद्वितीये ब्रह्मणि तात्पर्यावधारणानुकूला मानसी क्रिया ।
+मननं नाम शब्दावधारितेऽर्थे मानान्तरविरोधशङ्कायां तन्निराकरणानुकूलतर्कात्मकज्ञानजनको मानसो व्यापारः ।
+निदिध्यासनं नाम अनादिदुर्वासनया विषयेष्वाकृष्यमाणस्य चित्तस्य विषयेभ्योऽपकृष्यात्मविषयकस्थैर्यानुकूलो मानसो व्यापारः ॥
+तदेवं ब्रह्मज्ञानान्मोक्षः । स चानर्थनिवृत्तिर्निरतिशयब्रह्मानन्दावाप्तिश्चेति सिद्धं प्रयोजनम् ॥
+॥ इति धर्मराजाध्वरीन्द्रविरचिता वेदान्तपरिभाषा समाप्ता ॥
+@en: This liberation is accomplished solely through Knowledge. Referring to direct vision as the goal ('The Self indeed is to be realized', Bṛhadāraṇyaka 2.4.5), the scripture enjoins the threefold means: 'It is to be heard, reflected upon, and deeply meditated upon' (Śrotavyo Mantavyo Nididhyāsitavyaḥ). Hearing (Śravaṇa) is the mental operation that establishes the conclusive non-dual purport of all Upanishadic texts in Brahman. Reflection (Manana) is the internal operation of logical deliberation that dispels any apparent contradiction raised by other sources of knowledge against the revealed truth. Deep Contemplation (Nididhyāsana) is the continuous mental operation that draws the mind away from external sense-objects (which attract it through beginningless impure impressions) and anchors it immutably in the Self alone. Thus, through direct Brahma-jñāna, the total extinction of all suffering and the experiential attainment of unexcelled Brahman-Bliss are accomplished. Here terminates the immortal Vedāntaparibhāṣā composed by Śrī Dharmarāja Adhvarīndra.
+[app.: The triumphant finale of the Vedāntaparibhāṣā, anchoring Advaitic epistemology into the transformative fire of inner realization.]
+
+इति अष्टमः परिच्छेदः — प्रयोजनपरिच्छेदः समाप्तम् ॥ 8 ॥

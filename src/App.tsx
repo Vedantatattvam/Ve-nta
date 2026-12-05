@@ -21,6 +21,7 @@ import ProfileRegistrationModal from "./components/ProfileRegistrationModal";
 import { GlossaryDrawer } from "./components/GlossaryDrawer";
 import SideNavDrawer from "./components/SideNavDrawer";
 import SimpleTextReader from "./components/SimpleTextReader";
+import FooterSocialShare from "./components/FooterSocialShare";
 import { useBharatiyaLipi } from "./context/BharatiyaLipiContext";
 import {
   AppNavState,
@@ -311,6 +312,7 @@ export default function App() {
         textId: payload?.textId,
         chapterId: payload?.chapterId,
         verseId: payload?.verseId,
+        commentaryId: payload?.commentaryId,
       };
     } else if (tab === "tree") {
       nextState = {
@@ -421,6 +423,7 @@ export default function App() {
         <SimpleTextReader
           initialTextId={mappingViewState.textId || "isopanisad"}
           initialChapterId={mappingViewState.chapterId}
+          initialCommentaryId={mappingViewState.commentaryId}
           initialTab={
             mappingViewState.subView === "reader" && mappingViewState.textId
               ? "reader"
@@ -433,6 +436,7 @@ export default function App() {
                 subView: subView || "reader",
                 textId,
                 chapterId,
+                commentaryId: mappingViewState.commentaryId,
               });
             } else if (subView === "catalog") {
               handleNavigateToTab("mapping", {
@@ -806,6 +810,9 @@ export default function App() {
                 © 2026 <span className="text-[#8c6011] font-bold">VedantaTattvam.com</span>
               </div>
             </div>
+            <FooterSocialShare
+              currentTabName={currentTabFacility?.title || "VedantaTattvam Repository"}
+            />
           </footer>
         )}
       </main>

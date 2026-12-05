@@ -1,0 +1,75 @@
+# Dhanyāṣṭakam
+# Title: Dhanyāṣṭakam (धन्याष्टकम् — शङ्कराचार्यकृतम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्कराचार्यः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:dhanyastakam)
+
+=== CHAPTER 1: Dhanyāṣṭakam (Verses 1–8) ===
+## धन्याष्टकम् (श्लोकाः १–८)
+
+[1.1] प्रशमकरज्ञानं परमार्थनिष्ठा च — True Knowledge That Pacifies the Senses
+तज्ज्ञानं प्रशमकरं यदिन्द्रियाणां
+तज्ज्ञेयं यदुपनिषत्सु निश्चितार्थम् ।
+ते धन्या भुवि परमार्थनिश्चितेहाः
+शेषास्तु भ्रमनिलये परिभ्रमन्तः ॥ १॥
+@en: That alone is true knowledge which calms the turbulence of the senses; that alone is worth knowing which is conclusively ascertained in the Upaniṣads. Blessed indeed on this earth are those whose endeavor is firmly fixed upon that Supreme Reality; all others merely wander round and round in this house of delusion!
+[app.: Opening Vasantatilakā stanza establishing the pragmatic and scriptural touchstones of Advaita: genuine knowledge (jñāna) must yield sensory quietude (śama/dama), and its sole object (jñeya) is the non-dual Brahman ascertained by the Upaniṣads.]
+
+[1.2] विषयशत्रुविजयः परात्मविद्यारतिश्च — Conquering Inner Foes & Delighting in Self-Wisdom
+आदौ विजित्य विषयान्मदमोहराग-
+द्वेषादिशत्रुगणमाहृतयोगराज्याः ।
+ज्ञात्वा मतं समनुभूयपरात्मविद्या-
+कान्तासुखं वनगृहे विचरन्ति धन्याः ॥ २॥
+@en: Having first conquered sensory objects and the hostile troop of pride, delusion, attachment, and aversion, and won the sovereignty of Yoga; having grasped the true doctrine and directly tasted the bliss of Supreme Self-knowledge like a beloved bride—those blessed ones wander freely in the forest-home!
+[app.: Traces the complete Vedāntic progression: ethical self-mastery (yogarājya over rāga-dveṣa), scriptural inquiry (matam jñātvā), and intimate contemplative delight (parātmavidyā-kāntā-sukha) in forest solitude.]
+
+[1.3] गृहरतित्यागः उपनिषद्रसपानं च — Renouncing Domestic Attachment & Drinking Upaniṣadic Nectar
+त्यक्त्वा गृहे रतिमधोगतिहेतुभूताम्
+आत्मेच्छयोपनिषदर्थरसं पिबन्तः ।
+वीतस्पृहा विषयभोगपदे विरक्ता
+धन्याश्चरन्ति विजनेषु विरक्तसङ्गाः ॥ ३॥
+@en: Forsaking attachment to household life—the root cause of spiritual downfall—and spontaneously drinking the nectar of Upaniṣadic truth out of pure yearning for the Self, utterly free from craving toward all stations of sensory enjoyment and detached from worldly company, those blessed ones roam in solitary places!
+[app.: Highlights both external seclusion (vijaneṣu) and inner dispassion toward even celestial pleasures (viṣaya-bhoga-pada), nourished solely by the essential flavor (rasa) of the Upaniṣads.]
+
+[1.4] अहंममत्यागः समदर्शित्वं च — Relinquishing 'I' and 'Mine' & Equanimity in Action
+त्यक्त्वा ममाहमिति बन्धकरे पदे द्वे
+मानावमानसदृशाः समदर्शिनश्च ।
+कर्तारमन्यमवगम्य तदर्पितानि
+कुर्वन्ति कर्मपरिपाकफलानि धन्याः ॥ ४॥
+@en: Abandoning the two bondage-forging words 'mine' and 'I', remaining unchanged alike in honor and dishonor with equal vision toward all, and recognizing the active agent to be other (the body-mind / Lord, not the pure Self), those blessed ones offer all maturing fruits of action unto Him!
+[app.: Echoes Bhagavad Gītā 5.10, 12.18, and 18.17: freedom lies in dropping the two knots of egoity ('ahaṁ' and 'mama'), leaving prārabdha actions to unfold naturally as an offering while the Sākṣī remains untainted.]
+
+[1.5] एषणात्रयत्यागः परंज्योतिर्दर्शनं च — Renouncing the Three Longings & Beholding Supreme Light
+त्यक्त्वईषणात्रयमवेक्षितमोक्षमर्गा
+भैक्षामृतेन परिकल्पितदेहयात्राः ।
+ज्योतिः परात्परतरं परमात्मसंज्ञं
+धन्या द्विजारहसि हृद्यवलोकयन्ति ॥ ५॥
+@en: Having cast aside the three worldly longings (for progeny, wealth, and heavenly worlds), keeping their gaze fixed on the path of liberation, and sustaining bodily existence solely on the nectar of alms, those blessed twice-born sages behold in solitude within the heart that Light higher than the highest, known as Paramātman!
+[app.: Alludes to Bṛhadāraṇyaka Upaniṣad 3.5.1 and 4.4.22 (renunciation of putraiṣaṇā, vittaiṣaṇā, and lokaiṣaṇā) and Muṇḍaka 2.2.9 ('jyotiṣāṁ jyotis tad yad ātmavido viduḥ').]
+
+[1.6] अद्वयब्रह्मोपासनम् — Contemplating Brahman Beyond All Categories of Thought
+नासन्न सन्न सदसन्न महसन्नचाणु
+न स्त्री पुमान्न च नपुंसकमेकबीजम् ।
+यैर्ब्रह्म तत्सममुपासितमेकचित्तैः
+धन्या विरेजुरित्तरेभवपाशबद्धाः ॥ ६॥
+@en: Neither non-being nor conditioned being, nor both together; neither vast nor minute; neither female, male, nor neuter—they who with one-pointed minds have meditated upon that equal, non-dual Brahman, the sole seed of all, shine forth blessed indeed; while others remain bound in the noose of worldly becoming!
+[app.: Echoes Bhagavad Gītā 13.12 ('na sat tan nāsad ucyate'), Kaṭha 1.2.20 ('aṇor aṇīyān mahato mahīyān'), and Śvetāśvatara 4.3 ('naiva strī na pumān eṣa na caivāyaṁ napuṁsakaḥ'), culminating in serene non-dual contemplation.]
+
+[1.7] ज्ञानासिना संसारबन्धनच्छेदः — Severing Saṁsāra's Bondage With the Sword of Wisdom
+अज्ञानपङ्कपरिमग्नमपेतसारं
+दुःखालयं मरणजन्मजरावसक्तम् ।
+संसारबन्धनमनित्यमवेक्ष्य धन्या
+ज्ञानासिना तदवशीर्य विनिश्चयन्ति ॥ ७॥
+@en: Perceiving the bondage of saṁsāra to be sunk in the mire of ignorance, devoid of essence, a home of sorrow (duḥkhālayam), bound up with birth, old age, and death, and utterly impermanent—the blessed ones cleave it asunder with the sword of Knowledge and attain unshakable certitude!
+[app.: Weaves together Bhagavad Gītā 8.15 ('duḥkhālayam aśāśvatam') and 4.42 ('jñānāsinā chittvainam saṁśayam'), highlighting clear-eyed dispassion followed by decisive Self-realization.]
+
+[1.8] सत्सङ्गे तत्त्वविमर्शः — Constant Contemplation of Non-Duality Among Peaceful Sages
+शान्तैरनन्यमतिभिर्मधुरस्वभावैः
+एकत्वनिश्चितमनोभिरपेतमोहैः ।
+साकं वनेषु विजितात्मपदस्वरुपं
+तद्वस्तु सम्यगनिशं विमृशन्ति धन्याः ॥ ८॥
+@en: In the company of serene sages whose minds are single-pointed, sweet in disposition, firmly established in non-dual oneness, and free from all delusion—dwelling in peaceful forests, those blessed ones reflect unceasingly and deeply upon that Supreme Reality whose true nature is the Self realized by the self-mastered!
+[app.: Closes the Dhanyāṣṭakam on the luminous note of Advaitic satsaṅga: serene, gentle, delusion-free companions dwelling together in continuous contemplation of non-dual Truth (vimṛśanti dhanyāḥ).]
+
+इति धन्याष्टकम् (श्लोकाः १–८) समाप्तम् ॥ 1 ॥

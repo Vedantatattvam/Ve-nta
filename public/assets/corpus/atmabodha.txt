@@ -1,0 +1,428 @@
+# Ātmabodhaḥ
+# Title: Ātmabodhaḥ (आत्मबोधः — शङ्कराचार्यविरचितः)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:atmabodha)
+
+=== CHAPTER 1: Part 1: Qualifications, Knowledge vs. Action & Discrimination of the Self (1–34) ===
+## प्रथमः विभागः — अधिकारः ज्ञानसाधनत्वं देहकोशविवेकश्च (१–३४)
+
+[1.1] अधिकारिनिरूपणम् — Intended for Those Purified by Tapas, Calm, and Seeking Liberation
+तपोभिः क्षीणपापानां शान्तानां वीतरागिणाम् ।
+मुमुक्षूणामपेक्ष्योऽयमात्मबोधो विधीयते ॥ १ ॥
+@en: This treatise Ātmabodha ('Self-Knowledge') is composed for those whose impurities have been worn away by spiritual disciplines (tapas), who are tranquil, free from passion, and ardently yearning for liberation.
+[app.: Opens directly with the fourfold qualification of the Adhikārī (seeker) and names both the work and its subject: Ātmabodha.]
+
+[1.2] ज्ञानस्य साक्षात्कारणत्वम् — Knowledge Alone Is the Direct Means to Liberation, Like Fire for Cooking
+बोधोऽन्यसाधनेभ्यो हि साक्षान्मोक्षैकसाधनम् ।
+पाकस्य वह्निवज्ज्ञानं विना मोक्षो न सिध्यति ॥ २ ॥
+@en: Among all spiritual means, direct Knowledge (bodha) alone is the immediate cause of liberation; just as cooking cannot be accomplished without fire, liberation is never achieved without Knowledge.
+[app.: Classic Advaitic analogy (pākasya vahnivat): rituals and meditation prepare the vessel and rice, but the fire of Jñāna alone cooks them into Mokṣa.]
+
+[1.3] कर्मणो विरोधिताभावः — Action Cannot Destroy Ignorance; Only Knowledge Slays Darkness
+अविरोधितया कर्म नाविद्यां विनिवर्तयेत् ।
+विद्याविद्यां निहन्त्येव तेजस्तिमिरसङ्घवत् ॥ ३ ॥
+@en: Being not opposed to ignorance, action (karma) cannot remove ignorance; Knowledge alone destroys ignorance completely, just as light dispels dense darkness.
+[app.: Reiterates Śaṅkara's cornerstone critique of Jñāna-karma-samuccaya: action presupposes the ego ('I am the doer') and thus reinforces Avidyā rather than ending it.]
+
+[1.4] अज्ञानात् परिच्छिन्नत्वाभासः — Ignorance Removed, the Self Shines Like the Sun When Clouds Part
+परिच्छिन्न इवाज्ञानात्तन्नाशे सति केवलः ।
+स्वयं प्रकाशते ह्यात्मा मेघापायेऽंशुमानिव ॥ ४ ॥
+@en: Appearing as though limited due to ignorance, when that ignorance is destroyed the Self shines forth of Itself as the Pure Absolute—like the sun when the clouds roll away.
+[app.: Textual variant noted in manuscripts: 'avacchinna' (अवच्छिन्न) for 'paricchinna' (परिच्छिन्न). Mokṣa is not a newly produced event, only the unveiling of ever-present sunlight.]
+
+[1.5] कतकफलरेणुदृष्टान्तः — Knowledge Purifies the Soul and Subsides Like Kataka-Nut Powder in Muddy Water
+अज्ञानकलुषं जीवं ज्ञानाभ्यासाद्विनिर्मलम् ।
+कृत्वा ज्ञानं स्वयं नश्येज्जलं कतकरेणुवत् ॥ ५ ॥
+@en: Purifying the soul muddied by ignorance through repeated practice of Knowledge, Knowledge itself subsides (into Pure Awareness)—just as clearing-nut powder (kataka-reṇu) settles and vanishes after clarifying muddy water.
+[app.: Famous Kataka-reṇu (Strychnos potatorum) analogy: Akhaṇḍākāra-vṛtti-jñāna removes Avidyā and then dissolves itself, leaving stainless Svarūpa-jñāna.]
+
+[1.6] संसारस्य स्वप्नतुल्यता — Saṁsāra Is Dreamlike, Real Only Until Awakening
+संसारः स्वप्नतुल्यो हि रागद्वेषादिसङ्कुलः ।
+स्वकाले सत्यवद्भाति प्रबोधे सत्यसद्भवेत् ॥ ६ ॥
+@en: Crowded with attachment, aversion, and their like, this worldly existence is indeed just like a dream: while it lasts it appears real, yet upon awakening it becomes utterly unreal.
+[app.: Establishes Vyāvahārika reality as valid only during empirical sleep (ajñāna-daśā).]
+
+[1.7] शुक्तिकारजतदृष्टान्तः — Real Until Non-Dual Brahman Is Known
+तावत्सत्यं जगद्भाति शुक्तिकारजतं यथा ।
+यावन्न ज्ञायते ब्रह्म सर्वाधिष्ठानमद्वयम् ॥ ७ ॥
+@en: So long does the world appear real—like silver imagined in mother-of-pearl—as Brahman, the Non-Dual Substratum of all, remains unknown.
+[app.: Explains why empirical reality feels solid until Adhiṣṭhāna-sākṣātkāra occurs.]
+
+[1.8] बुद्बुददृष्टान्तः — Universes Rise, Abide, and Dissolve Like Bubbles in Water
+उपादानेऽखिलाधारे जगन्ति परमेश्वरे ।
+सर्गस्थितिलयान् यान्ति बुद्बुदानीव वारिणि ॥ ८ ॥
+@en: In the Supreme Lord, the material substratum and support of all, entire universes undergo creation, sustenance, and dissolution like bubbles in water.
+[app.: Presents Brahman as both Abhinna-nimittopādāna and Akhila-ādhāra.]
+
+[1.9] हाटककटकदृष्टान्तः — All Diverse Forms Are Imagined in Viṣṇu Like Bracelets in Gold
+सच्चिदात्मन्यनुस्यूते नित्ये विष्णौ प्रकल्पिताः ।
+व्यक्तयो विविधाः सर्वा हाटके कटकादिवत् ॥ ९ ॥
+@en: In the eternal, all-pervading Viṣṇu whose nature is Being and Consciousness, all diverse individual forms are imagined—like bracelets and ornaments in pure gold.
+[app.: 'Viṣṇu' is used in its Advaitic etymological sense ('vyāpanāt viṣṇuḥ' — the All-Pervading Substratum).]
+
+[1.10] आकाशदृष्टान्तः — Like Space Conditioned by Adjuncts, Hṛṣīkeśa Appears Many
+यथाकाशो हृषीकेशो नानोपाधिगतो विभुः ।
+तद्भेदाद्भिन्नवद्भाति तन्नाशे केवलो भवेत् ॥ १० ॥
+@en: Like space, the all-pervading Lord (Hṛṣīkeśa), entering manifold limiting adjuncts, appears as though divided owing to their differences; when those adjuncts dissolve, He shines as the One Alone.
+[app.: Uses the Ghaṭākāśa analogy to explain the apparent multiplicity of Jīvas.]
+
+[1.11] जात्यादिसुखदुःखारोपः — Caste, Stage of Life, and Flavors Are Superimposed Like Tints on Water
+नानोपाधिवशादेव जातिवर्णाश्रमादयः ।
+आत्मन्यारोपितास्तोये रसवर्णादिभेदवत् ॥ ११ ॥
+@en: Solely through diverse limiting adjuncts are caste, order, stage of life, and the like superimposed upon the Self—just as differences of flavor and color are imparted to pure water.
+[app.: Variant reading noted in manuscripts: 'jāti-nāmāśramādayaḥ' (जातिनामाश्रमादयः) for 'jāti-varṇāśramādayaḥ'. Refutes all social/bodily distinctions in Ātman.]
+
+[1.12] स्थूलशरीरम् — The Gross Body Born of Fivefold Elements
+पञ्चीकृतमहाभूतसंभवं कर्मसंचितम् ।
+शरीरं सुखदुःखानां भोगायतनमुच्यते ॥ १२ ॥
+@en: Produced from the five quintuplicated great elements (pañcīkṛta-mahābhūta) and accumulated through past karma, the gross body is declared to be the abode for experiencing pleasure and pain.
+[app.: First of the three bodies (Upādhi-traya, vv. 12–14), matching Tattvabodhaḥ's classic definition.]
+
+[1.13] सूक्ष्मशरीरम् — The Subtle Body of Seventeen Principles
+पञ्चप्राणमनोबुद्धिदशेन्द्रियसमन्वितम् ।
+अपञ्चीकृतभूतोत्थं सूक्ष्माङ्गं भोगसाधनम् ॥ १३ ॥
+@en: Endowed with the five vital breaths, mind, intellect, and the ten sense-organs, and arisen from the unquintuplicated subtle elements, the subtle body (sūkṣmāṅga) is the instrument of experience.
+[app.: Contrasts with v. 12: gross body is bhogāyatana (house of experience); subtle body is bhoga-sādhana (instrument of experience).]
+
+[1.14] कारणशरीरम् उपाधित्रयातीतता च — Causal Body Is Inexplicable Beginningless Ignorance
+अनाद्यविद्यानिर्वाच्या कारणोपाधिरुच्यते ।
+उपाधित्रितयादन्यमात्मानमवधारयेत् ॥ १४ ॥
+@en: Beginningless, inexplicable ignorance (avidyā) is called the causal adjunct (kāraṇopādhi). One should ascertain the Self as utterly distinct from all three limiting adjuncts!
+[app.: Defines Avidyā concisely as anādi and anirvācyā (inexplicable as real or unreal), concluding Śarīra-traya-viveka.]
+
+[1.15] पञ्चकोशाध्यासः — Pure Self Appears Tinted by the Five Sheaths Like Crystal Near Blue Cloth
+पञ्चकोशादियोगेन तत्तन्मय इव स्थितः ।
+शुद्धात्मा नीलवस्त्रादियोगेन स्फटिको यथा ॥ १५ ॥
+@en: Through association with the five sheaths (pañcakośas), the pure Self appears as if made of each of them—just as a clear crystal appears colored through proximity to blue or red cloth.
+[app.: Introduces Pañcakośa-viveka using the classic Sphaṭika crystal analogy.]
+
+[1.16] तण्डुलतुषन्यायः — Winnowing the Pure Inner Self from the Five Sheaths Like Rice from Husk
+वपुस्तुषादिभिः कोशैर्युक्तं युक्त्यवघाततः ।
+आत्मानमन्तरं शुद्धं विविञ्च्यात्तण्डुलं यथा ॥ १६ ॥
+@en: By striking away with the pestle of scriptural reasoning (yukty-avaghāta) the sheaths enveloping the body—like chaff covering grain—one should winnow out the pure inner Self, just as pure rice is separated from husk.
+[app.: Grammatical note preserved in manuscript tradition: 'viviñcyāt' (विविञ्च्यात्) is Vidhiliṅ (optative, should separate), while variant 'vivicyāt' (विविच्यात्) is Āśīrliṅ (benedictive).]
+
+[1.17] बुद्धौ प्रतिबिम्बनम् — Though All-Pervading, the Self Shines Distinctly in the Intellect Like a Mirror
+सदा सर्वगतोऽप्यात्मा न सर्वत्रावभासते ।
+बुद्धावेवावभासेत स्वच्छेषु प्रतिबिम्बवत् ॥ १७ ॥
+@en: Even though ever all-pervading, the Self does not shine forth manifestly everywhere (as conscious awareness); It shines distinctively in the pure intellect, like a reflection in clean mirrors.
+[app.: Resolves why rocks do not exhibit thought even though Brahman is omnipresent: manifestation of Cit requires a transparent sattvic reflecting medium (buddhi).]
+
+[1.18] राजसाक्षिदृष्टान्तः — The Self Stands Aloof as Kingly Witness of All Mental Functions
+देहेन्द्रियमनोबुद्धिप्रकृतिभ्यो विलक्षणम् ।
+तद्वृत्तिसाक्षिणं विद्यादात्मानं राजवत्सदा ॥ १८ ॥
+@en: One should ever know the Self to be distinct from body, senses, mind, intellect, and primordial nature—standing as the silent Witness of all their activities, like a king.
+[app.: Like a sovereign watching ministers work without lifting a finger, Sākṣī presides motionless over all mental operations.]
+
+[1.19] अभ्रचन्द्रदृष्टान्तः — Self Appearing Active When Senses Act, Like the Moon Amid Racing Clouds
+व्यापृतेष्विन्द्रियेष्वात्मा व्यापारीवाविवेकिनाम् ।
+दृश्यतेऽभ्रेषु धावत्सु धावन्निव यथा शशी ॥ १९ ॥
+@en: When the senses are active, the Self appears to the undiscerning as if active—just as when clouds race across the sky, the moon appears to be racing.
+[app.: Classic illusion of attributing peripheral movement to the serene central Witness.]
+
+[1.20] सूर्यालोकदृष्टान्तः — Body and Mind Act in the Self's Light as People Work by Sunlight
+आत्मचैतन्यमाश्रित्य देहेन्द्रियमनोधियः ।
+स्वक्रियार्थेषु वर्तन्ते सूर्यालोकं यथा जनाः ॥ २० ॥
+@en: Depending upon the Consciousness of the Self, the body, senses, mind, and intellect engage in their respective activities—just as people carry on their daily tasks in the light of the sun.
+[app.: Demonstrates Sannidhi-mātra-preraṇa (enabling by mere presence without direct involvement or modification).]
+
+[1.21] गगननीलिमादृष्टान्तः — Superimposing Bodily Actions on the Pure Self Like Blueness on the Sky
+देहेन्द्रियगुणान्कर्माण्यमले सच्चिदात्मनि ।
+अध्यस्यन्त्यविवेकेन गगने नीलतादिवत् ॥ २१ ॥
+@en: Through non-discrimination, people superimpose the qualities and actions of the body and senses upon the stainless Sat-Cit-Ātman—just as blueness and the like are superimposed upon the clear sky.
+[app.: Explains Dharma-adhyāsa: attributing biological qualities ('I am aging, seeing, walking') to pure Awareness.]
+
+[1.22] जलचन्द्रदृष्टान्तः — Agency Imputed from Mind to Self Like Water's Tremors to the Moon
+अज्ञानान्मानसोपाधेः कर्तृत्वादीनि चात्मनि ।
+कल्प्यन्तेऽम्बुगते चन्द्रे चलनादि यथाम्भसः ॥ २२ ॥
+@en: Through ignorance, the agency and enjoyership belonging to the limiting adjunct of the mind are imagined in the Self—just as the trembling of water is attributed to the moon reflected therein.
+[app.: Distinguishes mental agency (kartṛtva) from the untouched Kūṭastha.]
+
+[1.23] सुषुप्त्या अन्तःकरणधर्मनिर्णयः — Desire, Pleasure, and Pain Belong to Intellect, Absent in Deep Sleep
+रागेच्छासुखदुःखादि बुद्धौ सत्यां प्रवर्तते ।
+सुषुप्तौ नास्ति तन्नाशे तस्माद्बुद्धेस्तु नात्मनः ॥ २३ ॥
+@en: Passion, desire, pleasure, pain, and the like operate only when the intellect is active; in deep sleep, when the intellect subsides, they are absent. Therefore they belong to the intellect, not to the Self!
+[app.: Applies formal Anvaya–Vyatireka logic using deep sleep (suṣupti) to strip emotional turbulence from Ātman.]
+
+[1.24] आत्मनः स्वभावः — Sat-Cit-Ānanda, Eternity, and Purity Are the Self's Intrinsic Nature
+प्रकाशोऽर्कस्य तोयस्य शैत्यमग्नेर्यथोष्णता ।
+स्वभावः सच्चिदानन्दनित्यनिर्मलतात्मनः ॥ २४ ॥
+@en: Just as luminosity is the very nature of the sun, coolness of water, and heat of fire, so too Being, Consciousness, Bliss, eternity, and stainless purity are the intrinsic nature of the Self.
+[app.: Establishes that Sat-Cit-Ānanda are not separable attributes (guṇas) of the Self, but its very essence (svarūpa).]
+
+[1.25] चिद्बुद्धिसंयोगात् 'जानामि' प्रत्ययः — Mixing Self's Light with Intellect Produces 'I Know'
+आत्मनः सच्चिदंशश्च बुद्धेर्वृत्तिरिति द्वयम् ।
+संयोज्य चाविवेकेन जानामीति प्रवर्तते ॥ २५ ॥
+@en: By blending together through non-discrimination the Being-Consciousness aspect of the Self and a thought-modification of the intellect, there arises the empirical notion 'I know'.
+[app.: Precise anatomy of Cid-jaḍa-granthi (the knot of Consciousness and inert thought): 'I' (Self-light) fused with 'know/change' (intellect-wave).]
+
+[1.26] जीवभ्रान्तिः — Self Never Modifies, Intellect Never Knows; Yet the Soul Deludes Itself
+आत्मनो विक्रिया नास्ति बुद्धेर्बोधो न जात्विति ।
+जीवः सर्वमलं ज्ञात्वा ज्ञाता द्रष्टेति मुह्यति ॥ २६ ॥
+@en: The Self undergoes no modification, and the intellect possesses no consciousness of its own at any time; yet the individual soul, taking all this confusion together, deludes itself thinking 'I am the empirical knower and seer'!
+[app.: Highlights the core paradox of human ego-experience: attributing mental fluctuations to Awareness and Awareness to the mind.]
+
+[1.27] जीवत्वभयनिवृत्तिः — Thinking Oneself a Jīva Brings Fear; Knowing Oneself Supreme Brings Fearlessness
+रज्जुसर्पवदात्मानं जीवं ज्ञात्वा भयं वहेत् ।
+नाहं जीवः परात्मेति ज्ञातं चेन्निर्भयो भवेत् ॥ २७ ॥
+@en: Mistaking the Self for a finite individual soul—like mistaking a rope for a snake—one suffers fear; if it is realized 'I am not the jīva, I am the Supreme Self', one becomes utterly fearless!
+[app.: Recalls Bṛhadāraṇyaka 4.2.4 ('Abhayaṁ vai Janaka prāpto'si').]
+
+[1.28] दीपघटदृष्टान्तः — Self Alone Illumines Intellect and Senses; Never Illumined by Them
+आत्मावभासयत्येको बुद्ध्यादीनीन्द्रियाण्यपि ।
+दीपो घटादिवत्स्वात्मा जडैस्तैर्नावभास्यते ॥ २८ ॥
+@en: The one Self alone illumines the intellect and all the senses, as a lamp illumines pots and other objects; the Self is never illumined by those insentient instruments.
+[app.: Establishes epistemic irreversibility: you cannot objectify the Witness using the very mind that borrows light from the Witness.]
+
+[1.29] स्वप्रकाशत्वम् — A Lamp Needs No Other Lamp to Reveal Itself
+स्वबोधे नान्यबोधेच्छा बोधरूपतयात्मनः ।
+न दीपस्यान्यदीपेच्छा यथा स्वात्मप्रकाशने ॥ २९ ॥
+@en: Because the Self is of the very nature of Consciousness, It requires no other cognition to know Itself—just as a lamp needs no other lamp to shine forth to itself.
+[app.: Classic Svaprakāśatva proof against infinite regress (anavasthā) of cognitions.]
+
+[1.30] नेति-नेति महावाक्ययोगः — Negate All Adjuncts by 'Neti Neti', Then Know Unity via Mahāvākyas
+निषिध्य निखिलोपाधीन्नेति नेतीति वाक्यतः ।
+विद्यादैक्यं महावाक्यैर्जीवात्मपरमात्मनोः ॥ ३० ॥
+@en: Having negated all limiting adjuncts through the scriptural teaching 'Not this, not this' (Neti neti), one should realize the absolute oneness of the individual self and the Supreme Self through the Great Sayings (Mahāvākyas).
+[app.: Summarizes the two-winged Vedāntic method: Apavāda ('Neti neti') clears away adjuncts, while Mahāvākya ('Tat Tvam Asi') reveals unbroken non-dual identity.]
+
+[1.31] बुद्बुदवत्क्षरणम् — Body and Perceived Things Are Fleeting Bubbles; Know 'I Am Stainless Brahman'
+आविद्यकं शरीरादि दृश्यं बुद्बुदवत्क्षरम् ।
+एतद्विलक्षणं विद्यादहं ब्रह्मेति निर्मलम् ॥ ३१ ॥
+@en: The body and all perceived phenomena, products of ignorance, are perishable like bubbles on water; know Yourself to be distinct from them—spotlessly pure, 'I am Brahman'.
+[app.: Pairs the fleeting transience of objects with direct first-person Brahmātma-bodha.]
+
+[1.32] जन्मादि-विषय-राहित्यम् — Distinct from Body and Senses, Free from Birth, Decay, and Sensory Pull
+देहान्यत्वान्न मे जन्मजराकार्श्यलयादयः ।
+शब्दादिविषयैः सङ्गो निरिन्द्रियतया न च ॥ ३२ ॥
+@en: Because I am other than the body, birth, old age, emaciation, death, and the like do not pertain to Me; and because I am without sense-organs, I have no attachment to sound and other sensory objects.
+[app.: Begins a five-verse contemplative affirmation (vv. 32–36) applying Śruti negations directly to first-person experience.]
+
+[1.33] मनोरहितत्वात् दुःखादिराहित्यम् — Without Mind, No Sorrow, Passion, Hate, or Fear
+अमनस्त्वान्न मे दुःखरागद्वेषभयादयः ।
+अप्राणो ह्यमनाः शुभ्र इत्यादि श्रुतिशासनात् ॥ ३३ ॥
+@en: Because I am without mind (amanastvāt), sorrow, attachment, aversion, fear, and the like do not belong to Me—in accordance with the Vedic declaration: 'Without vital breath, without mind, and resplendently pure' (Muṇḍaka 2.1.2).
+[app.: Quotes Muṇḍaka Upaniṣad 2.1.2. Critical edition note: some manuscripts insert the next Muṇḍaka verse ('Etasmāj jāyate prāṇo manaḥ sarvendriyāṇi ca | khaṁ vāyur jyotir āpaḥ pṛthivī viśvasya dhāriṇī ||', Muṇḍaka 2.1.3) here as an explanatory gloss/doubtful addition.]
+
+[1.34] निर्गुण-निष्क्रियादि-स्वरूपम् — Attributeless, Actionless, Eternal, Undivided, Stainless
+निर्गुणो निष्क्रियो नित्यो निर्विकल्पो निरञ्जनः ।
+निर्विकारो निराकारो नित्यमुक्तोऽस्मि निर्मलः ॥ ३४ ॥
+@en: I am devoid of attributes, actionless, eternal, free from conceptual division, taintless, changeless, formless, ever-free, and spotlessly pure!
+[app.: Echoes Śvetāśvatara Upaniṣad 6.19 ('Niṣkalaṁ niṣkriyaṁ śāntaṁ niravadyaṁ nirañjanam').]
+
+इति प्रथमः विभागः — अधिकारः ज्ञानसाधनत्वं देहकोशविवेकश्च (१–३४) समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Part 2: Brahmākāra Contemplation, Jīvanmukti & Svātma-Tīrtha (35–68) ===
+## द्वितीयः विभागः — निदिध्यासनं जीवन्मुक्तिः स्वात्मतीर्थोपसंहारश्च (३५–६८)
+
+[2.1] आकाशवद्व्यापकत्वम् — Pervading All Within and Without Like Space
+अहमाकाशवत्सर्वं बहिरन्तर्गतोऽच्युतः ।
+सदा सर्वसमः सिद्धो निःसङ्गो निर्मलोऽचलः ॥ ३५ ॥
+@en: Like space, I permeate everything within and without; unfailing, ever equal in all, self-established, unattached, stainless, and immovable.
+[app.: Directly precedes the Mahāvākya proclamation in v. 36.]
+
+[2.2] अहं ब्रह्मास्मि — Truth, Knowledge, Infinite: That Supreme Brahman Am I Alone
+नित्यशुद्धविमुक्तैकमखण्डानन्दमद्वयम् ।
+सत्यं ज्ञानमनन्तं यत्परं ब्रह्माहमेव तत् ॥ ३६ ॥
+@en: That Supreme Brahman—eternal, pure, ever-free, one, unbroken Bliss, non-dual, Truth, Knowledge, Infinite—That verily am I!
+[app.: The structural heart of Ātmabodha: unites the Taittirīya definition ('Satyaṁ Jñānam Anantaṁ Brahma') with direct first-person identity ('Aham eva tat').]
+
+[2.3] रसायनदृष्टान्तः — Continuous 'I Am Brahman' Contemplation Cures Ignorance Like an Elixir
+एवं निरन्तराभ्यस्ता ब्रह्मैवास्मीति वासना ।
+हरत्यविद्याविक्षेपान् रोगानिव रसायनम् ॥ ३७ ॥
+@en: Thus constantly practiced, the deep impression 'I am Brahman alone' removes ignorance and its distractions, just as a restorative elixir (rasāyana) cures diseases.
+[app.: Begins the contemplative practice section (vv. 37–43): replacing ancient worldly vāsanās with the healing Brahmākāra-vāsanā.]
+
+[2.4] ध्यानविधिः — Seated in Solitude, Dispassionate and Controlled, Meditate on the One Self
+विविक्तदेश आसीनो विरागो विजितेन्द्रियः ।
+भावयेदेकमात्मानं तमनन्तमनन्यधीः ॥ ३८ ॥
+@en: Seated in a solitary place, free from craving and with senses conquered, let one meditate with single-pointed mind on that One Infinite Self.
+[app.: Practical Nididhyāsana instruction paralleling Bhagavad Gītā Ch. 6.]
+
+[2.5] प्रपञ्चप्रविलापनम् — Dissolving the Entire Perceived World into the Self Like Clear Sky
+आत्मन्येवाखिलं दृश्यं प्रविलाप्य धिया सुधीः ।
+भावयेदेकमात्मानं निर्मलाकाशवत्सदा ॥ ३९ ॥
+@en: Through discerning intelligence dissolving the entire perceived universe into the Self alone, the wise aspirant should constantly contemplate the One Self, like the spotless sky.
+[app.: Teaches Pravilāpana-dhyāna (dissolving every effect mentally back into its substratum).]
+
+[2.6] परिपूर्णचिदानन्दनिष्ठा — Abandoning Forms and Colors, Abiding as Full Consciousness-Bliss
+रूपवर्णादिकं सर्वं विहाय परमार्थवित् ।
+परिपूर्णचिदानन्दस्वरूपेणावतिष्ठते ॥ ४० ॥
+@en: Relinquishing all distinctions of form, color, and the like, the knower of Supreme Truth abides in his own nature as Infinite Fullness of Consciousness and Bliss.
+[app.: Transition from meditative effort (vv. 38–39) to effortless abiding (v. 40).]
+
+[2.7] त्रिपुटीनिरासः — No Knower-Knowledge-Known Triad in the Supreme Self
+ज्ञातृज्ञानज्ञेयभेदः परे नात्मनि विद्यते ।
+चिदानन्दैकरूपत्वाद्दीप्यते स्वयमेव तत् ॥ ४१ ॥
+@en: In the Supreme Self there exists no division of knower, knowledge, and object known; being of the sole essence of Consciousness and Bliss, It shines of Itself.
+[app.: Dissolution of Triputī in Nirvikalpa realization. Manuscript variant noted: 'dīpyate svayam eva hi'.]
+
+[2.8] अरणिमथनदृष्टान्तः — Churning the Mind on the Self Kindles the Flame Consuming Ignorance
+एवमात्मारणौ ध्यानमथने सततं कृते ।
+उदितावगतिर्ज्वाला सर्वाज्ञानेन्धनं दहेत् ॥ ४२ ॥
+@en: Thus, when the churning of meditation is continuously performed upon the fire-stick of the Self, the arisen flame of Direct Realization burns up all fuel of ignorance.
+[app.: Draws directly on Śvetāśvatara 1.14 / Kaivalya 11 ('Ātmānam araṇiṁ kṛtvā').]
+
+[2.9] अरुणसूर्योदयदृष्टान्तः — First Dawn of Intellect Dispels Darkness, Then the Self-Sun Rises
+अरुणेनेव बोधेन पूर्वं सन्तमसे हृते ।
+तत आविर्भवेदात्मा स्वयमेवांशुमानिव ॥ ४३ ॥
+@en: When thick darkness has first been dispelled by discriminating knowledge—as by the red glow of dawn (Aruṇa)—then the Self shines forth of Itself, like the radiant sun!
+[app.: Beautiful distinction between vṛtti-bodha (like Dawn, clearing the dark sky) and svarūpa-āvirbhāva (the Sun itself, effortless Self-radiance).]
+
+[2.10] कण्ठाभरणदृष्टान्तः — Always Attained, Yet Appearing Unattained Like a Forgotten Necklace
+आत्मा तु सततं प्राप्तोऽप्यप्राप्तवदविद्यया ।
+तन्नाशे प्राप्तवद्भाति स्वकण्ठाभरणं यथा ॥ ४४ ॥
+@en: Though the Self is ever attained, through ignorance It seems as though unattained; when ignorance is destroyed, It appears as if newly gained—just like a forgotten necklace around one's own neck!
+[app.: The famous Kaṇṭha-cāmīkara / 'prāptasya prāptiḥ' (attaining the already-attained) illustration of Advaitic Mokṣa.]
+
+[2.11] स्थाणुपुरुषदृष्टान्तः — Jīva-hood Superposed on Brahman Vanishes Upon Seeing Reality
+स्थाणौ पुरुषवद्भ्रान्त्या कृता ब्रह्मणि जीवता ।
+जीवस्य तात्त्विके रूपे तस्मिन्दृष्टे निवर्तते ॥ ४५ ॥
+@en: Projected upon Brahman by delusion—like a person imagined upon a wooden post—jīva-hood ceases immediately when that real essence of the jīva (Brahman) is seen.
+[app.: Shows that Jīvatva disappears simply by recognizing what the Jīva truly already is.]
+
+[2.12] दिग्भ्रमनिवृत्तिः — Direct Knowledge Ends 'I and Mine' Like Correcting Lost Directions
+तत्त्वस्वरूपानुभवादुत्पन्नं ज्ञानमञ्जसा ।
+अहं ममेति चाज्ञानं बाधते दिग्भ्रमादिवत् ॥ ४६ ॥
+@en: Knowledge born of direct experience of Reality's essence swiftly sublates the ignorance of 'I' and 'mine', just as confusion of directions vanishes when the true orientation is shown.
+[app.: Direct experience ('anubhava') removes ahaṅkāra and mamakāra instantly ('añjasā').]
+
+[2.13] ज्ञानचक्षुषा सर्वमात्मदर्शनम् — The Yogi Sees the Entire World Within Himself as the One Self
+सम्यग्विज्ञानवान् योगी स्वात्मन्येवाखिलं जगत् ।
+एकं च सर्वमात्मानमीक्षते ज्ञानचक्षुषा ॥ ४७ ॥
+@en: The Yogi endowed with full Realization beholds with the eye of Wisdom the entire universe abiding within his own Self, and sees all as the One Self alone.
+[app.: Begins the luminous Jīvanmukta portrait (vv. 47–53), echoing Bhagavad Gītā 6.29–30 and Īśa Upaniṣad 6.]
+
+[2.14] सर्वं खल्वात्मैव — Like Clay Pots Are All Clay, Nothing Exists Apart from the Self
+आत्मैवेदं जगत्सर्वमात्मनोऽन्यन्न विद्यते ।
+मृदो यद्वद्घटादीनि स्वात्मानं सर्वमीक्षते ॥ ४८ ॥
+@en: All this universe is the Self alone; nothing exists apart from the Self. Just as all pots and vessels are nothing other than clay, he beholds everything as his own Self.
+[app.: Unitive vision of Chāndogya 7.25.2.]
+
+[2.15] भ्रमरकीटन्यायेन जीवन्मुक्तिः — Casting Off Former Adjuncts, Becoming Saccidānanda Like the Wasp and Grub
+जीवन्मुक्तस्तु तद्विद्वान्पूर्वोपाधिगुणांस्त्यजेत् ।
+सच्चिदानन्दरूपत्वाद्भवेद्भ्रमरकीटवत् ॥ ४९ ॥
+@en: The Jīvanmukta (liberated while living), knowing That, casts aside the traits of his former limiting adjuncts and—because his own nature is Sat-Cit-Ānanda—becomes wholly Brahman, like the grub transformed into a wasp.
+[app.: Applies Bhramara-kīṭa-nyāya to the transformation of consciousness in Jīvanmukti.]
+
+[2.16] आत्मारामविभूतिः — Crossing the Ocean of Delusion, Delighting in the Self
+तीर्त्वा मोहार्णवं हत्वा रागद्वेषादिराक्षसान् ।
+योगी शान्तिसमायुक्त आत्मारामो विराजते ॥ ५० ॥
+@en: Having crossed the ocean of delusion and slain the demons of attachment, aversion, and their kin, the Yogi—united with supreme Peace—shines radiant, reveling solely in the Self (Ātmārāmaḥ).
+[app.: A celebrated Rāmāyaṇa spiritual allegory: crossing the ocean (moha), slaying Rākṣasas (rāga-dveṣa), and uniting with Śānti (Peace/Sītā) as Ātma-Rāma!]
+
+[2.17] घटस्थदीपवत् आन्तरप्रकाशः — Shining Within Like a Lamp Placed Inside a Jar
+बाह्यानित्यसुखासक्तिं हित्वात्मसुखनिर्वृतः ।
+घटस्थदीपवत्स्वस्थः स्वान्तरेव प्रकाशते ॥ ५१ ॥
+@en: Renouncing attachment to external, fleeting pleasures and contented in the bliss of the Self, he abides poised within himself and shines inwardly—like a steady lamp placed inside a pot.
+[app.: Manuscript variant noted: 'ghaṭastha-dīpavac chaśvad antar eva prakāśate' (घटस्थदीपवच्छश्वदन्तरेव प्रकाशते). Also note grammatical variant 'svasthaḥ' vs 'svastham'.]
+
+[2.18] व्योमवदलिप्तत्वम् — Unstained Like Sky, Roaming Unattached Like the Wind
+उपाधिस्थोऽपि तद्धर्मैरलिप्तो व्योमवन्मुनिः ।
+सर्वविन्मूढवत्तिष्ठेदसक्तो वायुवच्चरेत् ॥ ५२ ॥
+@en: Even while dwelling in the bodily adjunct, the sage remains untainted by its attributes like the sky; though all-knowing, he lives unostentatiously as if simple, and moves unattached like the wind.
+[app.: Captures the Avadhūta / Jīvanmukta ideal: inner omniscience cloaked in humble simplicity, free as the breeze.]
+
+[2.19] विदेहमुक्तिः — Merging Without Distinction Like Water into Water, Space into Space
+उपाधिविलयाद्विष्णौ निर्विशेषं विशेन्मुनिः ।
+जले जलं वियद्व्योम्नि तेजस्तेजसि वा यथा ॥ ५३ ॥
+@en: Upon the dissolution of the limiting adjuncts, the sage enters without any distinction into the All-Pervading Viṣṇu—like water merging into water, space into space, or light into light.
+[app.: Describes Videha-kaivalya with the triple Upaniṣadic fusion similes (Kaṭha 2.1.15 / Muṇḍaka 3.2.8).]
+
+[2.20] ब्रह्मलक्षणम् १ — Beyond Which There Is No Higher Gain, Bliss, or Knowledge
+यल्लाभान्नापरो लाभो यत्सुखान्नापरं सुखम् ।
+यज्ज्ञानान्नापरं ज्ञानं तद्ब्रह्मेत्यवधारयेत् ॥ ५४ ॥
+@en: That beyond whose attainment there is no higher attainment, beyond whose bliss there is no greater bliss, and beyond whose knowledge there is no higher knowledge—ascertain That to be Brahman!
+[app.: Begins a grand twelve-verse hymn to Parabrahman ('tad brahmety avadhārayet', vv. 54–65), echoing Bhagavad Gītā 6.22.]
+
+[2.21] ब्रह्मलक्षणम् २ — Seeing Which Nothing Remains to Be Seen, Becoming Which No Rebirth
+यद्दृष्ट्वा नापरं दृश्यं यद्भूत्वा न पुनर्भवः ।
+यज्ज्ञात्वा नापरं ज्ञेयं तद्ब्रह्मेत्यवधारयेत् ॥ ५५ ॥
+@en: Seeing Which there remains nothing else to be seen, becoming Which there is no rebirth, and knowing Which there remains nothing else to be known—ascertain That to be Brahman!
+[app.: Synthesizes Muṇḍaka 1.1.3 ('Kasmin nu bhagavo vijñāte sarvam idaṁ vijñātaṁ bhavati') and Chāndogya 8.15.1.]
+
+[2.22] ब्रह्मलक्षणम् ३ — Full Across, Above, and Below; Infinite, Eternal, One
+तिर्यगूर्ध्वमधः पूर्णं सच्चिदानन्दमद्वयम् ।
+अनन्तं नित्यमेकं यत्तद्ब्रह्मेत्यवधारयेत् ॥ ५६ ॥
+@en: That which is full across, above, and below, Existence-Consciousness-Bliss, non-dual, infinite, eternal, and One—ascertain That to be Brahman!
+[app.: Echoes Chāndogya 7.25.1 ('Sa evādhastāt sa upariṣṭāt...').]
+
+[2.23] ब्रह्मलक्षणम् ४ — Indicated by Vedānta Through Exclusion of What It Is Not
+अतद्व्यावृत्तिरूपेण वेदान्तैर्लक्ष्यतेऽद्वयम् ।
+अखण्डानन्दमेकं यत्तद्ब्रह्मेत्यवधारयेत् ॥ ५७ ॥
+@en: That Non-Dual, One, unbroken Bliss which is indicated indirectly by the Upaniṣads through the negation of everything other than It (atad-vyāvṛtti)—ascertain That to be Brahman!
+[app.: States the classical Vedāntic hermeneutic of Lakṣaṇā via Atad-vyāvṛtti (indicating Brahman by negating all finite predicates). Manuscript variant noted: 'lakṣyate'vyayam' (लक्ष्यतेऽव्ययम्).]
+
+[2.24] आनन्दलवाश्रितत्वम् — All Beings from Brahmā Down Experience Only Drops of That Bliss
+अखण्डानन्दरूपस्य तस्यानन्दलवाश्रिताः ।
+ब्रह्माद्यास्तारतम्येन भवन्त्यानन्दिनोऽखिलाः ॥ ५८ ॥
+@en: Depending upon a mere drop of the bliss of That unbroken-Bliss-natured Reality, all beings from Creator Brahmā downwards become blissful in graded degrees.
+[app.: Direct poetic rendering of Bṛhadāraṇyaka 4.3.32 ('Etasyaivānandasyānyāni bhūtāni mātrām upajīvanti') and the Taittirīya Ānanda-mīmāṁsā.]
+
+[2.25] क्षीरे सर्पिरिव ब्रह्म — Brahman Pervades Every Thing and Action Like Clarified Butter in Milk
+तद्युक्तमखिलं वस्तु व्यवहारस्तदन्वितः ।
+तस्मात्सर्वगतं ब्रह्म क्षीरे सर्पिरिवाखिले ॥ ५९ ॥
+@en: Every object is pervaded by That and every worldly transaction is infused with That; therefore Brahman pervades everything, just as butter-fat permeates all milk!
+[app.: Manuscript variant noted: 'vyavahāraś cid-anvitaḥ' (व्यवहारश्चिदन्वितः) for 'vyavahāras tad-anvitaḥ'. Echoes Śvetāśvatara 1.15 ('Kṣīre sarpir ivārpitaṁ').]
+
+[2.26] अण्वाद्यतीतत्वम् — Neither Minute Nor Gross, Neither Short Nor Long, Unborn and Imperishable
+अनण्वस्थूलमह्रस्वमदीर्घमजमव्ययम् ।
+अरूपगुणवर्णाख्यं तद्ब्रह्मेत्यवधारयेत् ॥ ६० ॥
+@en: Neither subtle-atomic nor gross, neither short nor long, unborn, imperishable, devoid of form, quality, color, or name—ascertain That to be Brahman!
+[app.: Direct condensation of Yājñavalkya's celebrated Akṣara teaching to Gārgī in Bṛhadāraṇyaka 3.8.8.]
+
+[2.27] तस्य भासा सर्वमिदं विभाति — By Whose Light Even the Sun Shines, Never Revealed by Objects
+यद्भासा भास्यतेऽर्कादि भास्यैर्यत्तु न भास्यते ।
+येन सर्वमिदं भाति तद्ब्रह्मेत्यवधारयेत् ॥ ६१ ॥
+@en: By Whose radiance the sun and stars are illumined, yet Which is never illumined by any illumined object, and by Whom all this cosmos shines—ascertain That to be Brahman!
+[app.: Direct poetic rendering of Kaṭha 2.2.15 / Muṇḍaka 2.2.10.]
+
+[2.28] प्रतप्तायःपिण्डदृष्टान्तः — Brahman Shines Through Everything Like a Red-Hot Iron Ball
+स्वयमन्तर्बहिर्व्याप्य भासयन्नखिलं जगत् ।
+ब्रह्म प्रकाशते वह्निप्रतप्तायसपिण्डवत् ॥ ६२ ॥
+@en: Itself pervading within and without and illuminating the entire universe, Brahman shines forth—like fire permeating a red-hot iron ball.
+[app.: Vivid non-dual image: just as the glowing iron sphere reveals fire everywhere inside and out, the cosmos everywhere manifests Brahman.]
+
+[2.29] जगतो मिथ्यात्वम् — Distinct from the World, Nothing Exists Beside It; Else It Is a Mirage
+जगद्विलक्षणं ब्रह्म ब्रह्मणोऽन्यन्न किंचन ।
+ब्रह्मान्यद्भाति चेन्मिथ्या यथा मरुमरीचिका ॥ ६३ ॥
+@en: Brahman is completely distinct from the mutable world, yet nothing whatsoever exists apart from Brahman; if anything appears as other than Brahman, it is illusory like a desert mirage.
+[app.: Simultaneously guards transcendence ('jagad-vilakṣaṇam') and non-duality ('brahmaṇo'nyan na kiñcana').]
+
+[2.30] दृष्टश्रुतसर्वस्य ब्रह्मत्वम् — All That Is Seen or Heard Is Nothing Other Than Sat-Cit-Ānanda Brahman
+दृश्यते श्रूयते यद्यद्ब्रह्मणोऽन्यन्न तद्भवेत् ।
+तत्त्वज्ञानाच्च तद्ब्रह्म सच्चिदानन्दमद्वयम् ॥ ६४ ॥
+@en: Whatsoever is seen or heard cannot be anything other than Brahman; upon realization of Truth, that itself is revealed as non-dual Sat-Cit-Ānanda Brahman.
+[app.: Concludes the twelve-verse Brahma-svarūpa exposition (vv. 54–64).]
+
+[2.31] ज्ञानचक्षुर्निरीक्षणम् — Only the Eye of Wisdom Sees the Omnipresent Self, Not the Blind Eye of Ignorance
+सर्वगं सच्चिदात्मानं ज्ञानचक्षुर्निरीक्षते ।
+अज्ञानचक्षुर्नेक्षेत भास्वन्तं भानुमन्धवत् ॥ ६५ ॥
+@en: The eye of Wisdom beholds the all-pervading Sat-Cit-Ātman; the eye of ignorance cannot behold It, just as a blind man cannot see the blazing sun!
+[app.: Explains why Self-luminous Brahman remains unseen by the undiscerning despite being ever present.]
+
+[2.32] स्वर्णदृष्टान्तः — Heated in the Fire of Knowledge, the Soul Shines Like Pure Gold
+श्रवणादिभिरुद्दीप्तज्ञानाग्निपरितापितः ।
+जीवः सर्वमलान्मुक्तः स्वर्णवद्द्योतते स्वयम् ॥ ६६ ॥
+@en: Refined in the fire of Knowledge kindled by Śravaṇa, Manana, and Nididhyāsana, the soul—freed from all impurities—shines of itself like pure burnished gold!
+[app.: Employs the goldsmith's crucible analogy: Śravaṇādi is the bellows kindling the Jñānāgni that burns away dross.]
+
+[2.33] हृदाकाशबोधभानुः — The Sun of Knowledge Rising in the Sky of the Heart Dispels Darkness
+हृदाकाशोदितो ह्यात्मा बोधभानुस्तमोऽपहृत् ।
+सर्वव्यापी सर्वधारी भाति भासयतेऽखिलम् ॥ ६७ ॥
+@en: Arisen in the sky of the heart, the Self—the Sun of Awareness and destroyer of darkness, all-pervading and supporter of all—shines forever and illumines the entire universe!
+[app.: Sets up the majestic final Upajāti benediction of v. 68.]
+
+[2.34] स्वात्मतीर्थभजनफलम् — Pilgrimage to the Inner Shrine of the Self Grants Immortality
+दिग्देशकालाद्यनपेक्ष्य सर्वगं
+शीतादिहृन्नित्यसुखं निरञ्जनम् ।
+यः स्वात्मतीर्थं भजते विनिष्क्रियः
+स सर्ववित्सर्वगतोऽमृतो भवेत् ॥ ६८ ॥
+
+॥ इति शङ्कराचार्यविरचित आत्मबोधः समाप्तः ॥
+@en: Without depending upon direction, place, or time, whosoever—free from outward striving—resorts to that ever-present sacred pilgrimage-ford of his own Self (Svātma-tīrtha), which is all-pervading, removes all heat and cold of dualities, is eternal Bliss and stainless, becomes all-knowing, all-pervading, and immortal!  [Colophon: Thus concludes the Ātmabodhaḥ composed by Śaṅkarācārya.]
+[app.: A breathtaking concluding verse (in classical 11/12-syllable Indravajrā/Vaṁśastha metre) comparing external river-pilgrimages—which depend on season, direction, and cold water—with the supreme inner shrine of Ātman ('Svātma-tīrtha'), always accessible right here and now.]
+
+इति द्वितीयः विभागः — निदिध्यासनं जीवन्मुक्तिः स्वात्मतीर्थोपसंहारश्च (३५–६८) समाप्तम् ॥ 2 ॥

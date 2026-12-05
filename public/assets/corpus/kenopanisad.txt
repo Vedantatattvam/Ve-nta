@@ -1,0 +1,201 @@
+# Kenopaniṣad
+# Title: Kenopaniṣad / Talavakāropaniṣad (केनोपनिषद्)
+# Author: Sāmaveda (Jaiminīya / Talavakāra Śākhā)
+# Date: Vedic Antiquity (Śruti Fountainhead)
+# Tradition: Vedic Śruti Root (All-Vedānta Fountainhead)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:kenopanisad)
+
+=== CHAPTER 1: First Khaṇḍa: The Inward Controller & 'Not This Which People Worship' ===
+## प्रथमः खण्डः — केनेषितम् एवं नेदं यदिदमुपासते
+
+[1] The Foundational Inquiry into the Impeller of Consciousness
+केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः । केनेषितां वाचमिमां वदन्ति चक्षुःश्रोत्रं क उ देवो युनक्ति ॥ १ ॥
+@en: By whom willed and directed does the mind alight upon its objects? By whom commanded does the primary Life-Breath (Prāṇa) go forth on its course? By whose will do people utter this speech? And what luminous Power (Deva) directs the eye and the ear?
+[app.: Śāṅkara Padabhāṣya 1.1: Citing Kaṭha 1.2.9, Chāndogya 6.14.2 & 4.9.3, and Bhagavad Gītā 4.34, Śaṅkara explains that a qualified seeker seeking the fearless, immutable Self approaches a Guru established in Brahman. He analyzes the grammar of 'iṣitam' (from √iṣ 'to wish,' Vedic iṭ-augment) and 'preṣitam' (commanded): the two qualifiers reflect the seeker's doubt whether the mind/senses are propelled by the body-mind aggregate or by an independent Consciousness distinct from it. Proving the mind is not autonomous—since people think painful and harmful thoughts against their own will—he justifies the disciple's inquiry into the luminous Director ('deva') of Prāṇa, speech, eye, and ear.]
+
+[1] The Ear of the Ear and Mind of the Mind
+श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः । चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥
+@en: It is the Ear of the ear, the Mind of the mind, the Speech of speech, the Life of life, and the Eye of the eye. Renouncing identification with these instruments, the wise, departing from this world, become immortal.
+[app.: Śāṅkara Padabhāṣya 1.2: Why does the Guru reply with 'Ear of the ear' instead of describing a separate agent like a mower wielding a sickle? Because the Self has no separate physical action of Its own; like a house existing for an uncombined inhabitant, the combined senses prove an uncombined Conscious Witness whose mere presence enables them to reveal objects (citing Bṛhadāraṇyaka 4.3.6, Muṇḍaka 2.2.10, Gītā 15.12 & 13.33, Kaṭha 2.2.13). Grammatically, Śaṅkara explains the accusative 'vācam' shifts to nominative 'vāk' to match the majority nominatives ('sa u prāṇasya prāṇaḥ'), supplies 'jñātvā' (having known Brahman as one's Self), and defines 'atimucya' as relinquishing self-identification with the senses and desires to attain immortality.]
+
+[1] Beyond the Reach of Senses, Speech, and Mind
+न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः । न विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ ३ ॥
+@en: There the eye cannot go, nor speech, nor the mind. We know It not, nor do we discern how one could teach It.
+[app.: Śāṅkara Padabhāṣya 1.3: Just as fire, though burning and illuminating other things, neither burns nor illuminates itself, so eye, speech, and mind cannot reach Brahman because Brahman is their very Self. What falls within sensory range can be taught via genus (jāti), quality (guṇa), action (kriyā), or relation, whereas Brahman possesses no such attributes—showing why extraordinary care is needed both in teaching and in grasping the meaning.]
+
+[1] Distinct from the Known and Above the Unknown
+अन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ४ ॥
+@en: That is indeed distinct from the known, and moreover, It is above the unknown. Thus have we heard from the ancient masters who clearly explained It to us.
+[app.: Śāṅkara Padabhāṣya 1.4: While direct perception and inference cannot teach Brahman, Āgama (tradition of scripture and Guru) can: 'vidita' covers the entire manifested universe (vyākṛta), which is finite and sorrow-laden (to be rejected, heya), while 'avidita' is the unmanifest seed-ignorance (avyākṛta/avidyā) sought as a cause (upādeya). By placing Brahman beyond both 'to-be-rejected' and 'to-be-acquired,' the Śruti proves Brahman is none other than one's own Self—which alone can be neither known nor unknown, and is attainable solely through an unbroken lineage of preceptors.]
+
+[1] That Which Cannot Be Expressed by Speech
+यद्वाचानभ्युदितं येन वागभ्युद्यते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५ ॥
+@en: That which cannot be expressed by speech, but by which speech is expressed—know That alone to be Brahman, and not this which people worship here as an object.
+[app.: Śāṅkara Padabhāṣya 1.5: Removing the hearer's doubt—how the transmigrating individual could be Brahman rather than a separate deity like Viṣṇu, Īśvara, Indra, or Prāṇa—Śaṅkara details the physiology and linguistics of speech (fire-element in the eight vocal organs manifesting phonemes) and contrasts it with the eternal inner Speech ('vaktṛ-vaktiḥ,' Bṛhadāraṇyaka 4.3.26). 'Tad eva brahma' excludes all limiting adjuncts of agency or rulership so the aspirant knows the attributeless Self alone as Brahman.]
+
+[1] That Which Cannot Be Thought by the Mind
+यन्मनसा न मनुते येनाहुर्मनो मतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥
+@en: That which one cannot comprehend through the mind, but by which, they say, the mind itself is cognized—know That alone to be Brahman, and not this which people worship here.
+[app.: Śāṅkara Padabhāṣya 1.6: Taking 'manas' to include both intellect and mind (citing Bṛhadāraṇyaka 1.5.3 on desire, resolve, doubt, faith, etc.), Śaṅkara explains that because Brahman is the innermost Witness illuminating the mind, the internal organ cannot turn back to objectify its own Illuminator.]
+
+[1] That Which Cannot Be Seen by the Eye
+यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥
+@en: That which one cannot see with the eye, but by which the eyes are able to see—know That alone to be Brahman, and not this which people worship here.
+[app.: Śāṅkara Padabhāṣya 1.7: The plural 'cakṣūṁṣi' (eyes) denotes the diverse ocular modifications differentiated by mental modifications (antaḥkaraṇa-vṛtti), all of which are pervaded and illumined by the light of Self-consciousness.]
+
+[1] That Which Cannot Be Heard by the Ear
+यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८ ॥
+@en: That which one cannot hear with the ear, but by which this ear is rendered hearing—know That alone to be Brahman, and not this which people worship here.
+[app.: Śāṅkara Padabhāṣya 1.8: The ear—a product of space (ākāśa) presided over by the deities of the quarters and conjoined with mental modifications—cannot objectify that Consciousness by which auditory experience itself is known.]
+
+[1] That Which Cannot Be Breathed by Life-Breath
+यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥
+@en: That which one cannot breathe with the vital breath, but by which the vital breath is directed forward—know That alone to be Brahman, and not this which people worship here.
+[app.: Śāṅkara Padabhāṣya 1.9: Here 'prāṇena' refers to the earthy olfactory organ seated within the nostrils accompanied by mental and vital modifications: it cannot smell Consciousness as an odor, whereas it is directed toward its objects only when illumined by Self-consciousness. Concludes Khaṇḍa 1 Padabhāṣya.]
+
+इति प्रथमः खण्डः — केनेषितम् एवं नेदं यदिदमुपासते समाप्तम् ॥ 1 ॥
+
+=== CHAPTER 2: Second Khaṇḍa: The Epistemological Paradox & Pratibodha ===
+## द्वितीयः खण्डः — प्रतिबोधविदितम् एवं विज्ञानाविज्ञानमीमांसा
+
+[2] The Fallacy of Superficial Knowledge
+यदि मन्यसे सु वेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपं यदस्य त्वं यदस्य देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥ १ ॥
+@en: The Master says: 'If you think, "I know Brahman well," then surely you know but very little of Its true nature—whether manifest in yourself or among the gods. Therefore, Brahman is still to be investigated by you.' The disciple, after deep contemplation, replies: 'I think It is now comprehended!'
+[app.: Śāṅkara Padabhāṣya 2.1: Lest the disciple mistakenly think 'I know Brahman well as an object,' the teacher shakes his understanding: the Knower cannot be known as an object by the Knower (citing Bṛhadāraṇyaka 3.8.11), and even from the same teacher, listeners differ—Virocana mistook the body for Ātman while Indra realized Truth only after four rounds of purification. Though scripture defines Brahman as Consciousness (vijñānam, prajñānam), even those terms indicate Brahman via adjuncts (upādhis) rather than as an objectifiable property; both individual (adhyātma) and cosmic/divine (adhidaiva) forms are limited and therefore 'little' (dabhram). Sitting in solitude with concentrated mind, the disciple ponders scripture, confirms by reason, attains direct Self-realization, and returns to declare: 'I think Brahman is known now.']
+
+[2] The Subtle Paradox of Non-Dual Comprehension
+नाहं मन्ये सुवेदेति नो न वेदेति वेद च । यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥
+@en: The disciple declares: 'I do not think I know It well; nor do I think I know It not, for I know It! He among us who understands this statement, understands It—namely: "I do not know that I know It not, yet I know It."'
+[app.: Śāṅkara Padabhāṣya 2.2: Tested by the teacher as to whether his statement 'I do not know it well, nor do I not know it, and I know it' involves contradiction, doubt, or error, the disciple stands completely unshaken by the strength of traditional scripture (1.4), reasoning, and direct experience—and 'roars' his unshakable conviction before his fellow-students, re-expressing 'distinct from the known and above the unknown' in a way that harmonizes with the Guru's mind and foils superficial misunderstandings.]
+
+[2] Unknown to Those Who Know, Known to Those Who Know Not
+यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३ ॥
+@en: To whomsoever It is unthought (not an object of thought), to him It is known; he to whom It is a thought (an objectified concept), knows It not. It is uncomprehended by those who think they know It, and truly known by those who know they cannot objectify It.
+[app.: Śāṅkara Padabhāṣya 2.3: Stepping back from the Guru-disciple dialogue, the Śruti itself sums up its conclusion: 'It is unthought by those who truly know, and thought-objectified by those who do not know.' Śaṅkara specifies that the latter refers not to utter dullards, but to misdirected seekers who mistake the senses, mind, or intellect for the Self—because those adjuncts are known objects, they fall into the error of thinking they 'know Brahman' as an object.]
+
+[2] Pratibodha-viditam: Realized in Every Pulse of Consciousness
+प्रतिबोधविदितं मतममृतत्वं हि विन्दते । आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४ ॥
+@en: When Brahman is realized in and through every state of consciousness (Pratibodha-viditam), one indeed attains immortality. Through the Self one attains spiritual strength (vīrya), and through divine knowledge one attains the deathless state (amṛtam).
+[app.: Śāṅkara Padabhāṣya 2.4: Śaṅkara's classic philosophical exegesis of Pratibodha-viditam: 'bodha' means mental cognitions, and the Self is realized as the uniform, eternal Witness-Consciousness shining behind every single cognition, like space in pots, mountains, and caves. He refutes (1) the view that the Self is a substance merely possessing transient acts of knowing (which makes It mutable, compound, and impure), (2) the Kaṇāda/Nyāya-Vaiśeṣika theory of knowledge inhering via ātman-manas conjunction (which contradicts Śrutis like 'vijñānam ānandam,' undermines memory sequence, and violates the rule that qualityless reality cannot conjoin with unlike entities), and (3) Buddhist svasaṁvedyatā (which entails momentariness and non-selfhood). Unlike wealth, allies, mantras, medicines, or yoga, the strength (vīrya) gained through the Self alone conquers death, culminating in natural immortality.]
+
+[2] The Urgency of Realization: Truth in This Life
+इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः । भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥
+@en: If one has known It here in this very life, then there is true fulfillment; if one has not known It here, immense is the loss! Discerning the Self in each and every being, the wise, departing from this world, attain immortality.
+[app.: Śāṅkara Padabhāṣya 2.5: Contrasting the misery of rebirth among gods, humans, animals, and ghosts due to ignorance with the supreme worth of human capability, Śaṅkara explains that knowing the Self here and now brings imperishable reality and purpose to human birth, whereas failing to do so brings the endless loss of unbroken birth, aging, and death. Realizing the one Brahman-Self in all moving and unmoving beings and turning away from the 'I-and-mine' world of avidyā, the wise become Brahman itself (citing Muṇḍaka 3.2.9). Concludes Khaṇḍa 2 Padabhāṣya.]
+
+इति द्वितीयः खण्डः — प्रतिबोधविदितम् एवं विज्ञानाविज्ञानमीमांसा समाप्तम् ॥ 2 ॥
+
+=== CHAPTER 3: Third Khaṇḍa: The Allegory of the Yakṣa & the Devas' Hubris ===
+## तृतीयः खण्डः — यक्षोपाख्यानम् (अग्नि-वायु-इन्द्र-गर्वभङ्गः)
+
+[3] The Victory of Brahman and the Gods' Vanity
+ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ॥ १ ॥
+@en: Brahman, indeed, achieved a victory for the gods. Yet in that victory of Brahman, the gods grew vain and exalted themselves, boasting: 'Ours alone is this victory! Ours alone is this glory!'
+[app.: Śāṅkara Padabhāṣya 3.1: Śaṅkara gives five purposes for the Yakṣa narrative: (1) to dispel the dull-witted delusion that Brahman, being unobjectified (2.3), is nonexistent like a hare's horn; (2) to extol Brahmavidyā, by which Agni, Vāyu, and Indra attained supremacy; (3) to show how hard Brahman is to know even for brilliant gods; (4) to introduce the upāsana-injunction of Khaṇḍa 4; and (5) to expose the falsity of personal pride in agency and enjoyment devoid of Brahmavidyā. Brahman defeated the Asuras—breakers of divine order—to preserve cosmic stability, yet the gods falsely ascribed the triumph to their own limited selves.]
+
+[3] The Appearance of the Mysterious Yakṣa
+तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति ॥ २ ॥
+@en: Brahman knew their vanity, and appeared before them in a wondrous, awe-inspiring form (Yakṣa). But they did not discern who this venerable Yakṣa was.
+[app.: Śāṅkara Padabhāṣya 3.2: Knowing all things as the inner impeller of every faculty, Brahman perceived the gods' false pride. Out of sheer compassion—lest they fall into ruin like the Asuras—It manifested before their senses in an astonishing, awe-inspiring form fashioned by Its own Yoga-Māyā; yet the gods failed to recognize this adorable Great Being (Yakṣa).]
+
+[3] Deputing Agni to Investigate the Yakṣa
+तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि किमेतद्यक्षमिति तथेति ॥ ३ ॥
+@en: They said to Agni: 'O Jātavedas (All-Knowing Fire)! Find out what this mysterious Yakṣa is.' He agreed, saying: 'So be it.'
+[app.: Śāṅkara Padabhāṣya 3.3: Struck with inward awe and eager to discover the truth, the gods deputize Agni—their foremost champion and almost omniscient ('Jātavedas')—as the most radiant among them to ascertain what the Yakṣa is.]
+
+[3] Agni's Self-Assertion before the Yakṣa
+तदभ्यद्रवत्तमभ्यवदत् कोऽसीत्यग्निर्वा अहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति ॥ ४ ॥
+@en: Agni hastened towards It. The Yakṣa asked him: 'Who are you?' He replied proudly: 'I am verily Agni; indeed, I am the famous Jātavedas!'
+[app.: Śāṅkara Padabhāṣya 3.4: Approaching with the intention to question, Agni is overwhelmed and falls silent before the Yakṣa's majesty. Prompted by Brahman's question 'Who are you?', Agni boasts of himself through his two celebrated names, 'Agni' and 'Jātavedas.']
+
+[3] Agni's Boast of Universal Combustion
+तस्मिंस्त्वयि किं वीर्यमित्यपीदं सर्वं दहेयं यदिदं पृथिव्यामिति ॥ ५ ॥
+@en: The Yakṣa asked: 'What power is there in you who possess such a name?' Agni boasted: 'I can burn to ashes everything whatsoever that exists on this earth!'
+[app.: Śāṅkara Padabhāṣya 3.5: Asked what power backs such renowned titles, Agni declares he can reduce all moving and unmoving things on earth to ashes—'on earth' being illustrative, since fire burns things in the intermediate space as well.]
+
+[3] The Ordeal of the Blade of Grass: Agni's Defeat
+तस्मै तृणं निदधावेतद्दहेति तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ ६ ॥
+@en: The Yakṣa placed a mere blade of grass before him, saying: 'Burn this!' Agni rushed at it with all his blazing speed, yet could not burn it! He retreated from there in humiliation, telling the gods: 'I could not discover who this Yakṣa is.'
+[app.: Śāṅkara Padabhāṣya 3.6: Placing a single blade of grass before the boastful Agni—implicitly challenging his claim to universal combustion—Brahman reduces his blazing rush to utter failure. Put to shame with his vow shattered, Agni silently retreats to the gods and confesses his inability to fathom the Yakṣa.]
+
+[3] Deputing Vāyu to Inquire into the Yakṣa
+अथ वायुमब्रुवन् वायवेतद्विजानीहि किमेतद्यक्षमिति तथेति ॥ ७ ॥
+@en: Then they said to Vāyu: 'O Vāyu! Ascertain what this Yakṣa is.' He agreed, saying: 'So be it.'
+[app.: Śāṅkara Padabhāṣya 3.7: Next the gods depute Vāyu, whose mission mirrors that of Agni.]
+
+[3] Vāyu's Self-Assertion before the Yakṣa
+तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा अहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति ॥ ८ ॥
+@en: Vāyu rushed towards It. The Yakṣa asked him: 'Who are you?' He replied boldly: 'I am verily Vāyu; indeed, I am the great Mātariśvan who moves through cosmic space!'
+[app.: Śāṅkara Padabhāṣya 3.8: Śaṅkara derives 'Vāyu' from blowing/moving/informing (√vā / √gam / √gandh) and 'Mātariśvan' from moving/swelling within the mother-expanse of mid-space (antarikṣa).]
+
+[3] Vāyu's Boast of Cosmic Velocity and Seizure
+तस्मिंस्त्वयि किं वीर्यमित्यपीदं सर्वमाददीय यदिदं पृथिव्यामिति ॥ ९ ॥
+@en: The Yakṣa asked: 'What power is there in you who possess such a name?' Vāyu declared: 'I can sweep away and lift up everything whatsoever that exists on this earth!'
+[app.: Śāṅkara Padabhāṣya 3.9: Glossing 'ādadīya' as 'I could seize/carry off,' parallel to Agni's boast.]
+
+[3] The Ordeal of the Blade of Grass: Vāyu's Defeat
+तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥
+@en: The Yakṣa placed that same blade of grass before him, saying: 'Lift this up!' Vāyu stormed upon it with all his furious tempestuous force, yet could not budge it an inch! He retreated in bewilderment, reporting: 'I could not discover what this Yakṣa is.'
+[app.: Śāṅkara Padabhāṣya 3.10: The rest of the episode follows identically with Agni's trial—Vāyu fails to move the single blade of grass and returns humbled.]
+
+[3] Indra's Approach and the Disappearance of the Yakṣa
+अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति तदभ्यद्रवत्तस्मात्तिरोदधे ॥ ११ ॥
+@en: Then they said to Indra: 'O Maghavan (Lord of Divine Splendor)! Discover for us what this Yakṣa is.' Saying 'So be it,' Indra hastened towards It; but before him, the Yakṣa vanished from sight!
+[app.: Śāṅkara Padabhāṣya 3.11: Indra ('Parameśvara' among gods, called Maghavan for his mighty strength) approaches; because his supreme pride of divine sovereignty had to be completely shattered, Brahman did not even grant him a conversation, vanishing instantly.]
+
+[3] The Descent of Umā Haimavatī: The Revealer of Wisdom
+स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहु शोभमानामुमां हैमवतीं तां होवाच किमेतद्यक्षमिति ॥ १२ ॥
+@en: In that very expanse of space where the Yakṣa had stood, Indra encountered a Woman of dazzling, supreme beauty—Umā, daughter of the snowy Himālayas (Haimavatī). To Her he spoke: 'What was this wondrous Yakṣa?'
+[app.: Śāṅkara Padabhāṣya 3.12: Unlike Agni and Vāyu, Indra does not turn back in defeat, but stands rooted in contemplation in that very sky. Recognizing his devotion (bhakti) to the Yakṣa, Vidyā (Self-knowledge) appears in feminine form as Umā—most resplendent of all radiant things, or adorned as if with gold ('haimavatī'), or Umā daughter of Himavat who ever abides with the omniscient Lord and therefore knows Him. Concludes Khaṇḍa 3 Padabhāṣya.]
+
+इति तृतीयः खण्डः — यक्षोपाख्यानम् (अग्नि-वायु-इन्द्र-गर्वभङ्गः) समाप्तम् ॥ 3 ॥
+
+=== CHAPTER 4: Fourth Khaṇḍa: The Revelation, Cosmic Similes, & the Foundations of Upaniṣad ===
+## चतुर्थः खण्डः — ब्रह्मोपदेशः, विद्युदादेशः, तद्वनोपासना एवं प्रतिष्ठा
+
+[4] Umā's Revelation of Brahman
+ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥ १ ॥
+@en: She replied: 'It was Brahman! It was indeed through the victory of Brahman that you have attained this glory!' From that revelation alone did Indra realize: 'It was Brahman!'
+[app.: Śāṅkara Padabhāṣya 4.1: Umā reveals that the Lord alone vanquished the Asuras while the gods were merely instruments, exposing their boast as false conceit. The emphatic 'tato haiva' shows Indra came to know Brahman solely through Umā's instruction, not independently.]
+
+[4] The Pre-eminence of Agni, Vāyu, and Indra
+तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २ ॥
+@en: Therefore, these gods—Agni, Vāyu, and Indra—excel, as it were, all other gods, for they touched It closest (conversed with and approached It), and they were the first to know It as Brahman.
+[app.: Śāṅkara Padabhāṣya 4.2: Through direct conversation and vision of Brahman, Agni, Vāyu, and Indra came 'closest' (nediṣṭham = dearest/nearest) and first knew It, thereby surpassing all other deities in power and eminence (explaining the singular 'prathamaḥ vidāñcakāra' as Vedic usage for plural).]
+
+[4] The Supreme Pre-eminence of Indra
+तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३ ॥
+@en: Therefore indeed did Indra excel even other gods, for he approached nearest to It, and he was the first to understand directly: 'It is Brahman!'
+[app.: Śāṅkara Padabhāṣya 4.3: Since even Agni and Vāyu learned that the Yakṣa was Brahman from Indra—who first heard it directly from Umā—Indra stands pre-eminent above all gods.]
+
+[4] The Cosmic Analogy: The Flash of Lightning
+तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीन्न्यमीमिषदा३ इत्यधिदैवतम् ॥ ४ ॥
+@en: Now, this is the instruction concerning Brahman through a cosmic analogy (Adhidaivata): It is like the sudden, blinding flash of lightning, or like the twinkling of an eye—such is Its instantaneous cosmic revelation!
+[app.: Śāṅkara Padabhāṣya 4.4: 'Ādeśa' means analogical teaching of the incomparable Brahman. Śaṅkara offers two grammatical constructions for 'vidyuto vyadyutad ā3': either 'like the flash of lightning' (citing Bṛhadāraṇyaka 2.3.6), since Brahman manifested momentarily to the gods and vanished, or supplying 'tejaḥ' ('like the lightning's splendor flashing once'). The second simile ('in nyamīmiṣad ā3') compares it to the blinking of the eye—rapid appearance and disappearance toward objects—constituting the Adhidaivata analogy.]
+
+[4] The Psychological Analogy: The Inward Flash of Mind
+अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णं सङ्कल्पः ॥ ५ ॥
+@en: Next, the instruction concerning Brahman within the individual self (Adhyātma): It is that which the mind seems to approach, and by which the mind repeatedly remembers and conceptualizes It through meditative intent.
+[app.: Śāṅkara Padabhāṣya 4.5: In the Adhyātma analogy, the mind 'as it were' approaches and remembers Brahman through repeated meditative resolve (saṅkalpa), because Brahman—though unobjectifiable—appears manifested simultaneously with mental cognitions due to the mind's limiting adjunct. These swift cosmic and subtle psychological similes enable slower minds to grasp Brahman, which cannot easily be apprehended wholly without adjuncts.]
+
+[4] Tadvanam: The Supreme Beloved Adored by All Beings
+तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनं सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥
+@en: That Brahman is indeed known by the sacred name 'Tadvanam' (The All-Adorable, the Supreme Beloved of all). As 'Tadvanam' should It be meditated upon. He who realizes It thus—unto him all living beings yearn in deep love and reverence!
+[app.: Śāṅkara Padabhāṣya 4.6: 'Tad-vanam' means 'the Adorable One (vananīyam/sambhajanīyam) of That (the entire aggregate of living beings),' because Brahman is their very innermost Self. Meditating upon Brahman with this qualifying attribute yields the fruit that all beings cherish and seek the meditator just as they seek Brahman.]
+
+[4] The Imparting of Brahmavidyā
+उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥ ७ ॥
+@en: The student said: 'Revered Sir, please teach me the sacred secret of the Upaniṣad!' The Guru replied: 'The Upaniṣad has already been declared to you! Verily, we have just declared to you the supreme Upaniṣad of Brahman!'
+[app.: Śāṅkara Padabhāṣya 4.7: Śaṅkara resolves why the disciple asks for the Upaniṣad after it has already been taught: he asks whether the Upaniṣad requires any auxiliary ritual/discipline as a co-operator (sahakāri) or is wholly independent (like Pippalāda's 'nātaḥ param asti'). Rejecting any Mīmāṁsaka attempt (on the analogy of Sūktavāka mantras) to split tapas/dama/karma/Vedas into direct auxiliaries of Brahmavidyā, Śaṅkara emphasizes that Self-knowledge abolishes all distinctions of action, agent, and fruit—hence the Upaniṣad already imparted needs nothing else for immortality, while tapas etc. serve only as preparatory means.]
+
+[4] The Pillars of Upaniṣad: Tapas, Dama, Karma, and Satya
+तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ८ ॥
+@en: Of this sacred wisdom, Tapas (inner austerity and focus), Dama (self-restraint of senses), and Karma (dedicated unselfish action) are the firm foundation (feet); the Vedas and their auxiliary limbs are its limbs; and Satya (Truthfulness) is its sacred abode.
+[app.: Śāṅkara Padabhāṣya 4.8: Tapas (concentration of body, senses, and mind), Dama (tranquility), and Karma (ritual/duty) purify the mind across this or previous lives (citing Śvetāśvatara 6.23, Mahābhārata Mokṣadharma, and Gītā 13.7 on humility etc.), serving as the 'feet' on which Brahmavidyā stands. The four Vedas (with the six Vedāṅgas, or viewed figuratively as the remaining limbs like the head) support it, while Satya—straightforwardness without deceit in thought, word, and deed—is highlighted separately as its supreme abode (āyatana), surpassing a thousand Aśvamedha sacrifices.]
+
+[4] Final Benediction: Conquering Sin and Abiding in Immortality
+यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९ ॥
+@en: He indeed who realizes this sacred Upaniṣad thus, shaking off all evil and ignorance, is established eternally in the infinite, supreme, transcendent Realm of Light and Bliss—yes, he is established forever!
+[app.: Śāṅkara Padabhāṣya 4.9: Concluding the Padabhāṣya, Śaṅkara glosses 'pāpmānam' as the seed of saṁsāra consisting of avidyā, desire, and karma, and explains that 'anante svarge loke jyeye' cannot mean a transient heaven (triviṣṭapa) even figuratively—it signifies abiding irreversibly in one's own boundless, blissful, supreme Self (Brahman). Closes with the colophon completing Śaṅkara's Kenopaniṣad-Padabhāṣya.]
+
+इति चतुर्थः खण्डः — ब्रह्मोपदेशः, विद्युदादेशः, तद्वनोपासना एवं प्रतिष्ठा समाप्तम् ॥ 4 ॥
