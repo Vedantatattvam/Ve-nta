@@ -22,6 +22,7 @@ import { GlossaryDrawer } from "./components/GlossaryDrawer";
 import SideNavDrawer from "./components/SideNavDrawer";
 import SimpleTextReader from "./components/SimpleTextReader";
 import FooterSocialShare from "./components/FooterSocialShare";
+import { OfflineIndicator } from "./components/OfflineIndicator";
 import { useBharatiyaLipi } from "./context/BharatiyaLipiContext";
 import {
   AppNavState,
@@ -454,6 +455,7 @@ export default function App() {
           }}
         />
         <ProfileRegistrationModal />
+        <OfflineIndicator />
       </>
     );
   }
@@ -779,6 +781,7 @@ export default function App() {
         {/* Global Proofreading Submission & Registration Modals */}
         <ProofreadModal onViewHistory={() => handleNavigateToTab("proofread")} />
         <ProfileRegistrationModal />
+        <OfflineIndicator />
 
         {/* Academic Footer (Hidden in Focused Reading Mode) */}
         {!isMappingFocusActive && (

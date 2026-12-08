@@ -6,6 +6,7 @@ import {
   loadAllNyayaPrasthanaSutras,
 } from "../utils/nyayaPrasthanaLoader";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
 import {
   BookOpen,
   ChevronLeft,
@@ -512,6 +513,18 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                 "{activeSutra.englishTranslation}"
               </p>
             </div>
+
+            {/* Interlinear Word-by-Word Sūtra Gloss (प्रतिपदार्थः) */}
+            <VerseWordByWordBlock
+              textId="brahmasutra-nyaya"
+              verseId={activeSutra.id || activeSutra.sutraNumber}
+              mulaSanskrit={activeSutra.mulaSanskrit}
+              existingPadaccheda={activeSutra.padaccheda}
+              referenceEnglish={activeSutra.englishTranslation}
+              contextTitle="Brahma-Sūtra (Nyāya Prasthāna)"
+              verseNumber={activeSutra.sutraNumber}
+              renderScript={(s) => transliterate(s)}
+            />
 
             {/* Multi-Bhāṣya and Associated Ṭīkā Commentary Section (Rendered directly below the verse) */}
             <div className="pt-2 border-t border-[#bf953f]/25 space-y-2">

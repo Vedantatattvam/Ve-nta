@@ -508,4 +508,46 @@ h1, h2, h3, h4, h5, h6, .font-serif, .font-title {
   opacity: 8%;
 }
 
+/* =====================================================================
+   Standardized Typography for All 22 Scheduled Languages of India + RTL
+   (Existing Bengali Tiro Bangla rules above are preserved untouched.)
+   ===================================================================== */
+.ml-translated-text {
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  letter-spacing: 0 !important;
+  overflow-wrap: break-word;
+}
+
+.ml-translated-text[dir="rtl"] {
+  text-align: right;
+  unicode-bidi: isolate;
+}
+
+.ml-translated-text[lang="ur"] {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  line-height: 2.35;
+}
+
+.ml-translated-text[lang="ks-Arab"],
+.ml-translated-text[lang="sd-Arab"] {
+  font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  line-height: 2.1;
+}
+
+.ml-translated-text[lang="bn"],
+.ml-translated-text[lang="as"],
+.ml-translated-text[lang="mni-Beng"] {
+  font-family: 'Tiro Bangla', 'Noto Serif Bengali', serif;
+}
+
+.ml-translated-text[lang="mni-Mtei"] {
+  font-family: 'Noto Sans Meetei Mayek', sans-serif;
+}
+
+.ml-translated-text[lang="sat-Olck"] {
+  font-family: 'Noto Sans Ol Chiki', sans-serif;
+}
+
+
 

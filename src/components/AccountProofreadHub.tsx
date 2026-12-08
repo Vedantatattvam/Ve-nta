@@ -1,5 +1,8 @@
 import React, { useState, useMemo } from "react";
-import { useAuthProofread } from "../context/AuthProofreadContext";
+import {
+  useAuthProofread,
+  CorrectionRecord,
+} from "../context/AuthProofreadContext";
 import {
   PROOFREAD_FIELD_LABELS,
   ProofreadSubmissionRecord,
@@ -7,6 +10,7 @@ import {
   buildUsersCsv,
 } from "../utils/driveSync";
 import { buildCatalogInventoryCsv } from "../utils/catalogInventory";
+import { AiProvenanceBadge } from "./AiProvenanceBadge";
 import GoogleSignInButton from "./GoogleSignInButton";
 import {
   History,
@@ -56,6 +60,78 @@ function formatTs(ts: any): string {
   }
 }
 
+const LAYER_DISPLAY_LABELS: Record<string, string> = {
+  ...PROOFREAD_FIELD_LABELS,
+  translation: "Translation",
+  sarala: "Simple Sanskrit (सरलसंस्कृतम्)",
+  word_by_word: "Pratipadārtha (Word by Word)",
+  grammatical_note: "Grammatical Note",
+};
+
+function formatQueuePreview(layer: string, value: string): string {
+  if (!value) return "(empty)";
+  if (layer === "word_by_word") {
+    try {
+      const parsed = JSON.parse(value);
+      if (Array.isArray(parsed)) {
+        return parsed
+          .map((it: any) => `${it.devanagari || it.iast || ""}: ${it.vernacular || it.english || ""}`)
+          .join(" · ");
+      }
+    } catch {
+      // fall through
+    }
+  }
+  return value;
+}
+
+function getTsMs(ts: any): number {
+  if (!ts) return 0;
+  if (typeof ts.toMillis === "function") return ts.toMillis();
+  if (ts instanceof Date) return ts.getTime();
+  return 0;
+}
+
+type UnifiedQueueItem =
+  | {
+      kind: "submission";
+      id: string;
+      status: "pending" | "approved" | "rejected";
+      textId: string;
+      textTitle: string;
+      chapterId?: string;
+      verseId: string;
+      verseNumber: string;
+      layerLabel: string;
+      language?: string;
+      originalText: string;
+      proposedText: string;
+      reason: string;
+      reviewerNote?: string;
+      submitterLabel: string;
+      createdAt?: any;
+      raw: ProofreadSubmissionRecord;
+    }
+  | {
+      kind: "correction";
+      id: string;
+      status: "pending" | "approved" | "rejected";
+      textId: string;
+      textTitle: string;
+      chapterId?: string;
+      verseId: string;
+      verseNumber: string;
+      layerLabel: string;
+      language?: string;
+      originalText: string;
+      proposedText: string;
+      reason: string;
+      reviewerNote?: string;
+      submitterLabel: string;
+      createdAt?: any;
+      raw: CorrectionRecord;
+    };
+
 export default function AccountProofreadHub({
   onOpenText,
 }: AccountProofreadHubProps) {
@@ -73,6 +149,8 @@ export default function AccountProofreadHub({
     allUsers,
     mySubmissions,
     allSubmissions,
+    myCorrections,
+    allCorrections,
     readingHistory,
     approvedCorrections,
     driveSyncState,
@@ -80,6 +158,7 @@ export default function AccountProofreadHub({
     catalogInventory,
     catalogNeedsDriveSync,
     reviewProofread,
+    moderateCorrection,
     syncSubmissionsToDrive,
     syncCatalogToDrive,
     exportCatalogXlsx,
@@ -119,13 +198,105 @@ export default function AccountProofreadHub({
   const [confirmCatalogOverwriteOpen, setConfirmCatalogOverwriteOpen] =
     useState(false);
 
+  const allUnifiedItems = useMemo<UnifiedQueueItem[]>(() => {
+    const subIds = new Set(allSubmissions.map((s) => s.id));
+    const mappedSubs: UnifiedQueueItem[] = allSubmissions.map((s) => ({
+      kind: "submission",
+      id: s.id,
+      status: s.status,
+      textId: s.textId,
+      textTitle: s.textTitle,
+      chapterId: s.chapterId,
+      verseId: s.verseId,
+      verseNumber: s.verseNumber,
+      layerLabel: LAYER_DISPLAY_LABELS[s.field] || s.field,
+      originalText: s.originalText,
+      proposedText: s.proposedText,
+      reason: s.reason,
+      reviewerNote: s.reviewerNote,
+      submitterLabel: `${s.submitterName} (${s.submitterEmail})`,
+      createdAt: s.createdAt,
+      raw: s,
+    }));
+    const mappedCorrs: UnifiedQueueItem[] = allCorrections
+      .filter((c) => !subIds.has(c.id))
+      .map((c) => ({
+        kind: "correction",
+        id: c.id,
+        status: c.status,
+        textId: c.textId,
+        textTitle: c.textTitle || c.textId,
+        chapterId: c.chapterId,
+        verseId: c.verseId,
+        verseNumber: c.verseNumber || c.verseId,
+        layerLabel: LAYER_DISPLAY_LABELS[c.layer] || c.layer,
+        language: c.language,
+        originalText: c.oldValue,
+        proposedText: c.newValue,
+        reason: c.reason || "Scholar review submission",
+        reviewerNote: c.reviewerNote,
+        submitterLabel: `Scholar UID ${c.userId.slice(0, 8)}…`,
+        createdAt: c.createdAt,
+        raw: c,
+      }));
+    return [...mappedSubs, ...mappedCorrs].sort(
+      (a, b) => getTsMs(b.createdAt) - getTsMs(a.createdAt)
+    );
+  }, [allSubmissions, allCorrections]);
+
+  const myUnifiedItems = useMemo<UnifiedQueueItem[]>(() => {
+    const subIds = new Set(mySubmissions.map((s) => s.id));
+    const mappedSubs: UnifiedQueueItem[] = mySubmissions.map((s) => ({
+      kind: "submission",
+      id: s.id,
+      status: s.status,
+      textId: s.textId,
+      textTitle: s.textTitle,
+      chapterId: s.chapterId,
+      verseId: s.verseId,
+      verseNumber: s.verseNumber,
+      layerLabel: LAYER_DISPLAY_LABELS[s.field] || s.field,
+      originalText: s.originalText,
+      proposedText: s.proposedText,
+      reason: s.reason,
+      reviewerNote: s.reviewerNote,
+      submitterLabel: s.submitterName,
+      createdAt: s.createdAt,
+      raw: s,
+    }));
+    const mappedCorrs: UnifiedQueueItem[] = myCorrections
+      .filter((c) => !subIds.has(c.id))
+      .map((c) => ({
+        kind: "correction",
+        id: c.id,
+        status: c.status,
+        textId: c.textId,
+        textTitle: c.textTitle || c.textId,
+        chapterId: c.chapterId,
+        verseId: c.verseId,
+        verseNumber: c.verseNumber || c.verseId,
+        layerLabel: LAYER_DISPLAY_LABELS[c.layer] || c.layer,
+        language: c.language,
+        originalText: c.oldValue,
+        proposedText: c.newValue,
+        reason: c.reason || "Scholar review submission",
+        reviewerNote: c.reviewerNote,
+        submitterLabel: "You",
+        createdAt: c.createdAt,
+        raw: c,
+      }));
+    return [...mappedSubs, ...mappedCorrs].sort(
+      (a, b) => getTsMs(b.createdAt) - getTsMs(a.createdAt)
+    );
+  }, [mySubmissions, myCorrections]);
+
   const pendingQueueCount = useMemo(
-    () => allSubmissions.filter((s) => s.status === "pending").length,
-    [allSubmissions]
+    () => allUnifiedItems.filter((s) => s.status === "pending").length,
+    [allUnifiedItems]
   );
 
   const filteredReviewSubmissions = useMemo(() => {
-    let list = allSubmissions;
+    let list = allUnifiedItems;
     if (reviewStatusFilter !== "all") {
       list = list.filter((s) => s.status === reviewStatusFilter);
     }
@@ -135,14 +306,15 @@ export default function AccountProofreadHub({
         (s) =>
           s.textTitle.toLowerCase().includes(q) ||
           s.verseNumber.toLowerCase().includes(q) ||
-          s.submitterName.toLowerCase().includes(q) ||
-          s.submitterEmail.toLowerCase().includes(q) ||
+          s.layerLabel.toLowerCase().includes(q) ||
+          (s.language || "").toLowerCase().includes(q) ||
+          s.submitterLabel.toLowerCase().includes(q) ||
           s.proposedText.toLowerCase().includes(q) ||
           s.originalText.toLowerCase().includes(q)
       );
     }
     return list;
-  }, [allSubmissions, reviewStatusFilter, reviewSearch]);
+  }, [allUnifiedItems, reviewStatusFilter, reviewSearch]);
 
   const volunteerCount = useMemo(
     () => allUsers.filter((u) => u.interestedInVolunteering === true).length,
@@ -183,32 +355,43 @@ export default function AccountProofreadHub({
   }, [catalogInventory.rows, catalogSearch]);
 
   const handleModerate = async (
-    sub: ProofreadSubmissionRecord,
+    item: UnifiedQueueItem,
     decision: "approved" | "rejected"
   ) => {
-    setProcessingSubId(sub.id);
+    setProcessingSubId(item.id);
     setActionBanner(null);
+    const finalText =
+      editedTexts[item.id] !== undefined
+        ? editedTexts[item.id]
+        : item.proposedText;
+    const reviewerNote = reviewerNotes[item.id] || "";
     try {
-      await reviewProofread({
-        submission: sub,
-        decision,
-        finalText:
-          editedTexts[sub.id] !== undefined
-            ? editedTexts[sub.id]
-            : sub.proposedText,
-        reviewerNote: reviewerNotes[sub.id] || "",
-      });
+      if (item.kind === "submission") {
+        await reviewProofread({
+          submission: item.raw,
+          decision,
+          finalText,
+          reviewerNote,
+        });
+      } else {
+        await moderateCorrection({
+          correction: item.raw,
+          decision,
+          finalText,
+          reviewerNote,
+        });
+      }
       setActionBanner({
         type: "success",
         text:
           decision === "approved"
-            ? `Approved correction for ${sub.textTitle} (${sub.verseNumber}). The updated text is now live for all visitors.`
-            : `Marked suggestion for ${sub.textTitle} (${sub.verseNumber}) as declined.`,
+            ? `Approved ${item.layerLabel}${item.language ? ` (${item.language})` : ""} for ${item.textTitle} (${item.verseNumber}). Now live as Human-Reviewed for all visitors.`
+            : `Marked suggestion for ${item.textTitle} (${item.verseNumber}) as declined.`,
       });
     } catch (err: any) {
       setActionBanner({
         type: "error",
-        text: err?.message || "Failed to update proofreading submission.",
+        text: err?.message || "Failed to update review queue item.",
       });
     } finally {
       setProcessingSubId(null);
@@ -566,7 +749,7 @@ export default function AccountProofreadHub({
           }`}
         >
           <History className="w-4 h-4" />
-          <span>My History & Proofreading ({readingHistory.length + mySubmissions.length})</span>
+          <span>My History &amp; Reviews ({readingHistory.length + myUnifiedItems.length})</span>
         </button>
 
         {isAdmin && (
@@ -653,7 +836,7 @@ export default function AccountProofreadHub({
                   { id: "all", label: "Everything" },
                   {
                     id: "submissions",
-                    label: `My Proofreading Edits (${mySubmissions.length})`,
+                    label: `My Edits & Reviews (${myUnifiedItems.length})`,
                   },
                   {
                     id: "reading",
@@ -689,24 +872,26 @@ export default function AccountProofreadHub({
                   <div className="flex items-center gap-2">
                     <FileEdit className="w-4 h-4 text-[#8c6011]" />
                     <h3 className="font-serif font-bold text-base text-[#2D2319]">
-                      My Proofreading Suggestions
+                      My Proofreading &amp; Translation Reviews
                     </h3>
                   </div>
                   <span className="text-[11px] font-mono text-[#8c6011]">
-                    {mySubmissions.length} submitted
+                    {myUnifiedItems.length} submitted
                   </span>
                 </div>
 
-                {mySubmissions.length === 0 ? (
+                {myUnifiedItems.length === 0 ? (
                   <div className="py-8 text-center text-xs font-serif text-[#6e5842] space-y-2">
                     <p>
-                      You haven&apos;t submitted any proofreading suggestions yet. Open any text in Granthasāraṇī or the Simple Reader and click{" "}
-                      <strong>Suggest Proofread</strong> on a verse.
+                      You haven&apos;t submitted any proofreading or translation reviews yet. Open any text and click{" "}
+                      <strong>Suggest Proofread</strong> or <strong>Review &amp; Approve</strong> on any generated layer.
                     </p>
                   </div>
                 ) : (
                   <div className="space-y-3 max-h-[540px] overflow-y-auto pr-1">
-                    {mySubmissions.map((sub) => (
+                    {myUnifiedItems.map((sub) => {
+                      const layerKey = sub.kind === "correction" ? sub.raw.layer : sub.raw.field;
+                      return (
                       <div
                         key={sub.id}
                         className="p-3.5 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/30 space-y-2"
@@ -723,10 +908,7 @@ export default function AccountProofreadHub({
                           </button>
 
                           {sub.status === "approved" && (
-                            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-100 border border-emerald-300 text-emerald-900 text-[10px] font-mono font-bold">
-                              <CheckCircle2 className="w-3 h-3" />
-                              <span>Approved & Live</span>
-                            </span>
+                            <AiProvenanceBadge status="human_reviewed" size="xs" />
                           )}
                           {sub.status === "pending" && (
                             <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-100 border border-amber-300 text-amber-900 text-[10px] font-mono font-bold">
@@ -743,9 +925,12 @@ export default function AccountProofreadHub({
                         </div>
 
                         <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-[#735d45]">
-                          <span>
-                            {PROOFREAD_FIELD_LABELS[sub.field] || sub.field}
-                          </span>
+                          <span>{sub.layerLabel}</span>
+                          {sub.language && (
+                            <span className="px-1.5 py-0 rounded bg-white border border-[#bf953f]/30 text-[10px] uppercase">
+                              {sub.language}
+                            </span>
+                          )}
                           <span>•</span>
                           <span>{formatTs(sub.createdAt)}</span>
                         </div>
@@ -753,10 +938,10 @@ export default function AccountProofreadHub({
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                           <div className="p-2 rounded-lg bg-[#FFFDF9] border border-[#bf953f]/25">
                             <div className="text-[10px] font-mono text-[#8c6011] uppercase">
-                              Original
+                              Previous / Source
                             </div>
                             <p className="font-serif text-[#5c4731] whitespace-pre-wrap line-clamp-4 mt-0.5">
-                              {sub.originalText || "(empty)"}
+                              {formatQueuePreview(layerKey, sub.originalText)}
                             </p>
                           </div>
                           <div className="p-2 rounded-lg bg-[#FFFDF5] border border-emerald-500/35">
@@ -764,7 +949,7 @@ export default function AccountProofreadHub({
                               Proposed
                             </div>
                             <p className="font-serif text-[#2D2319] whitespace-pre-wrap line-clamp-4 mt-0.5">
-                              {sub.proposedText}
+                              {formatQueuePreview(layerKey, sub.proposedText)}
                             </p>
                           </div>
                         </div>
@@ -779,7 +964,8 @@ export default function AccountProofreadHub({
                           </div>
                         )}
                       </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 )}
               </div>
@@ -873,8 +1059,8 @@ export default function AccountProofreadHub({
                   >
                     {statusKey} (
                     {statusKey === "all"
-                      ? allSubmissions.length
-                      : allSubmissions.filter((s) => s.status === statusKey)
+                      ? allUnifiedItems.length
+                      : allUnifiedItems.filter((s) => s.status === statusKey)
                           .length}
                     )
                   </button>
@@ -888,7 +1074,7 @@ export default function AccountProofreadHub({
                 type="text"
                 value={reviewSearch}
                 onChange={(e) => setReviewSearch(e.target.value)}
-                placeholder="Filter text, verse, contributor..."
+                placeholder="Filter text, verse, layer, language..."
                 className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[#FFFFFF] border border-[#bf953f]/40 text-xs font-serif focus:outline-none focus:border-[#8c6011]"
               />
             </div>
@@ -896,7 +1082,7 @@ export default function AccountProofreadHub({
 
           {filteredReviewSubmissions.length === 0 ? (
             <div className="py-10 text-center text-sm font-serif text-[#6e5842]">
-              No proofreading submissions match the selected filter.
+              No verse corrections or translation reviews match the selected filter.
             </div>
           ) : (
             <div className="space-y-4">
@@ -906,6 +1092,7 @@ export default function AccountProofreadHub({
                     ? editedTexts[sub.id]
                     : sub.proposedText;
                 const isBusy = processingSubId === sub.id;
+                const layerKey = sub.kind === "correction" ? sub.raw.layer : sub.raw.field;
 
                 return (
                   <div
@@ -925,35 +1112,41 @@ export default function AccountProofreadHub({
                             {sub.textTitle} — Verse {sub.verseNumber}
                           </button>
                           <span className="px-2 py-0.5 rounded bg-[#FFFDF9] border border-[#bf953f]/30 text-[11px] font-mono text-[#8c6011] font-bold">
-                            {PROOFREAD_FIELD_LABELS[sub.field] || sub.field}
+                            {sub.layerLabel}
                           </span>
+                          {sub.language && (
+                            <span className="px-1.5 py-0.5 rounded bg-white border border-[#bf953f]/35 text-[10px] font-mono font-semibold uppercase text-[#5c4731]">
+                              {sub.language}
+                            </span>
+                          )}
                         </div>
                         <div className="text-xs font-mono text-[#6e5842] mt-0.5">
-                          Submitted by <strong>{sub.submitterName}</strong> (
-                          {sub.submitterEmail}) • {formatTs(sub.createdAt)}
+                          Submitted by <strong>{sub.submitterLabel}</strong> • {formatTs(sub.createdAt)}
                         </div>
                       </div>
 
-                      <span
-                        className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold uppercase ${
-                          sub.status === "approved"
-                            ? "bg-emerald-100 text-emerald-900 border border-emerald-300"
-                            : sub.status === "rejected"
-                            ? "bg-stone-200 text-stone-800 border border-stone-300"
-                            : "bg-amber-100 text-amber-900 border border-amber-300"
-                        }`}
-                      >
-                        {sub.status}
-                      </span>
+                      {sub.status === "approved" ? (
+                        <AiProvenanceBadge status="human_reviewed" size="sm" />
+                      ) : (
+                        <span
+                          className={`px-2.5 py-0.5 rounded text-[11px] font-mono font-bold uppercase ${
+                            sub.status === "rejected"
+                              ? "bg-stone-200 text-stone-800 border border-stone-300"
+                              : "bg-amber-100 text-amber-900 border border-amber-300"
+                          }`}
+                        >
+                          {sub.status}
+                        </span>
+                      )}
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                       <div className="p-3 rounded-xl bg-[#FFFDF9] border border-[#bf953f]/30 space-y-1">
                         <div className="text-[10px] font-mono font-bold text-[#8c6011] uppercase">
-                          Original Text
+                          Previous / Source Text
                         </div>
                         <p className="text-sm font-serif text-[#4a3928] whitespace-pre-wrap">
-                          {sub.originalText || "(empty)"}
+                          {formatQueuePreview(layerKey, sub.originalText)}
                         </p>
                       </div>
 

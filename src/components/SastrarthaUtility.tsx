@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
+import { AiProvenanceBadge } from "./AiProvenanceBadge";
 import { 
   Sparkles, 
   Send, 
@@ -212,7 +213,7 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
     doc.setFontSize(10);
     doc.setFont("helvetica", "normal");
     doc.setTextColor(80, 80, 80);
-    doc.text(`Generated: ${new Date().toLocaleString()} | Format: ${debateFormat}`, 14, yPos);
+    doc.text(`AI-Generated Simulated Dialogue | Exported: ${new Date().toLocaleString()} | Format: ${debateFormat}`, 14, yPos);
     yPos += 6;
     doc.text(`Participating Traditions: ${selectedSchools.join(", ")}`, 14, yPos);
     yPos += 10;
@@ -461,10 +462,11 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
                       }`}
                     >
                       {msg.role === "assistant" && (
-                        <div className="flex items-center justify-between pb-2 border-b border-amber-200/60 mb-2">
-                          <div className="flex items-center gap-1.5 text-xs font-bold text-amber-900 font-serif">
+                        <div className="flex items-center justify-between gap-2 pb-2 border-b border-amber-200/60 mb-2">
+                          <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-amber-900 font-serif">
                             <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-                            <span>Sabhāpati & Ācārya Deliberation</span>
+                            <span>Sabhāpati &amp; Ācārya Deliberation</span>
+                            <AiProvenanceBadge status="ai_unreviewed" size="xs" />
                           </div>
                           <button
                             onClick={() => handleCopyText(msg.id, msg.content)}
@@ -487,11 +489,16 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
                       </div>
 
                       <div
-                        className={`text-[10px] text-right pt-1 opacity-70 ${
-                          msg.role === "user" ? "text-stone-300" : "text-stone-500"
+                        className={`flex flex-wrap items-center justify-between gap-2 text-[10px] pt-1.5 ${
+                          msg.role === "user" ? "text-stone-300 justify-end" : "text-stone-500 border-t border-amber-200/40"
                         }`}
                       >
-                        {msg.timestamp}
+                        {msg.role === "assistant" && (
+                          <span className="font-mono">
+                            AI-generated simulated dialogue · Not a historical transcript; verify cited pramāṇas against primary texts.
+                          </span>
+                        )}
+                        <span className="opacity-75 ml-auto">{msg.timestamp}</span>
                       </div>
                     </div>
                   </div>

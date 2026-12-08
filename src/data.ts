@@ -30,6 +30,7 @@ import { JIVANMUKTANANDALAHARI_GRANTHA } from "./jivanmuktanandalahariData";
 import { DHANYASTAKAM_GRANTHA } from "./dhanyastakamData";
 import { NIRGUNAMANASAPUJA_GRANTHA } from "./nirgunamanasapujaData";
 import { NIRVANAMANJARI_GRANTHA } from "./nirvanamanjariData";
+import { SUBRAHMANYABHUJANGAM_GRANTHA } from "./subrahmanyabhujangamData";
 import { TATTVABODHA_GRANTHA } from "./tattvabodhaData";
 import { TATTVOPADESA_GRANTHA } from "./tattvopadesaData";
 import { DASASLOKI_GRANTHA } from "./dasaslokiData";
@@ -44,6 +45,7 @@ import { NIRVANASATKAM_GRANTHA } from "./nirvanasatkamData";
 import { NAISKARMYASIDDHI_GRANTHA } from "./naiskarmyasiddhiData";
 import { PANCADASI_GRANTHA } from "./pancadasiData";
 import { SWAMINARAYAN_UPANISHAD_BHASHYAM_GRANTHA } from "./swaminarayanUpanishadBhashyamData";
+import { ANIRVAN_BUDDHIYOGA_GRANTHA } from "./anirvanBuddhiyogaData";
 
 export const OCR_EXAMPLES = [
   {
@@ -166,6 +168,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   DHANYASTAKAM_GRANTHA,
   NIRGUNAMANASAPUJA_GRANTHA,
   NIRVANAMANJARI_GRANTHA,
+  SUBRAHMANYABHUJANGAM_GRANTHA,
   NIRVANASATKAM_GRANTHA,
   NAISKARMYASIDDHI_GRANTHA,
   VEDANTASARA_GRANTHA,
@@ -1049,6 +1052,7 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
       }
     ]
   },
+  ANIRVAN_BUDDHIYOGA_GRANTHA,
   // ==========================================
   // KRISHNA CHANDRA BHATTACHARYYA (K.C. BHATTACHARYA)
   // ==========================================

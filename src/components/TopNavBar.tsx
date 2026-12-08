@@ -7,6 +7,7 @@ import GlobalTextSearch from "./GlobalTextSearch";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { useAuthProofread } from "../context/AuthProofreadContext";
 import GoogleSignInButton from "./GoogleSignInButton";
+import { PWAInstallButton } from "./PWAInstallButton";
 import {
   Menu,
   BookMarked,
@@ -175,6 +176,9 @@ export default function TopNavBar({
                 </button>
               </div>
             )}
+
+            {/* Install App (PWA) Trigger — auto-hides when installed */}
+            <PWAInstallButton compact />
 
             {/* Quick Full-Text Search Trigger */}
             <button

@@ -94,7 +94,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     badgeColor: "bg-amber-100 text-amber-900 border-amber-300",
     borderColor: "border-amber-500",
     accentBg: "from-amber-500/10 via-orange-500/5 to-transparent",
-    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "dhanyastakam", "nirgunamanasapuja", "nirvanamanjari", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "jivanmuktiviveka", "drgdrsyaviveka", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
+    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "dhanyastakam", "nirgunamanasapuja", "nirvanamanjari", "subrahmanyabhujangam", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "jivanmuktiviveka", "drgdrsyaviveka", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
     subPrasthānas: [
       {
         id: "sankara_kritis_prakarana",
@@ -1156,6 +1156,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     canonicalGranthaIds: [
       "vijnana-vedanta-infinite-paths",
       "anirvan-veda-mimamsa",
+      "anirvan-buddhiyoga",
       "nigamananda-vedanta-viveka",
       "vivekananda-practical-vedanta",
       "aurobindo-life-divine",
@@ -1179,17 +1180,34 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
         ]
       },
       {
+        id: "saraswata_samanvaya_sub",
+        name: "Sārasvata-Vedānta-Samanvaya (Nigamānanda Lineage)",
+        sanskritName: "सारस्वत-वेदान्त-समन्वयः (निगमानन्द-प्रस्थानम्)",
+        proponent: "Swami Nigamananda Saraswati Paramahamsa",
+        century: "20th Century CE (1880–1935)",
+        coreEpistemology: "Grand synthesis encapsulated in the formula: 'Jñāne Śaṅkara, Bhāve Gaurāṅga, Yoge Patāñjali'. Non-dual Advaitic discriminative wisdom in intellect, combined with Sri Chaitanya's ecstatic divine love (Prema-Bhakti) in emotion, and Tantric-Yogic mastery in spiritual practice.",
+        keyWorks: [
+          "Vedānta Viveka (Exhaustive Sanskrit-Bengali philosophical treatise)",
+          "Yogī Guru",
+          "Jñānī Guru",
+          "Tāntrika Guru",
+          "Premika Guru",
+          "Brahmacarya Sādhana"
+        ]
+      },
+      {
         id: "cinmaya_pratyaksa_sub",
-        name: "Cinmaya-Pratyakṣavāda (Luminous Vedic Perception)",
-        sanskritName: "चिन्मयप्रत्यक्षवादः (श्रीमद्-अनिर्वाण-प्रस्थानम्)",
-        proponent: "Śrīmat Anirvān (Nirvanananda Saraswati)",
+        name: "Cinmaya-Pratyakṣavāda (Sārasvata Samanvaya Lineage)",
+        sanskritName: "चिन्मयप्रत्यक्षवादः (सारस्वत-समन्वयान्तर्गतं श्रीमद्-अनिर्वाण-प्रस्थानम्)",
+        proponent: "Śrīmat Anirvān (Nirvāṇānanda Saraswatī, disciple of Swami Nigamananda)",
         century: "20th Century CE (1896–1978)",
-        coreEpistemology: "Vedic hermeneutics based on direct supra-sensory luminous spiritual perception (Cinmaya Pratyakṣa). Rejects colonial and dry ritualistic reductionism, demonstrating that the Ṛgvedic Mantras are direct experiential visions of awakened spiritual consciousness (Mantra-Draṣṭṛtva).",
+        coreEpistemology: "Emerging within Swami Nigamananda's Sārasvata Samanvaya tradition, Vedic hermeneutics based on direct supra-sensory luminous spiritual perception (Cinmaya Pratyakṣa). Rejects colonial and dry ritualistic reductionism, demonstrating that the Ṛgvedic Mantras are direct experiential visions of awakened spiritual consciousness (Mantra-Draṣṭṛtva).",
         keyWorks: [
           "Veda-Mīmāṁsā (3 Volumes, Rabindra Puraskar winner)",
+          "Buddhiyoga of the Gītā and Other Essays (1983)",
           "Upaniṣat-Prasaṅga (Series on Īśa, Kena, Kaṭha, Chāndogya)",
-          "Divya Jīvan Vārtā (Translation of The Life Divine)",
-          "Gītā-Anuvāda & Patrāvalī"
+          "Divya Jīvana (Bengali translation of The Life Divine)",
+          "Gītānuvacana & Patrāvalī"
         ]
       },
       {
@@ -1205,22 +1223,6 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
           "Swaraj in Ideas (1928 - Seminal manifesto on intellectual decolonization)",
           "The Concept of Philosophy (Alternations of the Absolute)",
           "Studies in Philosophy (2 Volumes, edited by Gopinath Bhattacharyya)"
-        ]
-      },
-      {
-        id: "saraswata_samanvaya_sub",
-        name: "Sārasvata-Vedānta-Samanvaya (Integral Synthesis)",
-        sanskritName: "सारस्वत-वेदान्त-समन्वयः (निगमानन्द-प्रस्थानम्)",
-        proponent: "Swami Nigamananda Saraswati Paramahamsa",
-        century: "20th Century CE (1880–1935)",
-        coreEpistemology: "Grand synthesis encapsulated in the formula: 'Jñāne Śaṅkara, Bhāve Gaurāṅga, Yoge Patāñjali'. Non-dual Advaitic discriminative wisdom in intellect, combined with Sri Chaitanya's ecstatic divine love (Prema-Bhakti) in emotion, and Tantric-Yogic mastery in spiritual practice.",
-        keyWorks: [
-          "Vedānta Viveka (Exhaustive Sanskrit-Bengali philosophical treatise)",
-          "Yogī Guru",
-          "Jñānī Guru",
-          "Tāntrika Guru",
-          "Premika Guru",
-          "Brahmacarya Sādhana"
         ]
       },
       {

@@ -45,6 +45,7 @@ const GRANTHA_NAMES: Record<string, string> = {
   dhanyastakam: "Dhanyāṣṭakam",
   nirgunamanasapuja: "Nirguṇamānasapūjā",
   nirvanamanjari: "Nirvāṇamañjarī",
+  subrahmanyabhujangam: "Subrahmaṇyabhujaṅgam",
   advaitanubhuti: "Advaitānubhūtiḥ",
   anatmasrivigarhana: "Anātmaśrīvigarhaṇaprakaraṇam",
   aparokshanubhuti: "Aparokṣānubhūtiḥ",
@@ -79,6 +80,7 @@ const GRANTHA_NAMES: Record<string, string> = {
   vachanamrut: "Vacanāmṛtam",
   "vijnana-vedanta-infinite-paths": "Infinite Paths to Infinite Reality",
   "anirvan-veda-mimamsa": "Veda Mīmāṁsā",
+  "anirvan-buddhiyoga": "Buddhiyoga of the Gītā & Other Essays",
   "kc-bhattacharya-subject-freedom": "The Subject as Freedom",
   "nigamananda-vedanta-viveka": "Vedānta Viveka",
 };

@@ -25,7 +25,10 @@ import {
   LibraryToolPanel,
   writeSessionPanel,
 } from "./LibraryToolsDrawer";
-import type { PassageCitationRef } from "../lib/citationFormatter";
+import {
+  formatShortVerseCitation,
+  type PassageCitationRef,
+} from "../lib/citationFormatter";
 import { exportTextReaderToPdf } from "../utils/academicPdfExport";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import VedicChantButton from "./VedicChantButton";
@@ -38,6 +41,19 @@ import BhashyaTikaSelector from "./BhashyaTikaSelector";
 import { useAuthProofread } from "../context/AuthProofreadContext";
 import TaittiriyaMantraUsageChart from "./TaittiriyaMantraUsageChart";
 import { GRANTHA_ULLEKHA_DATASETS } from "../taittiriyaUsageAnalyticsData";
+import {
+  DEFAULT_TRANSLATION_LANGUAGE,
+  ReaderDisplayMode,
+  SanskritLayerVisibility,
+  ScheduledLanguageCode,
+  detectSourceLanguage,
+} from "../config/scheduledLanguages";
+import { MultilingualReaderToolbar } from "./MultilingualReaderToolbar";
+import {
+  VerseMultilingualTranslationBlock,
+  VerseSanskritLayerBlock,
+} from "./VerseMultilingualPanel";
+import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
 import { 
   ArrowLeft, 
   BookOpen, 
@@ -270,6 +286,51 @@ export default function TextReaderView({
       const current = prev[verseId] !== undefined ? prev[verseId] : showAnvaya;
       return { ...prev, [verseId]: !current };
     });
+  };
+
+  // Centralized Multilingual Translation & Sanskrit Layer State
+  // NON-NEGOTIABLE: ALWAYS initializes & resets to English ("en") for every newly opened text.
+  const [translationLang, setTranslationLang] = useState<ScheduledLanguageCode>(
+    DEFAULT_TRANSLATION_LANGUAGE
+  );
+  const [scriptVariant, setScriptVariant] = useState<string>("latn");
+  const [displayMode, setDisplayMode] = useState<ReaderDisplayMode>("below");
+  const [showMulaLayer, setShowMulaLayer] = useState<boolean>(true);
+  const [showWordByWordLayer, setShowWordByWordLayer] = useState<boolean>(false);
+  const [showSaralaLayer, setShowSaralaLayer] = useState<boolean>(false);
+  const [showAnuvadaLayer, setShowAnuvadaLayer] = useState<boolean>(true);
+
+  useEffect(() => {
+    setTranslationLang(DEFAULT_TRANSLATION_LANGUAGE);
+    setScriptVariant("latn");
+    setShowWordByWordLayer(false);
+    setShowSaralaLayer(false);
+    setShowMulaLayer(true);
+    setShowAnuvadaLayer(true);
+  }, [grantha.id]);
+
+  const sourceLangInfo = useMemo(() => {
+    const sample =
+      grantha.chapters?.[0]?.verses?.[0]?.mulaSanskrit || grantha.title || "";
+    return detectSourceLanguage(grantha.language, sample);
+  }, [grantha.id, grantha.language, grantha.chapters, grantha.title]);
+
+  const sanskritLayers: SanskritLayerVisibility = {
+    mula: showMulaLayer,
+    padaccheda: showPadaccheda,
+    wordByWord: showWordByWordLayer,
+    anvaya: showAnvaya,
+    sarala: showSaralaLayer,
+    anuvada: showAnuvadaLayer,
+  };
+
+  const handleToggleSanskritLayer = (layer: keyof SanskritLayerVisibility) => {
+    if (layer === "mula") setShowMulaLayer((v) => !v);
+    else if (layer === "padaccheda") toggleShowPadaccheda();
+    else if (layer === "wordByWord") setShowWordByWordLayer((v) => !v);
+    else if (layer === "anvaya") toggleShowAnvaya();
+    else if (layer === "sarala") setShowSaralaLayer((v) => !v);
+    else if (layer === "anuvada") setShowAnuvadaLayer((v) => !v);
   };
 
   // Study Notes & Annotation State
@@ -1402,6 +1463,22 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                 </div>
               </div>
 
+              {/* Centralized Multilingual Translation (English default + 22 Scheduled Languages) & Sanskrit Reading Tools */}
+              <div className="pt-2.5 border-t border-[#bf953f]/25">
+                <MultilingualReaderToolbar
+                  translationLang={translationLang}
+                  onChangeTranslationLang={setTranslationLang}
+                  scriptVariant={scriptVariant}
+                  onChangeScriptVariant={setScriptVariant}
+                  displayMode={displayMode}
+                  onChangeDisplayMode={setDisplayMode}
+                  isSanskritText={sourceLangInfo.isSanskrit}
+                  sourceLanguageLabel={sourceLangInfo.label}
+                  sanskritLayers={sanskritLayers}
+                  onToggleSanskritLayer={handleToggleSanskritLayer}
+                />
+              </div>
+
               {/* Spotlight In-Widget Search Bar with Search Scope Selector & LocalStorage Recent Searches History */}
               <div className="pt-2.5 border-t border-[#bf953f]/25 space-y-2">
                 {/* Search Scope Filter Buttons */}
@@ -1810,8 +1887,39 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
+                              const shortCite = formatShortVerseCitation({
+                                workTitle: grantha.transliteratedTitle || grantha.title,
+                                sectionLabel: currentChapter.chapterTitle,
+                                verseNumber: verse.number,
+                                textId: grantha.id,
+                                chapterId: currentChapter.id,
+                                verseId: verse.id,
+                              });
+                              navigator.clipboard?.writeText(shortCite).catch(() => {});
+                              setCopiedId(`cite-${verse.id}`);
+                              setTimeout(() => setCopiedId(null), 2200);
+                            }}
+                            type="button"
+                            className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/35 bg-[#FFFDF8] hover:bg-[#FAF1E2] text-[#735013] font-medium flex items-center gap-1 transition cursor-pointer shadow-xs"
+                            title="Copy short verse citation with stable URL"
+                          >
+                            {copiedId === `cite-${verse.id}` ? (
+                              <>
+                                <Check className="w-3 h-3 text-emerald-700" />
+                                <span className="text-emerald-800 font-bold">Cited!</span>
+                              </>
+                            ) : (
+                              <span>Cite</span>
+                            )}
+                          </button>
+
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
                               setCitePassageRef({
+                                chapterId: currentChapter.id,
                                 chapterLabel: currentChapter.chapterTitle,
+                                verseId: verse.id,
                                 verseRef: verse.number,
                                 verseTitle: verse.title,
                                 excerpt: effectiveMulaSanskrit,
@@ -1823,7 +1931,7 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                             title="Cite this passage (APA, MLA, Chicago, BibTeX, RIS, CSL-JSON, Dublin Core)"
                           >
                             <span className="hidden sm:inline">Cite / Export</span>
-                            <span className="sm:hidden">Cite</span>
+                            <span className="sm:hidden">Export</span>
                           </button>
 
                           {onNavigateToTab && (
@@ -1878,155 +1986,239 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                         </div>
                       </div>
 
-                      {/* Sanskrit Mūla & Bharatiya Lipi Display */}
-                      <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#FAF4E8] via-[#FFFDF9] to-[#FAF4E8] border border-[#bf953f]/35 space-y-3 shadow-inner group/mula relative">
-                        {/* Primary Text in chosen Bharatiya Lipi / Devanagari */}
-                        <div
-                          className="text-[#8c6011] leading-relaxed whitespace-pre-wrap transition-all select-text"
-                          style={{
-                            fontFamily: activeFont.family,
-                            fontSize: isFocused ? getMulaFontSize() : (fontSizeScale === "sm" ? "1.15rem" : fontSizeScale === "base" ? "1.45rem" : fontSizeScale === "lg" ? "1.8rem" : fontSizeScale === "xl" ? "2.25rem" : "2.6rem"),
-                            fontWeight: fontWeight === "normal" ? 500 : fontWeight === "medium" ? 600 : fontWeight === "semibold" ? 700 : 900,
-                            lineHeight: isFocused ? getMulaLineHeight() : (lineHeight === "tight" ? 1.35 : lineHeight === "normal" ? 1.55 : lineHeight === "relaxed" ? 1.8 : 2.05),
-                            letterSpacing: letterSpacing === "normal" ? "normal" : letterSpacing === "wide" ? "0.025em" : "0.05em"
-                          }}
-                        >
-                          {activeLipi === "devanagari" 
-                            ? effectiveMulaSanskrit 
-                            : transliterate(effectiveMulaSanskrit, activeLipi, "devanagari")}
-                        </div>
+                      {/* Original Text & Translation Area (Supports Below, Side-by-Side, Original-Only, Translation-Only) */}
+                      <div
+                        className={
+                          displayMode === "side-by-side"
+                            ? "grid grid-cols-1 lg:grid-cols-2 gap-4 items-start"
+                            : "space-y-3"
+                        }
+                      >
+                        {/* Left / Top: Original Sanskrit Mūla + Sanskrit Grammatical Learning Layers */}
+                        {displayMode !== "translation-only" && (
+                          <div className="space-y-3">
+                            {showMulaLayer && (
+                              <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#FAF4E8] via-[#FFFDF9] to-[#FAF4E8] border border-[#bf953f]/35 space-y-3 shadow-inner group/mula relative">
+                                {/* Primary Text in chosen Bharatiya Lipi / Devanagari */}
+                                <div
+                                  className="text-[#8c6011] leading-relaxed whitespace-pre-wrap transition-all select-text"
+                                  style={{
+                                    fontFamily: activeFont.family,
+                                    fontSize: isFocused ? getMulaFontSize() : (fontSizeScale === "sm" ? "1.15rem" : fontSizeScale === "base" ? "1.45rem" : fontSizeScale === "lg" ? "1.8rem" : fontSizeScale === "xl" ? "2.25rem" : "2.6rem"),
+                                    fontWeight: fontWeight === "normal" ? 500 : fontWeight === "medium" ? 600 : fontWeight === "semibold" ? 700 : 900,
+                                    lineHeight: isFocused ? getMulaLineHeight() : (lineHeight === "tight" ? 1.35 : lineHeight === "normal" ? 1.55 : lineHeight === "relaxed" ? 1.8 : 2.05),
+                                    letterSpacing: letterSpacing === "normal" ? "normal" : letterSpacing === "wide" ? "0.025em" : "0.05em"
+                                  }}
+                                >
+                                  {activeLipi === "devanagari" 
+                                    ? effectiveMulaSanskrit 
+                                    : transliterate(effectiveMulaSanskrit, activeLipi, "devanagari")}
+                                </div>
 
-                        {/* Secondary Original Devanagari (if dual-script is active and current script is not Devanagari) */}
-                        {(showDualScript || scriptMode === "both") && activeLipi !== "devanagari" && (
-                          <div className="pt-2 border-t border-[#bf953f]/20">
-                            <span className="text-[10px] font-mono text-[#8c6011] block mb-0.5">
-                              Original Devanāgarī (मूल-देवनागरी):
-                            </span>
-                            <div
-                              className="text-[#4a3928] font-devanagari leading-relaxed whitespace-pre-wrap text-base"
-                              style={{ fontFamily: "'Tiro Devanagari Sanskrit', serif" }}
-                            >
-                              {effectiveMulaSanskrit}
-                            </div>
+                                {/* Secondary Original Devanagari (if dual-script is active and current script is not Devanagari) */}
+                                {(showDualScript || scriptMode === "both") && activeLipi !== "devanagari" && (
+                                  <div className="pt-2 border-t border-[#bf953f]/20">
+                                    <span className="text-[10px] font-mono text-[#8c6011] block mb-0.5">
+                                      Original Devanāgarī (मूल-देवनागरी):
+                                    </span>
+                                    <div
+                                      className="text-[#4a3928] font-devanagari leading-relaxed whitespace-pre-wrap text-base"
+                                      style={{ fontFamily: "'Tiro Devanagari Sanskrit', serif" }}
+                                    >
+                                      {effectiveMulaSanskrit}
+                                    </div>
+                                  </div>
+                                )}
+
+                                {/* IAST Transliteration */}
+                                {(scriptMode === "iast" || scriptMode === "both" || activeLipi === "iast") && (
+                                  <div
+                                    className={`font-serif italic text-[#4a3928] leading-relaxed whitespace-pre-wrap ${fontClasses.iast}`}
+                                  >
+                                    {effectiveMulaIast}
+                                  </div>
+                                )}
+                              </div>
+                            )}
+
+                            {/* Padaccheda (Word-by-word grammatical separation — curated or on-demand AI) */}
+                            {sourceLangInfo.isSanskrit && (
+                              effectivePadaccheda ? (
+                                isPadacchedaVisible ? (
+                                  <div className="p-3.5 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/25 space-y-1 relative group">
+                                    <div className="flex items-center justify-between">
+                                      <span className="text-[10px] font-bold text-[#8c6011] uppercase tracking-wider font-mono block">
+                                        Padaccheda (पदच्छेदः — Grammatical Word Split):
+                                      </span>
+                                      <button
+                                        type="button"
+                                        onClick={(e) => {
+                                          e.stopPropagation();
+                                          toggleVersePadaccheda(verse.id);
+                                        }}
+                                        className="text-[11px] font-mono text-[#8c6011] hover:text-[#2D2319] flex items-center gap-1 cursor-pointer transition"
+                                        title="Hide Padaccheda for this verse"
+                                      >
+                                        <EyeOff className="w-3 h-3" />
+                                        <span>Hide</span>
+                                      </button>
+                                    </div>
+                                    <p className={`font-serif text-[#3d2f21] ${fontClasses.commentary} leading-relaxed`}>
+                                      {transliterate(effectivePadaccheda, activeLipi)}
+                                    </p>
+                                  </div>
+                                ) : (
+                                  <div className="pt-0.5">
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        toggleVersePadaccheda(verse.id);
+                                      }}
+                                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-xs font-mono text-[#8c6011] transition cursor-pointer"
+                                      title="Show Padaccheda for this verse"
+                                    >
+                                      <Eye className="w-3 h-3" />
+                                      <span>Show Padaccheda (पदच्छेदः)</span>
+                                    </button>
+                                  </div>
+                                )
+                              ) : isPadacchedaVisible ? (
+                                <VerseSanskritLayerBlock
+                                  textId={grantha.id}
+                                  verseId={verse.id}
+                                  mulaSanskrit={effectiveMulaSanskrit}
+                                  layer="padaccheda"
+                                  existingAnvaya={effectiveAnvaya}
+                                  contextTitle={grantha.title}
+                                  verseNumber={verse.number}
+                                  renderScript={(s) => transliterate(s, activeLipi)}
+                                />
+                              ) : null
+                            )}
+
+                            {/* Anvaya (Syntactic prose order — curated or on-demand AI) */}
+                            {sourceLangInfo.isSanskrit && (
+                              effectiveAnvaya ? (
+                                isAnvayaVisible ? (
+                                  <div className="p-3.5 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/25 space-y-1 relative group">
+                                    <div className="flex items-center justify-between">
+                                      <span className="text-[10px] font-bold text-[#8c6011] uppercase tracking-wider font-mono block">
+                                        Anvaya (अन्वयः — Sanskrit Prose Order):
+                                      </span>
+                                      <button
+                                        type="button"
+                                        onClick={(e) => {
+                                          e.stopPropagation();
+                                          toggleVerseAnvaya(verse.id);
+                                        }}
+                                        className="text-[11px] font-mono text-[#8c6011] hover:text-[#2D2319] flex items-center gap-1 cursor-pointer transition"
+                                        title="Hide Anvaya for this verse"
+                                      >
+                                        <EyeOff className="w-3 h-3" />
+                                        <span>Hide</span>
+                                      </button>
+                                    </div>
+                                    <p className={`font-serif text-[#3d2f21] ${fontClasses.commentary} leading-relaxed`}>
+                                      {transliterate(effectiveAnvaya, activeLipi)}
+                                    </p>
+                                  </div>
+                                ) : (
+                                  <div className="pt-0.5">
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        toggleVerseAnvaya(verse.id);
+                                      }}
+                                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-xs font-mono text-[#8c6011] transition cursor-pointer"
+                                      title="Show Anvaya for this verse"
+                                    >
+                                      <Eye className="w-3 h-3" />
+                                      <span>Show Anvaya (अन्वयः)</span>
+                                    </button>
+                                  </div>
+                                )
+                              ) : isAnvayaVisible ? (
+                                <VerseSanskritLayerBlock
+                                  textId={grantha.id}
+                                  verseId={verse.id}
+                                  mulaSanskrit={effectiveMulaSanskrit}
+                                  layer="anvaya"
+                                  existingPadaccheda={effectivePadaccheda}
+                                  contextTitle={grantha.title}
+                                  verseNumber={verse.number}
+                                  renderScript={(s) => transliterate(s, activeLipi)}
+                                />
+                              ) : null
+                            )}
+
+                            {/* Sarala Saṁskṛtam (सरलसंस्कृतम् — Simplified Sanskrit, independent layer) */}
+                            {sourceLangInfo.isSanskrit && showSaralaLayer && (
+                              <VerseSanskritLayerBlock
+                                textId={grantha.id}
+                                verseId={verse.id}
+                                mulaSanskrit={effectiveMulaSanskrit}
+                                layer="sarala"
+                                existingPadaccheda={effectivePadaccheda}
+                                existingAnvaya={effectiveAnvaya}
+                                contextTitle={grantha.title}
+                                verseNumber={verse.number}
+                              />
+                            )}
                           </div>
                         )}
 
-                        {/* IAST Transliteration */}
-                        {(scriptMode === "iast" || scriptMode === "both" || activeLipi === "iast") && (
-                          <div
-                            className={`font-serif italic text-[#4a3928] leading-relaxed whitespace-pre-wrap ${fontClasses.iast}`}
-                          >
-                            {effectiveMulaIast}
+                        {/* Right / Bottom: Translation (English Permanent Default + All 22 Scheduled Languages) */}
+                        {displayMode !== "original-only" && showAnuvadaLayer && (
+                          <div className="space-y-2.5">
+                            <VerseMultilingualTranslationBlock
+                              textId={grantha.id}
+                              verseId={verse.id}
+                              sourceText={effectiveMulaSanskrit}
+                              sourceLanguageLabel={sourceLangInfo.label}
+                              isEnglishOriginal={sourceLangInfo.code === "en"}
+                              curatedEnglish={effectiveEnglish}
+                              translationLang={translationLang}
+                              scriptVariant={scriptVariant}
+                              contextTitle={grantha.title}
+                              verseNumber={verse.number}
+                              tradition={grantha.school}
+                            />
+                            {/* When viewing a Scheduled Indian Language, offer the curated English reference right below for parallel scholarly comparison */}
+                            {translationLang !== "en" && effectiveEnglish && (
+                              <details className="rounded-xl border border-[#bf953f]/20 bg-[#FAF5EC]/60 px-3 py-2 text-xs text-[#5c4731]">
+                                <summary className="cursor-pointer font-serif font-semibold text-[#8c6011] select-none">
+                                  Reference: English Translation (Default Edition)
+                                </summary>
+                                <p className="mt-1.5 font-serif text-sm text-[#2D2319] leading-relaxed">
+                                  {effectiveEnglish}
+                                </p>
+                              </details>
+                            )}
                           </div>
                         )}
                       </div>
 
-                      {/* Padaccheda (Word-by-word grammatical separation) */}
-                      {effectivePadaccheda && (
-                        isPadacchedaVisible ? (
-                          <div className="p-3.5 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/25 space-y-1 relative group">
-                            <div className="flex items-center justify-between">
-                              <span className="text-[10px] font-bold text-[#8c6011] uppercase tracking-wider font-mono block">
-                                Padaccheda (पदच्छेदः — Grammatical Word Split):
-                              </span>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  toggleVersePadaccheda(verse.id);
-                                }}
-                                className="text-[11px] font-mono text-[#8c6011] hover:text-[#2D2319] flex items-center gap-1 cursor-pointer transition"
-                                title="Hide Padaccheda for this verse"
-                              >
-                                <EyeOff className="w-3 h-3" />
-                                <span>Hide</span>
-                              </button>
-                            </div>
-                            <p className={`font-serif text-[#3d2f21] ${fontClasses.commentary} leading-relaxed`}>
-                              {transliterate(effectivePadaccheda, activeLipi)}
-                            </p>
-                          </div>
-                        ) : (
-                          <div className="pt-0.5">
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                toggleVersePadaccheda(verse.id);
-                              }}
-                              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-xs font-mono text-[#8c6011] transition cursor-pointer"
-                              title="Show Padaccheda for this verse"
-                            >
-                              <Eye className="w-3 h-3" />
-                              <span>Show Padaccheda (पदच्छेदः)</span>
-                            </button>
-                          </div>
-                        )
+                      {/* Interlinear Word-by-Word Translation (प्रतिपदार्थः — vernacular above, Sanskrit word below) */}
+                      {sourceLangInfo.isSanskrit && effectiveMulaSanskrit?.trim() && (
+                        <VerseWordByWordBlock
+                          textId={grantha.id}
+                          verseId={verse.id}
+                          mulaSanskrit={effectiveMulaSanskrit}
+                          translationLang={translationLang}
+                          scriptVariant={scriptVariant}
+                          onChangeTranslationLang={setTranslationLang}
+                          onChangeScriptVariant={setScriptVariant}
+                          existingPadaccheda={effectivePadaccheda}
+                          referenceEnglish={effectiveEnglish}
+                          contextTitle={grantha.title}
+                          verseNumber={verse.number}
+                          tradition={grantha.school}
+                          renderScript={(s) => transliterate(s, activeLipi)}
+                          forceExpanded={showWordByWordLayer}
+                        />
                       )}
-
-                      {/* Anvaya (Syntactic prose order) */}
-                      {effectiveAnvaya && (
-                        isAnvayaVisible ? (
-                          <div className="p-3.5 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/25 space-y-1 relative group">
-                            <div className="flex items-center justify-between">
-                              <span className="text-[10px] font-bold text-[#8c6011] uppercase tracking-wider font-mono block">
-                                Anvaya (अन्वयः — Sanskrit Prose Order):
-                              </span>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  toggleVerseAnvaya(verse.id);
-                                }}
-                                className="text-[11px] font-mono text-[#8c6011] hover:text-[#2D2319] flex items-center gap-1 cursor-pointer transition"
-                                title="Hide Anvaya for this verse"
-                              >
-                                <EyeOff className="w-3 h-3" />
-                                <span>Hide</span>
-                              </button>
-                            </div>
-                            <p className={`font-serif text-[#3d2f21] ${fontClasses.commentary} leading-relaxed`}>
-                              {transliterate(effectiveAnvaya, activeLipi)}
-                            </p>
-                          </div>
-                        ) : (
-                          <div className="pt-0.5">
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                toggleVerseAnvaya(verse.id);
-                              }}
-                              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-xs font-mono text-[#8c6011] transition cursor-pointer"
-                              title="Show Anvaya for this verse"
-                            >
-                              <Eye className="w-3 h-3" />
-                              <span>Show Anvaya (अन्वयः)</span>
-                            </button>
-                          </div>
-                        )
-                      )}
-
-                      {/* English Precision Translation */}
-                      <div className="space-y-1.5 pt-1">
-                        <span className="text-[10px] font-bold text-[#8c6011] uppercase tracking-wider font-mono block">
-                          Scholarly English Exegesis & Translation:
-                        </span>
-                        <p 
-                          className={`font-serif text-[#2D2319] ${fontClasses.commentary}`}
-                          style={{
-                            lineHeight: isFocused
-                              ? focusedLineSpacing === "spacious"
-                                ? 2.0
-                                : focusedLineSpacing === "expansive"
-                                ? 2.4
-                                : 2.2
-                              : undefined,
-                          }}
-                        >
-                          {effectiveEnglish}
-                        </p>
-                      </div>
 
                       {/* Classical Bhāṣya Commentaries & Ṭīkās (Multi-Selection Dropdown & Display together below verse) */}
                       <BhashyaTikaSelector

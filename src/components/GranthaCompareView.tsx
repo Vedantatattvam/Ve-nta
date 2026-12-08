@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
+import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
 
 interface GranthaCompareViewProps {
   onBackToCatalog?: () => void;
@@ -746,6 +747,20 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                     </div>
                   )}
 
+                  {/* Word-by-Word Interlinear Gloss */}
+                  <VerseWordByWordBlock
+                    compact
+                    textId={leftGrantha.id}
+                    verseId={leftVerse.id}
+                    mulaSanskrit={leftVerse.mulaSanskrit}
+                    existingPadaccheda={leftVerse.padaccheda}
+                    referenceEnglish={leftVerse.englishTranslation}
+                    contextTitle={leftGrantha.title}
+                    verseNumber={leftVerse.number}
+                    tradition={leftGrantha.school}
+                    renderScript={(s) => transliterate(s)}
+                  />
+
                   {/* Bhāṣya Extract (if present) */}
                   {leftVerse.bhashyaExtract && (
                     <div className="p-3 rounded-xl bg-[#FFFDF8] border border-[#bf953f]/30 space-y-1">
@@ -1004,6 +1019,20 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                       </p>
                     </div>
                   )}
+
+                  {/* Word-by-Word Interlinear Gloss */}
+                  <VerseWordByWordBlock
+                    compact
+                    textId={rightGrantha.id}
+                    verseId={rightVerse.id}
+                    mulaSanskrit={rightVerse.mulaSanskrit}
+                    existingPadaccheda={rightVerse.padaccheda}
+                    referenceEnglish={rightVerse.englishTranslation}
+                    contextTitle={rightGrantha.title}
+                    verseNumber={rightVerse.number}
+                    tradition={rightGrantha.school}
+                    renderScript={(s) => transliterate(s)}
+                  />
 
                   {/* Bhāṣya Extract (if present) */}
                   {rightVerse.bhashyaExtract && (

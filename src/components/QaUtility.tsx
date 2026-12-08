@@ -4,6 +4,7 @@ import Loader from "./Loader";
 import ReactMarkdown from "react-markdown";
 import { MessageSquare, Send, Trash2, GraduationCap } from "lucide-react";
 import { CitationButton } from "./CitationButton";
+import { AiProvenanceBadge } from "./AiProvenanceBadge";
 import { GlossaryHover } from "./GlossaryHover";
 
 const CHAT_SUGGESTIONS = [
@@ -181,10 +182,11 @@ Please enter your query below in Devanāgarī, IAST, or English.`,
                     isUser ? "text-[#261c10] border-[#120e0b]/20" : "text-[#8c6011] border-[#bf953f]/20"
                   }`}
                 >
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
                     <span className="font-bold uppercase tracking-wider">
                       {isUser ? "SCHOLAR SEEKER" : "VEDĀNTA COUNSEL"}
                     </span>
+                    {!isUser && <AiProvenanceBadge status="ai_unreviewed" size="xs" />}
                     <span>•</span>
                     <span>{msg.timestamp}</span>
                   </div>

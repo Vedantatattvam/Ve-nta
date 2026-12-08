@@ -5,6 +5,7 @@ import Loader from "./Loader";
 import ReactMarkdown from "react-markdown";
 import { Sparkles, Scale, Columns, ListFilter, AlertCircle } from "lucide-react";
 import { CitationButton } from "./CitationButton";
+import { AiProvenanceBadge } from "./AiProvenanceBadge";
 import { GlossaryHover } from "./GlossaryHover";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import { exportComparativeAnalysisToPdf } from "../utils/academicPdfExport";
@@ -224,6 +225,7 @@ export default function ComparativeUtility({ initialVerseOrSutra }: ComparativeU
               <span className="font-bold uppercase tracking-wider text-[#8c6011]">
                 Sampradāya Vimarśa Comparative Report
               </span>
+              <AiProvenanceBadge status="ai_unreviewed" size="xs" />
             </div>
 
             <div className="flex flex-wrap items-center gap-2">

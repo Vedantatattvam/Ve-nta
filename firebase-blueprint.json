@@ -406,6 +406,106 @@
         "lastSyncedByUid",
         "updatedAt"
       ]
+    },
+    "Correction": {
+      "title": "Correction",
+      "description": "Common Core overlay queue for verse corrections and scholar layer reviews across all 23 languages (zero PII).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "textId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "verseId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "layer": {
+          "type": "string",
+          "enum": [
+            "mulaSanskrit",
+            "mulaIast",
+            "padaccheda",
+            "anvaya",
+            "sarala",
+            "translation",
+            "englishTranslation",
+            "word_by_word",
+            "bhashyaExtract",
+            "commentaryNotes",
+            "grammatical_note"
+          ]
+        },
+        "language": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "oldValue": { "type": "string", "maxLength": 24000 },
+        "newValue": { "type": "string", "minLength": 1, "maxLength": 24000 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "reviewedBy": { "type": "string", "maxLength": 128 },
+        "reviewedAt": { "type": "string", "format": "date-time" },
+        "textTitle": { "type": "string", "maxLength": 200 },
+        "chapterId": { "type": "string", "maxLength": 120 },
+        "verseNumber": { "type": "string", "maxLength": 60 },
+        "scriptVariant": { "type": "string", "maxLength": 32 },
+        "reason": { "type": "string", "maxLength": 2000 },
+        "reviewerNote": { "type": "string", "maxLength": 2000 },
+        "reviewId": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "textId",
+        "verseId",
+        "layer",
+        "language",
+        "oldValue",
+        "newValue",
+        "userId",
+        "status",
+        "createdAt",
+        "reviewedBy",
+        "reviewedAt"
+      ]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Curator-approved scholar review for generated translations and Sanskrit study layers, publicly displayed as Human-Reviewed (zero PII).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "textId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "verseId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "layer": {
+          "type": "string",
+          "enum": [
+            "mulaSanskrit",
+            "mulaIast",
+            "padaccheda",
+            "anvaya",
+            "sarala",
+            "translation",
+            "englishTranslation",
+            "word_by_word",
+            "bhashyaExtract",
+            "commentaryNotes",
+            "grammatical_note"
+          ]
+        },
+        "language": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 24000 },
+        "reviewerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "approvedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "approvedAt": { "type": "string", "format": "date-time" },
+        "scriptVariant": { "type": "string", "maxLength": 32 },
+        "correctionId": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "textId",
+        "verseId",
+        "layer",
+        "language",
+        "text",
+        "reviewerId",
+        "approvedBy",
+        "approvedAt"
+      ]
     }
   },
   "firestore": {
@@ -428,6 +528,14 @@
     "/approvedCorrections/{correctionId}": {
       "schema": { "$ref": "#/entities/ApprovedCorrection" },
       "description": "Publicly readable approved proofreading corrections applied live to sacred texts."
+    },
+    "/corrections/{correctionId}": {
+      "schema": { "$ref": "#/entities/Correction" },
+      "description": "Common Core unified corrections and translation/layer review queue (zero PII)."
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Publicly readable curator-approved Human-Reviewed layer outputs keyed by text, verse, layer, and language."
     },
     "/appSettings/{settingId}": {
       "schema": { "$ref": "#/entities/DriveSyncState" },

@@ -128,11 +128,15 @@
   ],
   "rewrites": [
     {
+      "source": "/oai",
+      "destination": "/api?route=oai"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "/api?route=$1"
     },
     {
-      "source": "/((?!api/|assets/|images/|favicon|apple-touch-icon|logo\\.|site\\.webmanifest|.*\\..*).*)",
+      "source": "/((?!api/|oai$|assets/|images/|favicon|apple-touch-icon|logo\\.|site\\.webmanifest|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]

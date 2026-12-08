@@ -393,5 +393,173 @@ service cloud.firestore {
 
       allow delete: if isAdmin() && isValidId(settingId);
     }
+
+    // =========================================================================
+    // Common Core Collections: /corrections & /reviews (zero PII)
+    // =========================================================================
+
+    function isValidCommonCoreLayer(layer) {
+      return layer == 'mulaSanskrit'
+        || layer == 'mulaIast'
+        || layer == 'padaccheda'
+        || layer == 'anvaya'
+        || layer == 'sarala'
+        || layer == 'translation'
+        || layer == 'englishTranslation'
+        || layer == 'word_by_word'
+        || layer == 'bhashyaExtract'
+        || layer == 'commentaryNotes'
+        || layer == 'grammatical_note';
+    }
+
+    function isValidCorrection(data) {
+      return data.keys().hasAll([
+          'id', 'textId', 'verseId', 'layer', 'language',
+          'oldValue', 'newValue', 'userId', 'status',
+          'createdAt', 'reviewedBy', 'reviewedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'textId', 'verseId', 'layer', 'language',
+          'oldValue', 'newValue', 'userId', 'status',
+          'createdAt', 'reviewedBy', 'reviewedAt',
+          'textTitle', 'chapterId', 'verseNumber', 'scriptVariant',
+          'reason', 'reviewerNote', 'reviewId', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.textId is string && data.textId.size() >= 1 && data.textId.size() <= 120
+        && data.verseId is string && data.verseId.size() >= 1 && data.verseId.size() <= 120
+        && isValidCommonCoreLayer(data.layer)
+        && data.language is string && data.language.size() >= 1 && data.language.size() <= 24
+        && data.oldValue is string && data.oldValue.size() <= 24000
+        && data.newValue is string && data.newValue.size() >= 1 && data.newValue.size() <= 24000
+        && isValidId(data.userId)
+        && (data.status == 'pending' || data.status == 'approved' || data.status == 'rejected')
+        && data.createdAt is timestamp
+        && (data.reviewedBy == null || (data.reviewedBy is string && data.reviewedBy.size() >= 1 && data.reviewedBy.size() <= 128))
+        && (data.reviewedAt == null || data.reviewedAt is timestamp)
+        && (!('textTitle' in data) || (data.textTitle is string && data.textTitle.size() <= 200))
+        && (!('chapterId' in data) || (data.chapterId is string && data.chapterId.size() <= 120))
+        && (!('verseNumber' in data) || (data.verseNumber is string && data.verseNumber.size() <= 60))
+        && (!('scriptVariant' in data) || (data.scriptVariant is string && data.scriptVariant.size() <= 32))
+        && (!('reason' in data) || (data.reason is string && data.reason.size() <= 2000))
+        && (!('reviewerNote' in data) || (data.reviewerNote is string && data.reviewerNote.size() <= 2000))
+        && (!('reviewId' in data) || isValidId(data.reviewId))
+        && (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidReview(data) {
+      return data.keys().hasAll([
+          'textId', 'verseId', 'layer', 'language',
+          'text', 'reviewerId', 'approvedBy', 'approvedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'textId', 'verseId', 'layer', 'language',
+          'text', 'reviewerId', 'approvedBy', 'approvedAt',
+          'scriptVariant', 'correctionId', 'updatedAt'
+        ])
+        && (!('id' in data) || isValidId(data.id))
+        && data.textId is string && data.textId.size() >= 1 && data.textId.size() <= 120
+        && data.verseId is string && data.verseId.size() >= 1 && data.verseId.size() <= 120
+        && isValidCommonCoreLayer(data.layer)
+        && data.language is string && data.language.size() >= 1 && data.language.size() <= 24
+        && data.text is string && data.text.size() >= 1 && data.text.size() <= 24000
+        && isValidId(data.reviewerId)
+        && isValidId(data.approvedBy)
+        && data.approvedAt is timestamp
+        && (!('scriptVariant' in data) || (data.scriptVariant is string && data.scriptVariant.size() <= 32))
+        && (!('correctionId' in data) || isValidId(data.correctionId))
+        && (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    match /corrections/{correctionId} {
+      // Approved corrections are public; pending/rejected are visible only to submitter or curator/admin
+      allow get: if isValidId(correctionId) && (
+        existing().status == 'approved'
+        || isAdmin()
+        || (isVerifiedUser() && existing().userId == request.auth.uid)
+      );
+
+      allow list: if isAdmin()
+        || resource.data.status == 'approved'
+        || (isVerifiedUser() && resource.data.userId == request.auth.uid);
+
+      allow create: if isVerifiedUser()
+        && isValidId(correctionId)
+        && isValidCorrection(incoming())
+        && incoming().id == correctionId
+        && incoming().userId == request.auth.uid
+        && incoming().createdAt == request.time
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && (
+          (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
+          || (isAdmin() && incoming().status == 'approved' && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+        );
+
+      allow update: if isVerifiedUser()
+        && isValidId(correctionId)
+        && isValidCorrection(incoming())
+        && incoming().id == existing().id
+        && incoming().textId == existing().textId
+        && incoming().verseId == existing().verseId
+        && incoming().layer == existing().layer
+        && incoming().language == existing().language
+        && incoming().oldValue == existing().oldValue
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && (
+          (
+            isAdmin()
+            && incoming().reviewedBy == request.auth.uid
+            && incoming().reviewedAt == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'newValue', 'status', 'reviewedBy', 'reviewedAt', 'reviewerNote', 'reviewId', 'updatedAt'
+            ])
+          )
+          || (
+            existing().userId == request.auth.uid
+            && existing().status == 'pending'
+            && incoming().status == 'pending'
+            && incoming().reviewedBy == null
+            && incoming().reviewedAt == null
+            && incoming().diff(existing()).affectedKeys().hasOnly(['newValue', 'reason', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(correctionId) && isVerifiedUser() && (
+        isAdmin()
+        || (existing().userId == request.auth.uid && existing().status == 'pending')
+      );
+    }
+
+    match /reviews/{reviewId} {
+      // Zero-PII curator-approved scholar reviews publicly displayed as "Human-Reviewed"
+      allow get: if isValidId(reviewId);
+      allow list: if true;
+
+      allow create: if isAdmin()
+        && isValidId(reviewId)
+        && isValidReview(incoming())
+        && (!('id' in incoming()) || incoming().id == reviewId)
+        && incoming().approvedBy == request.auth.uid
+        && incoming().approvedAt == request.time
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time);
+
+      allow update: if isAdmin()
+        && isValidId(reviewId)
+        && isValidReview(incoming())
+        && incoming().textId == existing().textId
+        && incoming().verseId == existing().verseId
+        && incoming().layer == existing().layer
+        && incoming().language == existing().language
+        && incoming().approvedBy == request.auth.uid
+        && incoming().approvedAt == request.time
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'text', 'reviewerId', 'approvedBy', 'approvedAt', 'scriptVariant', 'correctionId', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(reviewId);
+    }
   }
 }

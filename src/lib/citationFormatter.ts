@@ -25,8 +25,10 @@ export type CitationFormatId =
   | "dublin-core";
 
 export interface PassageCitationRef {
+  chapterId?: string;
   chapterLabel?: string;
   chapterNumber?: number | string;
+  verseId?: string;
   verseRef?: string;
   verseTitle?: string;
   lineNumber?: number;
@@ -61,14 +63,15 @@ function cleanYear(yearStr: string): string {
 
 function getPersistentUrl(record: LibraryCatalogRecord, passage?: PassageCitationRef): string {
   if (passage?.persistentUrl) return passage.persistentUrl;
-  const base =
-    typeof window !== "undefined" && window.location?.origin
-      ? `${window.location.origin}/#/mapping?view=reader&text=${encodeURIComponent(record.id)}`
-      : `${SITE_BASE_URL}/#/mapping?view=reader&text=${encodeURIComponent(record.id)}`;
-  if (passage?.verseRef) {
-    return `${base}&ref=${encodeURIComponent(passage.verseRef)}`;
+  const params = new URLSearchParams();
+  params.set("view", "reader");
+  params.set("text", record.id);
+  if (passage?.chapterId) params.set("ch", passage.chapterId);
+  if (passage?.verseId) params.set("v", passage.verseId);
+  if (!passage?.chapterId && !passage?.verseId && passage?.verseRef) {
+    params.set("ref", passage.verseRef);
   }
-  return base;
+  return `${SITE_BASE_URL}/#/mapping?${params.toString()}`;
 }
 
 function getIdentifierTail(record: LibraryCatalogRecord): string {
@@ -323,6 +326,30 @@ export function formatEndCitation(
     : "";
 
   return `${excerptLine}${record.author}, ${record.title} (${record.originalScriptTitle})${locator ? `, ${locator}` : ""}. ${record.criticalEdition.publisher} (${record.criticalEdition.year}). Persistent ID: ${getIdentifierTail(record)} | URL: ${url} (Accessed ${iso}).`;
+}
+
+/**
+ * Common Core one-line verse citation:
+ * "{Work title}, {Section}, verse {n}, {full verse URL}"
+ */
+export function formatShortVerseCitation(params: {
+  workTitle: string;
+  sectionLabel?: string;
+  verseNumber: string;
+  textId: string;
+  chapterId?: string;
+  verseId?: string;
+}): string {
+  const urlParams = new URLSearchParams();
+  urlParams.set("view", "reader");
+  urlParams.set("text", params.textId);
+  if (params.chapterId) urlParams.set("ch", params.chapterId);
+  if (params.verseId) urlParams.set("v", params.verseId);
+  const fullUrl = `${SITE_BASE_URL}/#/mapping?${urlParams.toString()}`;
+  const sectionPart = params.sectionLabel?.trim()
+    ? `, ${params.sectionLabel.trim()}`
+    : "";
+  return `${params.workTitle}${sectionPart}, verse ${params.verseNumber}, ${fullUrl}`;
 }
 
 export function formatCitation(

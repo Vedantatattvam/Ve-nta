@@ -899,6 +899,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "stotra",
       granthaId: "nirvanamanjari",
     },
+    {
+      id: "adv-subrahmanyabhujangam",
+      sanskritTitle: "सुब्रह्मण्यभुजङ्गम्",
+      iastTitle: "Subrahmaṇyabhujaṅgam",
+      author: "Ādi Śaṅkarācārya",
+      century: "8th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "stotra",
+      granthaId: "subrahmanyabhujangam",
+    },
   ],
   otherPrakaranas: [
     {
@@ -2402,8 +2412,8 @@ export const VEDANTA_TRADITION_TREE: TraditionTreeNode = {
         },
         {
           id: "neo-integral-vedic",
-          sanskritTitle: "पूर्ण-वेदान्तः चिन्मयप्रत्यक्षवादश्च",
-          iastTitle: "Integral Vedānta & Vedic Cinmaya-Pratyakṣa",
+          sanskritTitle: "पूर्ण-वेदान्तः (श्रीअरविन्दः)",
+          iastTitle: "Pūrṇa Vedānta (Integral Vedānta)",
           paramparaId: "neo_vedanta",
           children: [
             {
@@ -2415,21 +2425,12 @@ export const VEDANTA_TRADITION_TREE: TraditionTreeNode = {
               paramparaId: "neo_vedanta",
               granthaId: "aurobindo-life-divine",
             },
-            {
-              id: "neo-veda-mimamsa",
-              sanskritTitle: "वेदमीमांसा (चिन्मयप्रत्यक्षवादः)",
-              iastTitle: "Veda-Mīmāṁsā & Cinmayapratyakṣavāda",
-              author: "Śrīmat Anirvān",
-              century: "20th Century CE",
-              paramparaId: "neo_vedanta",
-              granthaId: "anirvan-veda-mimamsa",
-            },
           ],
         },
         {
           id: "neo-saraswata-vicara",
-          sanskritTitle: "सारस्वत-समन्वयः विचारमार्गश्च",
-          iastTitle: "Sārasvata Samanvaya & Direct Vicāra-Mārga",
+          sanskritTitle: "सारस्वत-समन्वयः (निगमानन्द-परम्परा)",
+          iastTitle: "Nigamānanda Sārasvata Samanvaya",
           paramparaId: "neo_vedanta",
           children: [
             {
@@ -2441,6 +2442,42 @@ export const VEDANTA_TRADITION_TREE: TraditionTreeNode = {
               paramparaId: "neo_vedanta",
               granthaId: "nigamananda-vedanta-viveka",
             },
+            {
+              id: "neo-cinmaya-pratyaksa",
+              sanskritTitle: "चिन्मयप्रत्यक्षवादः (श्रीमदनिर्वाणः)",
+              iastTitle: "Cinmaya-Pratyakṣavāda (Vedic Hermeneutics)",
+              author: "Śrīmat Anirvān (Nirvāṇānanda Saraswatī)",
+              century: "20th Century CE",
+              paramparaId: "neo_vedanta",
+              children: [
+                {
+                  id: "neo-veda-mimamsa",
+                  sanskritTitle: "वेदमीमांसा (चिन्मयप्रत्यक्षवादः)",
+                  iastTitle: "Veda-Mīmāṁsā & Cinmayapratyakṣavāda",
+                  author: "Śrīmat Anirvān",
+                  century: "20th Century CE",
+                  paramparaId: "neo_vedanta",
+                  granthaId: "anirvan-veda-mimamsa",
+                },
+                {
+                  id: "neo-anirvan-buddhiyoga",
+                  sanskritTitle: "बुद्धियोगः — Buddhiyoga of the Gītā",
+                  iastTitle: "Buddhiyoga of the Gītā and Other Essays",
+                  author: "Śrīmat Anirvān",
+                  century: "20th Century CE (1983)",
+                  paramparaId: "neo_vedanta",
+                  granthaId: "anirvan-buddhiyoga",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          id: "neo-vicara-marga",
+          sanskritTitle: "विचारमार्गः (रमणाश्रम-परम्परा)",
+          iastTitle: "Direct Vicāra-Mārga (Self-Inquiry)",
+          paramparaId: "neo_vedanta",
+          children: [
             {
               id: "neo-ulladu-narpadu",
               sanskritTitle: "सद्दर्शनम् (उल्लदु नाऱ्पदु)",

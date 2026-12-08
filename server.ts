@@ -1,12 +1,34 @@
 import express from "express";
 import type { Request, Response } from "express";
 import path from "path";
-import { GoogleGenAI } from "@google/genai";
+import { GoogleGenAI, Type } from "@google/genai";
 import dotenv from "dotenv";
+import { buildOaiPmhResponse } from "./src/lib/oaiPmhHandler";
 
 dotenv.config();
 
-const GEMINI_MODEL = "gemini-2.5-flash";
+const GEMINI_MODEL = "gemini-4-hydrogen";
+
+// In-memory server-side LRU cache for scholarly translations & Sanskrit analyses
+const MAX_SERVER_CACHE_ENTRIES = 600;
+const serverTranslationCache = new Map<string, { payload: any; cachedAt: number }>();
+
+function getServerCache(key: string) {
+  const hit = serverTranslationCache.get(key);
+  if (!hit) return null;
+  // Refresh LRU order
+  serverTranslationCache.delete(key);
+  serverTranslationCache.set(key, hit);
+  return hit.payload;
+}
+
+function setServerCache(key: string, payload: any) {
+  if (serverTranslationCache.size >= MAX_SERVER_CACHE_ENTRIES) {
+    const oldest = serverTranslationCache.keys().next().value;
+    if (oldest) serverTranslationCache.delete(oldest);
+  }
+  serverTranslationCache.set(key, { payload, cachedAt: Date.now() });
+}
 
 let aiClient: GoogleGenAI | null = null;
 
@@ -82,32 +104,48 @@ Here is the raw OCR text:
   }
 });
 
-// API: Precision Translation & Ontological Exegesis
+// API: Precision Translation & Ontological Exegesis (supports English default + all 22 Scheduled Languages)
 app.post("/api/translate", async (req: Request, res: Response) => {
   try {
-    const { text, context } = req.body;
+    const { text, context, targetLanguageName, scriptName, includeSanskritLayers } = req.body;
     if (!text) {
       res.status(400).json({ error: "Sanskrit text is required" });
       return;
     }
 
+    const langLabel =
+      typeof targetLanguageName === "string" && targetLanguageName.trim()
+        ? targetLanguageName.trim()
+        : "English";
+    const scriptDirective =
+      typeof scriptName === "string" && scriptName.trim()
+        ? ` Write strictly in the ${scriptName.trim()} script.`
+        : "";
+    const extraLayers = includeSanskritLayers
+      ? `
+   - ### पदच्छेदः (Padaccheda — Word Separation)
+   - ### अन्वयः (Anvaya — Sanskrit Prose Order in Devanāgarī, marking supplied words in [square brackets])
+   - ### सरलसंस्कृतम् (Sarala Saṁskṛtam — Simplified, grammatically correct Sanskrit)`
+      : "";
+
     const ai = getAI();
     const prompt = `
-You are a deeply learned, non-sectarian scholar of Vedānta Philosophy.
-Translate the following complex Vedantic Sanskrit text (Upaniṣadic verse, sūtra, or commentarial Bhāṣya) into rigorous academic English.
+You are a deeply learned, non-sectarian scholar of Vedānta Philosophy, Pāṇinian grammar, and Indian classical literature.
+Translate the following passage into rigorous, context-sensitive **${langLabel}**.${scriptDirective}
 Optional user context or specific text reference: "${context || "None provided"}"
 
 Guidelines:
-1. Use scholarly English with strict metaphysical precision.
-2. Do not dilute core metaphysical concepts with loose Western religious equivalents (e.g. avoid using "Soul" for Ātman, "God" for Brahman, or "Hell" for Naśvara worlds, unless strictly defining them in an ontological context).
-3. Identify and generate an "Ontological Vocabulary Glossary" of key Sanskrit technical terms used in the text. Provide their standard IAST transliteration, followed by a brief precise definition (e.g., Brahman, Jīva, Jagat, Māyā, Mokṣa, etc.).
-4. Format the output with:
-   - ### Devanagari & IAST Transliteration
-   - ### Precision Academic English Translation
-   - ### Ontological Vocabulary Glossary
-   - ### Exegetical Commentary (academic philosophy summary)
+1. Respect sandhi, samāsa, vibhakti, kāraka, dhātu, pratyaya, and Vedic/classical registers.
+2. Preserve core Sanskrit philosophical terminology (e.g. Ātman, Brahman, Māyā, Mokṣa, Dharma, Akṣara, Puruṣottama) rather than diluting with loose equivalents.
+3. Distinguish original author's literal meaning from later commentarial interpretations; respect Advaita, Viśiṣṭādvaita, Dvaita, Sāṅkhya, Yoga, Nyāya, Vaiśeṣika, and Mīmāṁsā traditions equally.
+4. Never invent verses, citations, or meanings. Clearly flag textual ambiguity or uncertainty if present.
+5. Format the output with clear markdown headings:
+   - ### Original & IAST Transliteration${extraLayers}
+   - ### Precision Scholarly Translation (${langLabel})
+   - ### Key Philosophical & Technical Terminology
+   - ### Exegetical & Contextual Notes
 
-Here is the Sanskrit text to translate:
+Here is the source text to translate:
 "${text}"
 `;
 
@@ -521,6 +559,361 @@ app.post("/api/tts", async (req: Request, res: Response) => {
   }
 });
 
+// API: Centralized Multilingual Scholarly Translation (English + all 22 Scheduled Languages of India)
+app.post("/api/scholarly-translate", async (req: Request, res: Response) => {
+  try {
+    const {
+      sourceText,
+      referenceEnglish,
+      sourceLanguage = "Sanskrit",
+      targetLanguageCode = "en",
+      targetLanguageName = "English",
+      scriptName,
+      contextTitle,
+      verseNumber,
+      tradition,
+    } = req.body || {};
+
+    if (!sourceText || typeof sourceText !== "string" || !sourceText.trim()) {
+      res.status(400).json({ error: "sourceText is required" });
+      return;
+    }
+
+    const trimmedSource = sourceText.trim().slice(0, 6000);
+    const cacheKey = `tr::${targetLanguageCode}::${scriptName || "default"}::${trimmedSource}::${(referenceEnglish || "").slice(0, 400)}`;
+    const cached = getServerCache(cacheKey);
+    if (cached) {
+      res.json({ ...cached, fromServerCache: true });
+      return;
+    }
+
+    const scriptInstruction = scriptName
+      ? `Write the translation strictly in standard Unicode **${scriptName}** script.`
+      : `Write the translation in the standard native Unicode script of ${targetLanguageName}.`;
+
+    const refBlock =
+      referenceEnglish && typeof referenceEnglish === "string" && referenceEnglish.trim()
+        ? `\nCurated academic English reference (consult for contextual fidelity, while translating faithfully from the primary ${sourceLanguage} source):\n"${referenceEnglish.trim().slice(0, 2500)}"\n`
+        : "";
+
+    const prompt = `You are an authoritative, non-sectarian scholar of Sanskrit, Indian classical literature, Vedānta philosophy, and all 22 Scheduled Languages of India.
+
+Task: Translate the following ${sourceLanguage} passage into natural, elevated, academically responsible **${targetLanguageName}**.
+${scriptInstruction}
+
+Document: ${contextTitle || "Classical Indian Text"}${verseNumber ? ` (${verseNumber})` : ""}
+Philosophical / School Context: ${tradition || "Non-sectarian classical Indian philosophy"}
+
+Primary ${sourceLanguage} text:
+"${trimmedSource}"
+${refBlock}
+Strict Scholarly Rules:
+1. Provide a context-sensitive translation (never mechanical word-for-word rendering).
+2. Respect Sanskrit/classical grammar: sandhi, samāsa, vibhakti, kāraka, dhātu, pratyaya, and Vedic/classical usage.
+3. Preserve key technical terms (e.g., Brahman, Ātman, Māyā, Dharma, Karma, Mokṣa, Akṣara, Puruṣottama) in appropriate script/transliteration where helpful.
+4. Distinguish literal wording from commentarial interpretation; do NOT present an AI interpretation as a traditional bhāṣya.
+5. Never invent verses, citations, or meanings; do not silently omit difficult phrases.
+6. If any phrase is grammatically ambiguous or has multiple classical interpretations, note it briefly in \`ambiguityNote\`.
+7. Never translate into a language other than ${targetLanguageName}.`;
+
+    const ai = getAI();
+    const response = await ai.models.generateContent({
+      model: GEMINI_MODEL,
+      contents: prompt,
+      config: {
+        responseMimeType: "application/json",
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            translatedText: {
+              type: Type.STRING,
+              description: `Faithful scholarly translation strictly in ${targetLanguageName}.`,
+            },
+            literalNotes: {
+              type: Type.STRING,
+              description: "Optional concise literal/contextual note in the target language or English.",
+            },
+            technicalTerms: {
+              type: Type.ARRAY,
+              items: {
+                type: Type.OBJECT,
+                properties: {
+                  term: { type: Type.STRING },
+                  meaning: { type: Type.STRING },
+                },
+                required: ["term", "meaning"],
+              },
+              description: "Up to 5 key technical terms preserved in the passage.",
+            },
+            ambiguityNote: {
+              type: Type.STRING,
+              description: "Empty string if clear; otherwise concise note flagging textual or grammatical ambiguity.",
+            },
+          },
+          required: ["translatedText"],
+        },
+      },
+    });
+
+    const parsed = JSON.parse(response.text || "{}");
+    const payload = {
+      translatedText: String(parsed.translatedText || "").trim(),
+      literalNotes: parsed.literalNotes ? String(parsed.literalNotes).trim() : "",
+      technicalTerms: Array.isArray(parsed.technicalTerms) ? parsed.technicalTerms.slice(0, 6) : [],
+      ambiguityNote: parsed.ambiguityNote ? String(parsed.ambiguityNote).trim() : "",
+      model: GEMINI_MODEL,
+      generatedAt: new Date().toISOString(),
+    };
+
+    if (!payload.translatedText) {
+      throw new Error("Empty translation returned by model.");
+    }
+
+    setServerCache(cacheKey, payload);
+    res.json({ ...payload, fromServerCache: false });
+  } catch (err: any) {
+    console.error("Scholarly Translate API error:", err);
+    res.status(500).json({
+      error: err?.message || "Unable to generate translation right now. Please retry.",
+    });
+  }
+});
+
+// API: Pāṇinian Sanskrit Textual Analysis (पदच्छेदः, समासविग्रहः, अन्वयः, सरलसंस्कृतम्)
+app.post("/api/sanskrit-analysis", async (req: Request, res: Response) => {
+  try {
+    const {
+      mulaSanskrit,
+      mode = "all",
+      contextTitle,
+      verseNumber,
+      existingPadaccheda,
+      existingAnvaya,
+    } = req.body || {};
+
+    if (!mulaSanskrit || typeof mulaSanskrit !== "string" || !mulaSanskrit.trim()) {
+      res.status(400).json({ error: "mulaSanskrit is required" });
+      return;
+    }
+
+    const trimmedMula = mulaSanskrit.trim().slice(0, 4000);
+    const cacheKey = `sa::${mode}::${trimmedMula}`;
+    const cached = getServerCache(cacheKey);
+    if (cached) {
+      res.json({ ...cached, fromServerCache: true });
+      return;
+    }
+
+    const prompt = `You are a Pāṇinian Sanskrit grammarian (Vaiyākaraṇa) and Vedānta manuscript scholar.
+Analyze the following original Sanskrit text **strictly according to Pāṇinian grammatical principles** (sandhi, samāsa, vibhakti, kāraka, lakāra, dhātu, pratyaya, subanta & tiṅanta).
+
+Document: ${contextTitle || "Sanskrit Classical Text"}${verseNumber ? ` (${verseNumber})` : ""}
+Original Sanskrit (मूलपाठः):
+"${trimmedMula}"
+${existingPadaccheda ? `\nExisting curated Padaccheda (reference): ${existingPadaccheda}` : ""}
+${existingAnvaya ? `\nExisting curated Anvaya (reference): ${existingAnvaya}` : ""}
+
+Requested analysis mode: "${mode}" (return all relevant fields accurately in **Devanāgarī** script).
+
+STRICT DISTINCTION RULES (DO NOT CONFUSE THESE FOUR OPERATIONS):
+1. **padaccheda (पदच्छेदः — Word Separation)**:
+   - Resolve external sandhi accurately into individual inflected Sanskrit padas (words), separated by commas or spaces.
+   - Preserve exact grammatical forms (vibhakti/vacana/lakāra).
+   - Do NOT arbitrarily break internal members of compound words (samāsa); mark internal hyphens only if helpful, keeping compound analysis separate.
+2. **samasaVigraha (समासविग्रहः — Compound Analysis)**:
+   - List notable compounds with their classical vigraha-vākya and samāsa type (e.g., तत्पुरुषः, बहुव्रीहिः, कर्मधारयः, द्वन्द्वः, अव्ययीभावः). Leave empty string if no significant compounds.
+3. **anvaya (अन्वयः — Sanskrit Prose Order)**:
+   - Rearrange the original inflected Sanskrit words into natural, grammatically coherent Sanskrit prose order (kartā → karma → kriyā, modifiers near heads).
+   - Write strictly in Devanāgarī Sanskrit.
+   - Supply implied/understood words (adhyāhāra) ONLY when strictly needed, and **mark every supplied word in [square brackets]**.
+4. **saralaSanskritam (सरलसंस्कृतम् — Simplified Sanskrit)**:
+   - Explain the original passage in simple, clear, grammatically correct **Sanskrit** (Devanāgarī) accessible to Sanskrit students and learners.
+   - Use common Sanskrit vocabulary and short, straightforward sentences. Break heavy compounds into easy Sanskrit clauses.
+   - Retain essential technical terms (e.g., ब्रह्म, आत्मा, माया, योगः) and briefly gloss difficult ones in simple Sanskrit.
+   - **CRITICAL**: Write strictly in **Sanskrit** — NEVER write Hindi, Marathi, or English in this field!
+5. **uncertaintyFlag**:
+   - Empty string if unambiguous; otherwise clearly state any alternate grammatical analysis (pāṭhāntara / sandhi / samāsa ambiguity) needing scholarly review.`;
+
+    const ai = getAI();
+    const response = await ai.models.generateContent({
+      model: GEMINI_MODEL,
+      contents: prompt,
+      config: {
+        responseMimeType: "application/json",
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            padaccheda: { type: Type.STRING },
+            samasaVigraha: { type: Type.STRING },
+            anvaya: { type: Type.STRING },
+            saralaSanskritam: { type: Type.STRING },
+            grammaticalNotes: { type: Type.STRING },
+            uncertaintyFlag: { type: Type.STRING },
+          },
+          required: ["padaccheda", "anvaya", "saralaSanskritam"],
+        },
+      },
+    });
+
+    const parsed = JSON.parse(response.text || "{}");
+    const payload = {
+      padaccheda: String(parsed.padaccheda || "").trim(),
+      samasaVigraha: String(parsed.samasaVigraha || "").trim(),
+      anvaya: String(parsed.anvaya || "").trim(),
+      saralaSanskritam: String(parsed.saralaSanskritam || "").trim(),
+      grammaticalNotes: String(parsed.grammaticalNotes || "").trim(),
+      uncertaintyFlag: String(parsed.uncertaintyFlag || "").trim(),
+      model: GEMINI_MODEL,
+      generatedAt: new Date().toISOString(),
+    };
+
+    setServerCache(cacheKey, payload);
+    res.json({ ...payload, fromServerCache: false });
+  } catch (err: any) {
+    console.error("Sanskrit Analysis API error:", err);
+    res.status(500).json({
+      error: err?.message || "Unable to generate Sanskrit grammatical analysis right now. Please retry.",
+    });
+  }
+});
+
+// API: Interlinear Word-by-Word Translation (प्रतिपदार्थः) for all mantras, ślokas, and sūtras
+app.post("/api/word-by-word", async (req: Request, res: Response) => {
+  try {
+    const {
+      mulaSanskrit,
+      targetLanguageCode = "en",
+      targetLanguageName = "English",
+      scriptName = "Latin",
+      existingPadaccheda,
+      referenceEnglish,
+      contextTitle,
+      verseNumber,
+      tradition,
+    } = req.body || {};
+
+    if (!mulaSanskrit || typeof mulaSanskrit !== "string" || !mulaSanskrit.trim()) {
+      res.status(400).json({ error: "mulaSanskrit is required" });
+      return;
+    }
+
+    const trimmedMula = mulaSanskrit.trim().slice(0, 3500);
+    const langCode = String(targetLanguageCode || "en").trim().toLowerCase();
+    const langName = String(targetLanguageName || "English").trim();
+    const script = String(scriptName || "Latin").trim();
+
+    const cacheKey = `wbw::${langCode}::${script}::${trimmedMula}`;
+    const cached = getServerCache(cacheKey);
+    if (cached) {
+      res.json({ ...cached, fromServerCache: true });
+      return;
+    }
+
+    const isEnglish = langCode === "en";
+    const prompt = `You are a Pāṇinian Sanskrit grammarian (Vaiyākaraṇa) and multilingual Indian classical literature scholar.
+Break the following Sanskrit mantra, śloka, or sūtra into an exact **word-by-word (प्रतिपदार्थः / interlinear)** sequence in **original verse order**.
+
+Text: ${contextTitle || "Sanskrit Classical Text"}${verseNumber ? ` (${verseNumber})` : ""}${tradition ? ` · Tradition: ${tradition}` : ""}
+Original Sanskrit (मूलपाठः):
+"${trimmedMula}"
+${existingPadaccheda ? `\nCurated Padaccheda (reference for sandhi splits): ${existingPadaccheda}` : ""}
+${referenceEnglish ? `\nCurated English Translation (reference for contextual meaning): ${referenceEnglish}` : ""}
+
+Target Vernacular Language: ${langName} (code: ${langCode}, script: ${script})
+
+STRICT RULES:
+1. Resolve external sandhi accurately into individual inflected Sanskrit words (padas) in the **exact order** they appear in the verse/sūtra. Preserve exact inflected forms (vibhakti, vacana, lakāra).
+2. Omit standalone punctuation marks (।, ॥, ||) and verse numbers (e.g. ॥१॥, 1.1) from the items array.
+3. For each word, return:
+   - **devanagari**: the sandhi-resolved Sanskrit word strictly in Devanāgarī (e.g. "योगात्", "अपि", "विषम्").
+   - **iast**: accurate scholarly IAST transliteration with proper diacritics (e.g. "yogāt", "api", "viṣam").
+   - **vernacular**: a **concise, natural, context-accurate word gloss (1 to 5 words)** strictly in **${langName}** written in **${script}** script.${isEnglish ? " (Since target is English, match the concise English gloss.)" : " Write genuinely idiomatic, scholarly " + langName + " in " + script + " script — NOT transliterated English."}
+   - **english**: a **concise, context-accurate English word gloss (1 to 5 words)** (e.g. "by proper application", "even", "poison").
+   - **grammar**: brief grammatical tag (e.g. "abl. sg.", "ind.", "nom. sg. n.", "3sg. opt.").
+4. Keep every gloss SHORT (1–5 words) so it sits cleanly above the Sanskrit word in an interlinear reading layout.
+5. Do NOT skip difficult words and do NOT invent words absent from the verse. If a long compound is clearest kept intact as one pada, keep it intact with a concise gloss; if standard padaccheda splits a dvandva/external sandhi, follow standard Pāṇinian padaccheda.
+6. Set **uncertaintyFlag** to an empty string if unambiguous; otherwise briefly note any pāṭhāntara or alternate sandhi split.`;
+
+    const ai = getAI();
+    const response = await ai.models.generateContent({
+      model: GEMINI_MODEL,
+      contents: prompt,
+      config: {
+        responseMimeType: "application/json",
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            items: {
+              type: Type.ARRAY,
+              items: {
+                type: Type.OBJECT,
+                properties: {
+                  devanagari: { type: Type.STRING },
+                  iast: { type: Type.STRING },
+                  vernacular: { type: Type.STRING },
+                  english: { type: Type.STRING },
+                  grammar: { type: Type.STRING },
+                },
+                required: ["devanagari", "iast", "vernacular", "english"],
+              },
+            },
+            uncertaintyFlag: { type: Type.STRING },
+          },
+          required: ["items"],
+        },
+      },
+    });
+
+    const parsed = JSON.parse(response.text || "{}");
+    const rawItems = Array.isArray(parsed.items) ? parsed.items : [];
+    const items = rawItems
+      .map((it: any) => ({
+        devanagari: String(it?.devanagari || "").trim(),
+        iast: String(it?.iast || "").trim(),
+        vernacular: String(it?.vernacular || it?.english || "").trim(),
+        english: String(it?.english || it?.vernacular || "").trim(),
+        grammar: it?.grammar ? String(it.grammar).trim() : undefined,
+      }))
+      .filter((it: any) => it.devanagari.length > 0 || it.iast.length > 0);
+
+    const payload = {
+      items,
+      uncertaintyFlag: String(parsed.uncertaintyFlag || "").trim(),
+      model: GEMINI_MODEL,
+      generatedAt: new Date().toISOString(),
+    };
+
+    setServerCache(cacheKey, payload);
+    res.json({ ...payload, fromServerCache: false });
+  } catch (err: any) {
+    console.error("Word-by-Word API error:", err);
+    res.status(500).json({
+      error: err?.message || "Unable to generate word-by-word translation right now. Please retry.",
+    });
+  }
+});
+
+// API: OAI-PMH 2.0 Metadata Harvesting Endpoint (GET & POST per OAI-PMH v2.0 §3.1)
+const oaiUrlEncoded = express.urlencoded({ extended: false });
+const handleOaiRequest = (req: Request, res: Response) => {
+  const rawParams: Record<string, unknown> =
+    req.method === "POST"
+      ? { ...(req.query as Record<string, unknown>), ...(req.body && typeof req.body === "object" ? req.body : {}) }
+      : { ...(req.query as Record<string, unknown>) };
+
+  const xml = buildOaiPmhResponse(rawParams, "https://vedantatattvam.com/api/oai");
+  res.status(200);
+  res.setHeader("Content-Type", "application/xml; charset=utf-8");
+  res.setHeader("Cache-Control", "public, max-age=300, must-revalidate");
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.send(xml);
+};
+
+app.get("/api/oai", handleOaiRequest);
+app.post("/api/oai", oaiUrlEncoded, handleOaiRequest);
+app.get("/oai", handleOaiRequest);
+app.post("/oai", oaiUrlEncoded, handleOaiRequest);
+
 // Global process error handlers to prevent crash
 process.on("unhandledRejection", (reason, promise) => {
   console.error("Unhandled Rejection at:", promise, "reason:", reason);
@@ -536,9 +929,68 @@ async function startServer() {
     try {
       const { createServer: createViteServer } = await import("vite");
       const vite = await createViteServer({
-        server: { middlewareMode: true },
+        server: {
+          middlewareMode: true,
+          hmr: false,
+          ws: false,
+          watch: process.env.DISABLE_HMR === "true" ? null : undefined,
+        },
         appType: "spa",
       });
+      // In preview environments where HMR WebSockets are disabled, Vite 6 still injects
+      // /@vite/client which calls `new WebSocket(...)` and logs "WebSocket closed without opened.".
+      // Serve a minimal ESM shim preserving updateStyle/removeStyle/createHotContext/injectQuery/ErrorOverlay
+      // with zero WebSocket connections.
+      app.get("/@vite/client", (_req: Request, res: Response) => {
+        res.type("application/javascript");
+        res.setHeader("Cache-Control", "no-store");
+        res.send(`
+const sheetsMap = new Map();
+export function updateStyle(id, content) {
+  let style = sheetsMap.get(id);
+  if (!style) {
+    style = document.createElement("style");
+    style.setAttribute("type", "text/css");
+    style.setAttribute("data-vite-dev-id", id);
+    style.textContent = content;
+    document.head.appendChild(style);
+    sheetsMap.set(id, style);
+  } else {
+    style.textContent = content;
+  }
+}
+export function removeStyle(id) {
+  const style = sheetsMap.get(id);
+  if (style) {
+    document.head.removeChild(style);
+    sheetsMap.delete(id);
+  }
+}
+export function injectQuery(url, queryToInject) {
+  if (!url.startsWith(".") && !url.startsWith("/")) return url;
+  const pathname = url.replace(/[?#].*$/, "");
+  const search = url.slice(pathname.length).replace(/#.*$/, "");
+  const hash = url.slice(pathname.length + search.length);
+  return pathname + "?" + queryToInject + (search ? "&" + search.slice(1) : "") + hash;
+}
+export function createHotContext() {
+  return {
+    data: {},
+    accept() {},
+    acceptExports() {},
+    dispose() {},
+    prune() {},
+    decline() {},
+    invalidate() {},
+    on() {},
+    off() {},
+    send() {},
+  };
+}
+export class ErrorOverlay extends HTMLElement {}
+`);
+      });
+
       app.use(vite.middlewares);
       console.log("Vite development middleware attached successfully.");
     } catch (err) {

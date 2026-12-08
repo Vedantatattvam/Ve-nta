@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import AcademicShareModal, { AcademicShareData } from "./AcademicShareModal";
 import { CANONICAL_PORTAL_URL, generateQrDataUrl } from "../utils/shareUtils";
+import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
 
 interface FooterSocialShareProps {
   currentTabName?: string;
@@ -72,10 +73,28 @@ export default function FooterSocialShare({
         id="footer-social-hub"
         className="mt-4 pt-3.5 border-t border-[#bf953f]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs"
       >
-        <div className="flex items-center gap-2 text-[11px] font-serif text-[#6e5842]">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-serif text-[#6e5842]">
           <span className="text-[#8c6011] font-semibold">Share &amp; Academic Reference</span>
           <span className="text-[#bf953f]/70">·</span>
           <span className="font-mono text-[10px] text-[#735d45]">vedantatattvam.com</span>
+          <span className="text-[#bf953f]/70">·</span>
+          <span className="inline-flex flex-wrap items-center gap-1.5 text-[10px] font-mono text-[#735d45]">
+            <span className="font-serif italic text-[#6e5842]">Sister archives:</span>
+            {SISTER_REPOSITORIES.map((repo, idx) => (
+              <React.Fragment key={repo.id}>
+                {idx > 0 && <span className="text-[#bf953f]/70">·</span>}
+                <a
+                  href={repo.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#8c6011] hover:text-[#2D2319] underline decoration-[#bf953f]/50 underline-offset-2 transition-colors"
+                  title={`${repo.name} — ${repo.subtitle}`}
+                >
+                  {repo.domain}
+                </a>
+              </React.Fragment>
+            ))}
+          </span>
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5">

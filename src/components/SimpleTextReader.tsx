@@ -12,6 +12,20 @@ import { CitationButton } from "./CitationButton";
 import GlobalTextSearch from "./GlobalTextSearch";
 import SimpleGranthaTree from "./SimpleGranthaTree";
 import FooterSocialShare from "./FooterSocialShare";
+import { PWAInstallButton } from "./PWAInstallButton";
+import {
+  DEFAULT_TRANSLATION_LANGUAGE,
+  ReaderDisplayMode,
+  SanskritLayerVisibility,
+  ScheduledLanguageCode,
+  detectSourceLanguage,
+} from "../config/scheduledLanguages";
+import { MultilingualReaderToolbar } from "./MultilingualReaderToolbar";
+import {
+  VerseMultilingualTranslationBlock,
+  VerseSanskritLayerBlock,
+} from "./VerseMultilingualPanel";
+import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
 import {
   LibraryToolsDrawer,
   LibraryToolsTrigger,
@@ -161,6 +175,38 @@ export default function SimpleTextReader({
     }
   }, [initialChapterId]);
 
+  // Centralized Multilingual Translation & Sanskrit Layers (ALWAYS resets to English on every newly opened text)
+  const [translationLang, setTranslationLang] = useState<ScheduledLanguageCode>(
+    DEFAULT_TRANSLATION_LANGUAGE
+  );
+  const [scriptVariant, setScriptVariant] = useState<string>("latn");
+  const [displayMode, setDisplayMode] = useState<ReaderDisplayMode>("below");
+  const [sanskritLayers, setSanskritLayers] = useState<SanskritLayerVisibility>({
+    mula: true,
+    padaccheda: false,
+    wordByWord: false,
+    anvaya: false,
+    sarala: false,
+    anuvada: true,
+  });
+
+  useEffect(() => {
+    setTranslationLang(DEFAULT_TRANSLATION_LANGUAGE);
+    setScriptVariant("latn");
+    setSanskritLayers({
+      mula: true,
+      padaccheda: false,
+      wordByWord: false,
+      anvaya: false,
+      sarala: false,
+      anuvada: true,
+    });
+  }, [selectedGranthaId]);
+
+  const handleToggleSanskritLayer = (layer: keyof SanskritLayerVisibility) => {
+    setSanskritLayers((prev) => ({ ...prev, [layer]: !prev[layer] }));
+  };
+
   // Global Keyboard Shortcut: Cmd+K / Ctrl+K opens the Universal Search Modal
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -286,6 +332,7 @@ export default function SimpleTextReader({
       "dhanyastakam",
       "nirgunamanasapuja",
       "nirvanamanjari",
+      "subrahmanyabhujangam",
     ];
     const postSankaraPrakaranaIds = [
       "advaitamakaranda",
@@ -655,6 +702,9 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                 <span className="hidden sm:inline">Scholarly</span>
               </button>
             </div>
+
+            {/* Install App (PWA) Trigger — auto-hides when installed */}
+            <PWAInstallButton compact />
 
             {/* Quick Lipi / Script Switcher */}
             <BharatiyaLipiSwitcher />
@@ -1036,6 +1086,29 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                   </div>
                 </div>
 
+                {/* Centralized Multilingual Translation (English Default + 22 Scheduled Languages) & Sanskrit Reading Tools */}
+                {(() => {
+                  const srcInfo = detectSourceLanguage(
+                    currentGrantha.language,
+                    currentGrantha.chapters?.[0]?.verses?.[0]?.mulaSanskrit || currentGrantha.title
+                  );
+                  return (
+                    <MultilingualReaderToolbar
+                      compact
+                      translationLang={translationLang}
+                      onChangeTranslationLang={setTranslationLang}
+                      scriptVariant={scriptVariant}
+                      onChangeScriptVariant={setScriptVariant}
+                      displayMode={displayMode}
+                      onChangeDisplayMode={setDisplayMode}
+                      isSanskritText={srcInfo.isSanskrit}
+                      sourceLanguageLabel={srcInfo.label}
+                      sanskritLayers={sanskritLayers}
+                      onToggleSanskritLayer={handleToggleSanskritLayer}
+                    />
+                  );
+                })()}
+
                 {/* Render Each Chapter and its Verses */}
                 {filteredChaptersWithVerses.map((chapter) => (
                   <section key={chapter.id} className="space-y-6 sm:space-y-8">
@@ -1138,24 +1211,176 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                               </button>
                             </div>
 
-                            {/* Main Sacred Mūla Sanskrit Text */}
-                            <div className="max-w-3xl mx-auto px-2">
-                              <p 
-                                className={`font-serif font-bold text-[#1F140A] whitespace-pre-line tracking-normal ${fontSizeClasses.sanskrit}`}
-                                style={{ textWrap: "balance" as any }}
-                              >
-                                {transliterate(effectiveMula, activeLipi)}
-                              </p>
-                            </div>
+                            {/* Original Text + Sanskrit Layers + Multilingual Translation (4 Display Modes) */}
+                            {(() => {
+                              const srcInfo = detectSourceLanguage(
+                                currentGrantha.language,
+                                effectiveMula
+                              );
+                              const effectivePad = resolveVerseField(
+                                currentGrantha.id,
+                                verse,
+                                "padaccheda"
+                              );
+                              const effectiveAnv = resolveVerseField(
+                                currentGrantha.id,
+                                verse,
+                                "anvaya"
+                              );
+                              const effectiveEng = resolveVerseField(
+                                currentGrantha.id,
+                                verse,
+                                "englishTranslation"
+                              );
+                              return (
+                                <div
+                                  className={
+                                    displayMode === "side-by-side"
+                                      ? "max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-4 items-start text-left"
+                                      : "space-y-3"
+                                  }
+                                >
+                                  {displayMode !== "translation-only" && (
+                                    <div className="space-y-2.5">
+                                      {sanskritLayers.mula && (
+                                        <>
+                                          <div
+                                            className={
+                                              displayMode === "side-by-side"
+                                                ? "px-2"
+                                                : "max-w-3xl mx-auto px-2"
+                                            }
+                                          >
+                                            <p
+                                              className={`font-serif font-bold text-[#1F140A] whitespace-pre-line tracking-normal ${fontSizeClasses.sanskrit}`}
+                                              style={{ textWrap: "balance" as any }}
+                                            >
+                                              {transliterate(effectiveMula, activeLipi)}
+                                            </p>
+                                          </div>
+                                          {showIast && effectiveIast && (
+                                            <div
+                                              className={
+                                                displayMode === "side-by-side"
+                                                  ? "px-2 pt-0.5"
+                                                  : "max-w-2xl mx-auto px-2 pt-0.5"
+                                              }
+                                            >
+                                              <p
+                                                className={`font-serif italic text-[#63482F] whitespace-pre-line ${fontSizeClasses.iast}`}
+                                              >
+                                                {effectiveIast}
+                                              </p>
+                                            </div>
+                                          )}
+                                        </>
+                                      )}
 
-                            {/* Roman IAST Transliteration (Clean and non-intrusive) */}
-                            {showIast && effectiveIast && (
-                              <div className="max-w-2xl mx-auto px-2 pt-0.5">
-                                <p className={`font-serif italic text-[#63482F] whitespace-pre-line ${fontSizeClasses.iast}`}>
-                                  {effectiveIast}
-                                </p>
-                              </div>
-                            )}
+                                      {srcInfo.isSanskrit &&
+                                        (sanskritLayers.padaccheda ||
+                                          sanskritLayers.anvaya ||
+                                          sanskritLayers.sarala) && (
+                                          <div className="max-w-3xl mx-auto text-left space-y-2 pt-1">
+                                            {sanskritLayers.padaccheda && (
+                                              <VerseSanskritLayerBlock
+                                                textId={currentGrantha.id}
+                                                verseId={verse.id}
+                                                mulaSanskrit={effectiveMula}
+                                                layer="padaccheda"
+                                                existingCurated={effectivePad}
+                                                existingAnvaya={effectiveAnv}
+                                                contextTitle={currentGrantha.title}
+                                                verseNumber={verse.number}
+                                                renderScript={(s) => transliterate(s, activeLipi)}
+                                              />
+                                            )}
+                                            {sanskritLayers.anvaya && (
+                                              <VerseSanskritLayerBlock
+                                                textId={currentGrantha.id}
+                                                verseId={verse.id}
+                                                mulaSanskrit={effectiveMula}
+                                                layer="anvaya"
+                                                existingCurated={effectiveAnv}
+                                                existingPadaccheda={effectivePad}
+                                                contextTitle={currentGrantha.title}
+                                                verseNumber={verse.number}
+                                                renderScript={(s) => transliterate(s, activeLipi)}
+                                              />
+                                            )}
+                                            {sanskritLayers.sarala && (
+                                              <VerseSanskritLayerBlock
+                                                textId={currentGrantha.id}
+                                                verseId={verse.id}
+                                                mulaSanskrit={effectiveMula}
+                                                layer="sarala"
+                                                existingPadaccheda={effectivePad}
+                                                existingAnvaya={effectiveAnv}
+                                                contextTitle={currentGrantha.title}
+                                                verseNumber={verse.number}
+                                              />
+                                            )}
+                                          </div>
+                                        )}
+                                    </div>
+                                  )}
+
+                                  {displayMode !== "original-only" &&
+                                    sanskritLayers.anuvada &&
+                                    (effectiveEng || translationLang !== "en") && (
+                                      <div
+                                        className={
+                                          displayMode === "side-by-side"
+                                            ? "text-left"
+                                            : "max-w-3xl mx-auto text-left pt-1"
+                                        }
+                                      >
+                                        <VerseMultilingualTranslationBlock
+                                          compact
+                                          textId={currentGrantha.id}
+                                          verseId={verse.id}
+                                          sourceText={effectiveMula}
+                                          sourceLanguageLabel={srcInfo.label}
+                                          isEnglishOriginal={srcInfo.code === "en"}
+                                          curatedEnglish={effectiveEng}
+                                          translationLang={translationLang}
+                                          scriptVariant={scriptVariant}
+                                          contextTitle={currentGrantha.title}
+                                          verseNumber={verse.number}
+                                          tradition={currentGrantha.school}
+                                        />
+                                      </div>
+                                    )}
+
+                                  {srcInfo.isSanskrit && effectiveMula?.trim() && (
+                                    <div
+                                      className={
+                                        displayMode === "side-by-side"
+                                          ? "md:col-span-2 text-left"
+                                          : "max-w-3xl mx-auto text-left"
+                                      }
+                                    >
+                                      <VerseWordByWordBlock
+                                        compact
+                                        textId={currentGrantha.id}
+                                        verseId={verse.id}
+                                        mulaSanskrit={effectiveMula}
+                                        translationLang={translationLang}
+                                        scriptVariant={scriptVariant}
+                                        onChangeTranslationLang={setTranslationLang}
+                                        onChangeScriptVariant={setScriptVariant}
+                                        existingPadaccheda={effectivePad}
+                                        referenceEnglish={effectiveEng}
+                                        contextTitle={currentGrantha.title}
+                                        verseNumber={verse.number}
+                                        tradition={currentGrantha.school}
+                                        renderScript={(s) => transliterate(s, activeLipi)}
+                                        forceExpanded={sanskritLayers.wordByWord}
+                                      />
+                                    </div>
+                                  )}
+                                </div>
+                              );
+                            })()}
 
                             {/* Optional Selected Tradition Bhāṣya & Ṭīkā Prose (when reading a commentary node or toggled on) */}
                             {commentaryViewMode !== "mula" && (() => {
