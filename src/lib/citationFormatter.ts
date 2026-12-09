@@ -14,6 +14,12 @@
  */
 
 import { LibraryCatalogRecord } from "../data/libraryCatalog";
+import { PRESEEDED_GRANTHAS } from "../data";
+import {
+  CANONICAL_WWW_ORIGIN,
+  getVerseMetadata,
+  getWorkMeta,
+} from "./versePermalink";
 
 export type CitationFormatId =
   | "apa"
@@ -54,7 +60,7 @@ export const CITATION_FORMATS: CitationFormatMeta[] = [
   { id: "dublin-core", label: "Dublin Core XML", shortLabel: "DC-XML", extension: "xml", mimeType: "application/xml;charset=utf-8" },
 ];
 
-const SITE_BASE_URL = "https://vedantatattvam.com";
+const SITE_BASE_URL = CANONICAL_WWW_ORIGIN;
 
 function cleanYear(yearStr: string): string {
   const m = yearStr.match(/\b(1[6-9]\d\d|20\d\d)\b/);
@@ -63,15 +69,20 @@ function cleanYear(yearStr: string): string {
 
 function getPersistentUrl(record: LibraryCatalogRecord, passage?: PassageCitationRef): string {
   if (passage?.persistentUrl) return passage.persistentUrl;
-  const params = new URLSearchParams();
-  params.set("view", "reader");
-  params.set("text", record.id);
-  if (passage?.chapterId) params.set("ch", passage.chapterId);
-  if (passage?.verseId) params.set("v", passage.verseId);
-  if (!passage?.chapterId && !passage?.verseId && passage?.verseRef) {
-    params.set("ref", passage.verseRef);
+  const grantha = PRESEEDED_GRANTHAS.find((g) => g.id === record.id);
+  if (grantha) {
+    if (passage?.verseId || passage?.verseRef || passage?.chapterId) {
+      const verseMeta = getVerseMetadata(
+        grantha,
+        passage?.chapterId,
+        passage?.verseId || passage?.verseRef
+      );
+      if (verseMeta) return verseMeta.canonicalUrl;
+    }
+    const workMeta = getWorkMeta(grantha);
+    if (workMeta) return workMeta.canonicalUrl;
   }
-  return `${SITE_BASE_URL}/#/mapping?${params.toString()}`;
+  return `${SITE_BASE_URL}/text/${encodeURIComponent(record.id)}/1/1.1`;
 }
 
 function getIdentifierTail(record: LibraryCatalogRecord): string {
@@ -330,7 +341,7 @@ export function formatEndCitation(
 
 /**
  * Common Core one-line verse citation:
- * "{Work title}, {Section}, verse {n}, {full verse URL}"
+ * "{Short work title}, {Section label} {section number}, {unit} {verse number}, {verse link}"
  */
 export function formatShortVerseCitation(params: {
   workTitle: string;
@@ -340,16 +351,15 @@ export function formatShortVerseCitation(params: {
   chapterId?: string;
   verseId?: string;
 }): string {
-  const urlParams = new URLSearchParams();
-  urlParams.set("view", "reader");
-  urlParams.set("text", params.textId);
-  if (params.chapterId) urlParams.set("ch", params.chapterId);
-  if (params.verseId) urlParams.set("v", params.verseId);
-  const fullUrl = `${SITE_BASE_URL}/#/mapping?${urlParams.toString()}`;
-  const sectionPart = params.sectionLabel?.trim()
-    ? `, ${params.sectionLabel.trim()}`
-    : "";
-  return `${params.workTitle}${sectionPart}, verse ${params.verseNumber}, ${fullUrl}`;
+  const grantha = PRESEEDED_GRANTHAS.find((g) => g.id === params.textId);
+  if (grantha) {
+    const meta = getVerseMetadata(grantha, params.chapterId, params.verseId || params.verseNumber);
+    if (meta) return meta.citeText;
+  }
+  const cleanSection = params.sectionLabel?.trim() || "Section 1";
+  const cleanVerse = params.verseNumber.replace(/[^0-9.]/g, "") || "1";
+  const fullUrl = `${SITE_BASE_URL}/text/${encodeURIComponent(params.textId)}/1/${cleanVerse}`;
+  return `${params.workTitle}, ${cleanSection}, verse ${cleanVerse}, ${fullUrl}`;
 }
 
 export function formatCitation(

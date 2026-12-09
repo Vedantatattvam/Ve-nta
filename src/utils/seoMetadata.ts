@@ -2,10 +2,12 @@ import { TabType, TextEntry } from "../types";
 import { PRESEEDED_GRANTHAS } from "../data";
 import { BENGAL_VEDANTA_RESEARCH } from "../bengalVedantaData";
 import { EARLY_VEDANTA_RESEARCH } from "../earlyVedantaData";
+import { CANONICAL_WWW_ORIGIN, getVerseMetadata } from "../lib/versePermalink";
 
 export interface PageSeoMetadata {
   title: string;
   description: string;
+  canonicalPath?: string;
 }
 
 export interface ScholarlySeoInput {
@@ -14,6 +16,7 @@ export interface ScholarlySeoInput {
     subView: "catalog" | "reader" | "compare" | "commentary";
     textId?: string;
     chapterId?: string;
+    verseId?: string;
     compareLeftId?: string;
     compareRightId?: string;
     commentaryId?: string;
@@ -26,7 +29,9 @@ export interface ScholarlySeoInput {
 export interface SimpleSeoInput {
   activeSimpleTab: "pathanam" | "reader" | "catalogue";
   grantha?: TextEntry;
+  chapterId?: string;
   chapterTitle?: string;
+  verseId?: string;
   commentaryViewMode?: "mula" | "bhashya" | "tika";
   treeSelectionTitle?: string;
 }
@@ -110,12 +115,24 @@ export function getScholarlySeoMetadata(input: ScholarlySeoInput): PageSeoMetada
         const chapter = mappingViewState.chapterId
           ? grantha.chapters?.find((c) => c.id === mappingViewState.chapterId)
           : undefined;
-        const chapterLabel = chapter?.chapterTitle ? ` (${chapter.chapterTitle})` : "";
+        const verseMeta = getVerseMetadata(
+          grantha,
+          mappingViewState.chapterId,
+          mappingViewState.verseId
+        );
+        const chapterLabel = verseMeta
+          ? `${verseMeta.sectionLabel} ${verseMeta.sectionNumber}, ${verseMeta.unit} ${verseMeta.verseNumber}`
+          : chapter?.chapterTitle || "";
         return {
-          title: formatPageTitle(`${grantha.title}${chapterLabel}`),
-          description: formatMetaDescription(
-            `Read ${grantha.title} (${grantha.school}) by ${grantha.author} with Sanskrit mūla, IAST, padaccheda, and bhāṣya commentaries on vedāntatattvaṁ.`
+          title: formatPageTitle(
+            verseMeta
+              ? `${verseMeta.shortWorkTitle} (${chapterLabel})`
+              : grantha.title
           ),
+          description: formatMetaDescription(
+            `Read ${verseMeta?.shortWorkTitle || grantha.title}${chapterLabel ? ` (${chapterLabel})` : ""} by ${grantha.author} with Sanskrit mūla, IAST, padaccheda, and bhāṣya commentaries on vedāntatattvaṁ.`
+          ),
+          canonicalPath: verseMeta?.path,
         };
       }
     }
@@ -312,6 +329,7 @@ export function getSimpleSeoMetadata(input: SimpleSeoInput): PageSeoMetadata {
         : "Sacred Text";
     const sectionDetail = treeSelectionTitle || chapterTitle;
     const titleCore = sectionDetail ? `${grantha.title} – ${sectionDetail}` : `${grantha.title} (${modeLabel})`;
+    const verseMeta = getVerseMetadata(grantha, input.chapterId, input.verseId);
 
     return {
       title: formatPageTitle(titleCore),
@@ -320,6 +338,7 @@ export function getSimpleSeoMetadata(input: SimpleSeoInput): PageSeoMetadata {
           commentaryViewMode && commentaryViewMode !== "mula" ? `with ${modeLabel.toLowerCase()} commentary` : "for focused svādhyāya"
         } on vedāntatattvaṁ.`
       ),
+      canonicalPath: verseMeta?.path,
     };
   }
 
@@ -360,8 +379,14 @@ export function applyDocumentSeo(meta: PageSeoMetadata): void {
   if (typeof document === "undefined" || typeof window === "undefined") return;
 
   document.title = meta.title;
-  const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
-  const shareImageUrl = `${window.location.origin}/logo.png`;
+  const resolvedPath =
+    meta.canonicalPath ||
+    (window.location.pathname && window.location.pathname !== "/"
+      ? window.location.pathname
+      : "/");
+  const normalizedPath = resolvedPath.startsWith("/") ? resolvedPath : `/${resolvedPath}`;
+  const canonicalUrl = `${CANONICAL_WWW_ORIGIN}${normalizedPath}`;
+  const shareImageUrl = `${CANONICAL_WWW_ORIGIN}/logo.png`;
 
   upsertMetaTag("name", "description", meta.description);
   upsertMetaTag("property", "og:title", meta.title);

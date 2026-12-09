@@ -185,6 +185,7 @@ interface AuthProofreadContextValue {
   allCorrections: CorrectionRecord[];
   mySubmissions: ProofreadSubmissionRecord[];
   allSubmissions: ProofreadSubmissionRecord[];
+  missingCorrectionsSubmissions: ProofreadSubmissionRecord[];
   readingHistory: ReadingHistoryItem[];
   driveSyncState: DriveSyncStateRecord | null;
   catalogDriveSyncState: DriveSyncStateRecord | null;
@@ -259,6 +260,8 @@ interface AuthProofreadContextValue {
     finalText?: string;
     reviewerNote?: string;
   }) => Promise<void>;
+  syncSubmissionToCorrections: (submission: ProofreadSubmissionRecord) => Promise<void>;
+  syncAllMissingToCorrections: () => Promise<number>;
   syncSubmissionsToDrive: (options?: {
     overwriteExisting?: boolean;
   }) => Promise<DriveSyncResult>;
@@ -321,6 +324,56 @@ function getTimestampMillis(ts: any): number {
   if (typeof ts.toMillis === "function") return ts.toMillis();
   if (ts instanceof Date) return ts.getTime();
   return 0;
+}
+
+const PENDING_CORRECTION_QUEUE_KEY = "vt_pending_correction_mirrors_v1";
+
+interface QueuedCorrectionMirror {
+  id: string;
+  textId: string;
+  verseId: string;
+  layer: ProofreadField;
+  language: string;
+  oldValue: string;
+  newValue: string;
+  userId: string;
+  textTitle: string;
+  chapterId?: string;
+  verseNumber: string;
+  reason: string;
+}
+
+function readQueuedCorrections(): QueuedCorrectionMirror[] {
+  try {
+    const raw = localStorage.getItem(PENDING_CORRECTION_QUEUE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function writeQueuedCorrections(items: QueuedCorrectionMirror[]): void {
+  try {
+    if (items.length === 0) {
+      localStorage.removeItem(PENDING_CORRECTION_QUEUE_KEY);
+    } else {
+      localStorage.setItem(PENDING_CORRECTION_QUEUE_KEY, JSON.stringify(items));
+    }
+  } catch {
+    // ignore storage limits
+  }
+}
+
+function enqueueQueuedCorrection(item: QueuedCorrectionMirror): void {
+  const current = readQueuedCorrections().filter((q) => q.id !== item.id);
+  current.push(item);
+  writeQueuedCorrections(current);
+}
+
+async function sleepMs(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 export function AuthProofreadProvider({
@@ -711,6 +764,56 @@ export function AuthProofreadProvider({
     };
   }, [authReady, user, isAdmin]);
 
+  // Flush any queued correction mirrors persisted locally from transient network failures
+  useEffect(() => {
+    if (!authReady || !user || !user.emailVerified) return;
+    const queued = readQueuedCorrections().filter((q) => q.userId === user.uid);
+    if (queued.length === 0) return;
+
+    let cancelled = false;
+    (async () => {
+      const remaining: QueuedCorrectionMirror[] = readQueuedCorrections().filter(
+        (q) => q.userId !== user.uid
+      );
+      for (const item of queued) {
+        if (cancelled) return;
+        try {
+          const corrRef = doc(db, "corrections", item.id);
+          await setDoc(corrRef, {
+            id: item.id,
+            textId: item.textId,
+            verseId: item.verseId,
+            layer: item.layer,
+            language: item.language,
+            oldValue: item.oldValue,
+            newValue: item.newValue,
+            userId: item.userId,
+            status: "pending",
+            createdAt: serverTimestamp(),
+            reviewedBy: null,
+            reviewedAt: null,
+            textTitle: item.textTitle,
+            ...(item.chapterId ? { chapterId: item.chapterId } : {}),
+            verseNumber: item.verseNumber,
+            reason: item.reason,
+            updatedAt: serverTimestamp(),
+          });
+        } catch (err: any) {
+          if (err?.code !== "already-exists" && err?.code !== "permission-denied") {
+            remaining.push(item);
+          }
+        }
+      }
+      if (!cancelled) {
+        writeQueuedCorrections(remaining);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [authReady, user]);
+
   // Fast O(1) lookup map for approved corrections
   const approvedMap = useMemo(() => {
     const map = new Map<string, ApprovedCorrectionRecord>();
@@ -985,8 +1088,8 @@ export function AuthProofreadProvider({
           updatedAt: serverTimestamp(),
         });
 
-        // Best-effort mirror to Common Core /corrections collection (zero PII)
-        setDoc(doc(db, "corrections", submissionId), {
+        // Reliable mirror to Common Core /corrections collection with exponential backoff + localStorage retry queue
+        const mirrorPayload: QueuedCorrectionMirror = {
           id: submissionId,
           textId: params.textId.slice(0, 120),
           verseId: params.verseId.slice(0, 120),
@@ -995,20 +1098,38 @@ export function AuthProofreadProvider({
           oldValue: params.originalText.slice(0, 24000),
           newValue: params.proposedText.trim().slice(0, 24000),
           userId: user.uid,
-          status: "pending",
-          createdAt: serverTimestamp(),
-          reviewedBy: null,
-          reviewedAt: null,
           textTitle: params.textTitle.slice(0, 200),
-          ...(params.chapterId
-            ? { chapterId: params.chapterId.slice(0, 120) }
-            : {}),
+          ...(params.chapterId ? { chapterId: params.chapterId.slice(0, 120) } : {}),
           verseNumber: params.verseNumber.slice(0, 60),
           reason: params.reason.trim().slice(0, 2000),
-          updatedAt: serverTimestamp(),
-        }).catch(() => {
-          // Non-blocking if legacy collection already accepted the submission
-        });
+        };
+
+        let mirrored = false;
+        let lastMirrorErr: any = null;
+        for (let attempt = 0; attempt < 3; attempt++) {
+          try {
+            await setDoc(doc(db, "corrections", submissionId), {
+              ...mirrorPayload,
+              status: "pending",
+              createdAt: serverTimestamp(),
+              reviewedBy: null,
+              reviewedAt: null,
+              updatedAt: serverTimestamp(),
+            });
+            mirrored = true;
+            break;
+          } catch (err) {
+            lastMirrorErr = err;
+            await sleepMs(250 * Math.pow(3, attempt));
+          }
+        }
+        if (!mirrored) {
+          enqueueQueuedCorrection(mirrorPayload);
+          console.warn(
+            `Queued /corrections mirror for ${submissionId} after retry backoff:`,
+            lastMirrorErr
+          );
+        }
 
         await recordReadingVisit({
           textId: params.textId,
@@ -1307,6 +1428,72 @@ export function AuthProofreadProvider({
           approvedCorrectionId: correctionId,
           updatedAt: serverTimestamp(),
         });
+
+        // Also sync Common Core /corrections and /reviews alongside /approvedCorrections
+        const lang = defaultLanguageForField(submission.field);
+        const reviewId = makeReviewId(submission.textId, submission.verseId, submission.field, lang);
+        const revRef = doc(db, "reviews", reviewId);
+        const existingRev = approvedReviewMap.get(reviewId);
+        if (existingRev) {
+          batch.update(revRef, {
+            text: effectiveProposed,
+            reviewerId: submission.submitterUid,
+            approvedBy: user.uid,
+            approvedAt: serverTimestamp(),
+            correctionId: submission.id,
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          batch.set(revRef, {
+            id: reviewId,
+            textId: submission.textId.slice(0, 120),
+            verseId: submission.verseId.slice(0, 120),
+            layer: submission.field,
+            language: lang,
+            text: effectiveProposed,
+            reviewerId: submission.submitterUid,
+            approvedBy: user.uid,
+            approvedAt: serverTimestamp(),
+            correctionId: submission.id,
+            updatedAt: serverTimestamp(),
+          });
+        }
+
+        const commonCorrRef = doc(db, "corrections", submission.id);
+        const existingCommonCorr = allCorrections.some((c) => c.id === submission.id);
+        if (existingCommonCorr) {
+          batch.update(commonCorrRef, {
+            newValue: effectiveProposed,
+            status: "approved",
+            reviewedBy: user.uid,
+            reviewedAt: serverTimestamp(),
+            ...(safeNote ? { reviewerNote: safeNote } : {}),
+            reviewId,
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          batch.set(commonCorrRef, {
+            id: submission.id,
+            textId: submission.textId.slice(0, 120),
+            verseId: submission.verseId.slice(0, 120),
+            layer: submission.field,
+            language: lang,
+            oldValue: submission.originalText.slice(0, 24000),
+            newValue: effectiveProposed,
+            userId: submission.submitterUid,
+            status: "approved",
+            createdAt: submission.createdAt || serverTimestamp(),
+            reviewedBy: user.uid,
+            reviewedAt: serverTimestamp(),
+            textTitle: submission.textTitle.slice(0, 200),
+            ...(submission.chapterId ? { chapterId: submission.chapterId.slice(0, 120) } : {}),
+            verseNumber: submission.verseNumber.slice(0, 60),
+            reason: submission.reason.trim().slice(0, 2000),
+            ...(safeNote ? { reviewerNote: safeNote } : {}),
+            reviewId,
+            updatedAt: serverTimestamp(),
+          });
+        }
       } else {
         batch.update(subRef, {
           status: "rejected",
@@ -1314,6 +1501,40 @@ export function AuthProofreadProvider({
           ...(safeNote ? { reviewerNote: safeNote } : {}),
           updatedAt: serverTimestamp(),
         });
+
+        const lang = defaultLanguageForField(submission.field);
+        const commonCorrRef = doc(db, "corrections", submission.id);
+        const existingCommonCorr = allCorrections.some((c) => c.id === submission.id);
+        if (existingCommonCorr) {
+          batch.update(commonCorrRef, {
+            status: "rejected",
+            reviewedBy: user.uid,
+            reviewedAt: serverTimestamp(),
+            ...(safeNote ? { reviewerNote: safeNote } : {}),
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          batch.set(commonCorrRef, {
+            id: submission.id,
+            textId: submission.textId.slice(0, 120),
+            verseId: submission.verseId.slice(0, 120),
+            layer: submission.field,
+            language: lang,
+            oldValue: submission.originalText.slice(0, 24000),
+            newValue: effectiveProposed,
+            userId: submission.submitterUid,
+            status: "rejected",
+            createdAt: submission.createdAt || serverTimestamp(),
+            reviewedBy: user.uid,
+            reviewedAt: serverTimestamp(),
+            textTitle: submission.textTitle.slice(0, 200),
+            ...(submission.chapterId ? { chapterId: submission.chapterId.slice(0, 120) } : {}),
+            verseNumber: submission.verseNumber.slice(0, 60),
+            reason: submission.reason.trim().slice(0, 2000),
+            ...(safeNote ? { reviewerNote: safeNote } : {}),
+            updatedAt: serverTimestamp(),
+          });
+        }
       }
 
       try {
@@ -1326,8 +1547,88 @@ export function AuthProofreadProvider({
         );
       }
     },
-    [user, isAdmin, approvedMap]
+    [user, isAdmin, approvedMap, approvedReviewMap, allCorrections]
   );
+
+  const missingCorrectionsSubmissions = useMemo(() => {
+    if (!isAdmin) return [];
+    const corrIds = new Set(allCorrections.map((c) => c.id));
+    return allSubmissions.filter((s) => !corrIds.has(s.id));
+  }, [isAdmin, allSubmissions, allCorrections]);
+
+  const syncSubmissionToCorrections = useCallback(
+    async (submission: ProofreadSubmissionRecord) => {
+      if (!user || !isAdmin) {
+        throw new Error("Curator/admin authorization is required.");
+      }
+      const lang = defaultLanguageForField(submission.field);
+      const isReviewed = submission.status === "approved" || submission.status === "rejected";
+      const reviewId =
+        submission.status === "approved"
+          ? makeReviewId(submission.textId, submission.verseId, submission.field, lang)
+          : undefined;
+
+      const batch = writeBatch(db);
+      const corrRef = doc(db, "corrections", submission.id);
+      batch.set(corrRef, {
+        id: submission.id,
+        textId: submission.textId.slice(0, 120),
+        verseId: submission.verseId.slice(0, 120),
+        layer: submission.field,
+        language: lang,
+        oldValue: submission.originalText.slice(0, 24000),
+        newValue: submission.proposedText.trim().slice(0, 24000),
+        userId: submission.submitterUid,
+        status: submission.status,
+        createdAt: submission.createdAt || serverTimestamp(),
+        reviewedBy: isReviewed ? user.uid : null,
+        reviewedAt: isReviewed ? serverTimestamp() : null,
+        textTitle: submission.textTitle.slice(0, 200),
+        ...(submission.chapterId ? { chapterId: submission.chapterId.slice(0, 120) } : {}),
+        verseNumber: submission.verseNumber.slice(0, 60),
+        reason: submission.reason.trim().slice(0, 2000),
+        ...(submission.reviewerNote ? { reviewerNote: submission.reviewerNote.slice(0, 2000) } : {}),
+        ...(reviewId ? { reviewId } : {}),
+        updatedAt: serverTimestamp(),
+      });
+
+      if (reviewId && !approvedReviewMap.has(reviewId)) {
+        const revRef = doc(db, "reviews", reviewId);
+        batch.set(revRef, {
+          id: reviewId,
+          textId: submission.textId.slice(0, 120),
+          verseId: submission.verseId.slice(0, 120),
+          layer: submission.field,
+          language: lang,
+          text: submission.proposedText.trim().slice(0, 24000),
+          reviewerId: submission.submitterUid,
+          approvedBy: user.uid,
+          approvedAt: serverTimestamp(),
+          correctionId: submission.id,
+          updatedAt: serverTimestamp(),
+        });
+      }
+
+      try {
+        await batch.commit();
+      } catch (error) {
+        handleFirestoreError(error, OperationType.WRITE, `corrections/${submission.id}`);
+      }
+    },
+    [user, isAdmin, approvedReviewMap]
+  );
+
+  const syncAllMissingToCorrections = useCallback(async (): Promise<number> => {
+    if (!user || !isAdmin) {
+      throw new Error("Curator/admin authorization is required.");
+    }
+    let count = 0;
+    for (const sub of missingCorrectionsSubmissions) {
+      await syncSubmissionToCorrections(sub);
+      count++;
+    }
+    return count;
+  }, [user, isAdmin, missingCorrectionsSubmissions, syncSubmissionToCorrections]);
 
   const syncSubmissionsToDrive = useCallback(
     async (options?: { overwriteExisting?: boolean }): Promise<DriveSyncResult> => {
@@ -1545,6 +1846,7 @@ export function AuthProofreadProvider({
     allCorrections,
     mySubmissions,
     allSubmissions,
+    missingCorrectionsSubmissions,
     readingHistory,
     driveSyncState,
     catalogDriveSyncState,
@@ -1560,6 +1862,8 @@ export function AuthProofreadProvider({
     reviewProofread,
     submitLayerReview,
     moderateCorrection,
+    syncSubmissionToCorrections,
+    syncAllMissingToCorrections,
     syncSubmissionsToDrive,
     syncCatalogToDrive,
     exportCatalogXlsx,

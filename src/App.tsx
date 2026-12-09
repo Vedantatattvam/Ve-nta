@@ -26,8 +26,8 @@ import { OfflineIndicator } from "./components/OfflineIndicator";
 import { useBharatiyaLipi } from "./context/BharatiyaLipiContext";
 import {
   AppNavState,
-  parseHash,
-  stateToHash,
+  parseCurrentLocation,
+  stateToUrl,
   pushNavHistory,
   replaceNavHistory,
   getFriendlyPageTitle,
@@ -56,8 +56,8 @@ import {
 export default function App() {
   const { transliterate, activeLipi } = useBharatiyaLipi();
 
-  // Initial navigation state parsed from window.location.hash
-  const initialNav = typeof window !== "undefined" ? parseHash(window.location.hash) : { tab: "home" as TabType };
+  // Initial navigation state parsed from real /text/... path, query, or legacy hash
+  const initialNav = typeof window !== "undefined" ? parseCurrentLocation() : { tab: "home" as TabType };
 
   const [activeTab, setActiveTab] = useState<TabType>(initialNav.tab || "home");
   const [comparativeCouncilSubTab, setComparativeCouncilSubTab] = useState<"comparative" | "qa">(initialNav.subTab || "comparative");
@@ -97,7 +97,11 @@ export default function App() {
   const [siteVersion, setSiteVersion] = useState<"scholarly" | "simple">(() => {
     if (typeof window !== "undefined") {
       const hash = window.location.hash || "";
+      const pathname = window.location.pathname || "/";
       if (hash.includes("mode=simple") || hash.includes("/simple")) return "simple";
+      if (/^\/text\//i.test(pathname) || initialNav.subView === "reader") {
+        return "scholarly";
+      }
       const isLandingHash = !hash || hash === "#" || hash === "#/" || hash === "#/home";
       if (isLandingHash) return "scholarly";
       const saved = localStorage.getItem("vedanta_site_version");
@@ -118,9 +122,9 @@ export default function App() {
   const [translationPayload, setTranslationPayload] = useState<{ text?: string; context?: string } | undefined>(undefined);
   const [qaPayload, setQaPayload] = useState<string | undefined>(undefined);
 
-  // Synchronize initial state with URL hash upon mounting
+  // Synchronize initial state & automatically redirect legacy hash/query reader URLs to real /text/... paths
   useEffect(() => {
-    const currentParsed = parseHash(window.location.hash);
+    const currentParsed = parseCurrentLocation();
     replaceNavHistory(currentParsed);
   }, []);
 
@@ -147,8 +151,8 @@ export default function App() {
   // Listen to browser Back and Forward button navigation (popstate)
   useEffect(() => {
     const handlePopState = (e: PopStateEvent) => {
-      const stateFromHash = parseHash(window.location.hash);
-      const targetState: AppNavState = (e.state && e.state.tab) ? e.state : stateFromHash;
+      const stateFromLocation = parseCurrentLocation();
+      const targetState: AppNavState = (e.state && e.state.tab) ? e.state : stateFromLocation;
 
       // Restore activeTab
       setActiveTab(targetState.tab || "home");
@@ -181,10 +185,10 @@ export default function App() {
 
       // Update in-memory history stack index
       setNavHistoryStack((prevStack) => {
-        const targetHash = stateToHash(targetState);
+        const targetUrl = stateToUrl(targetState);
         let foundIdx = -1;
         for (let i = prevStack.length - 1; i >= 0; i--) {
-          if (stateToHash(prevStack[i]) === targetHash) {
+          if (stateToUrl(prevStack[i]) === targetUrl) {
             foundIdx = i;
             break;
           }
@@ -205,7 +209,10 @@ export default function App() {
   }, []);
 
   // Central state navigation dispatcher that updates URL and push history
-  const navigateToState = (nextState: AppNavState, options?: { replace?: boolean }) => {
+  const navigateToState = (
+    nextState: AppNavState,
+    options?: { replace?: boolean; preserveScroll?: boolean }
+  ) => {
     const targetState: AppNavState = {
       tab: nextState.tab || activeTab,
       subTab: nextState.subTab,
@@ -221,10 +228,11 @@ export default function App() {
       paramparaId: nextState.paramparaId,
     };
 
-    const currentHash = window.location.hash;
-    const targetHash = stateToHash(targetState);
+    const currentUrl =
+      `${window.location.pathname || "/"}${window.location.search || ""}${window.location.hash || ""}`;
+    const targetUrl = stateToUrl(targetState);
 
-    if (currentHash !== targetHash) {
+    if (currentUrl !== targetUrl) {
       if (options?.replace) {
         replaceNavHistory(targetState);
       } else {
@@ -254,15 +262,19 @@ export default function App() {
       setIsFocusedReadingMode(false);
     }
 
-    // Append to in-memory stack
-    setNavHistoryStack((prev) => {
-      const truncated = prev.slice(0, navIndex + 1);
-      const updated = [...truncated, targetState];
-      setNavIndex(updated.length - 1);
-      return updated;
-    });
+    // Append to in-memory stack when pushing a new navigation step
+    if (!options?.replace) {
+      setNavHistoryStack((prev) => {
+        const truncated = prev.slice(0, navIndex + 1);
+        const updated = [...truncated, targetState];
+        setNavIndex(updated.length - 1);
+        return updated;
+      });
+    }
 
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (!options?.preserveScroll) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   // Escape key exits Focused Reading Mode
@@ -717,11 +729,14 @@ export default function App() {
               initialCompareLeftId={mappingViewState.compareLeftId}
               initialCompareRightId={mappingViewState.compareRightId}
               initialCommentaryId={mappingViewState.commentaryId}
-              onViewStateChange={(viewState) => {
-                navigateToState({
-                  tab: "mapping",
-                  ...viewState,
-                });
+              onViewStateChange={(viewState, navOptions) => {
+                navigateToState(
+                  {
+                    tab: "mapping",
+                    ...viewState,
+                  },
+                  navOptions
+                );
               }}
               onNavigateToTab={handleNavigateToTab}
               onOpenFacilitiesDrawer={() => setIsSideNavOpen(true)}

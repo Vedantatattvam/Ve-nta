@@ -59,15 +59,35 @@ interface VerseWordByWordBlockProps {
   compact?: boolean;
 }
 
+function stripCommentaryLines(raw: string): string {
+  return raw
+    .split(/\r?\n/)
+    .filter((line) => {
+      const t = line.trim();
+      return !/^(भाष्यम्|वृत्तिः|टीका|commentary|bh[āa][ṣs]ya|v[ṛr]tti)\s*:/i.test(t);
+    })
+    .join("\n")
+    .trim();
+}
+
 function parseApprovedWordItems(raw: string | undefined): WordByWordItem[] | null {
   if (!raw?.trim()) return null;
   try {
     const parsed = JSON.parse(raw);
     if (Array.isArray(parsed) && parsed.length > 0) {
-      return parsed.filter(
-        (x): x is WordByWordItem =>
-          x && typeof x.devanagari === "string" && typeof x.vernacular === "string"
-      );
+      const valid = parsed
+        .filter(
+          (x): x is WordByWordItem =>
+            x &&
+            typeof x.devanagari === "string" &&
+            (typeof x.vernacular === "string" || typeof x.english === "string")
+        )
+        .map((x) => ({
+          ...x,
+          english: String(x.english || x.vernacular || "").trim() || "—",
+          vernacular: String(x.vernacular || x.english || "").trim() || "—",
+        }));
+      return valid.length > 0 ? valid : null;
     }
   } catch {
     // ignore invalid JSON
@@ -78,11 +98,10 @@ function parseApprovedWordItems(raw: string | undefined): WordByWordItem[] | nul
 /**
  * Interlinear Word-by-Word (प्रतिपदार्थः) Translation Component
  *
- * Displays each sandhi-resolved Sanskrit word in original verse order:
- *   - Top: English meaning (or user's chosen vernacular language gloss across all 23 languages)
- *   - Middle: Sanskrit word in reader's active script with देव / IAST switch
- *   - Bottom: English reference gloss when viewing a non-English language, plus per-word AI badge
- *     when machine-filled (transitions to Human-Reviewed upon curator approval in Firestore /reviews).
+ * Root text only (sūtra, śloka, kārikā, mantra), three rows per word:
+ *   - Top: English meaning (always shown)
+ *   - Middle: Sanskrit word in reader's chosen script with Devanāgarī (active Lipi) / IAST switch
+ *   - Bottom: Meaning in the reader's chosen language (shown ONLY when that language is not English)
  */
 export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
   textId,
@@ -206,15 +225,20 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
     return () => io.disconnect();
   }, [isExpanded, textId, verseId, activeLang, activeScriptVariant]);
 
+  const rootSanskrit = useMemo(
+    () => stripCommentaryLines(mulaSanskrit || ""),
+    [mulaSanskrit]
+  );
+
   const loadGloss = async (forceRefresh = false) => {
-    if (!mulaSanskrit?.trim()) return;
+    if (!rootSanskrit?.trim()) return;
     setLoading(true);
     setError(null);
     try {
       const rec = await fetchWordByWordGloss({
         textId,
         verseId,
-        mulaSanskrit,
+        mulaSanskrit: rootSanskrit,
         targetLanguage: activeLang,
         scriptVariant: activeScriptVariant,
         existingPadaccheda,
@@ -237,7 +261,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
     setError(null);
     setIsEditing(false);
     setReviewFeedback(null);
-    if (!mulaSanskrit?.trim()) {
+    if (!rootSanskrit?.trim()) {
       setRecord(null);
       return;
     }
@@ -249,7 +273,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
       analysisType: "word_by_word",
       targetLanguage: activeLang,
       scriptVariant: activeScriptVariant,
-      sourceText: mulaSanskrit,
+      sourceText: rootSanskrit,
     });
     if (cached && cached.wordByWordItems && cached.wordByWordItems.length > 0) {
       setRecord(cached);
@@ -265,20 +289,20 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
     verseId,
     activeLang,
     activeScriptVariant,
-    mulaSanskrit,
+    rootSanskrit,
     isExpanded,
     isVisible,
     approvedReview?.id,
   ]);
 
-  if (!mulaSanskrit?.trim()) return null;
+  if (!rootSanskrit?.trim()) return null;
 
   const items: WordByWordItem[] = approvedItems || record?.wordByWordItems || [];
   const badgeStatus: ProvenanceBadgeStatus = approvedItems
     ? "human_reviewed"
     : "ai_unreviewed";
   const scheduledList = SCHEDULED_LANGUAGES.filter((l) => l.isScheduledIndian);
-  const showSecondaryEnglish = activeLang !== "en";
+  const showBottomVernacular = activeLang !== "en";
 
   const handleLangSelect = (next: ScheduledLanguageCode) => {
     const nextSpec = getLanguageSpec(next);
@@ -301,9 +325,11 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
             : renderScript
             ? renderScript(it.devanagari)
             : it.devanagari;
-        const gloss = showSecondaryEnglish
-          ? `${it.vernacular} (${it.english})`
-          : it.vernacular;
+        const englishMeaning = it.english?.trim() || it.vernacular?.trim() || "—";
+        const vernacularMeaning = it.vernacular?.trim() || englishMeaning;
+        const gloss = showBottomVernacular
+          ? `${englishMeaning} / ${vernacularMeaning}`
+          : englishMeaning;
         return `${w}: ${gloss}`;
       })
       .join(" · ");
@@ -637,10 +663,8 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                     </div>
                     <input
                       type="text"
-                      value={it.vernacular}
-                      dir={typo.dir}
-                      lang={typo.lang}
-                      style={{ fontFamily: typo.fontFamily }}
+                      value={it.english || it.vernacular || ""}
+                      placeholder="English meaning"
                       onChange={(e) => {
                         const val = e.target.value;
                         setDraftItems((prev) =>
@@ -648,8 +672,8 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                             rIdx === idx
                               ? {
                                   ...row,
-                                  vernacular: val,
-                                  english: activeLang === "en" ? val : row.english,
+                                  english: val,
+                                  vernacular: !showBottomVernacular ? val : row.vernacular,
                                 }
                               : row
                           )
@@ -657,6 +681,30 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                       }}
                       className="w-full rounded border border-[#bf953f]/35 bg-[#FFFDF8] px-1.5 py-0.5 text-xs text-[#2D2319] focus:outline-none focus:border-[#8c6011]"
                     />
+                    {showBottomVernacular && (
+                      <input
+                        type="text"
+                        value={it.vernacular || ""}
+                        placeholder={`${activeSpec.englishName} meaning`}
+                        dir={typo.dir}
+                        lang={typo.lang}
+                        style={{ fontFamily: typo.fontFamily }}
+                        onChange={(e) => {
+                          const val = e.target.value;
+                          setDraftItems((prev) =>
+                            prev.map((row, rIdx) =>
+                              rIdx === idx
+                                ? {
+                                    ...row,
+                                    vernacular: val,
+                                  }
+                                : row
+                            )
+                          );
+                        }}
+                        className="w-full rounded border border-[#bf953f]/35 bg-[#FFFDF8] px-1.5 py-0.5 text-xs text-[#5c4731] focus:outline-none focus:border-[#8c6011]"
+                      />
+                    )}
                   </div>
                 ))}
               </div>
@@ -717,8 +765,10 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                 ? renderScript(item.devanagari)
                 : item.devanagari;
 
-            const topMeaning =
-              item.vernacular?.trim() || item.english?.trim() || "—";
+            const topEnglishMeaning =
+              item.english?.trim() || item.vernacular?.trim() || "—";
+            const bottomVernacularMeaning =
+              item.vernacular?.trim() || topEnglishMeaning;
 
             return (
               <div
@@ -730,21 +780,19 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                 }
                 className="inline-flex flex-col items-center text-center max-w-[190px] pb-1 border-b border-transparent hover:border-[#bf953f]/45 transition-colors"
               >
-                {/* TOP: Selected vernacular / English gloss above each word */}
+                {/* ROW 1 (TOP): English meaning (always displayed) */}
                 <span
-                  dir={typo.dir}
-                  lang={typo.lang}
-                  className="text-[#1F1914] font-medium leading-snug mb-1"
+                  lang="en"
+                  className="text-[#1F1914] font-serif font-medium leading-snug mb-1"
                   style={{
-                    fontFamily: typo.fontFamily,
-                    fontSize: `${(compact ? 0.78 : 0.84) * typo.fontSizeScale}rem`,
-                    lineHeight: activeLang === "ur" ? 1.85 : 1.35,
+                    fontSize: `${compact ? 0.78 : 0.84}rem`,
+                    lineHeight: 1.35,
                   }}
                 >
-                  {topMeaning}
+                  {topEnglishMeaning}
                 </span>
 
-                {/* MIDDLE: Sandhi-resolved Sanskrit word (reader's active script or IAST) */}
+                {/* ROW 2 (MIDDLE): Sanskrit word in reader's chosen script with Devanāgarī / IAST switch */}
                 <span
                   lang={wordScript === "iast" ? "sa-Latn" : "sa"}
                   className={
@@ -768,10 +816,19 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                   {displayWord}
                 </span>
 
-                {/* BOTTOM (when viewing a Scheduled Indian Language): concise English reference gloss */}
-                {showSecondaryEnglish && item.english && (
-                  <span className="mt-1 text-[11px] font-serif text-[#8C6B48] leading-snug">
-                    {item.english}
+                {/* ROW 3 (BOTTOM): Meaning in reader's chosen language (shown ONLY when that language is not English) */}
+                {showBottomVernacular && (
+                  <span
+                    dir={typo.dir}
+                    lang={typo.lang}
+                    className="mt-1 text-[#5C4731] font-medium leading-snug"
+                    style={{
+                      fontFamily: typo.fontFamily,
+                      fontSize: `${(compact ? 0.72 : 0.78) * typo.fontSizeScale}rem`,
+                      lineHeight: activeLang === "ur" ? 1.85 : 1.35,
+                    }}
+                  >
+                    {bottomVernacularMeaning}
                   </span>
                 )}
 

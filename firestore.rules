@@ -487,12 +487,25 @@ service cloud.firestore {
         && isValidId(correctionId)
         && isValidCorrection(incoming())
         && incoming().id == correctionId
-        && incoming().userId == request.auth.uid
-        && incoming().createdAt == request.time
         && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
         && (
-          (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
-          || (isAdmin() && incoming().status == 'approved' && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+          (
+            incoming().userId == request.auth.uid
+            && incoming().createdAt == request.time
+            && (
+              (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
+              || (isAdmin() && incoming().status == 'approved' && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+            )
+          )
+          || (
+            isAdmin()
+            && exists(/databases/$(database)/documents/proofreadSubmissions/$(correctionId))
+            && incoming().userId == get(/databases/$(database)/documents/proofreadSubmissions/$(correctionId)).data.submitterUid
+            && (
+              (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
+              || ((incoming().status == 'approved' || incoming().status == 'rejected') && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+            )
+          )
         );
 
       allow update: if isVerifiedUser()

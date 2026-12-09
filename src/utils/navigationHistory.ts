@@ -1,4 +1,9 @@
 import { TabType } from "../types";
+import {
+  buildTextPath,
+  resolveLegacyReaderIdentifiers,
+  resolveTextPathToState,
+} from "../lib/versePermalink";
 
 export interface AppNavState {
   tab: TabType;
@@ -162,7 +167,7 @@ export function getFriendlyPageTitle(state: AppNavState): string {
 }
 
 /**
- * Converts an AppNavState to a standard URL hash string
+ * Converts an AppNavState to a standard URL hash string (for non-verse views)
  */
 export function stateToHash(state: AppNavState): string {
   const parts: string[] = [];
@@ -213,7 +218,27 @@ export function stateToHash(state: AppNavState): string {
 }
 
 /**
- * Parses the current window.location.hash into an AppNavState
+ * Converts an AppNavState to the canonical browser URL:
+ *   - Every verse/text reader state uses a real path: /text/{textId}/{sectionNumber}/{verseNumber}
+ *   - Home uses / (or /#/home)
+ *   - Other tools reset pathname to / before applying hash
+ */
+export function stateToUrl(state: AppNavState): string {
+  if (
+    (state.tab === "mapping" || state.tab === "tree") &&
+    state.subView === "reader" &&
+    state.textId
+  ) {
+    return buildTextPath(state.textId, state.chapterId, state.verseId);
+  }
+  if (state.tab === "home") {
+    return "/";
+  }
+  return `/${stateToHash(state)}`;
+}
+
+/**
+ * Parses a URL hash string into an AppNavState
  */
 export function parseHash(hashStr: string = window.location.hash): AppNavState {
   const clean = (hashStr || "").replace(/^#\/?/, "").trim();
@@ -283,7 +308,7 @@ export function parseHash(hashStr: string = window.location.hash): AppNavState {
     if (params.get("q")) result.searchQuery = params.get("q")!;
   }
 
-  // Handle shorthand path like #/mapping/reader/brahmasutra
+  // Handle shorthand path like #/mapping/reader/brahmasutra or #/mapping/reader/brahmasutra/1/1.1.1
   if (pathSegments.length > 1) {
     const second = pathSegments[1];
     if (second === "reader" || second === "compare" || second === "commentary") {
@@ -294,29 +319,106 @@ export function parseHash(hashStr: string = window.location.hash): AppNavState {
     }
   }
 
+  if (result.textId && result.subView === "catalog") {
+    result.subView = "reader";
+  }
+
   return result;
 }
 
 /**
- * Pushes a new state to window.history and updates URL hash
+ * Parses the full browser location (real /text/... pathname, legacy ?query=, or legacy #/... hash).
+ * Always upgrades legacy reader URLs or incomplete /text/{id} paths to canonical /text/{textId}/{sectionNumber}/{verseNumber}.
  */
-export function pushNavHistory(state: AppNavState): void {
-  const newHash = stateToHash(state);
-  const currentHash = window.location.hash || "#/home";
-
-  if (newHash === currentHash) {
-    // Replace state with updated timestamp
-    window.history.replaceState({ ...state, timestamp: Date.now() }, "", newHash);
-    return;
+export function parseCurrentLocation(): AppNavState {
+  if (typeof window === "undefined") {
+    return { tab: "home" };
   }
 
-  window.history.pushState({ ...state, timestamp: Date.now() }, "", newHash);
+  const pathname = window.location.pathname || "/";
+  const search = window.location.search || "";
+  const hash = window.location.hash || "";
+
+  // 1. Real verse/text path: /text/{textId}/{sectionNumber?}/{verseNumber?}
+  if (/^\/text\//i.test(pathname)) {
+    const resolved = resolveTextPathToState(pathname);
+    if (resolved) {
+      return {
+        tab: "mapping",
+        subView: "reader",
+        textId: resolved.textId,
+        chapterId: resolved.chapterId,
+        verseId: resolved.verseId,
+      };
+    }
+  }
+
+  // 2. Legacy query string form: /?view=reader&text=kenopanisad&ch=...&v=...
+  if (search) {
+    const params = new URLSearchParams(search);
+    const textParam = params.get("text");
+    const viewParam = params.get("view");
+    if (textParam && (!viewParam || viewParam === "reader")) {
+      const resolved = resolveLegacyReaderIdentifiers({
+        textId: textParam,
+        chapterId: params.get("ch") || undefined,
+        verseId: params.get("v") || undefined,
+        verseRef: params.get("ref") || undefined,
+      });
+      return {
+        tab: "mapping",
+        subView: "reader",
+        textId: resolved.textId,
+        chapterId: resolved.chapterId,
+        verseId: resolved.verseId,
+      };
+    }
+  }
+
+  // 3. Legacy hash URL (including /#/mapping?view=reader&text=..., /#/mapping/reader/..., etc.)
+  const hashState = parseHash(hash);
+  if ((hashState.subView === "reader" || hashState.textId) && hashState.textId) {
+    const refMatch = hash.match(/[?&]ref=([^&#]+)/);
+    const resolved = resolveLegacyReaderIdentifiers({
+      textId: hashState.textId,
+      chapterId: hashState.chapterId,
+      verseId: hashState.verseId,
+      verseRef: refMatch ? decodeURIComponent(refMatch[1]) : undefined,
+    });
+    return {
+      ...hashState,
+      tab: "mapping",
+      subView: "reader",
+      textId: resolved.textId,
+      chapterId: resolved.chapterId,
+      verseId: resolved.verseId,
+    };
+  }
+
+  return hashState;
 }
 
 /**
- * Replaces the current state in window.history
+ * Pushes a new state to window.history and updates the URL (real path for verses)
+ */
+export function pushNavHistory(state: AppNavState): void {
+  const newUrl = stateToUrl(state);
+  const currentUrl =
+    `${window.location.pathname || "/"}${window.location.search || ""}${window.location.hash || ""}`;
+
+  if (newUrl === currentUrl) {
+    window.history.replaceState({ ...state, timestamp: Date.now() }, "", newUrl);
+    return;
+  }
+
+  window.history.pushState({ ...state, timestamp: Date.now() }, "", newUrl);
+}
+
+/**
+ * Replaces the current state in window.history (used for redirects & live verse tracking)
  */
 export function replaceNavHistory(state: AppNavState): void {
-  const newHash = stateToHash(state);
-  window.history.replaceState({ ...state, timestamp: Date.now() }, "", newHash);
+  const newUrl = stateToUrl(state);
+  window.history.replaceState({ ...state, timestamp: Date.now() }, "", newUrl);
 }
+

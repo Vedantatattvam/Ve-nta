@@ -149,6 +149,7 @@ export default function AccountProofreadHub({
     allUsers,
     mySubmissions,
     allSubmissions,
+    missingCorrectionsSubmissions,
     myCorrections,
     allCorrections,
     readingHistory,
@@ -159,6 +160,8 @@ export default function AccountProofreadHub({
     catalogNeedsDriveSync,
     reviewProofread,
     moderateCorrection,
+    syncSubmissionToCorrections,
+    syncAllMissingToCorrections,
     syncSubmissionsToDrive,
     syncCatalogToDrive,
     exportCatalogXlsx,
@@ -197,6 +200,8 @@ export default function AccountProofreadHub({
   const [isExportingXlsx, setIsExportingXlsx] = useState(false);
   const [confirmCatalogOverwriteOpen, setConfirmCatalogOverwriteOpen] =
     useState(false);
+  const [syncingMissingId, setSyncingMissingId] = useState<string | null>(null);
+  const [isSyncingAllMissing, setIsSyncingAllMissing] = useState(false);
 
   const allUnifiedItems = useMemo<UnifiedQueueItem[]>(() => {
     const subIds = new Set(allSubmissions.map((s) => s.id));
@@ -1079,6 +1084,108 @@ export default function AccountProofreadHub({
               />
             </div>
           </div>
+
+          {missingCorrectionsSubmissions.length > 0 && (
+            <div className="p-4 rounded-2xl bg-amber-50/90 border border-amber-300 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="space-y-0.5">
+                  <div className="flex items-center gap-2">
+                    <AlertTriangle className="w-4 h-4 text-amber-700 shrink-0" />
+                    <h4 className="font-serif font-bold text-sm text-amber-950">
+                      Legacy Proofread Submissions Not Yet in <code>/corrections</code> ({missingCorrectionsSubmissions.length})
+                    </h4>
+                  </div>
+                  <p className="text-xs font-serif text-amber-900">
+                    Syncing mirrors these <code>proofreadSubmissions</code> records into Common Core <code>/corrections</code> (without deleting <code>proofreadSubmissions</code> or <code>approvedCorrections</code>).
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  disabled={isSyncingAllMissing}
+                  onClick={async () => {
+                    setIsSyncingAllMissing(true);
+                    setActionBanner(null);
+                    try {
+                      const synced = await syncAllMissingToCorrections();
+                      setActionBanner({
+                        type: "success",
+                        text: `Synced ${synced} missing submission(s) into /corrections.`,
+                      });
+                    } catch (err: any) {
+                      setActionBanner({
+                        type: "error",
+                        text: err?.message || "Failed to sync submissions to /corrections.",
+                      });
+                    } finally {
+                      setIsSyncingAllMissing(false);
+                    }
+                  }}
+                  className="px-3.5 py-1.5 rounded-xl bg-[#8c6011] hover:bg-[#735013] text-[#FFFDF8] text-xs font-mono font-bold flex items-center gap-1.5 transition cursor-pointer disabled:opacity-50"
+                >
+                  {isSyncingAllMissing ? (
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                  ) : (
+                    <RefreshCw className="w-3.5 h-3.5" />
+                  )}
+                  <span>Sync All ({missingCorrectionsSubmissions.length})</span>
+                </button>
+              </div>
+
+              <div className="space-y-1.5 max-h-56 overflow-y-auto pr-1">
+                {missingCorrectionsSubmissions.map((sub) => (
+                  <div
+                    key={`missing-${sub.id}`}
+                    className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white border border-amber-200 text-xs"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <span className="font-serif font-bold text-[#2D2319]">
+                        {sub.textTitle} — Verse {sub.verseNumber}
+                      </span>{" "}
+                      <span className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-[#FAF5EC] border border-[#bf953f]/30 text-[#8c6011]">
+                        {LAYER_DISPLAY_LABELS[sub.field] || sub.field}
+                      </span>{" "}
+                      <span className="font-mono text-[10px] uppercase px-1.5 py-0.5 rounded bg-stone-100 text-stone-700">
+                        {sub.status}
+                      </span>
+                      <div className="text-[11px] font-mono text-[#6e5842] truncate mt-0.5">
+                        {sub.submitterName} • ID: {sub.id}
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      disabled={syncingMissingId === sub.id || isSyncingAllMissing}
+                      onClick={async () => {
+                        setSyncingMissingId(sub.id);
+                        setActionBanner(null);
+                        try {
+                          await syncSubmissionToCorrections(sub);
+                          setActionBanner({
+                            type: "success",
+                            text: `Synced ${sub.textTitle} (${sub.verseNumber}) into /corrections.`,
+                          });
+                        } catch (err: any) {
+                          setActionBanner({
+                            type: "error",
+                            text: err?.message || "Failed to sync submission to /corrections.",
+                          });
+                        } finally {
+                          setSyncingMissingId(null);
+                        }
+                      }}
+                      className="px-2.5 py-1 rounded-lg border border-[#bf953f]/50 bg-[#FAF5EC] hover:bg-[#f3e5ce] text-[#7A3E00] text-[11px] font-mono font-bold flex items-center gap-1 transition cursor-pointer disabled:opacity-50"
+                    >
+                      {syncingMissingId === sub.id ? (
+                        <Loader2 className="w-3 h-3 animate-spin" />
+                      ) : (
+                        <RefreshCw className="w-3 h-3" />
+                      )}
+                      <span>Sync</span>
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {filteredReviewSubmissions.length === 0 ? (
             <div className="py-10 text-center text-sm font-serif text-[#6e5842]">

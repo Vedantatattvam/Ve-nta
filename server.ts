@@ -802,7 +802,7 @@ app.post("/api/word-by-word", async (req: Request, res: Response) => {
     const langName = String(targetLanguageName || "English").trim();
     const script = String(scriptName || "Latin").trim();
 
-    const cacheKey = `wbw::${langCode}::${script}::${trimmedMula}`;
+    const cacheKey = `wbw_v2::${langCode}::${script}::${existingPadaccheda ? existingPadaccheda.slice(0, 80) : ""}::${trimmedMula}`;
     const cached = getServerCache(cacheKey);
     if (cached) {
       res.json({ ...cached, fromServerCache: true });
@@ -811,27 +811,27 @@ app.post("/api/word-by-word", async (req: Request, res: Response) => {
 
     const isEnglish = langCode === "en";
     const prompt = `You are a Pāṇinian Sanskrit grammarian (Vaiyākaraṇa) and multilingual Indian classical literature scholar.
-Break the following Sanskrit mantra, śloka, or sūtra into an exact **word-by-word (प्रतिपदार्थः / interlinear)** sequence in **original verse order**.
+Break ONLY the **root text** (sūtra, śloka, kārikā, or mantra — omit any prose commentary, bhāṣya, vṛtti, or section header) into an exact **word-by-word (प्रतिपदार्थः / interlinear)** sequence in **original verse order**.
 
 Text: ${contextTitle || "Sanskrit Classical Text"}${verseNumber ? ` (${verseNumber})` : ""}${tradition ? ` · Tradition: ${tradition}` : ""}
-Original Sanskrit (मूलपाठः):
+Root Sanskrit Text (मूलपाठः — sūtra / śloka / kārikā / mantra only):
 "${trimmedMula}"
-${existingPadaccheda ? `\nCurated Padaccheda (reference for sandhi splits): ${existingPadaccheda}` : ""}
+${existingPadaccheda ? `\nPadaccheda (USE THIS PADACCHEDA FIRST to split the Sanskrit words cleanly): ${existingPadaccheda}` : ""}
 ${referenceEnglish ? `\nCurated English Translation (reference for contextual meaning): ${referenceEnglish}` : ""}
 
-Target Vernacular Language: ${langName} (code: ${langCode}, script: ${script})
+Target Reader Language: ${langName} (code: ${langCode}, script: ${script})
 
 STRICT RULES:
-1. Resolve external sandhi accurately into individual inflected Sanskrit words (padas) in the **exact order** they appear in the verse/sūtra. Preserve exact inflected forms (vibhakti, vacana, lakāra).
-2. Omit standalone punctuation marks (।, ॥, ||) and verse numbers (e.g. ॥१॥, 1.1) from the items array.
-3. For each word, return:
+1. Root text only: NEVER include commentary (bhāṣya/vṛtti/ṭīkā) lines or explanatory prose in the word list.
+2. Padaccheda-first word splitting: Split all sandhi first using the provided Padaccheda (or standard Pāṇinian padaccheda when none is provided) into individual inflected Sanskrit words (padas) in **exact verse order**. Preserve exact inflected forms (vibhakti, vacana, lakāra).
+3. Omit standalone punctuation marks (।, ॥, ||) and verse numbers (e.g. ॥१॥, 1.1) from the items array.
+4. Every single word MUST have a non-empty concise gloss (no blank slots allowed):
    - **devanagari**: the sandhi-resolved Sanskrit word strictly in Devanāgarī (e.g. "योगात्", "अपि", "विषम्").
    - **iast**: accurate scholarly IAST transliteration with proper diacritics (e.g. "yogāt", "api", "viṣam").
-   - **vernacular**: a **concise, natural, context-accurate word gloss (1 to 5 words)** strictly in **${langName}** written in **${script}** script.${isEnglish ? " (Since target is English, match the concise English gloss.)" : " Write genuinely idiomatic, scholarly " + langName + " in " + script + " script — NOT transliterated English."}
-   - **english**: a **concise, context-accurate English word gloss (1 to 5 words)** (e.g. "by proper application", "even", "poison").
+   - **english**: a **non-empty, concise, context-accurate English word gloss (1 to 5 words)** (e.g. "by proper application", "even", "poison"). Never leave blank.
+   - **vernacular**: a **non-empty, concise, context-accurate gloss (1 to 5 words)** strictly in **${langName}** written in **${script}** script.${isEnglish ? " (Since target is English, match the concise English gloss.)" : " Write genuinely idiomatic, scholarly " + langName + " in " + script + " script — NOT transliterated English."} Never leave blank.
    - **grammar**: brief grammatical tag (e.g. "abl. sg.", "ind.", "nom. sg. n.", "3sg. opt.").
-4. Keep every gloss SHORT (1–5 words) so it sits cleanly above the Sanskrit word in an interlinear reading layout.
-5. Do NOT skip difficult words and do NOT invent words absent from the verse. If a long compound is clearest kept intact as one pada, keep it intact with a concise gloss; if standard padaccheda splits a dvandva/external sandhi, follow standard Pāṇinian padaccheda.
+5. Do NOT skip difficult words and do NOT invent words absent from the root text. Keep every gloss SHORT (1–5 words) for clean interlinear rows.
 6. Set **uncertaintyFlag** to an empty string if unambiguous; otherwise briefly note any pāṭhāntara or alternate sandhi split.`;
 
     const ai = getAI();

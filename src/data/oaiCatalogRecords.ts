@@ -114,7 +114,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "Northern India (Videha / Kuru-Pañcāla)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=isopanisad",
+      "https://www.vedantatattvam.com/text/isopanisad/1/0",
       "VT-SRU-0001",
       "ark:/82340/vt.sru.isopanisad",
       "https://www.wikidata.org/entity/Q851162"
@@ -158,7 +158,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=kenopanisad",
+      "https://www.vedantatattvam.com/text/kenopanisad/1/1.1",
       "VT-SRU-0002",
       "ark:/82340/vt.sru.kenopanisad",
       "https://www.wikidata.org/entity/Q1138632"
@@ -203,7 +203,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northwestern / Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=kathopanisad",
+      "https://www.vedantatattvam.com/text/kathopanisad/1.1/1.1.1",
       "VT-SRU-0003",
       "ark:/82340/vt.sru.kathopanisad",
       "https://www.wikidata.org/entity/Q720636"
@@ -247,7 +247,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=prasnopanisad",
+      "https://www.vedantatattvam.com/text/prasnopanisad/1/1.1",
       "VT-SRU-0004",
       "ark:/82340/vt.sru.prasnopanisad",
       "https://www.wikidata.org/entity/Q1321902"
@@ -291,7 +291,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=mundakopanisad",
+      "https://www.vedantatattvam.com/text/mundakopanisad/1.1/1.1.1",
       "VT-SRU-0005",
       "ark:/82340/vt.sru.mundakopanisad",
       "https://www.wikidata.org/entity/Q1145676"
@@ -338,7 +338,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=mandukyopanisad",
+      "https://www.vedantatattvam.com/text/mandukyopanisad/1/1",
       "VT-SRU-0006",
       "ark:/82340/vt.sru.mandukyopanisad",
       "https://www.wikidata.org/entity/Q1138672"
@@ -382,7 +382,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=aitareyopanisad",
+      "https://www.vedantatattvam.com/text/aitareyopanisad/1.1/1.1.1",
       "VT-SRU-0007",
       "ark:/82340/vt.sru.aitareyopanisad",
       "https://www.wikidata.org/entity/Q410105"
@@ -428,7 +428,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "India (Kuru-Pañcāla / Dakṣiṇāpatha transmission)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=taittiriyopanisad",
+      "https://www.vedantatattvam.com/text/taittiriyopanisad/1.1/1.1",
       "VT-SRU-0008",
       "ark:/82340/vt.sru.taittiriyopanisad",
       "https://www.wikidata.org/entity/Q926787"
@@ -474,7 +474,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Northern India (Kuru-Pañcāla)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=chandogyopanisad",
+      "https://www.vedantatattvam.com/text/chandogyopanisad/1/1.1.1",
       "VT-SRU-0009",
       "ark:/82340/vt.sru.chandogyopanisad",
       "https://www.wikidata.org/entity/Q851153"
@@ -520,7 +520,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Videha (Mithilā) / Northern India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=brhadaranyakopanisad",
+      "https://www.vedantatattvam.com/text/brhadaranyakopanisad/1/1.1.1",
       "VT-SRU-0010",
       "ark:/82340/vt.sru.brhadaranyakopanisad",
       "https://www.wikidata.org/entity/Q720632"
@@ -566,7 +566,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=acamanopanisad",
+      "https://www.vedantatattvam.com/text/acamanopanisad/1/1",
       "VT-SRU-5665",
       "ark:/82340/vt.sru.acamanopanisad"
     ],
@@ -611,7 +611,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=brahmasutra",
+      "https://www.vedantatattvam.com/text/brahmasutra/1/1.1.1",
       "VT-SRU-3127",
       "ark:/82340/vt.sru.brahmasutra"
     ],
@@ -657,7 +657,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=brahmasutra-saktabhasya",
+      "https://www.vedantatattvam.com/text/brahmasutra-saktabhasya/1.1/1.1.1",
       "VT-SAK-6616",
       "ark:/82340/vt.sak.brahmasutra-saktabhasya"
     ],
@@ -704,7 +704,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Sanskrit Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "Kurukṣetra / Āryāvarta (Northern India)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=bhagavadgita",
+      "https://www.vedantatattvam.com/text/bhagavadgita/1/1.1",
       "VT-SMR-0001",
       "ark:/82340/vt.smr.bhagavadgita",
       "urn:isbn:978-81-208-0377-0",
@@ -751,7 +751,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=tattvabodha",
+      "https://www.vedantatattvam.com/text/tattvabodha/1/1",
       "VT-ADV-6019",
       "ark:/82340/vt.adv.tattvabodha"
     ],
@@ -796,7 +796,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=mahavakyam",
+      "https://www.vedantatattvam.com/text/mahavakyam/1/01",
       "VT-ADV-7987",
       "ark:/82340/vt.adv.mahavakyam"
     ],
@@ -841,7 +841,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=advaitamakaranda",
+      "https://www.vedantatattvam.com/text/advaitamakaranda/1/1",
       "VT-ADV-9073",
       "ark:/82340/vt.adv.advaitamakaranda"
     ],
@@ -886,7 +886,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=advaitarasamanjari",
+      "https://www.vedantatattvam.com/text/advaitarasamanjari/1/1",
       "VT-ADV-8126",
       "ark:/82340/vt.adv.advaitarasamanjari"
     ],
@@ -931,7 +931,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=advaitapancaratnam",
+      "https://www.vedantatattvam.com/text/advaitapancaratnam/1/1",
       "VT-ADV-8855",
       "ark:/82340/vt.adv.advaitapancaratnam"
     ],
@@ -975,7 +975,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=advaitanubhuti",
+      "https://www.vedantatattvam.com/text/advaitanubhuti/1/1.1",
       "VT-ADV-8912",
       "ark:/82340/vt.adv.advaitanubhuti"
     ],
@@ -1020,7 +1020,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=anatmasrivigarhana",
+      "https://www.vedantatattvam.com/text/anatmasrivigarhana/1/1.1",
       "VT-ADV-6454",
       "ark:/82340/vt.adv.anatmasrivigarhana"
     ],
@@ -1064,7 +1064,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=aparokshanubhuti",
+      "https://www.vedantatattvam.com/text/aparokshanubhuti/1/1",
       "VT-ADV-4894",
       "ark:/82340/vt.adv.aparokshanubhuti"
     ],
@@ -1108,7 +1108,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=atmabodha",
+      "https://www.vedantatattvam.com/text/atmabodha/1/1",
       "VT-ADV-9120",
       "ark:/82340/vt.adv.atmabodha"
     ],
@@ -1151,7 +1151,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "India",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=upadesasahasri",
+      "https://www.vedantatattvam.com/text/upadesasahasri/1/1",
       "VT-ADV-0008",
       "ark:/82340/vt.adv.upadesasahasri",
       "https://www.wikidata.org/entity/Q7898216"
@@ -1196,7 +1196,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=tattvopadesa",
+      "https://www.vedantatattvam.com/text/tattvopadesa/1/1",
       "VT-ADV-9041",
       "ark:/82340/vt.adv.tattvopadesa"
     ],
@@ -1240,7 +1240,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=dasasloki",
+      "https://www.vedantatattvam.com/text/dasasloki/1/1",
       "VT-ADV-3362",
       "ark:/82340/vt.adv.dasasloki"
     ],
@@ -1285,7 +1285,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=kaupinapancakam",
+      "https://www.vedantatattvam.com/text/kaupinapancakam/1/1",
       "VT-ADV-3840",
       "ark:/82340/vt.adv.kaupinapancakam"
     ],
@@ -1330,7 +1330,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=jivanmuktanandalahari",
+      "https://www.vedantatattvam.com/text/jivanmuktanandalahari/1/1",
       "VT-ADV-6606",
       "ark:/82340/vt.adv.jivanmuktanandalahari"
     ],
@@ -1374,7 +1374,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=dasaslokistuti",
+      "https://www.vedantatattvam.com/text/dasaslokistuti/1/1",
       "VT-ADV-5695",
       "ark:/82340/vt.adv.dasaslokistuti"
     ],
@@ -1419,7 +1419,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=dhanyastakam",
+      "https://www.vedantatattvam.com/text/dhanyastakam/1/1",
       "VT-ADV-3273",
       "ark:/82340/vt.adv.dhanyastakam"
     ],
@@ -1464,7 +1464,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=nirgunamanasapuja",
+      "https://www.vedantatattvam.com/text/nirgunamanasapuja/1/1",
       "VT-ADV-2914",
       "ark:/82340/vt.adv.nirgunamanasapuja"
     ],
@@ -1509,7 +1509,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=nirvanamanjari",
+      "https://www.vedantatattvam.com/text/nirvanamanjari/1/1",
       "VT-ADV-6282",
       "ark:/82340/vt.adv.nirvanamanjari"
     ],
@@ -1553,7 +1553,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Kālaḍī (Kerala) / Pan-Indian",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=nirvanasatkam",
+      "https://www.vedantatattvam.com/text/nirvanasatkam/1/1",
       "VT-ADV-0011",
       "ark:/82340/vt.adv.nirvanasatkam",
       "https://www.wikidata.org/entity/Q12994030"
@@ -1599,7 +1599,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Sanskrit Text (CC0 1.0)",
     "coverage": "India (Śṛṅgerī Paramparā)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=naiskarmyasiddhi",
+      "https://www.vedantatattvam.com/text/naiskarmyasiddhi/1/1.1",
       "VT-ADV-0012",
       "ark:/82340/vt.adv.naiskarmyasiddhi",
       "https://www.wikidata.org/entity/Q6959786"
@@ -1644,7 +1644,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "India (Vārāṇasī)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vedantasara",
+      "https://www.vedantatattvam.com/text/vedantasara/1/1",
       "VT-ADV-0015",
       "ark:/82340/vt.adv.vedantasara",
       "https://www.wikidata.org/entity/Q7917908"
@@ -1690,7 +1690,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Śṛṅgerī / Vijayanagara (Karṇāṭaka)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=jivanmuktiviveka",
+      "https://www.vedantatattvam.com/text/jivanmuktiviveka/1/1",
       "VT-ADV-0013",
       "ark:/82340/vt.adv.jivanmuktiviveka",
       "https://www.wikidata.org/entity/Q17062472"
@@ -1739,7 +1739,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Sanskrit Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "Śṛṅgerī / Vijayanagara (Karṇāṭaka, South India)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=pancadasi",
+      "https://www.vedantatattvam.com/text/pancadasi/1/1.1",
       "VT-ADV-0014",
       "ark:/82340/vt.adv.pancadasi",
       "https://www.wikidata.org/entity/Q2724727"
@@ -1784,7 +1784,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Śṛṅgerī (Karṇāṭaka)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=drgdrsyaviveka",
+      "https://www.vedantatattvam.com/text/drgdrsyaviveka/1/1",
       "VT-ADV-0016",
       "ark:/82340/vt.adv.drgdrsyaviveka",
       "https://www.wikidata.org/entity/Q5307094"
@@ -1832,7 +1832,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Kaṇḍaramāṇikkam (Tanjore, Tamil Nadu)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vedantaparibhasa",
+      "https://www.vedantatattvam.com/text/vedantaparibhasa/1/1-6",
       "VT-ADV-0017",
       "ark:/82340/vt.adv.vedantaparibhasa",
       "https://www.wikidata.org/entity/Q7917906"
@@ -1877,7 +1877,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain (CC0 1.0)",
     "coverage": "Koṭālipāḍā (Bengal) / Vārāṇasī",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=advaitasiddhi",
+      "https://www.vedantatattvam.com/text/advaitasiddhi/1.1/1",
       "VT-ADV-0018",
       "ark:/82340/vt.adv.advaitasiddhi",
       "https://www.wikidata.org/entity/Q4686058"
@@ -1922,7 +1922,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=taptacakrankanavidhvamsanam",
+      "https://www.vedantatattvam.com/text/taptacakrankanavidhvamsanam/1/1",
       "VT-ADV-3047",
       "ark:/82340/vt.adv.taptacakrankanavidhvamsanam"
     ],
@@ -1966,7 +1966,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vivekacudamani",
+      "https://www.vedantatattvam.com/text/vivekacudamani/1/1",
       "VT-ADV-8989",
       "ark:/82340/vt.adv.vivekacudamani"
     ],
@@ -2011,7 +2011,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=sribhasya",
+      "https://www.vedantatattvam.com/text/sribhasya/1/1",
       "VT-VIS-9747",
       "ark:/82340/vt.vis.sribhasya"
     ],
@@ -2056,7 +2056,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=yatindramatadipika",
+      "https://www.vedantatattvam.com/text/yatindramatadipika/1/1",
       "VT-VIS-1258",
       "ark:/82340/vt.vis.yatindramatadipika"
     ],
@@ -2101,7 +2101,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=upadhikhandana",
+      "https://www.vedantatattvam.com/text/upadhikhandana/1/1",
       "VT-DVA-1004",
       "ark:/82340/vt.dva.upadhikhandana"
     ],
@@ -2145,7 +2145,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Sanskrit Text (CC0 1.0)",
     "coverage": "Uḍupi (Karṇāṭaka)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=visnutattvavinirnaya",
+      "https://www.vedantatattvam.com/text/visnutattvavinirnaya/1/1.1",
       "VT-DVA-0001",
       "ark:/82340/vt.dva.visnutattvavinirnaya",
       "https://www.wikidata.org/entity/Q7936172"
@@ -2191,7 +2191,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=nyayamrta",
+      "https://www.vedantatattvam.com/text/nyayamrta/1/1.1",
       "VT-DVA-8389",
       "ark:/82340/vt.dva.nyayamrta"
     ],
@@ -2236,7 +2236,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=anubhasya",
+      "https://www.vedantatattvam.com/text/anubhasya/1.1/1.1.1",
       "VT-SUD-2729",
       "ark:/82340/vt.sud.anubhasya"
     ],
@@ -2281,7 +2281,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vedanta-parijata-saurabha",
+      "https://www.vedantatattvam.com/text/vedanta-parijata-saurabha/1/1.1.1",
       "VT-DVA2-7085",
       "ark:/82340/vt.dva2.vedanta-parijata-saurabha"
     ],
@@ -2325,7 +2325,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Sanskrit Text (CC0 1.0)",
     "coverage": "Vṛndāvana / Navadvīpa / Śrīraṅgam",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=caitanyacandramrtam",
+      "https://www.vedantatattvam.com/text/caitanyacandramrtam/1/1",
       "VT-ACI-0001",
       "ark:/82340/vt.aci.caitanyacandramrtam",
       "https://www.wikidata.org/entity/Q16250608"
@@ -2371,7 +2371,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=siddhantaratna",
+      "https://www.vedantatattvam.com/text/siddhantaratna/1/1.1",
       "VT-ACI-3215",
       "ark:/82340/vt.aci.siddhantaratna"
     ],
@@ -2417,7 +2417,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vivekananda-practical-vedanta",
+      "https://www.vedantatattvam.com/text/vivekananda-practical-vedanta/1/1",
       "VT-VED-3541",
       "ark:/82340/vt.ved.vivekananda-practical-vedanta"
     ],
@@ -2462,7 +2462,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=aurobindo-life-divine",
+      "https://www.vedantatattvam.com/text/aurobindo-life-divine/1.4/4",
       "VT-VED-9595",
       "ark:/82340/vt.ved.aurobindo-life-divine"
     ],
@@ -2508,7 +2508,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=ramana-ulladu-narpadu",
+      "https://www.vedantatattvam.com/text/ramana-ulladu-narpadu/1/1",
       "VT-VED-4635",
       "ark:/82340/vt.ved.ramana-ulladu-narpadu"
     ],
@@ -2553,7 +2553,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=chinmayananda-holy-geeta",
+      "https://www.vedantatattvam.com/text/chinmayananda-holy-geeta/2/2.47",
       "VT-VED-6415",
       "ark:/82340/vt.ved.chinmayananda-holy-geeta"
     ],
@@ -2598,7 +2598,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=radhakrishnan-idealist-view",
+      "https://www.vedantatattvam.com/text/radhakrishnan-idealist-view/5/5",
       "VT-VED-2265",
       "ark:/82340/vt.ved.radhakrishnan-idealist-view"
     ],
@@ -2642,7 +2642,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=swaminarayan-brahmasutra-bhashyam",
+      "https://www.vedantatattvam.com/text/swaminarayan-brahmasutra-bhashyam/1.1/1.1.1",
       "VT-VED-4395",
       "ark:/82340/vt.ved.swaminarayan-brahmasutra-bhashyam"
     ],
@@ -2686,7 +2686,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=swaminarayan-upanishad-bhashyam",
+      "https://www.vedantatattvam.com/text/swaminarayan-upanishad-bhashyam/1/4",
       "VT-VED-5646",
       "ark:/82340/vt.ved.swaminarayan-upanishad-bhashyam"
     ],
@@ -2730,7 +2730,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=swaminarayan-gita-bhashyam",
+      "https://www.vedantatattvam.com/text/swaminarayan-gita-bhashyam/15/15.16-17",
       "VT-VED-2124",
       "ark:/82340/vt.ved.swaminarayan-gita-bhashyam"
     ],
@@ -2774,7 +2774,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=swaminarayan-siddhanta-sudha",
+      "https://www.vedantatattvam.com/text/swaminarayan-siddhanta-sudha/1/1.1",
       "VT-VED-3271",
       "ark:/82340/vt.ved.swaminarayan-siddhanta-sudha"
     ],
@@ -2819,7 +2819,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vachanamrut",
+      "https://www.vedantatattvam.com/text/vachanamrut/1/71",
       "VT-VED-1649",
       "ark:/82340/vt.ved.vachanamrut"
     ],
@@ -2866,7 +2866,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=vijnana-vedanta-infinite-paths",
+      "https://www.vedantatattvam.com/text/vijnana-vedanta-infinite-paths/3/1",
       "VT-VED-6454",
       "ark:/82340/vt.ved.vijnana-vedanta-infinite-paths"
     ],
@@ -2911,7 +2911,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=anirvan-veda-mimamsa",
+      "https://www.vedantatattvam.com/text/anirvan-veda-mimamsa/1/1.164.46",
       "VT-VED-5277",
       "ark:/82340/vt.ved.anirvan-veda-mimamsa"
     ],
@@ -2957,7 +2957,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=anirvan-buddhiyoga",
+      "https://www.vedantatattvam.com/text/anirvan-buddhiyoga/1/1",
       "VT-VED-3327",
       "ark:/82340/vt.ved.anirvan-buddhiyoga"
     ],
@@ -3002,7 +3002,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=kc-bhattacharya-subject-freedom",
+      "https://www.vedantatattvam.com/text/kc-bhattacharya-subject-freedom/1/1-4",
       "VT-VED-4322",
       "ark:/82340/vt.ved.kc-bhattacharya-subject-freedom"
     ],
@@ -3047,7 +3047,7 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
     "coverage": "India (South Asia)",
     "identifiers": [
-      "https://vedantatattvam.com/#/mapping?view=reader&text=nigamananda-vedanta-viveka",
+      "https://www.vedantatattvam.com/text/nigamananda-vedanta-viveka/1/1",
       "VT-VED-5237",
       "ark:/82340/vt.ved.nigamananda-vedanta-viveka"
     ],

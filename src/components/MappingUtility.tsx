@@ -382,15 +382,18 @@ interface MappingUtilityProps {
   initialCompareRightId?: string;
   initialCommentaryId?: string;
   initialViewMode?: "catalog" | "reader" | "compare" | "commentary";
-  onViewStateChange?: (state: {
-    subView: "catalog" | "reader" | "compare" | "commentary";
-    textId?: string;
-    chapterId?: string;
-    verseId?: string;
-    compareLeftId?: string;
-    compareRightId?: string;
-    commentaryId?: string;
-  }) => void;
+  onViewStateChange?: (
+    state: {
+      subView: "catalog" | "reader" | "compare" | "commentary";
+      textId?: string;
+      chapterId?: string;
+      verseId?: string;
+      compareLeftId?: string;
+      compareRightId?: string;
+      commentaryId?: string;
+    },
+    options?: { replace?: boolean; preserveScroll?: boolean }
+  ) => void;
   isFocusedReadingMode?: boolean;
   onToggleFocusedReadingMode?: (active?: boolean) => void;
 }
@@ -518,6 +521,21 @@ export default function MappingUtility({
       chapterId,
       verseId,
     });
+  };
+
+  const handleReaderLocationChange = (chapterId: string, verseId: string) => {
+    if (!readingGrantha) return;
+    setReadingChapterId(chapterId);
+    setReadingVerseId(verseId);
+    onViewStateChange?.(
+      {
+        subView: "reader",
+        textId: readingGrantha.id,
+        chapterId,
+        verseId,
+      },
+      { replace: true, preserveScroll: true }
+    );
   };
 
   const closeReader = () => {
@@ -870,6 +888,7 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         initialChapterId={readingChapterId}
         initialVerseId={readingVerseId}
         initialCommentaryId={initialCommentaryId}
+        onLocationChange={handleReaderLocationChange}
         onBack={closeReader}
         onNavigateToTab={onNavigateToTab}
         onOpenFacilitiesDrawer={onOpenFacilitiesDrawer}

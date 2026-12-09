@@ -6,6 +6,7 @@ import { getBhashyasForVerse } from "../bhashyaData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { useAuthProofread } from "../context/AuthProofreadContext";
 import { applyDocumentSeo, getSimpleSeoMetadata } from "../utils/seoMetadata";
+import { getVerseMetadata } from "../lib/versePermalink";
 import LogoEmblem from "./LogoEmblem";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { CitationButton } from "./CitationButton";
@@ -243,11 +244,14 @@ export default function SimpleTextReader({
     const selectedChapter =
       selectedChapterId !== "all"
         ? currentGrantha?.chapters?.find((ch) => ch.id === selectedChapterId)
-        : undefined;
+        : currentGrantha?.chapters?.[0];
+    const firstVerse = selectedChapter?.verses?.[0];
     const seo = getSimpleSeoMetadata({
       activeSimpleTab,
       grantha: currentGrantha,
+      chapterId: selectedChapter?.id,
       chapterTitle: selectedChapter?.chapterTitle,
+      verseId: firstVerse?.id,
       commentaryViewMode,
       treeSelectionTitle: activeTreeSelectionTitle,
     });
@@ -490,21 +494,13 @@ export default function SimpleTextReader({
     return currentGrantha.chapters.reduce((acc, ch) => acc + (ch.verses?.length || 0), 0);
   }, [currentGrantha]);
 
-  // Copy individual verse citation and text
-  const handleCopyVerse = (verse: GranthaVerse, chapterTitle?: string) => {
+  // Copy individual verse standardized Cite string (Rule 3)
+  const handleCopyVerse = (verse: GranthaVerse, chapterId?: string) => {
     if (!currentGrantha) return;
-    const today = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
-    const clip = `=== ${currentGrantha.title} (${currentGrantha.transliteratedTitle}) — ${verse.number} ===
-${chapterTitle ? `Section: ${chapterTitle}\n` : ""}
-[Mūla Sanskrit]
-${verse.mulaSanskrit}
-
-[IAST Transliteration]
-${verse.mulaIast}
-
-Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}. Curated by Dr. Saibal Acharya. vedāntatattvaṁ (https://vedantatattvam.com). Accessed on ${today}.`;
-
-    navigator.clipboard.writeText(clip);
+    const meta = getVerseMetadata(currentGrantha, chapterId, verse.id);
+    if (meta) {
+      navigator.clipboard?.writeText(meta.citeText).catch(() => {});
+    }
     setCopiedVerseId(verse.id || verse.number);
     setTimeout(() => setCopiedVerseId(null), 2500);
   };
@@ -1172,17 +1168,20 @@ Academic Citation: ${currentGrantha.transliteratedTitle}, verse ${verse.number}.
                               )}
                               <button
                                 type="button"
-                                onClick={() => handleCopyVerse(effectiveVerse, chapter.chapterTitle)}
-                                className="opacity-60 group-hover:opacity-100 hover:opacity-100 p-1 rounded-md text-[#8c6011] hover:bg-[#FAF1E2] transition cursor-pointer"
-                                title="Copy verse text and bibliographic citation"
+                                onClick={() => handleCopyVerse(effectiveVerse, chapter.id)}
+                                className="opacity-75 group-hover:opacity-100 hover:opacity-100 px-2 py-0.5 rounded-md text-[10px] font-mono text-[#8c6011] hover:bg-[#FAF1E2] border border-[#bf953f]/30 flex items-center gap-1 transition cursor-pointer"
+                                title="Copy standard scholarly citation for this verse"
                               >
                                 {copiedVerseId === (verse.id || verse.number) ? (
-                                  <span className="flex items-center gap-1 text-[10px] font-mono text-emerald-800">
+                                  <span className="flex items-center gap-1 text-[10px] font-mono text-emerald-800 font-bold">
                                     <Check className="w-3 h-3 text-emerald-700" />
-                                    <span>Copied</span>
+                                    <span>Cited!</span>
                                   </span>
                                 ) : (
-                                  <Quote className="w-3 h-3 text-[#8c6011]" />
+                                  <>
+                                    <Quote className="w-3 h-3 text-[#8c6011]" />
+                                    <span>Cite</span>
+                                  </>
                                 )}
                               </button>
                               <button

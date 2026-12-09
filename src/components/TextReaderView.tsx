@@ -26,9 +26,9 @@ import {
   writeSessionPanel,
 } from "./LibraryToolsDrawer";
 import {
-  formatShortVerseCitation,
   type PassageCitationRef,
 } from "../lib/citationFormatter";
+import { getVerseMetadata } from "../lib/versePermalink";
 import { exportTextReaderToPdf } from "../utils/academicPdfExport";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import VedicChantButton from "./VedicChantButton";
@@ -117,6 +117,7 @@ interface TextReaderViewProps {
   initialChapterId?: string;
   initialVerseId?: string;
   initialCommentaryId?: string;
+  onLocationChange?: (chapterId: string, verseId: string) => void;
   isFocusedReadingMode?: boolean;
   onToggleFocusedReadingMode?: (active?: boolean) => void;
 }
@@ -134,6 +135,7 @@ export default function TextReaderView({
   initialChapterId,
   initialVerseId,
   initialCommentaryId,
+  onLocationChange,
   isFocusedReadingMode,
   onToggleFocusedReadingMode,
 }: TextReaderViewProps) {
@@ -222,6 +224,7 @@ export default function TextReaderView({
   const translationCommentaryPaneRef = useRef<HTMLDivElement>(null);
   const activeScrollSourceRef = useRef<"core" | "trans" | null>(null);
   const scrollLockTimerRef = useRef<any>(null);
+  const userSelectedVerseRef = useRef<string | null>(null);
 
   useEffect(() => {
     return vedicChantSynthesizer.subscribe((state) => {
@@ -417,8 +420,12 @@ export default function TextReaderView({
     setBookmarksVersion((v) => v + 1);
   };
 
-  const syncToVerse = (verseId: string) => {
+  const syncToVerse = (verseId: string, emitLocation: boolean = true) => {
     setSelectedVerseId(verseId);
+    if (emitLocation && currentChapter?.id) {
+      userSelectedVerseRef.current = verseId;
+      onLocationChange?.(currentChapter.id, verseId);
+    }
     const matchedVerse = currentVerses.find((v) => v.id === verseId);
     if (matchedVerse) {
       void recordReadingVisit({
@@ -476,8 +483,12 @@ export default function TextReaderView({
     if (bookmark.chapterId && bookmark.chapterId !== selectedChapterId) {
       setSelectedChapterId(bookmark.chapterId);
     }
+    userSelectedVerseRef.current = bookmark.verseId;
+    if (bookmark.chapterId || currentChapter?.id) {
+      onLocationChange?.(bookmark.chapterId || currentChapter.id, bookmark.verseId);
+    }
     setTimeout(() => {
-      syncToVerse(bookmark.verseId);
+      syncToVerse(bookmark.verseId, false);
       setPulsingVerseId(bookmark.verseId);
       setTimeout(() => setPulsingVerseId(null), 4500);
     }, 200);
@@ -497,22 +508,47 @@ export default function TextReaderView({
     });
   }, [grantha.id, grantha.title, currentChapter?.id, currentChapter?.chapterTitle, recordReadingVisit]);
 
-  // Scroll to initial verse if provided and trigger pulse animation
+  // Synchronize chapter selection if initialChapterId updates (e.g., popstate / deep link)
   useEffect(() => {
-    if (initialVerseId) {
-      const scrollTimer = setTimeout(() => {
-        syncToVerse(initialVerseId);
-        setPulsingVerseId(initialVerseId);
-      }, 250);
-      const pulseTimer = setTimeout(() => {
-        setPulsingVerseId(null);
-      }, 4800);
-      return () => {
-        clearTimeout(scrollTimer);
-        clearTimeout(pulseTimer);
-      };
+    if (initialChapterId && chapters.some((c) => c.id === initialChapterId)) {
+      setSelectedChapterId(initialChapterId);
     }
-  }, [initialVerseId]);
+  }, [initialChapterId, grantha.id]);
+
+  // Scroll to initial verse if provided from URL / deep link and trigger highlight pulse
+  useEffect(() => {
+    if (!initialVerseId) return;
+    if (userSelectedVerseRef.current === initialVerseId) {
+      userSelectedVerseRef.current = null;
+      return;
+    }
+
+    setSelectedVerseId(initialVerseId);
+    let attempts = 0;
+    let pulseTimer: ReturnType<typeof setTimeout> | undefined;
+    let retryTimer: ReturnType<typeof setTimeout> | undefined;
+
+    const tryScroll = () => {
+      const unifiedEl = document.getElementById(`verse-${initialVerseId}`);
+      if (unifiedEl || attempts >= 8) {
+        syncToVerse(initialVerseId, false);
+        setPulsingVerseId(initialVerseId);
+        pulseTimer = setTimeout(() => {
+          setPulsingVerseId(null);
+        }, 4800);
+      } else {
+        attempts += 1;
+        retryTimer = setTimeout(tryScroll, 120);
+      }
+    };
+
+    const initialTimer = setTimeout(tryScroll, 180);
+    return () => {
+      clearTimeout(initialTimer);
+      if (retryTimer) clearTimeout(retryTimer);
+      if (pulseTimer) clearTimeout(pulseTimer);
+    };
+  }, [initialVerseId, initialChapterId, grantha.id]);
 
   const handleCopyVerse = (verse: GranthaVerse) => {
     const renderedMula = transliterate(verse.mulaSanskrit, activeLipi, "devanagari");
@@ -1132,7 +1168,9 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                 setSelectedChapterId(e.target.value);
                 const chap = chapters.find((c) => c.id === e.target.value);
                 if (chap && chap.verses.length > 0) {
+                  userSelectedVerseRef.current = chap.verses[0].id;
                   setSelectedVerseId(chap.verses[0].id);
+                  onLocationChange?.(chap.id, chap.verses[0].id);
                 }
               }}
               className="px-2.5 py-1.5 bg-[#FFFDF8] border border-[#bf953f]/40 rounded-xl text-xs font-serif text-[#2D2319] focus:outline-none focus:ring-1 focus:ring-[#bf953f]"
@@ -1330,9 +1368,7 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                         key={v.id}
                         type="button"
                         onClick={() => {
-                          setSelectedVerseId(v.id);
-                          const el = document.getElementById(`verse-${v.id}`);
-                          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                          syncToVerse(v.id);
                         }}
                         className={`h-5 min-w-5 px-1.5 rounded text-[10px] font-mono font-bold transition shrink-0 cursor-pointer flex items-center justify-center gap-0.5 ${
                           isCurrent
@@ -1860,78 +1896,56 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                             <span className="sm:hidden">Annotate</span>
                           </button>
 
-                          {/* Copy verse & translation */}
+                          {/* Single Standardized "Cite" Button (Rule 3) */}
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
-                              handleCopyVerse(effectiveVerse);
-                            }}
-                            type="button"
-                            className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/40 bg-[#FAF5ED] hover:bg-[#FAF1E2] text-[#735013] hover:text-[#2D2319] font-medium flex items-center gap-1.5 transition cursor-pointer shadow-xs"
-                            title="Copy Sanskrit Mūla and translation for academic citation"
-                          >
-                            {copiedId === verse.id ? (
-                              <>
-                                <Check className="w-3.5 h-3.5 text-emerald-700" />
-                                <span className="text-emerald-800 font-bold">Copied Citation!</span>
-                              </>
-                            ) : (
-                              <>
-                                <Copy className="w-3.5 h-3.5 text-[#8c6011]" />
-                                <span className="hidden sm:inline">Copy Citation</span>
-                                <span className="sm:hidden">Copy</span>
-                              </>
-                            )}
-                          </button>
-
-                          <button
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              const shortCite = formatShortVerseCitation({
-                                workTitle: grantha.transliteratedTitle || grantha.title,
-                                sectionLabel: currentChapter.chapterTitle,
-                                verseNumber: verse.number,
-                                textId: grantha.id,
-                                chapterId: currentChapter.id,
-                                verseId: verse.id,
-                              });
-                              navigator.clipboard?.writeText(shortCite).catch(() => {});
+                              const meta = getVerseMetadata(grantha, currentChapter.id, verse.id);
+                              if (!meta) return;
+                              navigator.clipboard?.writeText(meta.citeText).catch(() => {});
                               setCopiedId(`cite-${verse.id}`);
                               setTimeout(() => setCopiedId(null), 2200);
                             }}
                             type="button"
-                            className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/35 bg-[#FFFDF8] hover:bg-[#FAF1E2] text-[#735013] font-medium flex items-center gap-1 transition cursor-pointer shadow-xs"
-                            title="Copy short verse citation with stable URL"
+                            className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/40 bg-[#FAF5ED] hover:bg-[#FAF1E2] text-[#735013] hover:text-[#2D2319] font-medium flex items-center gap-1 transition cursor-pointer shadow-xs"
+                            title="Copy standard scholarly citation for this verse"
                           >
                             {copiedId === `cite-${verse.id}` ? (
                               <>
-                                <Check className="w-3 h-3 text-emerald-700" />
+                                <Check className="w-3.5 h-3.5 text-emerald-700" />
                                 <span className="text-emerald-800 font-bold">Cited!</span>
                               </>
                             ) : (
-                              <span>Cite</span>
+                              <>
+                                <Copy className="w-3.5 h-3.5 text-[#8c6011]" />
+                                <span>Cite</span>
+                              </>
                             )}
                           </button>
 
+                          {/* Separate Bibliographic Export Drawer Trigger (APA, MLA, Chicago, BibTeX, RIS, CSL-JSON, DC-XML) */}
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
+                              const meta = getVerseMetadata(grantha, currentChapter.id, verse.id);
                               setCitePassageRef({
                                 chapterId: currentChapter.id,
-                                chapterLabel: currentChapter.chapterTitle,
+                                chapterLabel: meta
+                                  ? `${meta.sectionLabel} ${meta.sectionNumber}`
+                                  : currentChapter.chapterTitle,
                                 verseId: verse.id,
-                                verseRef: verse.number,
+                                verseRef: meta?.verseNumber || verse.number,
                                 verseTitle: verse.title,
                                 excerpt: effectiveMulaSanskrit,
+                                persistentUrl: meta?.canonicalUrl,
                               });
                               handleLibraryPanelChange("cite");
                             }}
                             type="button"
                             className="px-2.5 py-1 text-xs rounded-lg border border-[#bf953f]/30 bg-[#FFFDF8] hover:bg-[#FAF1E2] text-[#735013] font-medium flex items-center gap-1 transition cursor-pointer shadow-xs"
-                            title="Cite this passage (APA, MLA, Chicago, BibTeX, RIS, CSL-JSON, Dublin Core)"
+                            title="Export full citation formats (APA, MLA, Chicago, BibTeX, RIS, CSL-JSON, Dublin Core)"
                           >
-                            <span className="hidden sm:inline">Cite / Export</span>
-                            <span className="sm:hidden">Export</span>
+                            <span>Export</span>
                           </button>
 
                           {onNavigateToTab && (
@@ -2581,7 +2595,9 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                       onClick={() => {
                         setSelectedChapterId(chap.id);
                         if (chap.verses.length > 0) {
+                          userSelectedVerseRef.current = chap.verses[0].id;
                           setSelectedVerseId(chap.verses[0].id);
+                          onLocationChange?.(chap.id, chap.verses[0].id);
                         }
                       }}
                       type="button"
@@ -2612,9 +2628,7 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
                       <button
                         key={v.id}
                         onClick={() => {
-                          setSelectedVerseId(v.id);
-                          const el = document.getElementById(`verse-${v.id}`);
-                          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                          syncToVerse(v.id);
                         }}
                         type="button"
                         className={`px-2 py-0.5 text-xs rounded-md border font-mono transition cursor-pointer ${
@@ -2667,6 +2681,8 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
         onNavigateToVerse={(textId, chapterId, verseId) => {
           setSelectedChapterId(chapterId);
           setSelectedVerseId(verseId);
+          userSelectedVerseRef.current = verseId;
+          onLocationChange?.(chapterId, verseId);
           setTimeout(() => {
             const el = document.getElementById(`verse-${verseId}`);
             if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -2711,6 +2727,11 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
           const target = chapters.find((c) => c.id === chapterId) || chapters[chapterIndex];
           if (target) {
             setSelectedChapterId(target.id);
+            if (target.verses.length > 0) {
+              userSelectedVerseRef.current = target.verses[0].id;
+              setSelectedVerseId(target.verses[0].id);
+              onLocationChange?.(target.id, target.verses[0].id);
+            }
             window.scrollTo({ top: 0, behavior: "smooth" });
           }
         }}
@@ -2729,6 +2750,8 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
             });
             if (matchVerse) {
               setSelectedVerseId(matchVerse.id);
+              userSelectedVerseRef.current = matchVerse.id;
+              onLocationChange?.(targetCh.id, matchVerse.id);
               setTimeout(() => {
                 const el = document.getElementById(`verse-${matchVerse.id}`);
                 if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });

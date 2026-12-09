@@ -136,6 +136,10 @@
       "destination": "/api?route=$1"
     },
     {
+      "source": "/text/(.*)",
+      "destination": "/index.html"
+    },
+    {
       "source": "/((?!api/|oai$|assets/|images/|favicon|apple-touch-icon|logo\\.|site\\.webmanifest|.*\\..*).*)",
       "destination": "/index.html"
     }
