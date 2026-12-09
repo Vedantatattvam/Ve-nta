@@ -900,6 +900,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       granthaId: "nirvanamanjari",
     },
     {
+      id: "adv-nirvanasatkam",
+      sanskritTitle: "निर्वाणषट्कम्",
+      iastTitle: "Nirvāṇaṣaṭkam",
+      author: "Ādi Śaṅkarācārya",
+      century: "8th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "stotra",
+      granthaId: "nirvanasatkam",
+    },
+    {
       id: "adv-subrahmanyabhujangam",
       sanskritTitle: "सुब्रह्मण्यभुजङ्गम्",
       iastTitle: "Subrahmaṇyabhujaṅgam",
@@ -986,7 +996,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "prakarana",
       granthaId: "pancadasi",
     },
-    { id: "adv-naiskarmyasiddhi", sanskritTitle: "नैष्कर्म्यसिद्धिः", iastTitle: "Naiṣkarmyasiddhiḥ", author: "Sureśvarācārya", century: "8th–9th Century CE", nodeKind: "prakarana" },
+    {
+      id: "adv-naiskarmyasiddhi",
+      sanskritTitle: "नैष्कर्म्यसिद्धिः",
+      iastTitle: "Naiṣkarmyasiddhiḥ",
+      author: "Sureśvarācārya",
+      century: "8th–9th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "prakarana",
+      granthaId: "naiskarmyasiddhi",
+    },
     {
       id: "adv-advaitamakaranda",
       sanskritTitle: "अद्वैतमकरन्दः",
@@ -1863,6 +1882,16 @@ const ACINTYA_TREE: TraditionTreeNode = buildUniformTraditionTree({
     { id: "aci-stavamala", sanskritTitle: "स्तवमाला", iastTitle: "Stavamālā", author: "Śrī Rūpa Gosvāmī", nodeKind: "stotra" },
     { id: "aci-stavavali", sanskritTitle: "स्तवावली", iastTitle: "Stavāvalī", author: "Śrī Raghunātha Dāsa Gosvāmī", nodeKind: "stotra" },
     { id: "aci-dasavatara", sanskritTitle: "दशावतारस्तोत्रम्", iastTitle: "Daśāvatāra Stotram", author: "Śrī Jayadeva Gosvāmī", nodeKind: "stotra" },
+    {
+      id: "aci-caitanyacandramrtam",
+      sanskritTitle: "चैतन्यचन्द्रामृतम्",
+      iastTitle: "Caitanyacandrāmṛtam",
+      author: "Śrī Prabodhānanda Sarasvatī",
+      century: "16th Century CE",
+      paramparaId: "acintya",
+      nodeKind: "stotra",
+      granthaId: "caitanyacandramrtam",
+    },
   ],
   otherPrakaranas: [
     {

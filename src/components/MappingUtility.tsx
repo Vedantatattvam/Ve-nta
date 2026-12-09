@@ -715,6 +715,7 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         "dhanyastakam",
         "nirgunamanasapuja",
         "nirvanamanjari",
+        "nirvanasatkam",
         "subrahmanyabhujangam",
       ]),
     []

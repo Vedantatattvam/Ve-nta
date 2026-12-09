@@ -332,13 +332,16 @@ export default function SimpleTextReader({
       "dhanyastakam",
       "nirgunamanasapuja",
       "nirvanamanjari",
+      "nirvanasatkam",
       "subrahmanyabhujangam",
     ];
     const postSankaraPrakaranaIds = [
+      "naiskarmyasiddhi",
       "advaitamakaranda",
       "advaitarasamanjari",
       "vedantasara",
       "jivanmuktiviveka",
+      "pancadasi",
       "drgdrsyaviveka",
       "vedantaparibhasa",
       "advaitasiddhi",
@@ -346,7 +349,7 @@ export default function SimpleTextReader({
     ];
     const bhashyaIds = [
       "sribhasya", "anubhasya", "yatindramatadipika", "upadhikhandana", "visnutattvavinirnaya", "nyayamrta",
-      "vedanta-parijata-saurabha", "siddhantaratna", "swaminarayan-brahmasutra-bhashyam",
+      "vedanta-parijata-saurabha", "caitanyacandramrtam", "siddhantaratna", "swaminarayan-brahmasutra-bhashyam",
       "swaminarayan-upanishad-bhashyam", "swaminarayan-gita-bhashyam", "swaminarayan-siddhanta-sudha", "vachanamrut"
     ];
 

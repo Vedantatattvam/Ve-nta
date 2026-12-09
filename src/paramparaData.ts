@@ -94,7 +94,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     badgeColor: "bg-amber-100 text-amber-900 border-amber-300",
     borderColor: "border-amber-500",
     accentBg: "from-amber-500/10 via-orange-500/5 to-transparent",
-    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "dhanyastakam", "nirgunamanasapuja", "nirvanamanjari", "subrahmanyabhujangam", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "jivanmuktiviveka", "drgdrsyaviveka", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
+    canonicalGranthaIds: ["tattvabodha", "mahavakyam", "advaitapancaratnam", "kaupinapancakam", "jivanmuktanandalahari", "dasaslokistuti", "dhanyastakam", "nirgunamanasapuja", "nirvanamanjari", "nirvanasatkam", "subrahmanyabhujangam", "advaitanubhuti", "anatmasrivigarhana", "aparokshanubhuti", "atmabodha", "upadesasahasri", "tattvopadesa", "dasasloki", "naiskarmyasiddhi", "advaitamakaranda", "advaitarasamanjari", "vedantasara", "jivanmuktiviveka", "pancadasi", "drgdrsyaviveka", "vivekacudamani", "mandukyopanisad", "vedantaparibhasa", "advaitasiddhi", "taptacakrankanavidhvamsanam", "sankara-catuhsutri", "bhamati"],
     subPrasthānas: [
       {
         id: "sankara_kritis_prakarana",
@@ -846,7 +846,7 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
     badgeColor: "bg-purple-100 text-purple-900 border-purple-300",
     borderColor: "border-purple-600",
     accentBg: "from-purple-500/10 via-fuchsia-500/5 to-transparent",
-    canonicalGranthaIds: ["siddhantaratna", "govinda-bhasya", "tattva-sandarbha"],
+    canonicalGranthaIds: ["caitanyacandramrtam", "siddhantaratna", "govinda-bhasya", "tattva-sandarbha"],
     keyGurus: [
       {
         id: "caitanya_mahaprabhu",
@@ -1162,7 +1162,8 @@ export const PARAMPARA_TRADITIONS: ParamparaTradition[] = [
       "aurobindo-life-divine",
       "ramana-ulladu-narpadu",
       "chinmayananda-holy-geeta",
-      "radhakrishnan-idealist-view"
+      "radhakrishnan-idealist-view",
+      "kc-bhattacharya-subject-freedom"
     ],
     subPrasthānas: [
       {
