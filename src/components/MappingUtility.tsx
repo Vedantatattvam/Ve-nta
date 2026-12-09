@@ -717,6 +717,7 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         "nirvanamanjari",
         "nirvanasatkam",
         "subrahmanyabhujangam",
+        "daksinamurti-upasakanam",
       ]),
     []
   );

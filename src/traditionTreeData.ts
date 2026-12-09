@@ -848,6 +848,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       ],
     },
     { id: "adv-daksinamurti-stotra", sanskritTitle: "श्रीदक्षिणामूर्तिस्तोत्रम्", iastTitle: "Śrī Dakṣiṇāmūrti Stotram", nodeKind: "stotra" },
+    {
+      id: "adv-daksinamurti-upasakanam",
+      sanskritTitle: "श्रीदक्षिणामूर्तिस्तोत्रम् (उपासकानाम्)",
+      iastTitle: "Śrī Dakṣiṇāmūrtistotram (Upāsakānām)",
+      author: "Ādi Śaṅkarācārya",
+      century: "8th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "stotra",
+      granthaId: "daksinamurti-upasakanam",
+    },
     { id: "adv-bhajagovindam", sanskritTitle: "भजगोविन्दम् (मोहमुद्गरः)", iastTitle: "Bhaja Govindam", nodeKind: "stotra" },
     {
       id: "adv-jivanmuktanandalahari",
