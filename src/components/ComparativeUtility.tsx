@@ -10,6 +10,10 @@ import { GlossaryHover } from "./GlossaryHover";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import { exportComparativeAnalysisToPdf } from "../utils/academicPdfExport";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import {
+  MEANING_NOT_AVAILABLE_MESSAGE,
+  sanitizeClientErrorMessage,
+} from "../services/multilingualLibraryService";
 
 const SUPPORTED_SCHOOLS = [
   "Advaita (Śaṅkara)",
@@ -70,14 +74,18 @@ export default function ComparativeUtility({ initialVerseOrSutra }: ComparativeU
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Failed to make comparative analysis request.");
+        const data = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(data?.error, true));
       }
 
       const data = await res.json();
       setState((prev) => ({ ...prev, isProcessing: false, result: data.result }));
     } catch (err: any) {
-      setState((prev) => ({ ...prev, isProcessing: false, error: err.message }));
+      setState((prev) => ({
+        ...prev,
+        isProcessing: false,
+        error: sanitizeClientErrorMessage(err?.message, true),
+      }));
     }
   };
 
@@ -209,12 +217,19 @@ export default function ComparativeUtility({ initialVerseOrSutra }: ComparativeU
       {state.isProcessing && <Loader label="Evaluating schools' comments, Śrībhāṣya vs Śāṅkarabhāṣya..." />}
 
       {state.error && (
-        <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start shadow-md">
-          <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
-          <div>
-            <strong className="text-red-950">Hermeneutical Disruption:</strong> {state.error}
+        sanitizeClientErrorMessage(state.error, true) === MEANING_NOT_AVAILABLE_MESSAGE ? (
+          <div className="rounded-xl border border-[#bf953f]/30 bg-[#FAF5EC] px-4 py-3 text-sm font-serif italic text-[#7a634a]">
+            {MEANING_NOT_AVAILABLE_MESSAGE}
           </div>
-        </div>
+        ) : (
+          <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start shadow-md">
+            <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
+            <div>
+              <strong className="text-red-950">Hermeneutical Disruption:</strong>{" "}
+              {sanitizeClientErrorMessage(state.error, true)}
+            </div>
+          </div>
+        )
       )}
 
       {state.result && (

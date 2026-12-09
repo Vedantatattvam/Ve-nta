@@ -6,6 +6,7 @@ import { MessageSquare, Send, Trash2, GraduationCap } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import { AiProvenanceBadge } from "./AiProvenanceBadge";
 import { GlossaryHover } from "./GlossaryHover";
+import { sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
 
 const CHAT_SUGGESTIONS = [
   "What is the difference between Jīvanmukti (liberation in life) and Videhamukti?",
@@ -81,8 +82,8 @@ Please enter your query below in Devanāgarī, IAST, or English.`,
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Scholarly source connection timed out.");
+        const data = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(data?.error, true));
       }
 
       const data = await res.json();
@@ -98,7 +99,7 @@ Please enter your query below in Devanāgarī, IAST, or English.`,
         ...prev,
         {
           role: "assistant",
-          content: `**Critical Scholastic Disruption:** Failed to sync with model sources. Reason: ${err.message}`,
+          content: sanitizeClientErrorMessage(err?.message, true),
           timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
         },
       ]);

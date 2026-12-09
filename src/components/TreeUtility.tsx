@@ -20,7 +20,6 @@ import {
   History,
   Scale
 } from "lucide-react";
-import { CitationButton } from "./CitationButton";
 import { GlossaryHover } from "./GlossaryHover";
 import TextReaderView from "./TextReaderView";
 import { VedantaTimeline } from "./VedantaTimeline";

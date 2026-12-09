@@ -20,10 +20,12 @@ import {
   resolveLanguageTypography,
 } from "../config/scheduledLanguages";
 import {
+  MEANING_NOT_AVAILABLE_MESSAGE,
   StoredAnalysisRecord,
   WordByWordItem,
   fetchWordByWordGloss,
   getCachedRecord,
+  sanitizeClientErrorMessage,
 } from "../services/multilingualLibraryService";
 import { useAuthProofread } from "../context/AuthProofreadContext";
 import {
@@ -250,7 +252,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
       });
       setRecord(rec);
     } catch (err: any) {
-      setError(err?.message || "Unable to load word-by-word translation right now.");
+      setError(sanitizeClientErrorMessage(err?.message, true));
     } finally {
       setLoading(false);
     }
@@ -577,21 +579,27 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
         </div>
       )}
 
-      {/* Error State */}
+      {/* Error / Meaning Unavailable State */}
       {error && !loading && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-900">
-          <div className="flex items-center gap-1.5">
-            <AlertTriangle className="w-3.5 h-3.5 text-red-600 shrink-0" />
-            <span>{error}</span>
+        sanitizeClientErrorMessage(error, true) === MEANING_NOT_AVAILABLE_MESSAGE ? (
+          <div className="py-2 px-1 text-xs font-serif italic text-[#7a634a]">
+            {MEANING_NOT_AVAILABLE_MESSAGE}
           </div>
-          <button
-            type="button"
-            onClick={() => void loadGloss(true)}
-            className="px-2.5 py-1 rounded-md bg-white border border-red-300 text-red-800 font-semibold hover:bg-red-100 cursor-pointer"
-          >
-            Retry
-          </button>
-        </div>
+        ) : (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-900">
+            <div className="flex items-center gap-1.5">
+              <AlertTriangle className="w-3.5 h-3.5 text-red-600 shrink-0" />
+              <span>{sanitizeClientErrorMessage(error, true)}</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => void loadGloss(true)}
+              className="px-2.5 py-1 rounded-md bg-white border border-red-300 text-red-800 font-semibold hover:bg-red-100 cursor-pointer"
+            >
+              Retry
+            </button>
+          </div>
+        )
       )}
 
       {/* Review confirmation/error feedback */}

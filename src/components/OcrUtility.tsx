@@ -6,6 +6,10 @@ import ReactMarkdown from "react-markdown";
 import { Sparkles, FileText, CheckCircle2, RotateCcw } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import { GlossaryAutoText, GlossaryHover } from "./GlossaryHover";
+import {
+  MEANING_NOT_AVAILABLE_MESSAGE,
+  sanitizeClientErrorMessage,
+} from "../services/multilingualLibraryService";
 
 export default function OcrUtility() {
   const [state, setState] = useState<OcrState>({
@@ -27,14 +31,18 @@ export default function OcrUtility() {
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Failed to process text.");
+        const data = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(data?.error, true));
       }
 
       const data = await res.json();
       setState((prev) => ({ ...prev, isProcessing: false, result: data.result }));
     } catch (err: any) {
-      setState((prev) => ({ ...prev, isProcessing: false, error: err.message }));
+      setState((prev) => ({
+        ...prev,
+        isProcessing: false,
+        error: sanitizeClientErrorMessage(err?.message, true),
+      }));
     }
   };
 
@@ -125,9 +133,16 @@ export default function OcrUtility() {
       {state.isProcessing && <Loader label="Evaluating Paninian grammar rules & Sandhis..." />}
 
       {state.error && (
-        <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm shadow-md">
-          <strong className="text-red-950">Critical Scholastic Interruption:</strong> {state.error}
-        </div>
+        sanitizeClientErrorMessage(state.error, true) === MEANING_NOT_AVAILABLE_MESSAGE ? (
+          <div className="rounded-xl border border-[#bf953f]/30 bg-[#FAF5EC] px-4 py-3 text-sm font-serif italic text-[#7a634a]">
+            {MEANING_NOT_AVAILABLE_MESSAGE}
+          </div>
+        ) : (
+          <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm shadow-md">
+            <strong className="text-red-950">Critical Scholastic Interruption:</strong>{" "}
+            {sanitizeClientErrorMessage(state.error, true)}
+          </div>
+        )
       )}
 
       {state.result && (

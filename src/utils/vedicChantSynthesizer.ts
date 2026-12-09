@@ -282,13 +282,20 @@ class VedicChantSynthesizer {
 
       const payload = await response.json().catch(() => ({}));
       if (!response.ok) {
-        throw new Error(payload?.error || `Speech synthesis failed (${response.status})`);
+        const rawErr = String(payload?.error || "");
+        const safeErr =
+          /ai_service_unavailable|api[\s_-]?key|gemini|env|secret|credential|unauthorized|forbidden|permission_denied|unauthenticated|not configured|quota|billing|invalid key/i.test(
+            rawErr
+          )
+            ? "Meaning not available yet"
+            : rawErr || "Audio playback is currently unavailable.";
+        throw new Error(safeErr);
       }
 
       if (generation !== this.playbackGeneration) return;
 
       if (!payload?.audioBase64) {
-        throw new Error("No audio received from Sanskrit TTS service.");
+        throw new Error("Audio playback is currently unavailable.");
       }
 
       const objectUrl = this.base64WavToObjectUrl(
@@ -302,10 +309,17 @@ class VedicChantSynthesizer {
       if (err?.name === "AbortError" || generation !== this.playbackGeneration) {
         return;
       }
+      const rawErr = String(err?.message || "");
+      const safeErr =
+        /ai_service_unavailable|api[\s_-]?key|gemini|env|secret|credential|unauthorized|forbidden|permission_denied|unauthenticated|not configured|quota|billing|invalid key/i.test(
+          rawErr
+        )
+          ? "Meaning not available yet"
+          : rawErr || "Audio playback is currently unavailable.";
       this.state.isLoading = false;
       this.state.isPlaying = false;
       this.state.isPaused = false;
-      this.state.error = err?.message || "Failed to generate Sanskrit audio.";
+      this.state.error = safeErr;
       this.stopTanpuraDrone();
       this.notify();
     } finally {

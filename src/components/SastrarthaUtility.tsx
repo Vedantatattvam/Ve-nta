@@ -26,6 +26,7 @@ import {
 import Markdown from "react-markdown";
 import { jsPDF } from "jspdf";
 import { ParamparaId } from "../types";
+import { sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
 
 interface SastrarthaMessage {
   id: string;
@@ -164,7 +165,8 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
       });
 
       if (!res.ok) {
-        throw new Error(`Server returned error ${res.status}`);
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(errData?.error, true));
       }
 
       const data = await res.json();
@@ -182,7 +184,7 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
       const errorMessage: SastrarthaMessage = {
         id: "msg-err-" + Date.now(),
         role: "assistant",
-        content: `**Śāstrārtha Interruption:** Failed to assemble the philosophical debate due to network or service error. (${err.message}). Please verify your connection or try with a more focused sūtra query.`,
+        content: sanitizeClientErrorMessage(err?.message, true),
         timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
       };
       setMessages(prev => [...prev, errorMessage]);

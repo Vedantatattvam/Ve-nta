@@ -19,7 +19,6 @@ import {
   Filter,
   Sparkle,
   Copy,
-  Check,
   Scale,
   Columns,
   Eye,
@@ -30,8 +29,8 @@ import {
   Layers,
   PieChart as PieChartIcon,
 } from "lucide-react";
-import { CitationButton } from "./CitationButton";
 import { GlossaryHover } from "./GlossaryHover";
+import { MEANING_NOT_AVAILABLE_MESSAGE, sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
 import TextReaderView from "./TextReaderView";
 import GranthaCompareView from "./GranthaCompareView";
 import NyayaPrasthanaNavigator from "./NyayaPrasthanaNavigator";
@@ -684,29 +683,6 @@ export default function MappingUtility({
   };
 
   // Filtered granthas in library
-  const [copiedPresetId, setCopiedPresetId] = useState<string | null>(null);
-
-  const handleCopyPresetSynthesis = (preset: TextEntry) => {
-    const textToCopy = `=== ${preset.title} (${preset.transliteratedTitle}) ===
-Author: ${preset.author} | School: ${preset.school} | Era: ${preset.century}
-Foundational Text: ${preset.foundationalText}
-
-[Bibliographical Synthesis]
-${preset.description}
-
-[Pūrvapakṣa (Dialectical Opposition)]
-${preset.refutationsDet}
-
-[Siddhānta (Philosophical Assertion)]
-${preset.supportsDet}
-
-Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}.`;
-
-    navigator.clipboard.writeText(textToCopy);
-    setCopiedPresetId(preset.id);
-    setTimeout(() => setCopiedPresetId(null), 2500);
-  };
-
   const sankaraKritiPrakaranaSet = useMemo(
     () =>
       new Set([
@@ -805,14 +781,18 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Failed to locate bibliography.");
+        const data = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(data?.error, true));
       }
 
       const data = await res.json();
       setCustomState((prev) => ({ ...prev, isProcessing: false, result: data.result }));
     } catch (err: any) {
-      setCustomState((prev) => ({ ...prev, isProcessing: false, error: err.message }));
+      setCustomState((prev) => ({
+        ...prev,
+        isProcessing: false,
+        error: sanitizeClientErrorMessage(err?.message, true),
+      }));
     }
   };
 
@@ -851,8 +831,8 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Failed to compile full source text for reader.");
+        const data = await res.json().catch(() => ({}));
+        throw new Error(sanitizeClientErrorMessage(data?.error, true));
       }
 
       const data = await res.json();
@@ -862,7 +842,7 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
         throw new Error("Invalid manuscript text received from server.");
       }
     } catch (err: any) {
-      setFetchError(err.message || "Failed to launch text reader.");
+      setFetchError(sanitizeClientErrorMessage(err?.message, true));
     } finally {
       setIsFetchingFullText(false);
     }
@@ -1178,12 +1158,18 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
       )}
 
       {fetchError && (
-        <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start shadow-md">
-          <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
-          <div>
-            <strong className="text-red-950">Text Reader Error:</strong> {fetchError}
+        fetchError === MEANING_NOT_AVAILABLE_MESSAGE ? (
+          <div className="bg-[#FAF5ED] border border-[#bf953f]/30 text-[#7a634a] p-4 rounded-xl text-sm font-serif italic shadow-xs">
+            {MEANING_NOT_AVAILABLE_MESSAGE}
           </div>
-        </div>
+        ) : (
+          <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start shadow-md">
+            <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
+            <div>
+              <strong className="text-red-950">Text Reader Error:</strong> {fetchError}
+            </div>
+          </div>
+        )
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -1443,12 +1429,18 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
           {customState.isProcessing && <Loader label={`Retrieving academic records for "${customState.title}"...`} />}
 
           {customState.error && (
-            <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start mb-4 shadow-md">
-              <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
-              <div>
-                <strong className="text-red-950">Archival Disruption:</strong> {customState.error}
+            customState.error === MEANING_NOT_AVAILABLE_MESSAGE ? (
+              <div className="bg-[#FAF5ED] border border-[#bf953f]/30 text-[#7a634a] p-4 rounded-xl text-sm font-serif italic mb-4 shadow-xs">
+                {MEANING_NOT_AVAILABLE_MESSAGE}
               </div>
-            </div>
+            ) : (
+              <div className="bg-red-50 border border-red-300 text-red-900 p-4 rounded-xl text-sm flex gap-2 items-start mb-4 shadow-md">
+                <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
+                <div>
+                  <strong className="text-red-950">Archival Disruption:</strong> {customState.error}
+                </div>
+              </div>
+            )
           )}
 
           {/* Showing Custom Search Result */}
@@ -1471,12 +1463,6 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
                     <Scroll className="w-4 h-4 text-[#120e0b]" />
                     <span>Open in Full Text Reader</span>
                   </button>
-
-                  <CitationButton
-                    moduleName="Granthasāraṇī Inventory"
-                    title={customState.title}
-                    analysisContent={customState.result}
-                  />
                 </div>
               </div>
 
@@ -1555,26 +1541,6 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => handleCopyPresetSynthesis(selectedPreset)}
-                    className="px-3 py-1.5 bg-[#FAF5ED] hover:bg-[#FAF1E2] border border-[#bf953f]/40 text-[#735013] hover:text-[#2D2319] font-medium text-xs rounded-xl transition shadow-xs flex items-center gap-1.5 cursor-pointer"
-                    title="Copy complete bibliographical synthesis and citation"
-                  >
-                    {copiedPresetId === selectedPreset.id ? (
-                      <>
-                        <Check className="w-3.5 h-3.5 text-emerald-700" />
-                        <span className="text-emerald-800 font-bold">Copied Citation!</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="w-3.5 h-3.5 text-[#8c6011]" />
-                        <span className="hidden sm:inline">Copy Citation</span>
-                        <span className="sm:hidden">Copy</span>
-                      </>
-                    )}
-                  </button>
-
-                  <button
-                    type="button"
                     onClick={() => {
                       openCompareMode(selectedPreset.id);
                     }}
@@ -1607,13 +1573,6 @@ Academic Reference: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on 
                     <Scroll className="w-4 h-4 text-[#120e0b]" />
                     <span>Open Actual Text Reader</span>
                   </button>
-
-                  <CitationButton
-                    moduleName="Granthasāraṇī Inventory"
-                    title={selectedPreset.title}
-                    schools={[selectedPreset.school]}
-                    analysisContent={`${selectedPreset.description}\n\nPūrvapakṣa: ${selectedPreset.refutationsDet}\n\nSiddhānta: ${selectedPreset.supportsDet}`}
-                  />
                 </div>
               </div>
 

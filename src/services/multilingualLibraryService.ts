@@ -14,6 +14,34 @@ import {
   resolveLanguageTypography,
 } from "../config/scheduledLanguages";
 
+export const MEANING_NOT_AVAILABLE_MESSAGE = "Meaning not available yet";
+
+export function isKeyOrConfigErrorMessage(msg?: string | null): boolean {
+  if (!msg) return false;
+  return /ai_service_unavailable|api[\s_-]?key|gemini|env|secret|credential|unauthorized|forbidden|permission_denied|unauthenticated|not configured|not set in prompt|quota|billing|key_invalid|invalid key/i.test(
+    msg
+  );
+}
+
+export function sanitizeClientErrorMessage(
+  msg?: string | null,
+  forMeaning = false
+): string {
+  const trimmed = (msg || "").trim();
+  if (!trimmed || isKeyOrConfigErrorMessage(trimmed)) {
+    return MEANING_NOT_AVAILABLE_MESSAGE;
+  }
+  if (
+    forMeaning &&
+    /server returned error|failed to fetch|network|unable to|failed to|empty translation|timed out/i.test(
+      trimmed
+    )
+  ) {
+    return MEANING_NOT_AVAILABLE_MESSAGE;
+  }
+  return trimmed;
+}
+
 export type AnalysisRecordType =
   | "translation"
   | "padaccheda"
@@ -252,10 +280,12 @@ export async function fetchScholarlyTranslation(params: {
     });
 
     if (!res.ok) {
-      let msg = "Translation request failed. Please retry.";
+      let msg = MEANING_NOT_AVAILABLE_MESSAGE;
       try {
         const errData = await res.json();
-        if (errData?.error) msg = errData.error;
+        if (errData?.error) {
+          msg = sanitizeClientErrorMessage(errData.error, true);
+        }
       } catch {
         // ignore JSON parse errors
       }
@@ -356,10 +386,12 @@ export async function fetchSanskritAnalysis(params: {
   });
 
   if (!res.ok) {
-    let msg = "Sanskrit analysis request failed. Please retry.";
+    let msg = MEANING_NOT_AVAILABLE_MESSAGE;
     try {
       const errData = await res.json();
-      if (errData?.error) msg = errData.error;
+      if (errData?.error) {
+        msg = sanitizeClientErrorMessage(errData.error, true);
+      }
     } catch {
       // ignore
     }
@@ -489,10 +521,12 @@ export async function fetchWordByWordGloss(params: {
     });
 
     if (!res.ok) {
-      let msg = "Word-by-word translation failed. Please retry.";
+      let msg = MEANING_NOT_AVAILABLE_MESSAGE;
       try {
         const errData = await res.json();
-        if (errData?.error) msg = errData.error;
+        if (errData?.error) {
+          msg = sanitizeClientErrorMessage(errData.error, true);
+        }
       } catch {
         // ignore JSON parse errors
       }

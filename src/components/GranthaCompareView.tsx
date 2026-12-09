@@ -23,7 +23,7 @@ import {
   FileDown,
   Loader2
 } from "lucide-react";
-import { CitationButton } from "./CitationButton";
+import { getVerseMetadata } from "../lib/versePermalink";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
 
@@ -253,21 +253,11 @@ export default function GranthaCompareView({
     }
   };
 
-  // Copy Citation Handlers
+  // Standardized Cite Handlers
   const handleCopyLeftCitation = () => {
     if (!leftVerse) return;
-    const text = `=== ${leftGrantha.title} (${leftVerse.number}: ${leftVerse.title || ""}) ===
-Author: ${leftGrantha.author} | School: ${leftGrantha.school}
-[Mūla Sanskrit]
-${leftVerse.mulaSanskrit}
-
-[IAST]
-${leftVerse.mulaIast}
-
-[Translation]
-${leftVerse.englishTranslation}
-
-Academic Reference: ${leftGrantha.author}, ${leftGrantha.title} (${leftVerse.number}). vedāntatattvaṁ Platform, ${CANONICAL_PORTAL_URL}`;
+    const meta = getVerseMetadata(leftGrantha, leftChapter?.id, leftVerse.id);
+    const text = meta?.citeText || `${leftGrantha.transliteratedTitle}, Verse ${leftVerse.number}, ${CANONICAL_PORTAL_URL}`;
     navigator.clipboard.writeText(text);
     setCopiedCitationSide("left");
     setTimeout(() => setCopiedCitationSide(null), 2200);
@@ -275,18 +265,8 @@ Academic Reference: ${leftGrantha.author}, ${leftGrantha.title} (${leftVerse.num
 
   const handleCopyRightCitation = () => {
     if (!rightVerse) return;
-    const text = `=== ${rightGrantha.title} (${rightVerse.number}: ${rightVerse.title || ""}) ===
-Author: ${rightGrantha.author} | School: ${rightGrantha.school}
-[Mūla Sanskrit]
-${rightVerse.mulaSanskrit}
-
-[IAST]
-${rightVerse.mulaIast}
-
-[Translation]
-${rightVerse.englishTranslation}
-
-Academic Reference: ${rightGrantha.author}, ${rightGrantha.title} (${rightVerse.number}). vedāntatattvaṁ Platform, ${CANONICAL_PORTAL_URL}`;
+    const meta = getVerseMetadata(rightGrantha, rightChapter?.id, rightVerse.id);
+    const text = meta?.citeText || `${rightGrantha.transliteratedTitle}, Verse ${rightVerse.number}, ${CANONICAL_PORTAL_URL}`;
     navigator.clipboard.writeText(text);
     setCopiedCitationSide("right");
     setTimeout(() => setCopiedCitationSide(null), 2200);
@@ -486,12 +466,6 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                 </>
               )}
             </button>
-
-            <CitationButton
-              title={`Comparative Exegesis: ${leftGrantha.title} vs ${rightGrantha.title}`}
-              sourceText={`${leftGrantha.title} & ${rightGrantha.title}`}
-              moduleName="Grantha Comparison"
-            />
           </div>
         </div>
 
@@ -707,17 +681,17 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                           type="button"
                           onClick={handleCopyLeftCitation}
                           className="px-2 py-1 rounded bg-[#FAF5ED] hover:bg-[#ebd9bd] border border-[#bf953f]/30 text-[10px] font-mono text-[#8c6011] flex items-center gap-1 transition cursor-pointer"
-                          title="Copy Left Verse Citation"
+                          title="Cite this verse"
                         >
                           {copiedCitationSide === "left" ? (
                             <>
                               <Check className="w-3 h-3 text-emerald-700" />
-                              <span className="text-emerald-800 font-bold">Copied!</span>
+                              <span className="text-emerald-800 font-bold">Cited!</span>
                             </>
                           ) : (
                             <>
                               <Copy className="w-3 h-3 text-[#8c6011]" />
-                              <span>Copy Citation</span>
+                              <span>Cite</span>
                             </>
                           )}
                         </button>
@@ -980,17 +954,17 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                           type="button"
                           onClick={handleCopyRightCitation}
                           className="px-2 py-1 rounded bg-[#FAF5ED] hover:bg-[#ebd9bd] border border-[#bf953f]/30 text-[10px] font-mono text-[#8c6011] flex items-center gap-1 transition cursor-pointer"
-                          title="Copy Right Verse Citation"
+                          title="Cite this verse"
                         >
                           {copiedCitationSide === "right" ? (
                             <>
                               <Check className="w-3 h-3 text-emerald-700" />
-                              <span className="text-emerald-800 font-bold">Copied!</span>
+                              <span className="text-emerald-800 font-bold">Cited!</span>
                             </>
                           ) : (
                             <>
                               <Copy className="w-3 h-3 text-[#8c6011]" />
-                              <span>Copy Citation</span>
+                              <span>Cite</span>
                             </>
                           )}
                         </button>

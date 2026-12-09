@@ -9,7 +9,6 @@ import { applyDocumentSeo, getSimpleSeoMetadata } from "../utils/seoMetadata";
 import { getVerseMetadata } from "../lib/versePermalink";
 import LogoEmblem from "./LogoEmblem";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
-import { CitationButton } from "./CitationButton";
 import GlobalTextSearch from "./GlobalTextSearch";
 import SimpleGranthaTree from "./SimpleGranthaTree";
 import FooterSocialShare from "./FooterSocialShare";
@@ -648,20 +647,6 @@ export default function SimpleTextReader({
               </kbd>
             </button>
 
-            {/* Top Citation Button (Always available in simple version header) */}
-            <div className="hidden xs:block">
-              <CitationButton
-                moduleName="Granthasāraṇī Inventory"
-                title={currentGrantha ? `${currentGrantha.title} (${currentGrantha.transliteratedTitle})` : "vedāntatattvaṁ Sacred Canon"}
-                schools={currentGrantha ? [currentGrantha.school] : ["Vedānta"]}
-                analysisContent={
-                  currentGrantha
-                    ? `Author: ${currentGrantha.author} (${currentGrantha.century}). Foundational Root: ${currentGrantha.foundationalText}. Summary: ${currentGrantha.description}`
-                    : "Universal Vedānta Research Platform."
-                }
-              />
-            </div>
-
             {/* Version Switcher Pill (Simple / Scholarly) */}
             <div 
               id="site-version-toggle-simple"
@@ -942,14 +927,6 @@ export default function SimpleTextReader({
                       </button>
                     </div>
 
-                    {/* Prominent Academic Citation for currently chosen scripture */}
-                    <CitationButton
-                      moduleName="Granthasāraṇī Inventory"
-                      title={`${currentGrantha.title} (${currentGrantha.transliteratedTitle})`}
-                      schools={[currentGrantha.school]}
-                      analysisContent={`Author: ${currentGrantha.author} (${currentGrantha.century}). Foundational Root: ${currentGrantha.foundationalText}. Summary: ${currentGrantha.description}`}
-                    />
-
                     <LibraryToolsTrigger
                       compact
                       activePanel={libraryToolPanel}
@@ -1074,16 +1051,6 @@ export default function SimpleTextReader({
                       {transliterate(activeTreeSelectionTitle, activeLipi)}
                     </p>
                   )}
-
-                  {/* Header Citation & Academic Reference Pill */}
-                  <div className="pt-2 flex items-center justify-center gap-3">
-                    <CitationButton
-                      moduleName="Granthasāraṇī Inventory"
-                      title={`${currentGrantha.title} (${currentGrantha.transliteratedTitle})`}
-                      schools={[currentGrantha.school]}
-                      analysisContent={`Author: ${currentGrantha.author} (${currentGrantha.century}). Foundational Root: ${currentGrantha.foundationalText}. Summary: ${currentGrantha.description}`}
-                    />
-                  </div>
                 </div>
 
                 {/* Centralized Multilingual Translation (English Default + 22 Scheduled Languages) & Sanskrit Reading Tools */}
@@ -1657,14 +1624,6 @@ export default function SimpleTextReader({
                     <BookOpen className="w-3.5 h-3.5 text-[#120e0b]" />
                     <span>Read Text</span>
                   </button>
-
-                  {/* Citation Button */}
-                  <CitationButton
-                    moduleName="Granthasāraṇī Inventory"
-                    title={`${grantha.title} (${grantha.transliteratedTitle})`}
-                    schools={[grantha.school]}
-                    analysisContent={`Author: ${grantha.author} (${grantha.century}). Foundational Root: ${grantha.foundationalText}. Summary: ${grantha.description}`}
-                  />
                 </div>
               </div>
             ))}

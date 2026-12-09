@@ -32,11 +32,33 @@ function setServerCache(key: string, payload: any) {
 
 let aiClient: GoogleGenAI | null = null;
 
+function isKeyOrConfigError(err: any): boolean {
+  const msg = String(err?.message || err || "");
+  return /ai_service_unavailable|api[\s_-]?key|gemini|env|secret|credential|unauthorized|forbidden|permission_denied|unauthenticated|not configured|not set in prompt|quota|billing|key_invalid|invalid key/i.test(
+    msg
+  );
+}
+
+function getSafeClientError(
+  err: any,
+  fallback: string,
+  preferUnavailableMeaning = false
+): { status: number; message: string } {
+  if (preferUnavailableMeaning || isKeyOrConfigError(err)) {
+    return { status: 503, message: "Meaning not available yet" };
+  }
+  const rawStatus =
+    typeof err?.status === "number" && err.status >= 400 && err.status < 600
+      ? err.status
+      : 500;
+  return { status: rawStatus, message: fallback };
+}
+
 function getAI(): GoogleGenAI {
   if (!aiClient) {
     const key = process.env.GEMINI_API_KEY;
     if (!key) {
-      throw new Error("GEMINI_API_KEY environment variable is required but not set in prompt or environment secrets.");
+      throw new Error("AI_SERVICE_UNAVAILABLE");
     }
     aiClient = new GoogleGenAI({
       apiKey: key,
@@ -100,7 +122,8 @@ Here is the raw OCR text:
     res.json({ result: response.text });
   } catch (err: any) {
     console.error("OCR API error:", err);
-    res.status(500).json({ error: err.message || "Failed to process OCR correction." });
+    const safe = getSafeClientError(err, "Failed to process OCR correction.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -157,7 +180,8 @@ Here is the source text to translate:
     res.json({ result: response.text });
   } catch (err: any) {
     console.error("Translation API error:", err);
-    res.status(500).json({ error: err.message || "Failed to finalize the translation." });
+    const safe = getSafeClientError(err, "Meaning not available yet", true);
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -201,7 +225,8 @@ Text/Verse/Concept to analyze:
     res.json({ result: response.text });
   } catch (err: any) {
     console.error("Comparative API error:", err);
-    res.status(500).json({ error: err.message || "Failed to generate comparative analysis." });
+    const safe = getSafeClientError(err, "Failed to generate comparative analysis.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -253,7 +278,8 @@ Rules for output:
     res.json({ response: response.text });
   } catch (err: any) {
     console.error("Scholastic chat API error:", err);
-    res.status(500).json({ error: err.message || "Failed to proceed with scholastic Q&A." });
+    const safe = getSafeClientError(err, "Failed to proceed with scholastic Q&A.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -326,7 +352,8 @@ Style Guidelines:
     res.json({ result: response.text });
   } catch (err: any) {
     console.error("Sastrartha chat API error:", err);
-    res.status(500).json({ error: err.message || "Failed to generate Shastrartha dialogue." });
+    const safe = getSafeClientError(err, "Failed to generate Shastrartha dialogue.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -365,7 +392,8 @@ Format the output cleanly in academic Markdown with precise headers.
     res.json({ result: response.text });
   } catch (err: any) {
     console.error("Text explorer error:", err);
-    res.status(500).json({ error: err.message || "Failed to retrieve bibliographic mapping." });
+    const safe = getSafeClientError(err, "Failed to retrieve bibliographic mapping.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -449,7 +477,8 @@ Return ONLY valid JSON matching this schema:
     res.json({ grantha: parsedData });
   } catch (err: any) {
     console.error("Fetch full text API error:", err);
-    res.status(500).json({ error: err.message || "Failed to retrieve full canonical text for reader." });
+    const safe = getSafeClientError(err, "Failed to retrieve full canonical text for reader.");
+    res.status(safe.status).json({ error: safe.message });
   }
 });
 
@@ -549,12 +578,9 @@ app.post("/api/tts", async (req: Request, res: Response) => {
     });
   } catch (err: any) {
     console.error("TTS API error:", err);
-    const statusCode =
-      typeof err?.status === "number" && err.status >= 400 && err.status < 600
-        ? err.status
-        : 500;
-    res.status(statusCode).json({
-      error: err?.message || "Failed to synthesize Sanskrit verse audio.",
+    const safe = getSafeClientError(err, "Failed to synthesize Sanskrit verse audio.");
+    res.status(safe.status).json({
+      error: safe.message,
     });
   }
 });
@@ -673,8 +699,9 @@ Strict Scholarly Rules:
     res.json({ ...payload, fromServerCache: false });
   } catch (err: any) {
     console.error("Scholarly Translate API error:", err);
-    res.status(500).json({
-      error: err?.message || "Unable to generate translation right now. Please retry.",
+    const safe = getSafeClientError(err, "Meaning not available yet", true);
+    res.status(safe.status).json({
+      error: safe.message,
     });
   }
 });
@@ -771,8 +798,9 @@ STRICT DISTINCTION RULES (DO NOT CONFUSE THESE FOUR OPERATIONS):
     res.json({ ...payload, fromServerCache: false });
   } catch (err: any) {
     console.error("Sanskrit Analysis API error:", err);
-    res.status(500).json({
-      error: err?.message || "Unable to generate Sanskrit grammatical analysis right now. Please retry.",
+    const safe = getSafeClientError(err, "Meaning not available yet", true);
+    res.status(safe.status).json({
+      error: safe.message,
     });
   }
 });
@@ -887,8 +915,9 @@ STRICT RULES:
     res.json({ ...payload, fromServerCache: false });
   } catch (err: any) {
     console.error("Word-by-Word API error:", err);
-    res.status(500).json({
-      error: err?.message || "Unable to generate word-by-word translation right now. Please retry.",
+    const safe = getSafeClientError(err, "Meaning not available yet", true);
+    res.status(safe.status).json({
+      error: safe.message,
     });
   }
 });

@@ -1,7 +1,6 @@
 import { useState, useEffect, useMemo, useRef } from "react";
 import { GranthaChapter, GranthaVerse, TabType, TextEntry } from "../types";
 import { GlossaryHover } from "./GlossaryHover";
-import { CitationButton } from "./CitationButton";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { StudyNoteAnnotation, HIGHLIGHT_COLOR_CONFIG } from "../types/studyNotes";
@@ -549,30 +548,6 @@ export default function TextReaderView({
       if (pulseTimer) clearTimeout(pulseTimer);
     };
   }, [initialVerseId, initialChapterId, grantha.id]);
-
-  const handleCopyVerse = (verse: GranthaVerse) => {
-    const renderedMula = transliterate(verse.mulaSanskrit, activeLipi, "devanagari");
-    const isCustomLipi = activeLipi !== "devanagari";
-    const textToCopy = `=== ${grantha.title} (${grantha.transliteratedTitle}) — Verse ${verse.number}${verse.title ? `: ${verse.title}` : ""} ===
-Author: ${grantha.author} | Sampradāya: ${grantha.school} | Century: ${grantha.century}
-
-[Original Sanskrit Mūla (Devanāgarī)]
-${verse.mulaSanskrit}
-${isCustomLipi ? `\n[Mūla in ${currentLipiConfig.name} Lipi]\n${renderedMula}\n` : ""}
-[IAST Transliteration]
-${verse.mulaIast}
-
-${verse.padaccheda ? `[Padaccheda (Word Division)]\n${verse.padaccheda}\n\n` : ""}${
-      verse.bhashyaExtract ? `[Bhāṣya Extract / Commentary]\n${verse.bhashyaExtract}\n\n` : ""
-    }[English Translation]
-"${verse.englishTranslation}"
-
-Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}.`;
-
-    navigator.clipboard.writeText(textToCopy);
-    setCopiedId(verse.id);
-    setTimeout(() => setCopiedId(null), 2500);
-  };
 
   const handleOpenAnnotate = (
     verse: GranthaVerse,
@@ -1271,13 +1246,6 @@ Academic Citation: vedāntatattvaṁ (https://vedantatattvam.com). Accessed on $
               </>
             )}
           </button>
-
-          <CitationButton
-            moduleName="Granthasāraṇī Inventory"
-            title={`${grantha.title} (${grantha.transliteratedTitle})`}
-            schools={[grantha.school]}
-            analysisContent={`Author: ${grantha.author} (${grantha.century}). Foundational Root: ${grantha.foundationalText}. Summary: ${grantha.description}`}
-          />
         </div>
       </div>
 
