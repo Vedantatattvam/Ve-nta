@@ -9,6 +9,9 @@ import {
 import {
   getFirestore,
   initializeFirestore,
+  persistentLocalCache,
+  persistentMultipleTabManager,
+  waitForPendingWrites,
   doc,
   getDocFromServer,
   Firestore,
@@ -24,19 +27,42 @@ const configWithOptionalDb = firebaseConfig as typeof firebaseConfig & {
 function createFirestoreInstance(): Firestore {
   const databaseId = configWithOptionalDb.firestoreDatabaseId;
   try {
+    const multiTabSettings = {
+      experimentalForceLongPolling: true,
+      localCache: persistentLocalCache({
+        tabManager: persistentMultipleTabManager(),
+      }),
+    };
     return databaseId
-      ? initializeFirestore(
-          app,
-          { experimentalForceLongPolling: true },
-          databaseId
-        )
-      : initializeFirestore(app, { experimentalForceLongPolling: true });
+      ? initializeFirestore(app, multiTabSettings, databaseId)
+      : initializeFirestore(app, multiTabSettings);
   } catch {
-    return databaseId ? getFirestore(app, databaseId) : getFirestore(app);
+    try {
+      const singleTabSettings = {
+        experimentalForceLongPolling: true,
+        localCache: persistentLocalCache(),
+      };
+      return databaseId
+        ? initializeFirestore(app, singleTabSettings, databaseId)
+        : initializeFirestore(app, singleTabSettings);
+    } catch {
+      return databaseId ? getFirestore(app, databaseId) : getFirestore(app);
+    }
   }
 }
 
 export const db: Firestore = createFirestoreInstance();
+
+export async function syncPendingFirestoreWrites(): Promise<void> {
+  if (typeof navigator !== "undefined" && navigator.onLine === false) {
+    return;
+  }
+  try {
+    await waitForPendingWrites(db);
+  } catch {
+    // Ignore transient offline wait errors; Firestore SDK keeps writes queued in IndexedDB.
+  }
+}
 
 export const auth = getAuth(app);
 
@@ -115,15 +141,23 @@ async function testConnection(attempt = 0) {
       error instanceof Error &&
       error.message.includes("the client is offline")
     ) {
+      if (typeof navigator !== "undefined" && navigator.onLine === false) {
+        return;
+      }
       if (attempt < 1) {
         setTimeout(() => void testConnection(attempt + 1), 2500);
         return;
       }
-      console.error("Please check your Firebase configuration.");
     }
   }
 }
 void testConnection();
+if (typeof window !== "undefined") {
+  window.addEventListener("online", () => {
+    void syncPendingFirestoreWrites();
+    void testConnection();
+  });
+}
 
 export const initAuthListener = (
   onUserChange: (user: User | null, hasDriveToken: boolean) => void

@@ -1256,14 +1256,16 @@ export function AuthProofreadProvider({
     });
   }, [authReady, user, isReviewer, myRoleDoc, publicReviewers]);
 
-  // Flush any queued correction mirrors persisted locally from transient network failures
+  // Flush any queued correction mirrors persisted locally from transient network failures or offline edits
   useEffect(() => {
     if (!authReady || !user || !user.emailVerified) return;
-    const queued = readQueuedCorrections().filter((q) => q.userId === user.uid);
-    if (queued.length === 0) return;
 
     let cancelled = false;
-    (async () => {
+    const flushQueue = async () => {
+      if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+      const queued = readQueuedCorrections().filter((q) => q.userId === user.uid);
+      if (queued.length === 0) return;
+
       const remaining: QueuedCorrectionMirror[] = readQueuedCorrections().filter(
         (q) => q.userId !== user.uid
       );
@@ -1300,10 +1302,17 @@ export function AuthProofreadProvider({
       if (!cancelled) {
         writeQueuedCorrections(remaining);
       }
-    })();
+    };
+
+    void flushQueue();
+    const onOnlineSync = () => {
+      void flushQueue();
+    };
+    window.addEventListener("vedanta:online-sync", onOnlineSync);
 
     return () => {
       cancelled = true;
+      window.removeEventListener("vedanta:online-sync", onOnlineSync);
     };
   }, [authReady, user]);
 

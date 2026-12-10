@@ -54,7 +54,13 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
-          maximumFileSizeToCacheInBytes: 50 * 1024 * 1024,
+          mode: 'development',
+          sourcemap: false,
+          disableDevLogs: true,
+          cleanupOutdatedCaches: true,
+          clientsClaim: true,
+          skipWaiting: true,
+          maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           globIgnores: ['**/assets/aistudio/**'],
           navigateFallback: '/index.html',
@@ -122,21 +128,79 @@ export default defineConfig(() => {
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
     build: {
-      chunkSizeWarningLimit: 2500,
+      sourcemap: false,
+      minify: 'esbuild',
+      chunkSizeWarningLimit: 3500,
       rollupOptions: {
         output: {
           manualChunks(id) {
             if (id.includes('node_modules')) {
-              if (id.includes('recharts') || id.includes('d3')) {
+              if (id.includes('/firebase/') || id.includes('/@firebase/')) {
+                return 'vendor-firebase';
+              }
+              if (id.includes('/recharts/') || id.includes('/d3')) {
                 return 'vendor-charts';
               }
-              if (id.includes('jspdf') || id.includes('html2canvas')) {
+              if (id.includes('/jspdf/') || id.includes('/html2canvas/')) {
                 return 'vendor-pdf';
               }
-              if (id.includes('lucide-react')) {
+              if (id.includes('/lucide-react/')) {
                 return 'vendor-icons';
               }
+              if (
+                id.includes('/react-markdown/') ||
+                id.includes('/remark') ||
+                id.includes('/rehype') ||
+                id.includes('/unified/') ||
+                id.includes('/micromark')
+              ) {
+                return 'vendor-markdown';
+              }
               return 'vendor-core';
+            }
+
+            if (id.includes('/src/glossaryEntriesGenerated')) {
+              return 'data-glossary';
+            }
+            if (id.includes('/src/swaminarayanUpanishadBhashyamData')) {
+              return 'data-swaminarayan';
+            }
+            if (id.includes('/src/sribhasya')) {
+              return 'data-sribhasya';
+            }
+            if (id.includes('/src/advaitasiddhi')) {
+              return 'data-advaitasiddhi';
+            }
+            if (id.includes('/src/brhadaranyaka')) {
+              return 'data-brhadaranyaka';
+            }
+            if (id.includes('/src/chandogya')) {
+              return 'data-chandogya';
+            }
+            if (id.includes('/src/taittiriya')) {
+              return 'data-taittiriya';
+            }
+            if (
+              id.includes('/src/pancadasi') ||
+              id.includes('/src/naiskarmyasiddhi') ||
+              id.includes('/src/jivanmuktiviveka')
+            ) {
+              return 'data-pancadasi';
+            }
+            if (
+              id.includes('/src/aitareya') ||
+              id.includes('/src/isopanisad') ||
+              id.includes('/src/katha') ||
+              id.includes('/src/kenopanisad') ||
+              id.includes('/src/mandukya') ||
+              id.includes('/src/mundaka') ||
+              id.includes('/src/prasna') ||
+              id.includes('/src/acamanopanisad')
+            ) {
+              return 'data-upanishads';
+            }
+            if (/\/src\/[a-zA-Z0-9]+Data\.ts$/.test(id)) {
+              return 'data-prakarana';
             }
           },
         },

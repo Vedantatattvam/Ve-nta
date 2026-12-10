@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { PARAMPARA_TRADITIONS, VEDIC_ROOT_INFO } from "../paramparaData";
 import { PRESEEDED_GRANTHAS } from "../data";
 import { GuruNode, ParamparaId, ParamparaTradition, TabType, TextEntry } from "../types";
@@ -42,7 +42,9 @@ export default function TreeUtility({
 }: TreeUtilityProps) {
   const { transliterate, activeLipi, getTypographyStyle } = useBharatiyaLipi();
   const [activeViewMode, setActiveViewMode] = useState<"grantha_tree" | "flowchart" | "tree" | "timeline" | "matrix">("grantha_tree");
-  const [selectedParamparaId, setSelectedParamparaId] = useState<ParamparaId | "all">("advaita");
+  const [selectedParamparaId, setSelectedParamparaId] = useState<ParamparaId | "all">(
+    initialScopeId && initialScopeId !== "all" ? (initialScopeId as ParamparaId) : "advaita"
+  );
   const [selectedGuru, setSelectedGuru] = useState<GuruNode | null>(null);
   const [showVedicRoot, setShowVedicRoot] = useState(true);
   const [searchQuery, setSearchQuery] = useState("");
@@ -52,6 +54,12 @@ export default function TreeUtility({
 
   // Reader state if a user clicks to read a canonical grantha directly from the tree
   const [readingGrantha, setReadingGrantha] = useState<TextEntry | null>(null);
+
+  useEffect(() => {
+    if (initialScopeId && initialScopeId !== "all") {
+      setSelectedParamparaId(initialScopeId as ParamparaId);
+    }
+  }, [initialScopeId]);
 
   const activeTradition = PARAMPARA_TRADITIONS.find((p) => p.id === selectedParamparaId) || PARAMPARA_TRADITIONS[0];
 

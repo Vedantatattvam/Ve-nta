@@ -52,7 +52,8 @@ export function GlossaryDrawer({
   const [visibleLimit, setVisibleLimit] = useState<number>(PAGE_SIZE);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
 
-  const isOpen = externalIsOpen !== undefined ? externalIsOpen : internalIsOpen;
+  const isControlled = externalIsOpen !== undefined || externalOnClose !== undefined;
+  const isOpen = isControlled ? Boolean(externalIsOpen) : internalIsOpen;
   const focusedKey =
     externalSelectedKey !== undefined ? externalSelectedKey : internalSelectedKey;
 
@@ -68,10 +69,9 @@ export function GlossaryDrawer({
   };
 
   const handleClose = () => {
+    setInternalIsOpen(false);
     if (externalOnClose) {
       externalOnClose();
-    } else {
-      setInternalIsOpen(false);
     }
   };
 
@@ -79,16 +79,33 @@ export function GlossaryDrawer({
   useEffect(() => {
     const handler = (ev: Event) => {
       const detail = (ev as CustomEvent<{ termKey?: string }>).detail;
-      if (externalIsOpen === undefined) {
+      if (!isControlled) {
         setInternalIsOpen(true);
       }
       if (detail?.termKey) {
-        setInternalSelectedKey(detail.termKey);
+        if (onSelectTermKey) {
+          onSelectTermKey(detail.termKey);
+        } else {
+          setInternalSelectedKey(detail.termKey);
+        }
       }
     };
     window.addEventListener("vedanta:open-glossary", handler as EventListener);
     return () => window.removeEventListener("vedanta:open-glossary", handler as EventListener);
-  }, [externalIsOpen]);
+  }, [isControlled, onSelectTermKey]);
+
+  // Allow Escape key to always close the glossary modal cleanly
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        handleClose();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isOpen]);
 
   // Reset pagination when filters change
   useEffect(() => {
@@ -149,16 +166,18 @@ export function GlossaryDrawer({
   }, [focusedTerm]);
 
   const navigateAndClose = (tab: TabType, payload?: any) => {
+    handleClose();
     if (onNavigate) {
-      handleClose();
-      onNavigate(tab, payload);
+      window.requestAnimationFrame(() => {
+        onNavigate(tab, payload);
+      });
     }
   };
 
   return (
     <>
-      {/* Floating Golden Trigger Button (Shown if not controlled externally) */}
-      {externalIsOpen === undefined && (
+      {/* Floating Golden Trigger Button (Shown only if completely uncontrolled) */}
+      {!isControlled && (
         <button
           onClick={() => setInternalIsOpen(true)}
           type="button"

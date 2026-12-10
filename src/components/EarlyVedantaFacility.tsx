@@ -56,6 +56,7 @@ export default function EarlyVedantaFacility({
 
   useEffect(() => {
     if (initialThinkerId) {
+      setActiveTab("thinkers");
       setSelectedThinkerId(initialThinkerId);
     }
   }, [initialThinkerId]);

@@ -568,6 +568,19 @@ export async function fetchAndParseEdition(
     EDITION_CACHE.set(cacheKey, parsed);
     return parsed;
   } catch (err) {
+    if (typeof window !== "undefined" && "caches" in window) {
+      try {
+        const cachedRes = await caches.match(url);
+        if (cachedRes && cachedRes.ok) {
+          const rawText = await cachedRes.text();
+          const parsed = parseRawCorpusText(rawText, catalog);
+          EDITION_CACHE.set(cacheKey, parsed);
+          return parsed;
+        }
+      } catch {
+        // ignore cache lookup error
+      }
+    }
     if (fallbackGrantha) {
       return buildEditionFromTextEntry(fallbackGrantha, catalog);
     }

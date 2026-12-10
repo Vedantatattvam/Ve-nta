@@ -286,6 +286,10 @@ export async function fetchScholarlyTranslation(params: {
   if (existing) return existing;
 
   const promise = (async (): Promise<StoredAnalysisRecord> => {
+    if (typeof navigator !== "undefined" && navigator.onLine === false) {
+      throw new Error(MEANING_NOT_AVAILABLE_MESSAGE);
+    }
+
     const res = await fetch("/api/scholarly-translate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -393,6 +397,10 @@ export async function fetchSanskritAnalysis(params: {
       const s = getOne("sarala");
       if (p && a && s) return { padaccheda: p, anvaya: a, sarala: s };
     }
+  }
+
+  if (typeof navigator !== "undefined" && navigator.onLine === false) {
+    throw new Error(MEANING_NOT_AVAILABLE_MESSAGE);
   }
 
   const res = await fetch("/api/sanskrit-analysis", {

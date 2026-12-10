@@ -365,7 +365,9 @@ export default function App() {
       };
     }
 
-    navigateToState(nextState);
+    navigateToState(nextState, {
+      preserveScroll: Boolean(nextState.verseId),
+    });
   };
 
   // In-app and browser Back button logic
@@ -895,7 +897,7 @@ export default function App() {
 
         {/* Student Terminology Index / Glossary Drawer */}
         <GlossaryDrawer
-          isOpen={isGlossaryOpen ? true : undefined}
+          isOpen={isGlossaryOpen}
           onClose={() => setIsGlossaryOpen(false)}
           selectedTermKey={glossaryTermKey}
           onSelectTermKey={setGlossaryTermKey}
