@@ -34,7 +34,17 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Comprises the Upaniṣads (Śruti prasthāna - revealed scripture), the Bhagavad Gītā (Smṛti prasthāna - remembered tradition), and the Brahma Sūtras (Nyāya prasthāna - logical foundation).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["brahman", "atman", "bhasya", "sampradaya", "advaita-vedanta"],
+    relatedTerms: [
+      "brahman",
+      "atman",
+      "bhasya",
+      "sampradaya",
+      "advaita-vedanta",
+      "bhagavad-gita",
+      "brihadaranyakopanishad",
+      "brahmasutrabhashya",
+      "chandogyopanishad",
+    ],
   },
   avidya: {
     key: "avidya",
@@ -45,7 +55,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     definition: "Primordial ignorance or cosmic nescience.",
     explanation:
       "In Advaita Vedānta, Avidyā is the root cause of cosmic illusion (Māyā) that veils the non-dual identity of Ātman and Brahman, leading to the perception of multiplicity.",
-    relatedTerms: ["maya", "brahman", "atman", "adhyaropa", "ajnana", "advaita"],
+    relatedTerms: ["maya", "brahman", "atman", "adhyaropa", "ajnana", "advaita", "drishtisrishtivada"],
   },
   maya: {
     key: "maya",
@@ -62,14 +72,25 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
   brahman: {
     key: "brahman",
     term: "Brahman",
-    altSpellings: ["Brahma"],
     devanagari: "ब्रह्मन्",
     category: "Ontology",
     definition: "The Supreme Ultimate Uncaused Reality.",
     explanation:
       "The ground of all existence, pure unconditioned consciousness (Sat-Cit-Ānanda). In Advaita it is Nirguṇa (attributeless), while in Viśiṣṭādvaita and Dvaita it is Saguṇa (endowed with supreme divine attributes).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["atman", "ananda", "advaita", "nirguna", "saguna", "moksa"],
+    relatedTerms: [
+      "atman",
+      "ananda",
+      "advaita",
+      "nirguna",
+      "saguna",
+      "moksa",
+      "brahma",
+      "brahmasutrabhashya",
+      "bhedabheda",
+      "cit",
+      "caitanya",
+    ],
   },
   atman: {
     key: "atman",
@@ -80,7 +101,20 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     definition: "The true, immortal inner Self.",
     explanation:
       "The pure subjective consciousness within living beings. Distinct from the physical body, subtle body, mind, and ego.",
-    relatedTerms: ["brahman", "anatman", "jiva", "advaita", "antahkarana", "moksa"],
+    relatedTerms: [
+      "brahman",
+      "anatman",
+      "jiva",
+      "advaita",
+      "antahkarana",
+      "moksa",
+      "buddhi",
+      "bodha",
+      "cidatman",
+      "caitanya",
+      "drashtri",
+      "deha",
+    ],
   },
   jiva: {
     key: "jiva",
@@ -92,7 +126,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The conscious agent experiencing samsāra. Advaita views the Jīva as non-different from Brahman, Viśiṣṭādvaita views it as a qualitative mode/body of Brahman, and Dvaita views it as eternally distinct.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["atman", "brahman", "upadhi", "bheda", "abheda", "moksa"],
+    relatedTerms: ["atman", "brahman", "upadhi", "bheda", "abheda", "moksa", "cetana", "citta", "deha", "duhkha"],
   },
   jagat: {
     key: "jagat",
@@ -103,7 +137,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The physical and subtle material world. Deemed an impermanent appearance (mithyā) in Advaita, but a real transformation/creation in Viśiṣṭādvaita and Dvaita.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["maya", "brahman", "jiva", "arambha-vada", "advaita"],
+    relatedTerms: ["maya", "brahman", "jiva", "arambha-vada", "advaita", "drishya", "dravya"],
   },
   moksa: {
     key: "moksa",
@@ -115,7 +149,17 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Release from the cycle of birth and death (samsāra), realized through direct knowledge (Jñāna), loving devotion (Bhakti), or divine grace (Anugraha).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["atman", "brahman", "abaddha", "advaita", "amrita"],
+    relatedTerms: [
+      "atman",
+      "brahman",
+      "abaddha",
+      "advaita",
+      "amrita",
+      "baddha",
+      "bandha",
+      "bandhamoksha",
+      "bhakti-yoga",
+    ],
   },
   bhasya: {
     key: "bhasya",
@@ -127,7 +171,15 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Exposition that explains sūtras verse-by-verse, anticipates objections (Pūrvapakṣa), provides grammatical derivation, and establishes formal philosophical conclusions (Siddhānta).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["purvapaksa", "siddhanta", "prasthanatrayi", "sampradaya"],
+    relatedTerms: [
+      "purvapaksa",
+      "siddhanta",
+      "prasthanatrayi",
+      "sampradaya",
+      "brahmasutrabhashya",
+      "bhamati",
+      "citsukha",
+    ],
   },
   purvapaksa: {
     key: "purvapaksa",
@@ -163,7 +215,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "A continuous master-disciple lineage (guru-paramparā) preserving specific commentary traditions and hermeneutical methods.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["prasthanatrayi", "advaita-vedanta", "acintya"],
+    relatedTerms: ["prasthanatrayi", "advaita-vedanta", "acintya", "bhamati", "bhakti-yoga"],
   },
   sandhi: {
     key: "sandhi",
@@ -234,7 +286,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The philosophical position that ultimate reality is single, without internal or external divisions.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["bheda", "advaita", "advaya", "brahman"],
+    relatedTerms: ["bheda", "advaita", "advaya", "brahman", "bhedabheda", "bhedabhedavada", "dvaita", "eka", "ekarupa"],
   },
   bheda: {
     key: "bheda",
@@ -245,7 +297,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The doctrine (prominent in Dvaita) that differences between God, souls, and matter are absolute and eternal.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["abheda", "acintya", "jiva", "brahman"],
+    relatedTerms: ["abheda", "acintya", "jiva", "brahman", "bhedabheda", "bhedabhedavada", "bhartriprapanca", "dvaita"],
   },
   anusvara: {
     key: "anusvara",
@@ -291,7 +343,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Epistemological sources of valid knowledge accepted in Vedānta, primarily Pratyakṣa (perception), Anumāna (inference), and Śabda (verbal/scriptural testimony).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["anumanaprayoga", "vyapti", "apramaniki", "agamashastra"],
+    relatedTerms: ["anumanaprayoga", "vyapti", "apramaniki", "agamashastra", "darshana", "drishti"],
   },
   mahavakya: {
     key: "mahavakya",
@@ -303,14 +355,14 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Profound aphorisms such as 'Tat Tvam Asi' (That Thou Art) or 'Aham Brahmāsmi' (I am Brahman) declaring supreme spiritual truth.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["brahman", "atman", "advaita", "prasthanatrayi"],
+    relatedTerms: ["brahman", "atman", "advaita", "prasthanatrayi", "chandogyopanishad", "cit"],
   },
 };
 
 function mergeGlossaryDictionaries(): Record<string, GlossaryTerm> {
   const merged: Record<string, GlossaryTerm> = {};
 
-  // Start with all 259 generated entries
+  // Start with all 470 generated entries
   for (const [key, gen] of Object.entries(GENERATED_GLOSSARY_ENTRIES)) {
     merged[key] = { ...gen, key };
   }

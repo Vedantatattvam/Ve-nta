@@ -1,0 +1,55 @@
+============================================================
+Buddhiparyanta, Buddhi-paryanta: 1 definition | https://www.wisdomlib.org/definition/buddhiparyanta#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(B)
+next»
+]
+— 
+
+Buddhiparyanta in
+Vedanta glossary
+
+Buddhiparyanta (बुद्धिपर्यन्त) refers to “that which will continue until self-realisation” (i.e., Saṃsāra—the illusory world), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Pure illusion reigns in Saṃsāra which will continue until self realisation (
+buddhiparyanta
+) [
+buddhiparyantasaṃsāre māyāmātraṃ vivartate
+], but the enlightened man lives in the beauty of freedom from me and mine, from the sense of responsibility and from any attachment. For the seer who knows himself as imperishable and beyond pain there is neither knowledge, a world nor the sense that I am the body or the body mine. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+buddhiparyanta
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

@@ -1,0 +1,55 @@
+============================================================
+Cintanurodhi, Cinta-anurodhin, Cintānurodhī, Cinta-anurodhi: 1 definition | https://www.wisdomlib.org/definition/cintanurodhi#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(C)
+next»
+]
+— 
+
+Cintanurodhi in
+Vedanta glossary
+
+Cintānurodhī (चिन्तानुरोधी) refers to “conforming to certain thoughts”, according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] ‘This action was done by the body but not by me’. The pure-natured person thinking like this (
+cintānurodhī
+), is not acting even when acting. [
+iti cintānurodhī yaḥ kurvannapi karoti na
+] He who acts without being able to say why, but not because he is a fool, he is one liberated while still alive, happy and blessed. He thrives even in Saṃsāra. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+cintanurodhi
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

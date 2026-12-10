@@ -1,0 +1,57 @@
+============================================================
+Dashaspada, Daśāspada, Dasha-aspada: 1 definition | https://www.wisdomlib.org/definition/dashaspada#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(D)
+next»
+]
+— 
+
+Dashaspada in
+Vedanta glossary
+
+Daśāspada (दशास्पद) refers to the “state” (of lack of discrimination), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] So long as desire, which is the state (
+daśāspada
+) of lack of discrimination, remains [
+spṛhā jīvati yāvadvai nirvicāradaśāspadam
+], the sense of revulsion and attraction will remain, which is the root and branch of Saṃsāra. Desire springs from usage, and aversion from abstention, but the wise man is free from the pairs of opposites like a child, and becomes established. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+dashaspada
+or
+dasaspada
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

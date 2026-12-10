@@ -1,0 +1,51 @@
+============================================================
+Duality: 2 definitions | https://www.wisdomlib.org/definition/duality#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(D)
+next»
+]
+— 
+
+Duality in
+Vedanta glossary
+
+Duality is denoted by the Sanskrit term Dvaita, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality (
+dvaita
+) which is [comprising of] whatever is moving and motionless is [just] a visible object of the mind. For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.
+
+Source
+:
+ORA: Amanaska (king of all yogas): (Advaita Vedanta)
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+duality
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

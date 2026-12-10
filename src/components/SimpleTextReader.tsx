@@ -13,7 +13,7 @@ import GlobalTextSearch from "./GlobalTextSearch";
 import SimpleGranthaTree from "./SimpleGranthaTree";
 import FooterSocialShare from "./FooterSocialShare";
 import { PWAInstallButton } from "./PWAInstallButton";
-import { VerseGlossaryStrip } from "./GlossaryHover";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import {
   DEFAULT_TRANSLATION_LANGUAGE,
   ReaderDisplayMode,
@@ -1373,9 +1373,9 @@ export default function SimpleTextReader({
 
                                   <div className="max-w-3xl mx-auto text-left">
                                     <VerseGlossaryStrip
-                                      text={`${effectiveMula || ""} ${verse.mulaIast || ""} ${effectiveEng || ""}`}
+                                      text={`${effectiveMula || ""} ${verse.mulaIast || ""} ${effectiveEng || ""} ${effectivePad || ""} ${verse.bhashyaExtract || ""} ${verse.commentaryNotes || ""}`}
                                       label="Glossary & Cross-References"
-                                      maxTerms={8}
+                                      maxTerms={10}
                                     />
                                   </div>
                                 </div>
@@ -1461,7 +1461,7 @@ export default function SimpleTextReader({
 
                                         {bhashya.commentaryNotes && (
                                           <p className="text-xs italic font-serif text-[#7A6550] pt-1">
-                                            ({bhashya.commentaryNotes})
+                                            (<GlossaryAutoText text={bhashya.commentaryNotes} />)
                                           </p>
                                         )}
 
@@ -1486,6 +1486,28 @@ export default function SimpleTextReader({
                                             ))}
                                           </div>
                                         )}
+
+                                        <VerseGlossaryStrip
+                                          text={[
+                                            bhashya.name,
+                                            bhashya.author,
+                                            bhashya.mulaExtract,
+                                            bhashya.mulaIast,
+                                            bhashya.englishExplanation,
+                                            bhashya.commentaryNotes,
+                                            ...displayTikas.flatMap((t) => [
+                                              t.name,
+                                              t.author,
+                                              t.mulaExtract,
+                                              t.englishExplanation,
+                                              t.dialecticalNotes,
+                                            ]),
+                                          ]
+                                            .filter(Boolean)
+                                            .join(" ")}
+                                          label="Commentary Glossary & Cross-References"
+                                          maxTerms={8}
+                                        />
                                       </div>
                                     );
                                   })}

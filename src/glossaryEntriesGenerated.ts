@@ -1,4 +1,4 @@
-// AUTO-GENERATED from the 259 Vedānta glossary source entries in public/assets/aistudio/
+// AUTO-GENERATED from the 470 Vedānta glossary source entries in public/assets/aistudio/
 // Do not edit manually; merged into src/glossary.ts
 
 import type { GlossaryTerm } from "./glossary";
@@ -20,7 +20,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abaddha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "baddha",
+      "dhira"
     ]
   },
   "abhasa": {
@@ -44,7 +47,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "ashtavakra",
       "ashtavakra-gita",
-      "maya"
+      "maya",
+      "bandha",
+      "bahya",
+      "bhava",
+      "bhrama",
+      "dvaya",
+      "dream"
     ]
   },
   "abhava": {
@@ -63,7 +72,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhava#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavabhava",
+      "bhavabhavavibhavin"
     ]
   },
   "abhavaka": {
@@ -82,7 +95,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhavaka#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavaka",
+      "bhaya"
     ]
   },
   "abhavana": {
@@ -101,7 +119,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhavana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavana"
     ]
   },
   "abhavanasakta": {
@@ -121,7 +143,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhavanasakta#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "abhavana",
+      "ashtavakra",
+      "bhava",
+      "bhavana",
+      "bhavanasakta"
     ]
   },
   "abhavavihina": {
@@ -141,7 +169,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhavavihina#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavabhava",
+      "bhavavihina"
     ]
   },
   "abhilapa": {
@@ -159,7 +192,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/abhilapa#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "expression"
+    ]
   },
   "abhilapavigata": {
     "key": "abhilapavigata",
@@ -176,7 +211,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/abhilapavigata#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "abhilapa",
+      "expression"
+    ]
   },
   "abhimana": {
     "key": "abhimana",
@@ -197,7 +235,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "asamsara",
+      "moksa",
+      "ashtavakra",
+      "brahma"
     ]
   },
   "abhimanin": {
@@ -219,7 +261,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "bandha",
+      "ashtavakra",
+      "baddha"
     ]
   },
   "abhoktritva": {
@@ -239,7 +284,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhoktritva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "akartri",
+      "akartritva",
+      "ashtavakra",
+      "bhoktri"
     ]
   },
   "abhralekha": {
@@ -273,7 +323,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhukta#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "adhivasita",
+      "akankshin",
+      "ashtavakra",
+      "bhava",
+      "bhavadurlabha",
+      "bhukta"
     ]
   },
   "abhyantara": {
@@ -293,7 +349,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhyantara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "antara",
+      "ashtavakra",
+      "bahya"
     ]
   },
   "abhyasa": {
@@ -316,7 +375,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "dvaita",
+      "dhyana"
     ]
   },
   "abhyasaphala": {
@@ -336,7 +398,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/abhyasaphala#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhyasa",
+      "ashtavakra"
     ]
   },
   "abhyasarupin": {
@@ -360,7 +424,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "moksa"
+      "moksa",
+      "abhyasa",
+      "ashtavakra"
     ]
   },
   "abhyupagama": {
@@ -376,7 +442,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/abhyupagama#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "abrahmastambaparyanta": {
@@ -397,7 +465,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "brahma"
     ]
   },
   "abuddhipurvakatva": {
@@ -415,7 +485,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Wisdom Library: Yoga-Vasishtha (with the Tatparya-prakasha) (ai)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/abuddhipurvakatva#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "atman",
+      "moksa",
+      "buddhi"
+    ]
   },
   "acara": {
     "key": "acara",
@@ -439,7 +513,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "anacara",
       "ashtavakra",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "audasya"
     ]
   },
   "acchatara": {
@@ -458,7 +533,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/acchatara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "asamsara",
+      "ashtavakra",
+      "atmarama"
     ]
   },
   "acchataratman": {
@@ -480,7 +559,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atmarama"
+      "atmarama",
+      "atman",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "acinta": {
@@ -501,7 +583,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra",
+      "cinta"
     ]
   },
   "acintya": {
@@ -521,7 +605,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/acintya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "cintyamana",
+      "expression"
     ]
   },
   "adana": {
@@ -543,7 +630,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "adarsha": {
@@ -564,7 +652,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adarsha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "adharma": {
@@ -583,7 +673,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adharma#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "dharmadharma",
+      "dharma"
     ]
   },
   "adheya": {
@@ -602,7 +697,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/adheya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "adhigata": {
@@ -620,7 +717,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/adhigata#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahmasutrabhashya",
+      "aranya",
+      "avidya",
+      "brahma"
     ]
   },
   "adhikara": {
@@ -640,7 +741,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adhikara#vedanta",
     "relatedTerms": [
       "adhikri",
-      "brahman"
+      "brahman",
+      "brahmasutrabhashya",
+      "brahma"
     ]
   },
   "adhikarana": {
@@ -659,7 +762,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/adhikarana#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "adhikara",
+      "ajnana",
+      "ananda"
     ]
   },
   "adhikaribheda": {
@@ -677,7 +783,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "archive.org: A History of Indian Philosophy (vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/adhikaribheda#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "brahmasutrabhashya",
+      "adhikarin",
+      "bheda"
+    ]
   },
   "adhikarin": {
     "key": "adhikarin",
@@ -716,7 +826,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "adhikara",
       "adhikarin",
-      "brahman"
+      "brahman",
+      "brahmasutrabhashya",
+      "adharma",
+      "brahma"
     ]
   },
   "adhivasita": {
@@ -736,7 +849,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adhivasita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "adhyaropa": {
@@ -758,7 +873,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "atman",
       "avidya",
       "brahman",
-      "jiva"
+      "jiva",
+      "aropa",
+      "brahma"
     ]
   },
   "adhyavasaya": {
@@ -776,7 +893,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/adhyavasaya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "adrasteia": {
@@ -830,7 +949,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adrishti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavana"
     ]
   },
   "adrishtirupin": {
@@ -852,7 +975,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adrishtirupin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "adrishti",
+      "ashtavakra",
+      "bhava",
+      "bhavana"
     ]
   },
   "adrishyatva": {
@@ -873,7 +1001,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/adrishyatva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra"
     ]
   },
   "advaita": {
@@ -896,7 +1026,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ashtavakra-gita",
       "atman",
       "maya",
-      "moksa"
+      "moksa",
+      "bandha",
+      "caitanya",
+      "cakita",
+      "caritartha",
+      "catu",
+      "caturvidha"
     ]
   },
   "advaita-vedanta": {
@@ -917,7 +1053,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "brahman",
-      "maya"
+      "maya",
+      "brahmasutrabhashya",
+      "brahma",
+      "citsukha"
     ]
   },
   "advaitacintamani": {
@@ -935,7 +1074,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Brill: Śaivism and the Tantric Traditions (advaita-vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/advaitacintamani#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "advaita",
+      "acinta",
+      "alabha",
+      "balabhadra"
+    ]
   },
   "advaitadarpana": {
     "key": "advaitadarpana",
@@ -953,7 +1097,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/advaitadarpana#vedanta",
     "relatedTerms": [
       "advaita-vedanta",
-      "advaitacintamani"
+      "advaitacintamani",
+      "advaita",
+      "acara",
+      "acinta",
+      "ayoga"
     ]
   },
   "advaitagita": {
@@ -990,7 +1138,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "brahma",
+      "eka"
     ]
   },
   "agadha": {
@@ -1010,7 +1161,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/agadha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "bandha",
+      "agadhabuddhi",
+      "ashtavakra",
+      "bhava",
+      "buddhi"
     ]
   },
   "agadhabuddhi": {
@@ -1031,7 +1187,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "bandha",
+      "agadha",
+      "ashtavakra",
+      "bhava",
+      "buddhi"
     ]
   },
   "agamashastra": {
@@ -1085,7 +1246,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Shodhganga: Siva Gita A Critical Study"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/agami-karma#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "agami"
+    ]
   },
   "agantri": {
     "key": "agantri",
@@ -1106,7 +1269,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "asthi",
+      "asthita",
+      "avasthita",
+      "brahma"
     ]
   },
   "agara": {
@@ -1127,7 +1295,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/agara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "agraha": {
@@ -1165,7 +1335,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ahamkara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "ahammana": {
@@ -1186,7 +1358,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ahammana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "ahi": {
@@ -1205,7 +1380,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ahi#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "aila": {
@@ -1261,7 +1437,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/aja#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahma"
     ]
   },
   "ajnana": {
@@ -1282,7 +1459,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "ajnanagahana": {
@@ -1302,7 +1480,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ajnanagahana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ajnana",
+      "ashtavakra"
     ]
   },
   "akankshin": {
@@ -1327,7 +1509,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akankshin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavadurlabha"
     ]
   },
   "akartri": {
@@ -1347,7 +1532,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akartri#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "akartritva": {
@@ -1367,7 +1553,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akartritva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "abhoktritva",
+      "akartri",
+      "ashtavakra",
+      "bhoktri"
     ]
   },
   "akashavat": {
@@ -1390,7 +1581,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "ashtavakra-gita",
       "atman",
-      "jagat"
+      "adana",
+      "akrita",
+      "ashtavakra"
     ]
   },
   "akhilaguna": {
@@ -1409,7 +1602,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/akhilaguna#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahmasutrabhashya",
+      "aranya",
+      "avidya",
+      "brahma"
     ]
   },
   "akincana": {
@@ -1431,7 +1628,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "akincanabhava",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "akincanabhava": {
@@ -1452,7 +1652,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akincanabhava#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "abhava",
+      "akincana",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "akrita": {
@@ -1473,7 +1677,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akrita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "akriti": {
@@ -1494,7 +1699,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akriti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "akritrima": {
@@ -1514,7 +1720,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akritrima#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "akriya": {
@@ -1532,7 +1739,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "asamsara",
+      "bandha",
+      "ashtavakra",
+      "cidakriya"
     ]
   },
   "akshagocara": {
@@ -1553,7 +1764,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akshagocara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashramin",
+      "ashtavakra"
     ]
   },
   "akshaya": {
@@ -1577,7 +1791,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "akshobhya": {
@@ -1597,7 +1813,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/akshobhya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "akshubdha": {
@@ -1618,7 +1835,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "bandha",
+      "agadha",
+      "agadhabuddhi",
+      "ashtavakra",
+      "bhava",
+      "buddhi"
     ]
   },
   "alabha": {
@@ -1638,7 +1861,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alabha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhaikshya"
     ]
   },
   "alakshya": {
@@ -1659,7 +1884,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alakshya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "alakshyasphurana",
+      "ashtavakra"
     ]
   },
   "alakshyasphurana": {
@@ -1680,7 +1907,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alakshyasphurana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "alakshya",
+      "ashtavakra"
     ]
   },
   "alamba": {
@@ -1701,7 +1930,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alamba#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra",
+      "buddhi"
     ]
   },
   "alasa": {
@@ -1722,7 +1954,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alasa#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "alasya": {
@@ -1744,7 +1979,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alasya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "alasyadhurina",
+      "ashtavakra",
+      "dhurina"
     ]
   },
   "alasyadhurina": {
@@ -1764,7 +2002,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alasyadhurina#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "alasya",
+      "ashtavakra"
     ]
   },
   "alokasamvriti": {
@@ -1784,7 +2024,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/alokasamvriti#vedanta",
     "relatedTerms": [
-      "avidyamana"
+      "avidyamana",
+      "avidya"
     ]
   },
   "alokya": {
@@ -1803,7 +2044,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/alokya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "amala": {
@@ -1823,7 +2065,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/amala#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "amalananda": {
@@ -1840,7 +2083,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Hindupedia: Later Advaitins"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/amalananda#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "amala",
+      "ananda",
+      "bhamati",
+      "citsukha"
+    ]
   },
   "amanasta": {
     "key": "amanasta",
@@ -1858,7 +2106,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/amanasta#vedanta",
     "relatedTerms": [
-      "amanibhava"
+      "amanibhava",
+      "bhava"
     ]
   },
   "amanibhava": {
@@ -1877,7 +2126,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/amanibhava#vedanta",
     "relatedTerms": [
-      "amanasta"
+      "amanasta",
+      "bhava"
     ]
   },
   "amrita": {
@@ -1901,7 +2151,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "amritagita",
       "ashtavakra",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "bhava"
     ]
   },
   "amritagita": {
@@ -1940,7 +2193,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/amudha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anacara": {
@@ -1962,7 +2216,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "acara",
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "audasya"
     ]
   },
   "anadara": {
@@ -1981,7 +2237,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anadara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anahamkriti": {
@@ -2003,7 +2260,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anahamkriti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "buddhi",
+      "deep-sleep"
     ]
   },
   "anamaka": {
@@ -2022,7 +2282,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anamaka#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahma"
     ]
   },
   "ananda": {
@@ -2045,7 +2306,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "bandha",
+      "ashtavakra",
+      "bodha"
     ]
   },
   "anandabodha": {
@@ -2065,7 +2329,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anandabodha#vedanta",
     "relatedTerms": [
       "advaita",
-      "advaita-vedanta"
+      "advaita-vedanta",
+      "ananda",
+      "bodha"
     ]
   },
   "anandagiri": {
@@ -2085,7 +2351,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anandagiri#vedanta",
     "relatedTerms": [
       "advaita",
-      "bhasya"
+      "bhasya",
+      "brahmasutrabhashya"
     ]
   },
   "anandamaya": {
@@ -2105,7 +2372,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anandamaya#vedanta",
     "relatedTerms": [
-      "anandamayakosha"
+      "anandamayakosha",
+      "maya",
+      "ananda",
+      "deep-sleep"
     ]
   },
   "anandamayakosha": {
@@ -2126,7 +2396,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anandamayakosha#vedanta",
     "relatedTerms": [
-      "anandamaya"
+      "anandamaya",
+      "maya",
+      "ananda"
     ]
   },
   "anandanubhava": {
@@ -2163,7 +2435,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anandavigraha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "maya",
+      "ananda",
+      "ashtavakra",
+      "cinmaya"
     ]
   },
   "ananta": {
@@ -2185,7 +2462,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ananta#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anantamahambhodhi": {
@@ -2205,7 +2483,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anantamahambhodhi#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ananta",
+      "ashtavakra"
     ]
   },
   "anantarupa": {
@@ -2226,7 +2506,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anantarupa#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ananta",
+      "ashtavakra"
     ]
   },
   "ananugama": {
@@ -2242,7 +2526,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/ananugama#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda",
+      "anugama"
     ]
   },
   "ananugatatva": {
@@ -2259,7 +2546,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ananugatatva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ananugama"
+      "ananugama",
+      "ajnana",
+      "ananda",
+      "anugama"
     ]
   },
   "anartha": {
@@ -2277,7 +2567,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "artha",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anarthamula": {
@@ -2297,7 +2588,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anarthamula#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "anartha",
+      "artha",
+      "ashtavakra"
     ]
   },
   "anarthasamkula": {
@@ -2318,7 +2613,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "artha",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "anartha",
+      "ashtavakra"
     ]
   },
   "anatman": {
@@ -2340,7 +2637,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "anavacchinna": {
@@ -2357,7 +2655,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anavacchinna#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "anavadhana": {
@@ -2376,7 +2676,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anavadhana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anavasada": {
@@ -2393,7 +2694,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Pondicherry University: Consciousness in Viśiṣṭādvaita and Dvaita"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anavasada#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "moksa"
+    ]
   },
   "anavastha": {
     "key": "anavastha",
@@ -2410,7 +2713,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anavastha#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "angada": {
@@ -2430,7 +2735,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/angada#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "angana": {
@@ -2452,7 +2759,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/angana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhupati"
     ]
   },
   "aniccha": {
@@ -2472,7 +2781,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "brahma"
     ]
   },
   "anidra": {
@@ -2488,7 +2799,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anidra#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahma"
     ]
   },
   "anihita": {
@@ -2507,7 +2819,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anihita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anirvacya": {
@@ -2528,7 +2841,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "abhava",
+      "ajnana",
+      "ananda",
+      "anirvacyasvabhava",
+      "bhava"
     ]
   },
   "anirvacyasvabhava": {
@@ -2548,7 +2867,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anirvacyasvabhava#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "abhava",
+      "anirvacya",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "anirvrita": {
@@ -2568,7 +2892,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anirvrita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "jiva",
+      "ashtavakra"
     ]
   },
   "anitya": {
@@ -2585,7 +2911,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anitya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "aniyama": {
@@ -2604,7 +2931,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/aniyama#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "alokya",
+      "ashtavakra"
     ]
   },
   "ankura": {
@@ -2626,7 +2955,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ankura#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "annamaya": {
@@ -2644,7 +2975,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/annamaya#vedanta",
     "relatedTerms": [
-      "annamayakosha"
+      "annamayakosha",
+      "maya"
     ]
   },
   "annamayakosha": {
@@ -2665,7 +2997,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/annamayakosha#vedanta",
     "relatedTerms": [
-      "annamaya"
+      "annamaya",
+      "maya"
     ]
   },
   "anrita": {
@@ -2686,7 +3019,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anrita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "antahkarana": {
@@ -2707,7 +3042,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/antahkarana#vedanta",
     "relatedTerms": [
-      "ahamkara"
+      "ahamkara",
+      "buddhi",
+      "citta",
+      "cinta",
+      "cintarupa",
+      "cittavritti"
     ]
   },
   "antara": {
@@ -2728,7 +3068,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/antara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra",
+      "bahya",
+      "bhava",
+      "bhrama"
     ]
   },
   "antargalita": {
@@ -2747,7 +3092,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/antargalita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "antarlakshya": {
@@ -2766,7 +3113,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "archive.org: Mandala-brahmana Upanishad of Shukla-Yajurveda"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/antarlakshya#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "brahma",
+      "brahmana"
+    ]
   },
   "antarvikalpa": {
     "key": "antarvikalpa",
@@ -2784,7 +3134,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/antarvikalpa#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "antavata": {
@@ -2804,7 +3157,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/antavata#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asahishnuta",
+      "ashtavakra",
+      "bhrama"
     ]
   },
   "anu": {
@@ -2845,7 +3201,14 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "academia.edu: Religious Inclusivism in the Writings of an Early Modern Sanskrit Intellectual (vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anubhava#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "brahmasutrabhashya",
+      "moksa",
+      "bhasya",
+      "bhava",
+      "brahma",
+      "buddhi"
+    ]
   },
   "anubhutisvarupacarya": {
     "key": "anubhutisvarupacarya",
@@ -2863,7 +3226,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anubhutisvarupacarya#vedanta",
     "relatedTerms": [
-      "bhasya"
+      "bhasya",
+      "brahmasutrabhashya",
+      "brahma"
     ]
   },
   "anubodha": {
@@ -2878,7 +3243,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anubodha#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "bodha"
+    ]
   },
   "anuddharsha": {
     "key": "anuddharsha",
@@ -2896,7 +3263,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Pondicherry University: Consciousness in Viśiṣṭādvaita and Dvaita"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anuddharsha#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "moksa"
+    ]
   },
   "anugama": {
     "key": "anugama",
@@ -2911,7 +3280,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anugama#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "anugita": {
@@ -2947,7 +3318,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anumanaprayoga#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda",
+      "ayoga"
     ]
   },
   "anuraga": {
@@ -2967,7 +3341,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anuraga#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anurodhin": {
@@ -2987,7 +3362,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anurodhin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra",
+      "cinta",
+      "cintanurodhi"
     ]
   },
   "anushthana": {
@@ -3007,7 +3386,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anushthana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anusrita": {
@@ -3029,7 +3409,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashcarya",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "anuvritti": {
@@ -3048,7 +3430,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anuvritti#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "anvaya": {
@@ -3066,7 +3450,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anvaya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "anyashariravat": {
@@ -3087,7 +3473,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/anyashariravat#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "anyonya": {
@@ -3104,7 +3491,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anyonya#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "drishya"
+    ]
   },
   "anyonyadrishya": {
     "key": "anyonyadrishya",
@@ -3122,7 +3511,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anyonyadrishya#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "anyonya"
+    ]
   },
   "anyonyashraya": {
     "key": "anyonyashraya",
@@ -3142,7 +3533,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/anyonyashraya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "apad": {
@@ -3166,7 +3559,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/apad#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "apanna": {
@@ -3188,7 +3582,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/apanna#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "drishtva"
     ]
   },
   "aparoksha": {
@@ -3209,7 +3605,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/aparoksha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "apatatas": {
@@ -3227,7 +3625,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/apatatas#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "appayyadikshita": {
@@ -3249,7 +3649,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "amalananda",
-      "bhasya"
+      "bhasya",
+      "amala",
+      "ananda",
+      "brahma"
     ]
   },
   "apramaniki": {
@@ -3286,7 +3689,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "brahma"
     ]
   },
   "aprayatna": {
@@ -3303,7 +3708,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/aprayatna#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "arambha": {
@@ -3323,7 +3729,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arambha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "arambha-vada": {
@@ -3342,7 +3749,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/arambha-vada#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda",
+      "arambha",
+      "darshana"
     ]
   },
   "aranya": {
@@ -3363,7 +3774,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/aranya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra"
     ]
   },
   "arishadvarga": {
@@ -3400,7 +3813,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "artha",
       "artharjana",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ajnana",
+      "ashtavakra",
+      "atmajnana"
     ]
   },
   "arjava": {
@@ -3419,7 +3835,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arjava#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "arjayitva": {
@@ -3438,7 +3856,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arjayitva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "arnava": {
@@ -3455,7 +3874,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Google Books: Studies on the Moksopaya"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/arnava#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "drashtri",
+      "darshana",
+      "drishya"
+    ]
   },
   "aropa": {
     "key": "aropa",
@@ -3473,7 +3896,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/aropa#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "aropya": {
@@ -3491,7 +3916,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/aropya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "artha": {
@@ -3511,7 +3938,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "anartha",
       "ashtavakra",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ajnana",
+      "ananda"
     ]
   },
   "arthanartha": {
@@ -3530,7 +3959,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arthanartha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "artha",
+      "ashtavakra"
     ]
   },
   "artharjana": {
@@ -3550,7 +3981,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/artharjana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ajnana",
+      "ashtavakra",
+      "atmajnana"
     ]
   },
   "arthasamnyasin": {
@@ -3571,7 +4005,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arthasamnyasin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "artha",
+      "ashtavakra",
+      "atyartha"
     ]
   },
   "arti": {
@@ -3591,7 +4029,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/arti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "arupaka": {
@@ -3610,7 +4049,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/arupaka#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahma"
     ]
   },
   "asaha": {
@@ -3627,7 +4067,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asaha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "cinta"
     ]
   },
   "asahishnuta": {
@@ -3647,7 +4089,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asahishnuta#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhrama"
     ]
   },
   "asamadhana": {
@@ -3667,7 +4111,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamadhana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asamadhi": {
@@ -3687,7 +4132,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamadhi#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "asambhava": {
@@ -3705,7 +4152,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/asambhava#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda",
+      "bhava"
     ]
   },
   "asambhavitva": {
@@ -3722,7 +4172,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asambhavitva#vedanta",
     "relatedTerms": [
       "advaita",
-      "asambhava"
+      "asambhava",
+      "ajnana",
+      "ananda",
+      "bhava"
     ]
   },
   "asamsakta": {
@@ -3743,7 +4196,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "asamsaktamana",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asamsaktamana": {
@@ -3763,7 +4217,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamsaktamana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsakta",
+      "ashtavakra"
     ]
   },
   "asamsakti": {
@@ -3782,7 +4238,13 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamsakti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "bhava",
+      "bhavasamsakti"
     ]
   },
   "asamsara": {
@@ -3801,7 +4263,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamsara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asamsari": {
@@ -3823,7 +4286,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamsari#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "asamsprishya": {
@@ -3844,7 +4309,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asamsprishya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asanga": {
@@ -3866,7 +4332,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "moksa",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "asara": {
@@ -3888,7 +4357,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asara#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asat": {
@@ -3905,7 +4375,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asat#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "asha": {
@@ -3933,7 +4404,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "ashakta": {
@@ -3955,7 +4427,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra",
+      "asthita",
+      "bhava",
+      "bhavana"
     ]
   },
   "ashakyatva": {
@@ -3975,7 +4451,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/ashakyatva#vedanta",
     "relatedTerms": [
-      "aropya"
+      "aropya",
+      "ajnana",
+      "ananda",
+      "anirvacya"
     ]
   },
   "ashcarya": {
@@ -3995,7 +4474,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ashcarya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashcaryadasha",
+      "ashtavakra"
     ]
   },
   "ashcaryadasha": {
@@ -4016,7 +4498,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ashcaryadasha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashcarya",
+      "ashtavakra"
     ]
   },
   "ashnat": {
@@ -4037,7 +4522,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ashnat#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "ashramin": {
@@ -4059,7 +4545,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ashramin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "ashritya": {
@@ -4080,7 +4568,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ashritya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "ashtanga": {
@@ -4144,7 +4637,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/ashtavakra#vedanta",
     "relatedTerms": [
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "cit"
     ]
   },
   "ashtavakra-gita": {
@@ -4164,7 +4658,18 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/ashtavakra-gita#vedanta",
     "relatedTerms": [
-      "ashtavakra"
+      "ashtavakra",
+      "caitanya",
+      "cakita",
+      "caritartha",
+      "catu",
+      "caturvidha",
+      "ceshta",
+      "ceshtamana",
+      "ceshtitum",
+      "cetana",
+      "cheda",
+      "chinnasamshaya"
     ]
   },
   "ashtavasu": {
@@ -4204,7 +4709,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "asobhana": {
@@ -4225,7 +4731,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/asobhana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "aspriha": {
@@ -4246,7 +4753,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra",
+      "asthita"
     ]
   },
   "astamita": {
@@ -4263,7 +4772,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/astamita#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "astamitashayin": {
@@ -4285,7 +4795,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/astamitashayin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "astamita"
     ]
   },
   "asthi": {
@@ -4322,7 +4834,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "asvapna": {
@@ -4338,7 +4851,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/asvapna#vedanta",
     "relatedTerms": [
-      "brahman"
+      "brahman",
+      "brahma",
+      "deep-sleep"
     ]
   },
   "atibodha": {
@@ -4357,7 +4872,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atibodha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bodha"
     ]
   },
   "atidurbala": {
@@ -4376,7 +4893,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atidurbala#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra",
+      "bhuta"
     ]
   },
   "atirikta": {
@@ -4393,7 +4913,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atirikta#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "atishanta": {
@@ -4414,7 +4935,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra",
+      "asthita"
     ]
   },
   "atisundara": {
@@ -4432,7 +4955,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "ativyapti": {
@@ -4450,7 +4974,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/ativyapti#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "atmajna": {
@@ -4470,7 +4996,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmajna#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra",
+      "dhanya"
     ]
   },
   "atmajnana": {
@@ -4494,7 +5023,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "ajnana",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra",
+      "dhira"
     ]
   },
   "atman": {
@@ -4521,7 +5052,14 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "anatman",
       "ashtavakra",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "moksa",
+      "brahma",
+      "caitanya",
+      "cetana",
+      "cidakasha",
+      "cidakriya",
+      "cidatman"
     ]
   },
   "atmarama": {
@@ -4541,7 +5079,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmarama#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "asamsara",
+      "ashtavakra"
     ]
   },
   "atmasatya": {
@@ -4578,7 +5119,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/atmashraya#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "atmatanmatra": {
@@ -4598,7 +5141,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmatanmatra#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "atmavijnana": {
@@ -4618,7 +5162,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmavijnana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "atmavikshepa": {
@@ -4640,7 +5185,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "brahma"
     ]
   },
   "atmavinirgata": {
@@ -4660,7 +5207,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmavinirgata#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra",
+      "bhinna"
     ]
   },
   "atmavishranti": {
@@ -4681,7 +5231,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atmavishranti#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "deep-sleep"
     ]
   },
   "atyartha": {
@@ -4698,7 +5250,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/atyartha#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "artha",
+      "ashtavakra"
     ]
   },
   "audasya": {
@@ -4717,7 +5271,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/audasya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "acara",
+      "anacara",
+      "ashtavakra"
     ]
   },
   "auddhatya": {
@@ -4734,7 +5291,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/auddhatya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "dinata"
     ]
   },
   "avacchedaka": {
@@ -4750,7 +5309,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/avacchedaka#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "avadhuta": {
@@ -4807,7 +5368,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avamanata#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "akrita",
+      "ashtavakra"
     ]
   },
   "avasthita": {
@@ -4826,7 +5389,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "advaita",
       "ashtavakra-gita",
       "atman",
-      "brahman"
+      "brahman",
+      "ashtavakra",
+      "asthi",
+      "asthita",
+      "brahma"
     ]
   },
   "avastutva": {
@@ -4845,7 +5412,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avastutva#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "avidya": {
@@ -4864,7 +5432,12 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avidya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "bubhutsa",
+      "drishtisrishtivada"
     ]
   },
   "avidyamana": {
@@ -4881,7 +5454,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "archive.org: A History of Indian Philosophy (vedanta)"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/avidyamana#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "avidya"
+    ]
   },
   "avihvala": {
     "key": "avihvala",
@@ -4898,7 +5473,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "avihvalamana"
+      "avihvalamana",
+      "ashtavakra"
     ]
   },
   "avihvalamana": {
@@ -4917,7 +5493,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avihvalamana#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "avihvala"
     ]
   },
   "avikriya": {
@@ -4934,7 +5512,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avikriya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "moksa",
+      "ashtavakra"
     ]
   },
   "avinabhava": {
@@ -4952,7 +5532,10 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/avinabhava#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda",
+      "bhava"
     ]
   },
   "avinashin": {
@@ -4975,7 +5558,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "relatedTerms": [
       "advaita",
       "ashtavakra-gita",
-      "atman"
+      "atman",
+      "ashtavakra"
     ]
   },
   "avirbhava": {
@@ -4992,7 +5576,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "Indian Philosophical Quarterly: The Avirbhava and Tirobhava Theory in Vallabha Vedanta: Some Philosophical Problems"
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/avirbhava#vedanta",
-    "relatedTerms": []
+    "relatedTerms": [
+      "bhava"
+    ]
   },
   "avratin": {
     "key": "avratin",
@@ -5011,7 +5597,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avratin#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava"
     ]
   },
   "avyapti": {
@@ -5029,7 +5617,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     ],
     "sourceUrl": "https://www.wisdomlib.org/definition/avyapti#vedanta",
     "relatedTerms": [
-      "advaita"
+      "advaita",
+      "ajnana",
+      "ananda"
     ]
   },
   "avyaya": {
@@ -5046,7 +5636,8 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/avyaya#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
     ]
   },
   "ayasa": {
@@ -5067,7 +5658,9 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ayasa#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra",
+      "duhkhin"
     ]
   },
   "ayasada": {
@@ -5086,7 +5679,11 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ayasada#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "maya",
+      "asamsara",
+      "ashtavakra",
+      "ayasa"
     ]
   },
   "ayoga": {
@@ -5106,7 +5703,4595 @@ export const GENERATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     "sourceUrl": "https://www.wisdomlib.org/definition/ayoga#vedanta",
     "relatedTerms": [
       "advaita",
-      "ashtavakra-gita"
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "baddha": {
+    "key": "baddha",
+    "term": "Baddha",
+    "altSpellings": [
+      "Baddhā"
+    ],
+    "devanagari": "बद्ध",
+    "category": "Ontology",
+    "definition": "Bound.",
+    "explanation": "Baddha (बद्ध) refers to “bound” (as opposed to being “free”— mukti), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] That in which all this appears—imagined like the snake in a rope, that joy, supreme joy and awareness is what you are, so be happy. If one thinks of oneself as free, one is free, and if one thinks of oneself as bound (baddha), one is bound [ muktābhimānī mukto hi baddho baddhābhimānyapi ]. Here this saying is true, ‘Thinking makes it so’. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/baddha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "badha": {
+    "key": "badha",
+    "term": "Bādha",
+    "altSpellings": [
+      "Badha",
+      "Bādhā"
+    ],
+    "devanagari": "बाध",
+    "category": "Epistemology",
+    "definition": "Invalidity. Contradiction.",
+    "explanation": "Bādha (बाध) refers to “invalidity. Contradiction”.—It represents a keyword in Advaita-Vedānta philosophy mentioned in the glossary attached to “ A critical study of Ānandajñāna’s Tarkasaṅgraha (by Satyan Sharma)”.",
+    "sources": [
+      "Shodhganga: A critical study of Anandajnana’s Tarkasangraha"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/badha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ajnana",
+      "ananda"
+    ]
+  },
+  "bahirlakshya": {
+    "key": "bahirlakshya",
+    "term": "Bahirlakṣya",
+    "altSpellings": [
+      "Bahirlakshya"
+    ],
+    "devanagari": "बहिर्लक्ष्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Bahirlakṣya (बहिर्लक्ष्य, “external introvision”) according to the Maṇḍalabrāhmaṇa-upaniṣad.—In the bahirlakṣya (or external introvision) one sees...",
+    "explanation": "Bahirlakṣya (बहिर्लक्ष्य, “external introvision”) according to the Maṇḍalabrāhmaṇa-upaniṣad.—In the bahirlakṣya (or external introvision) one sees in order before his nose at distance of 4, 6, 8, 10, and 12 digits, the space of blue colour, then a colour resembling śyāma (indigo-black) and then shining as rakta (red) wave and then with the two pīta (yellow and orange red) colours. Then he is a Yogin.",
+    "sources": [
+      "archive.org: Mandala-brahmana Upanishad of Shukla-Yajurveda"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bahirlakshya#vedanta",
+    "relatedTerms": [
+      "brahma",
+      "brahmana"
+    ]
+  },
+  "bahya": {
+    "key": "bahya",
+    "term": "Bāhya",
+    "altSpellings": [
+      "Bahya",
+      "Bāhyā"
+    ],
+    "devanagari": "बाह्य",
+    "category": "Ontology",
+    "definition": "Anything external.",
+    "explanation": "1) Bāhya (बाह्य) refers to “anything external” (which is not to be associated with the real self), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] Meditate on yourself as motionless awareness, free from any dualism, giving up the mistaken idea that you are just a derivative consciousness, or anything external (bāhya) or internal [ ābhāso'haṃ bhramaṃ muktvā bhāvaṃ bāhyamathāntaram ]. [...] ”. 2) Bāhya (बाह्य) refers to “anything outside” (which does not affect a true Yogī).—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is nothing far away and nothing near, nothing within or without [ bāhya | abhyantara ], nothing large and nothing small. [ kva dūraṃ kva samīpaṃ vā bāhyaṃ kvābhyantaraṃ kva vā ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bahya#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "bandha",
+      "abhyantara",
+      "antara",
+      "ashtavakra",
+      "bhava",
+      "bhrama"
+    ]
+  },
+  "balabhadra": {
+    "key": "balabhadra",
+    "term": "Balabhadra",
+    "altSpellings": [
+      "Bala-bhadra"
+    ],
+    "devanagari": "बलभद्र",
+    "category": "Preceptor",
+    "definition": "Balabhadra (बलभद्र) is the author of the Advaitacintāmaṇi.—Balabhadra is also the father of Godāvaramiśra (author of the 16th-century text dealing...",
+    "explanation": "Balabhadra (बलभद्र) is the author of the Advaitacintāmaṇi.—Balabhadra is also the father of Godāvaramiśra (author of the 16th-century text dealing with Yoga).",
+    "sources": [
+      "Brill: Śaivism and the Tantric Traditions (advaita-vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/balabhadra#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "acinta",
+      "advaitacintamani",
+      "alabha"
+    ]
+  },
+  "balavat": {
+    "key": "balavat",
+    "term": "Bālavat",
+    "altSpellings": [
+      "Balavat",
+      "Balavān",
+      "Balavan"
+    ],
+    "devanagari": "बालवत्",
+    "category": "Ontology",
+    "definition": "Resembling a child.",
+    "explanation": "Bālavat (बालवत्) refers to “resembling a child” (used to describe someone who is free from the pairs of opposites), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] So long as desire, which is the state of lack of discrimination, remains, the sense of revulsion and attraction will remain, which is the root and branch of Saṃsāra. Desire springs from usage, and aversion from abstention, but the wise man is free from the pairs of opposites like a child (bālavat), and becomes established [ nirdvandvo bālavaddhīmānevameva vyavasthitaḥ ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/balavat#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra",
+      "asthi",
+      "asthita",
+      "avasthita"
+    ]
+  },
+  "balisa": {
+    "key": "balisa",
+    "term": "Bāliśa",
+    "altSpellings": [
+      "Balisa",
+      "Baliśa",
+      "Balisha"
+    ],
+    "devanagari": "बालिश",
+    "category": "Ontology",
+    "definition": "A “fool”.",
+    "explanation": "Bāliśa (बालिश) refers to a “fool”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] ‘This action was done by the body but not by me’. The pure-natured person thinking like this, is not acting even when acting. He who acts without being able to say why, but not because he is a fool (bāliśa), [ atadvādīva kurute na bhavedapi bāliśaḥ ] he is one liberated while still alive, happy and blessed. He thrives even in Saṃsāra. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/balisa#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra"
+    ]
+  },
+  "bandha": {
+    "key": "bandha",
+    "term": "Bandha",
+    "altSpellings": [],
+    "devanagari": "बन्ध",
+    "category": "Ontology",
+    "definition": "Bondage.",
+    "explanation": "Bandha (बन्ध) refers to “bondage” (caused by misinterpreting the Ātman—one’s own self), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] The cause of your bondage (bandha) is that you see the witness as something other than this [ ayameva hi te bandho draṣṭāraṃ paśyasītaram ]. [...] You are really unbound and actionless, self-illuminating and spotless already. The cause of your bondage (bandha) is that you are still resorting to stilling the mind [ ayameva hi te bandhaḥ samādhimanutiṣṭhasi ]. All of this is really filled by you and strung out in you, for what you consist of is pure awareness - so don't be small minded. [...]”. Bandha (“bondage”) is considered as a product of one’s imagination— kalpana “[...] The body, heaven and hell, bondage (bandha) and liberation, and fear too [ śarīraṃ svarganarakau bandhamokṣau bhayaṃ tathā ], All this is pure imagination. What is there left to do for me whose very nature is consciousness? [...]”. Bandha (or Bandhana) is caused due to to “the mind being tangled in one of the senses”:—“Bondage (bandha) is when the mind longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something. Liberation is when the mind does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything. Bondage (bandha) is when the mind is tangled in one of the senses [ tadā bandho yadā cittaṃ saktaṃ kāsvapi dṛṣṭiṣu ], and liberation is when the mind is not tangled in any of the senses. When there is no 'me' that is liberation, and when there is 'me' there is bondage (bandhana). Considering this earnestly, do not hold on and do not reject”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bandha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "atman",
+      "moksa",
+      "ashtavakra",
+      "bandhamoksha",
+      "bandhana",
+      "bhaya"
+    ]
+  },
+  "bandhamoksha": {
+    "key": "bandhamoksha",
+    "term": "Bandhamokṣa",
+    "altSpellings": [
+      "Bandhamoksha",
+      "Bandha-moksha"
+    ],
+    "devanagari": "बन्धमोक्ष",
+    "category": "Ontology",
+    "definition": "Bondage and liberation.",
+    "explanation": "Bandhamokṣa (बन्धमोक्ष) refers to “bondage and liberation” (which one ought to approach with indifference), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Realising my supreme self-nature in the Person of the Witness, the Lord, and the state of desirelessness in bondage or liberation (bandhamokṣa), I feel no inclination for liberation [ nairāśye bandhamokṣe ca na cintā muktaye mama ]. The various states of one who is empty of uncertainty within, and who outwardly wanders about as he pleases like a madman, can only be known by someone in the same condition”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bandhamoksha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "cinta"
+    ]
+  },
+  "bandhamukta": {
+    "key": "bandhamukta",
+    "term": "Bandhamukta",
+    "altSpellings": [
+      "Bandha-mukta"
+    ],
+    "devanagari": "बन्धमुक्त",
+    "category": "Ontology",
+    "definition": "One who is free from bonds.",
+    "explanation": "Bandhamukta (बन्धमुक्त) refers to “one who is free from bonds”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are neither earth, water, fire, air or even ether. For liberation know yourself as consisting of consciousness, the witness of these. If only you will remain resting in consciousness, seeing yourself as distinct from the body, then even now you will become happy, peaceful and free from bonds (bandhamukta) [ adhunaiva sukhī śānto bandhamukto bhaviṣyasi ]. You do not belong to the Brahmin or any other caste, you are not at any stage, nor are you anything that the eye can see. You are unattached and formless, the witness of everything—so be happy. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bandhamukta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bandhana": {
+    "key": "bandhana",
+    "term": "Bandhana",
+    "altSpellings": [],
+    "devanagari": "बन्धन",
+    "category": "Ontology",
+    "definition": "Bondage.",
+    "explanation": "Bandhana (बन्धन) (or Bandha) refers to “bondage” (i.e., when the mind is tangled in one of the senses), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Bondage (bandha) is when the mind longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something. Liberation is when the mind does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything. Bondage (bandha) is when the mind is tangled in one of the senses, and liberation is when the mind is not tangled in any of the senses. When there is no 'me' that is liberation, and when there is 'me' there is bondage (bandhana) [ yadā nāhaṃ tadā mokṣo yadāhaṃ bandhanaṃ tadā ]. Considering this earnestly, do not hold on and do not reject”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bandhana#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhagavad": {
+    "key": "bhagavad",
+    "term": "Bhagavad",
+    "altSpellings": [],
+    "devanagari": "भगवद्",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhagavad (भगवद्) or Bhagavadgītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhagavad-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhagavad#vedanta",
+    "relatedTerms": [
+      "bhagavad-gita"
+    ]
+  },
+  "bhagavad-gita": {
+    "key": "bhagavad-gita",
+    "term": "Bhagavadgītā",
+    "altSpellings": [
+      "Bhagavad Gītā",
+      "Bhagavad Gita",
+      "Bhagavad-gita",
+      "Bhagavadgita",
+      "Bhagavat-gita"
+    ],
+    "devanagari": "भगवद्गीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhagavadgītā (भगवद्गीता) or simply Bhagavad refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhagavadgītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhagavad-gita#vedanta",
+    "relatedTerms": [
+      "bhagavad"
+    ]
+  },
+  "bhaikshya": {
+    "key": "bhaikshya",
+    "term": "Bhaikṣya",
+    "altSpellings": [
+      "Bhaikshya"
+    ],
+    "devanagari": "भैक्ष्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Beggary.",
+    "explanation": "Bhaikṣya (भैक्ष्य) refers to “beggary” (which is of no concern to a Yogī), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For the Yogī who has found peace, there is no distraction or one-pointedness, no higher knowledge or ignorance, no pleasure and no pain. The dominion of heaven or beggary (bhaikṣya-vṛtti), gain or loss, life among men or in the forest [ svārājye bhaikṣyavṛttau ca lābhālābhe jane vane ], these make no difference to a Yogī whose nature it is to be free from distinctions. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhaikshya#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bhakti-yoga": {
+    "key": "bhakti-yoga",
+    "term": "Bhakti Yoga",
+    "altSpellings": [
+      "Bhaktiyoga",
+      "Bhaktī Yoga",
+      "Bhakti-Yoga"
+    ],
+    "devanagari": "भक्तियोग",
+    "category": "Sādhanā & Ethics",
+    "definition": "Union through devotion.",
+    "explanation": "Bhaktiyoga (भक्तियोग) refers to “union through devotion”, devotional disciplines, worship, prayer, chanting and singing, awakening love in the heart and opening oneself to God’s grace.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhakti-yoga#vedanta",
+    "relatedTerms": []
+  },
+  "bhamati": {
+    "key": "bhamati",
+    "term": "Bhāmatī",
+    "altSpellings": [
+      "Bhamati",
+      "Bhāmatī-Prasthāna"
+    ],
+    "devanagari": "भामती",
+    "category": "Scripture",
+    "definition": "Classic Advaita sub-commentary on Śaṅkara’s Brahmasūtrabhāṣya by Vācaspati Miśra.",
+    "explanation": "[Google Books: Bhāmatī and Vivaraṇa Schools of Advaita Vedānta] The Bhāmatī as it is well known, is the name of the Commentary written by Vācaspati Miśra on the Brahmasūtra-Śāṅkara-bhāṣya while the Pañcapādikā-Vivaraṇa also known as the Vivaraṇa is the Commentary written by Prakāśātman on the Pañcapādikā which itself is another Commentary on the Brahmasūtra-Śāṅkara-bhāṣya written by Padmapāda, a close disciple of Śaṅkara. The Bhāmatī and the Vivaraṇa assumed so much importance in the realm of Advaita Vedānta that the very trend of Advaita philosophy was given a new direction with their advent. So influential were they that each one came to be known eventually as an independent school of thought. Hence the appellations Bhāmatī-Prasthāna and Vivaraṇa-Prasthāna by which they are respectively known today in philosophical circles. • [Hindupedia: Later Advaitins] Bhāmatī of Vācaspati Miśra is an exposition of Adi Shankaracharya’s Brahmasūtra Bhāṣya. Tradition holds that he was so engrossed in his scholarly endeavours that he paid no attention to his household responsibilities. Throughout this period his wife, Bhāmatī, served him dutifully without making any demands on his time. In recognition of her silent contribution, he named his magnum opus after her. The Bhāmatī has been an influential text with many sub-commentaries having appeared over the centuries. Together with its sub-commentaries, the Bhāmatī forms a distinct intellectual current within Advaita-Vedanta, known as the Bhāmatī school. His well known works are: Bhāmatī A commentary on Adi Shankaracharya's Brahmasūtra Bhāṣya (Advaita-Vedanta) Tattvakaumudi A commentary on the Sāṃkhya-kārikā-s of Īśvara Kṛṣṇa Tattvavaiśāradi A commentary of the Yogasūtra-s (of Patañjali) and the Yogasūtra Bhāṣya of Vyāsa. Nyāyasūcīnibandha A treatise on Nyāya. Nyāyavārttika -tātparya-tīkā: An explanatory treatise on the Nyāyavārttika of Uddyotakara. Nyāyakaṇikā A commentary on Maṇḍana Miśra's Vidhiviveka (Mīmāṃsā) Tattvabindu A treatise on grammar and language.",
+    "sources": [
+      "Google Books: Bhāmatī and Vivaraṇa Schools of Advaita Vedānta",
+      "Hindupedia: Later Advaitins"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhamati#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "brahmasutrabhashya",
+      "atman",
+      "bandha",
+      "advaita-vedanta",
+      "bhasya",
+      "brahma"
+    ]
+  },
+  "bharatikrishnatirtha": {
+    "key": "bharatikrishnatirtha",
+    "term": "Bhāratīkṛṣṇatīrtha",
+    "altSpellings": [
+      "Bharatikrishnatirtha",
+      "Bharati-krishna-tirtha"
+    ],
+    "devanagari": "भारतीकृष्णतीर्थ",
+    "category": "Preceptor",
+    "definition": "14th-century Śṛṅgerī Pīṭha head and co-author with Vidyāraṇya of Advaita works.",
+    "explanation": "Younger brother of the famous Vidyāraṇya, he was the head of the Śṛṅgerī Pīṭha for the greater part of the 14th century CE. He was the co-author (with Vidyāraṇya) of several texts on Vedānta. The Vidyāśaṃkara temple was consecrated during his reign, on the occasion of which 120 Brāhmaṇa-s were given lands to settle down in the vicinity of the maṭha. This was the beginning of the present town of Śṛṅgerī.",
+    "sources": [
+      "Hindupedia: Later Advaitins"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bharatikrishnatirtha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "aranya",
+      "brahma",
+      "brahmana"
+    ]
+  },
+  "bhartriprapanca": {
+    "key": "bhartriprapanca",
+    "term": "Bhartṛprapañca",
+    "altSpellings": [
+      "Bhartriprapanca"
+    ],
+    "devanagari": "भर्तृप्रपञ्च",
+    "category": "Preceptor",
+    "definition": "Early pre-Śaṅkara Vedānta philosopher who taught Bhedābhedavāda.",
+    "explanation": "Bhartṛprapañca (भर्तृप्रपञ्च) was a propagator of one of the “lesser-known schools of Vedānta”.—The Vedānta system is the most well-known out of the six systems of philosophy. Śaṅkara (A. D. 788-820), Rāmānuja (A. D. 1017-1137) and Madhva (A. D. 1197-1276) were the pioneers in the three schools of Vedānta, viz., advaita viśiṣtādvaita and dvaita However, there are other though less-known schools of Vedānta, the propagators of some of which preceded even Śaṅkara. Bhartṛprapañca was one such. Practically nothing is known of him except that he taught ‘ bhedābheda-vāda’ the doctrine of ‘identity in difference’.",
+    "sources": [
+      "Hindupedia: The Hindu Encyclopedia (vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhartriprapanca#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "brahmasutrabhashya",
+      "bhedabheda",
+      "bheda",
+      "bhedabhedavada",
+      "dvaita"
+    ]
+  },
+  "bhasya": {
+    "key": "bhasya",
+    "term": "Bhāṣya",
+    "altSpellings": [
+      "Bhashya",
+      "Bhāṣyas",
+      "Bhashyas"
+    ],
+    "devanagari": "भाष्य",
+    "category": "Hermeneutics",
+    "definition": "Talking over, discussion.",
+    "explanation": "Bhāṣya (भाष्य) refers to “talking over, discussion”.—Commentary on a text or scripture.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhashya#vedanta",
+    "relatedTerms": [
+      "chandogyopanishad"
+    ]
+  },
+  "bhava": {
+    "key": "bhava",
+    "term": "Bhāva",
+    "altSpellings": [
+      "Bhava"
+    ],
+    "devanagari": "भाव",
+    "category": "Ontology",
+    "definition": "Objects.",
+    "explanation": "Bhāva (भाव) refers to “objects” (which not to be associated with one’s own self—Ātman), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] It is in the infinite ocean of myself that the imagination called the world takes place. I am supremely peaceful and formless, and as such I remain. My true nature is not contained in objects (bhāva), nor does any object exist in it (bhāva), for it is infinite and spotless [ nātmā bhāveṣu no bhāvastatrānante nirañjane ]. So it is unattached, desireless and at peace, and as such I remain. Truly I am but pure consciousness, and the world is like a conjuror's show, so how could I imagine there is anything there to take up or reject?”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhava#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra",
+      "cinmurta"
+    ]
+  },
+  "bhavabhava": {
+    "key": "bhavabhava",
+    "term": "Bhāvābhāva",
+    "altSpellings": [
+      "Bhavabhava",
+      "Bhava-abhava",
+      "Bhavābhava"
+    ],
+    "devanagari": "भावाभाव",
+    "category": "Ontology",
+    "definition": "Being and non-being.",
+    "explanation": "Bhāvābhāva (भावाभाव) refers to “being and non-being”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Unmoved and undistressed, realising that being, non-being (bhāvābhāva) and transformation are of the very nature of things [ bhāvābhāvavikāraśca svabhāvāditi niścayī ], one easily finds peace. At peace, having shed all desires within, and realising that nothing exists here but the Lord, the Creator of all things, one is no longer attached to anything. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavabhava#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava"
+    ]
+  },
+  "bhavabhavana": {
+    "key": "bhavabhavana",
+    "term": "Bhāvabhāvana",
+    "altSpellings": [
+      "Bhavabhavana",
+      "Bhava-bhavana",
+      "Bhavabhāvana",
+      "Bhāvabhāvanā"
+    ],
+    "devanagari": "भावभावन",
+    "category": "Ontology",
+    "definition": "Thinking about things.",
+    "explanation": "Bhāvabhāvana (भावभावन) refers to “thinking about things”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “He who by nature is empty minded (śūnya-citta), and who thinks of things only unintentionally [ prakṛtyā śūnyacitto yaḥ pramādādbhāvabhāvanaḥ ], is freed from deliberate remembering like one awakened from a dream. When my desire has been eliminated, I have no wealth, friends, robber senses, scriptures or knowledge? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavabhavana#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavana",
+      "citta"
+    ]
+  },
+  "bhavabhavavibhavin": {
+    "key": "bhavabhavavibhavin",
+    "term": "Bhāvābhāvavibhāvin",
+    "altSpellings": [
+      "Bhavabhavavibhavin",
+      "Bhāvābhāvavibhāvī",
+      "Bhavabhava-vibhavin",
+      "Bhavabhava-vibhavi",
+      "Bhavabhavavibhavi"
+    ],
+    "devanagari": "भावाभावविभाविन्",
+    "category": "Ontology",
+    "definition": "Those who know how to distinguish being from non being.",
+    "explanation": "Bhāvābhāvavibhāvin (भावाभावविभाविन्) refers to “those who know how to distinguish being from non being”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being (bhāvābhāvavibhāvin). [ nāstyabhāvaḥ svabhāvānāṃ bhāvābhāvavibhāvinām ] The realm of one's own self is not far away, and nor can it be achieved by the addition of limitations to its nature. It is unimaginable, effortless, unchanging and spotless. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavabhavavibhavin#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "abhava",
+      "ashtavakra",
+      "bhava",
+      "bhavabhava"
+    ]
+  },
+  "bhavabhavavihina": {
+    "key": "bhavabhavavihina",
+    "term": "Bhāvābhāvavihīna",
+    "altSpellings": [
+      "Bhavabhavavihina",
+      "Bhavabhava-vihina"
+    ],
+    "devanagari": "भावाभावविहीन",
+    "category": "Ontology",
+    "definition": "One who is free from being and non-being.",
+    "explanation": "Bhāvābhāvavihīna (भावाभावविहीन) refers to “one who is free from being and non-being”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The wise man, unlike the worldly man, does not see inner stillness, distraction or fault in himself, even when living like a worldly man. Nothing is done by him who is free from being and non-being (bhāvābhāvavihīna), who is contented, desireless and wise [ bhāvābhāvavihīno yastṛpto nirvāsano budhaḥ ], even if in the world's eyes he does act. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavabhavavihina#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavabhava",
+      "bhavavihina"
+    ]
+  },
+  "bhavadurlabha": {
+    "key": "bhavadurlabha",
+    "term": "Bhavadurlabha",
+    "altSpellings": [
+      "Bhava-durlabha"
+    ],
+    "devanagari": "भवदुर्लभ",
+    "category": "Ontology",
+    "definition": "A “hard-to-find person”.",
+    "explanation": "Bhavadurlabha (भवदुर्लभ) refers to a “hard-to-find person”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] None of these senses please a man who has found satisfaction within, just as Nimba leaves do not please the elephant that has a taste for Sallaki leaves. Not attached to the things he has enjoyed, and not hankering after the things he has not enjoyed, such a man is hard to find (bhavadurlabha). [ abhukteṣu nirākāṅkṣī tādṛśo bhavadurlabhaḥ ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavadurlabha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "akankshin",
+      "ashtavakra",
+      "bhava"
+    ]
+  },
+  "bhavaka": {
+    "key": "bhavaka",
+    "term": "Bhāvaka",
+    "altSpellings": [
+      "Bhavaka",
+      "Bhāvakā"
+    ],
+    "devanagari": "भावक",
+    "category": "Ontology",
+    "definition": "Thinking about (existence).",
+    "explanation": "Bhāvaka (भावक) refers to “thinking about (existence)”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Some think (bhāvaka) that something exists, and others that nothing does. [ bhāvasya bhāvakaḥ kaścinna kiñcidbhāvako'paraḥ ] Rare is the man who does not think either, and is thereby free from distraction. Those of weak intelligence think of themselves as pure nonduality, but because of their delusion do not know this, and remain unfulfilled all their lives. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavaka#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava"
+    ]
+  },
+  "bhavambhodhi": {
+    "key": "bhavambhodhi",
+    "term": "Bhavāmbhodhi",
+    "altSpellings": [
+      "Bhavambhodhi"
+    ],
+    "devanagari": "भवाम्भोधि",
+    "category": "Ontology",
+    "definition": "The “ocean of being”.",
+    "explanation": "Bhavāmbhodhi (भवाम्भोधि) refers to the “ocean of being”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Knowing that all this is an illusion, one becomes free from desire, pure receptivity and at peace, as if nothing existed. Only one thing has existed, exists and will exist in the ocean of being (bhavāmbhodhi). [ eka eva bhavāmbhodhāvāsīdasti bhaviṣyati ] You have no bondage or liberation. Live happily and fulfilled. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavambhodhi#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "bhavishyat"
+    ]
+  },
+  "bhavana": {
+    "key": "bhavana",
+    "term": "Bhāvana",
+    "altSpellings": [
+      "Bhavana",
+      "Bhāvanā",
+      "Bha-vana"
+    ],
+    "devanagari": "भावन",
+    "category": "Sādhanā & Ethics",
+    "definition": "Becoming something.",
+    "explanation": "1) Bhāvana (भावन) refers to the “(practice of holding) thoughts” (regarding the unthinkable), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Trying to think the unthinkable, is doing something unnatural to thought. Abandoning such a practice (bhāvana) therefore, I am now established [ tyaktvā tadbhāvanaṃ tasmādevamevāhamāsthitaḥ ]. He who has achieved this has achieved the goal of life. He who is of such a nature has done what has to be done”. 2) Bhāvanā (भावना) refers to “becoming something” (i.e., ideation/thinking).—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The mind of the fool is always caught in an opinion about becoming (bhāvanā) or avoiding something [ bhāvanā'bhāvanāsaktā dṛṣṭirmūḍhasya sarvadā ], but the wise man's nature is to have no opinions about becoming and avoiding. For the seer who behaves like a child, without desire in all actions, there is no attachment for such a pure one even in the work he does. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavana#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "asthita",
+      "bhava"
+    ]
+  },
+  "bhavanamatra": {
+    "key": "bhavanamatra",
+    "term": "Bhāvanāmātra",
+    "altSpellings": [
+      "Bhavanamatra",
+      "Bhavana-matra"
+    ],
+    "devanagari": "भावनामात्र",
+    "category": "Ontology",
+    "definition": "Essentially being (merely the) imagination.",
+    "explanation": "Bhāvanāmātra (भावनामात्र) refers to “essentially being (merely the) imagination”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] How can there be happiness, for one who is burnt inside by the blistering sun of the pain of things that need doing, without the rain of the nectar of peace? This existence is just imagination (bhāvanāmātra). It is nothing in reality, [ bhavo'yaṃ bhāvanāmātro na kiñcitparamārthataḥ ] but there is no non-being for natures that know how to distinguish being from non being. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavanamatra#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavana"
+    ]
+  },
+  "bhavanasakta": {
+    "key": "bhavanasakta",
+    "term": "Bhāvanāsakta",
+    "altSpellings": [
+      "Bhavanasakta",
+      "Bhavana-asakta"
+    ],
+    "devanagari": "भावनासक्त",
+    "category": "Ontology",
+    "definition": "Opinions about becoming something.",
+    "explanation": "Bhāvanāsakta (भावनासक्त) refers to “opinions about becoming something” (i.e., being attached to ideation/thinking), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The mind of the fool is always caught in an opinion about becoming (bhāvanāsakta) or avoiding something [ bhāvanā'bhāvanāsaktā dṛṣṭirmūḍhasya sarvadā ], but the wise man's nature is to have no opinions about becoming and avoiding. For the seer who behaves like a child, without desire in all actions, there is no attachment for such a pure one even in the work he does. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavanasakta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavana"
+    ]
+  },
+  "bhavasambhava": {
+    "key": "bhavasambhava",
+    "term": "Bhavasaṃbhava",
+    "altSpellings": [
+      "Bhavasambhava",
+      "Bhava-sambhava"
+    ],
+    "devanagari": "भवसंभव",
+    "category": "Ontology",
+    "definition": "Unreality.",
+    "explanation": "Bhavasaṃbhava (भवसंभव) refers to “unreality”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] You are unconditioned and changeless, formless and immovable, unfathomable awareness and unperturbable, so hold to nothing but consciousness. Recognise that the apparent is unreal, while the unmanifest is abiding. Through this initiation into truth you will escape falling into unreality (bhavasaṃbhava) again. [...] ”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavasambhava#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "bandha",
+      "asambhava",
+      "ashtavakra",
+      "bhava"
+    ]
+  },
+  "bhavasamsakti": {
+    "key": "bhavasamsakti",
+    "term": "Bhavāsaṃsakti",
+    "altSpellings": [
+      "Bhavasamsakti",
+      "Bhava-asamsakti"
+    ],
+    "devanagari": "भवासंसक्ति",
+    "category": "Sādhanā & Ethics",
+    "definition": "Non-attachment to the world.",
+    "explanation": "Bhavāsaṃsakti (भवासंसक्ति) refers to “non-attachment to the world” (i.e., “not being attached to changing things”), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Wherever a desire occurs, see saṃsāra in it. Establishing yourself in firm dispassion, be free of passion and happy. The essential nature of bondage is nothing other than desire, and its elimination is known as liberation. It is simply by not being attached to changing things (bhavāsaṃsakti) that the everlasting joy of attainment is reached [ bhavāsaṃsaktimātreṇa prāptituṣṭirmuhurmuhuḥ ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavasamsakti#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhavavihina": {
+    "key": "bhavavihina",
+    "term": "Bhāvavihīna",
+    "altSpellings": [
+      "Bhavavihina",
+      "Bhava-vihina"
+    ],
+    "devanagari": "भावविहीन",
+    "category": "Ontology",
+    "definition": "One who is free from being.",
+    "explanation": "Bhāvavihīna (भावविहीन) refers to “one who is free from being”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The wise man, unlike the worldly man, does not see inner stillness, distraction or fault in himself, even when living like a worldly man. Nothing is done by him who is free from being [e.g., bhāvavihīna ] and non-being, who is contented, desireless and wise [ bhāvābhāvavihīno yastṛpto nirvāsano budhaḥ ], even if in the world's eyes he does act. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavavihina#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhava",
+      "bhavabhava"
+    ]
+  },
+  "bhavishyat": {
+    "key": "bhavishyat",
+    "term": "Bhaviṣyad",
+    "altSpellings": [
+      "Bhavishyat",
+      "Bhavishyad",
+      "Bhaviṣyat"
+    ],
+    "devanagari": "भविष्यत्",
+    "category": "Ontology",
+    "definition": "The “future” (which does not affect a true Yogī).",
+    "explanation": "Bhaviṣyat (भविष्यत्) refers to the “future” (which does not affect a true Yogī), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is no past (bhūta), future (bhaviṣyat) or present (vartamāna). [ kva bhūtaṃ kva bhaviṣyadvā vartamānamapi kva vā ] There is no space or even eternity. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhavishyat#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhuta"
+    ]
+  },
+  "bhaya": {
+    "key": "bhaya",
+    "term": "Bhayā",
+    "altSpellings": [
+      "Bhaya"
+    ],
+    "devanagari": "भय",
+    "category": "Ontology",
+    "definition": "Fear.",
+    "explanation": "1) Bhaya (भय) refers to “fear” (considered as a product of one’s imagination— kalpana), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] I have recognized that all this and my body are nothing, While my true self is nothing but pure consciousness, so what can the imagination work on now? The body, heaven and hell, bondage and liberation, and fear (bhaya) too [ śarīraṃ svarganarakau bandhamokṣau bhayaṃ tathā ], All this is pure imagination. What is there left to do for me whose very nature is consciousness? [...]”. 2) Bhaya (भय) refers to “fear” (which does not affect a true Yogī).—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is no dreaming or deep sleep, no waking nor fourth state beyond them, and certainly no fear (bhaya). [ kva turīyaṃ bhayaṃ vā'pi svamahimni sthitasya me ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhaya#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "bandhamoksha",
+      "deep-sleep"
+    ]
+  },
+  "bheda": {
+    "key": "bheda",
+    "term": "Bheḍā",
+    "altSpellings": [
+      "Bheda",
+      "Bheḍa"
+    ],
+    "devanagari": "भेद",
+    "category": "Hermeneutics",
+    "definition": "Bheda (भेद) is of three types:— svagata-bheda or internal difference; sajātīya-bheda or difference which exists between two objects belonging to th...",
+    "explanation": "Bheda (भेद) is of three types:— svagata-bheda or internal difference; sajātīya-bheda or difference which exists between two objects belonging to the same class; vijātīya-bheda or difference which exists between two objects belonging to different classes.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bheda#vedanta",
+    "relatedTerms": [
+      "dvaita"
+    ]
+  },
+  "bhedabheda": {
+    "key": "bhedabheda",
+    "term": "Bhedābheda",
+    "altSpellings": [
+      "Bhedabheda",
+      "Bheda-abheda"
+    ],
+    "devanagari": "भेदाभेद",
+    "category": "School",
+    "definition": "Doctrine of simultaneous identity and difference taught by Bhartṛprapañca.",
+    "explanation": "Bhedābheda (भेदाभेद) or Bhedābhedavāda refers the “doctrine of identity in difference” which was taught by Bhartṛprapañca a propounder of one of the lesser-known schools of Vedānta.—This bhedābhedavāda doctrine is a kind of monism in which both bheda or difference and abheda or identity are accepted between Brahman on the one hand and the jīvas and the world on the other. The waves and the foam or the bubbles that arise in the ocean are all identical as water, but different as waves or bubbles. Similarly, the jīvas or the individual souls and the world, which evolve out of Brahman are both different and non-different from it. Bhartṛprapañca accepts pramāṇa-samuccaya a combination of all the three well-known means of knowledge pratyakṣa or direct perception, anumāna or inference and āgama or the Vedas. As a consequence, he accepts the reality of the world experienced through the sense organs and hence the need for karma or action including ritualistic actions. [...]",
+    "sources": [
+      "Hindupedia: The Hindu Encyclopedia (vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhedabheda#vedanta",
+    "relatedTerms": [
+      "brahman",
+      "bheda",
+      "jiva",
+      "bhartriprapanca",
+      "bhedabhedavada",
+      "brahma"
+    ]
+  },
+  "bhedabhedavada": {
+    "key": "bhedabhedavada",
+    "term": "Bhedābhedavāda",
+    "altSpellings": [
+      "Bhedabhedavada"
+    ],
+    "devanagari": "भेदाभेदवाद",
+    "category": "School",
+    "definition": "Philosophical doctrine of identity in difference (Bhedābheda).",
+    "explanation": "Bhedābhedavāda (भेदाभेदवाद) refers the “doctrine of identity in difference” which was taught by Bhartṛprapañca a propounder of one of the lesser-known schools of Vedānta.—This bhedābhedavāda doctrine is a kind of monism in which both bheda or difference and abheda or identity are accepted between Brahman on the one hand and the jīvas and the world on the other. The waves and the foam or the bubbles that arise in the ocean are all identical as water, but different as waves or bubbles. Similarly, the jīvas or the individual souls and the world, which evolve out of Brahman are both different and non-different from it. Bhartṛprapañca accepts pramāṇa-samuccaya a combination of all the three well-known means of knowledge pratyakṣa or direct perception, anumāna or inference and āgama or the Vedas. As a consequence, he accepts the reality of the world experienced through the sense organs and hence the need for karma or action including ritualistic actions.—This leads us to his next proposition of jñāna-karma-samuccaya a combination of knowledge and action, as a means to mokṣa or liberation. Karma or desire-less action leads to apavarga or freedom from samsāra (transmigration) and jñāna leads to the destruction of avidyā or ignorance, ultimately resulting in identity with Brahman, the ultimate Truth.",
+    "sources": [
+      "Hindupedia: The Hindu Encyclopedia (vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhedabhedavada#vedanta",
+    "relatedTerms": [
+      "brahman",
+      "moksa",
+      "bhedabheda",
+      "bheda",
+      "jiva",
+      "avidya",
+      "bhartriprapanca",
+      "brahma"
+    ]
+  },
+  "bheshaja": {
+    "key": "bheshaja",
+    "term": "Bheṣaja",
+    "altSpellings": [
+      "Bheshaja",
+      "Bheṣāja"
+    ],
+    "devanagari": "भेषज",
+    "category": "Ontology",
+    "definition": "The “remedy” (for the root of suffering).",
+    "explanation": "Bheṣaja (भेषज) refers to the “remedy” (for the root of suffering), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] Knowledge, what is to be known, and the knower—these three do not exist in reality I am the spotless reality in which they appear because of ignorance. Truly dualism is the root of suffering. There is no other remedy for it (bheṣaja) [ dvaitamūlamaho duḥkhaṃ nānyattasyā'sti bheṣajam ] than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bheshaja#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bhikshacarya": {
+    "key": "bhikshacarya",
+    "term": "Bhikṣācarya",
+    "altSpellings": [
+      "Bhikshacarya",
+      "Bhiksha-carya",
+      "Bhikṣācaryā"
+    ],
+    "devanagari": "भिक्षाचार्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Begging.",
+    "explanation": "Bhikṣācārya (भिक्षाचार्य) refers to “begging” and represents a term used for renunciation.—Śaṅkara often uses terms for renunciation drawn from the Bṛhadāraṇyaka-upaniṣad: vyutthāna (“transcendence”—literally “intensely rising up or away from”), bhikṣācārya (“begging”) and parivrājin (“one who goes forth”—appearing mostly in its derivative form parivrājaka which by the medieval period designated the most radical type of renunciation). But he also interjects the synonyms saṃnyāsa (“set down completely”) and tyāga (“letting go” or “abandoning”) or parityāga (“complete letting go” or complete abandoning) both widely used in epic sources such as the Bhagavadgītā and in more specialized medieval Vedānta sources focusing exclusively on renunciation.",
+    "sources": [
+      "Google Books: Sankara’s Vedanta through His Upanisad Commentaries"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhikshacarya#vedanta",
+    "relatedTerms": [
+      "brahmasutrabhashya",
+      "aranya",
+      "bhagavad",
+      "bhagavad-gita"
+    ]
+  },
+  "bhikshu": {
+    "key": "bhikshu",
+    "term": "Bhikṣu",
+    "altSpellings": [
+      "Bhikshu"
+    ],
+    "devanagari": "भिक्षु",
+    "category": "Sādhanā & Ethics",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "[Shodhganga: Siva Gita A Critical Study] Bhikṣu (भिक्षु) or Bhikṣugītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhikṣu-gītā] originate from the Mahābhārata or the various Purāṇas. • [Wikisource: Ashtavakra Gita] Bhikṣu (भिक्षु) refers to a “beggar”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Beggar (bhikṣu) or king, he excels who is without desire [ bhikṣurvā bhūpatirvāpi yo niṣkāmaḥ sa śobhate ], and whose opinion of things is rid of “good” and “bad”There is neither dissolute behaviour nor virtue, nor even discrimination of the truth for the sage who has reached the goal and is the very embodiment of guileless sincerity. [...]”.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study",
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhikshu#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhikshugita",
+      "bhupati"
+    ]
+  },
+  "bhikshugita": {
+    "key": "bhikshugita",
+    "term": "Bhikṣugītā",
+    "altSpellings": [
+      "Bhikshugita",
+      "Bhikshu-gita"
+    ],
+    "devanagari": "भिक्षुगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhikṣugītā (भिक्षुगीता) or simply Bhikṣu refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhikṣugītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhikshugita#vedanta",
+    "relatedTerms": [
+      "bhikshu"
+    ]
+  },
+  "bhinna": {
+    "key": "bhinna",
+    "term": "Bhinna",
+    "altSpellings": [],
+    "devanagari": "भिन्न",
+    "category": "Hermeneutics",
+    "definition": "(that which is) (or not) different.",
+    "explanation": "Bhinna (भिन्न) refers to “(that which is) (or not) different”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. Just as waves, foam and bubbles are not different (bhinna) from water, so all this which has emanated from oneself, is no other than (bhinna) oneself [ ātmano na tathā bhinnaṃ viśvamātmavinirgatam ]. In the same way that cloth is found to be just thread when analysed, so when all this is analysed it is found to be no other than oneself. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhinna#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra",
+      "atmavinirgata"
+    ]
+  },
+  "bhodhya": {
+    "key": "bhodhya",
+    "term": "Bhodhya",
+    "altSpellings": [],
+    "devanagari": "भोध्य",
+    "category": "Ontology",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhodhya (भोध्य) or Bhodhyagītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhodhya-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhodhya#vedanta",
+    "relatedTerms": [
+      "bhodhyagita"
+    ]
+  },
+  "bhodhyagita": {
+    "key": "bhodhyagita",
+    "term": "Bhodhyagītā",
+    "altSpellings": [
+      "Bhodhyagita",
+      "Bhodhya-gita"
+    ],
+    "devanagari": "भोध्यगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhodhyagītā (भोध्यगीता) or simply Bhodhya refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhodhyagītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhodhyagita#vedanta",
+    "relatedTerms": [
+      "bhodhya"
+    ]
+  },
+  "bhoga": {
+    "key": "bhoga",
+    "term": "Bhoga",
+    "altSpellings": [],
+    "devanagari": "भोग",
+    "category": "Ontology",
+    "definition": "Indulging oneself in wealth.",
+    "explanation": "Bhoga (भोग) refers to “indulging oneself in wealth” (which is to be avoided by those desiring to realize one’s true Self), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] My son, you may recite or listen to countless scriptures, but you will not be established within until you can forget everything. You may, as a learned man, indulge in wealth (bhoga), activity and meditation [ bhogaṃ karma samādhiṃ vā kuru vijña tathāpi te ], but your mind will still long for that which is the cessation of desire, and beyond all goals. It is because of effort that everyone is in pain, but no-one realises it. By just this simple instruction, the lucky one attains tranquility. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhoga#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bhogalila": {
+    "key": "bhogalila",
+    "term": "Bhogalīlā",
+    "altSpellings": [
+      "Bhogalila",
+      "Bhoga-lila"
+    ],
+    "devanagari": "भोगलीला",
+    "category": "Ontology",
+    "definition": "(the game of) worldly enjoyment.",
+    "explanation": "Bhogalīlā (भोगलीला) refers to “(the game of) worldly enjoyment”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Certainly the wise person of self-knowledge, playing the game of worldly enjoyment (bhogalīlā) [ hantātmajñasya dhīrasya khelato bhogalīlayā ], bears no resemblance whatever to the world's bewildered beasts of burden. Truly the yogi feels no excitement even at being established in that state which all the Devas from Indra down yearn for disconsolately. He who has known That is untouched within by good deeds or bad, just as the sky is not touched by smoke, however much it may appear to be. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhogalila#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "atmajna",
+      "bhoga"
+    ]
+  },
+  "bhogamoksha": {
+    "key": "bhogamoksha",
+    "term": "Bhogamokṣa",
+    "altSpellings": [
+      "Bhogamoksha",
+      "Bhoga-moksha"
+    ],
+    "devanagari": "भोगमोक्ष",
+    "category": "Ontology",
+    "definition": "Pleasure and liberation.",
+    "explanation": "Bhogamokṣa (भोगमोक्ष) refers to “pleasure and liberation”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Those who desire pleasure and those who desire liberation are both found in Saṃsāra, but the great-souled man who desires neither pleasure nor liberation (bhogamokṣa) is rare indeed. [ bhogamokṣanirākāṅkṣī viralo hi mahāśayaḥ ] It is only the noble minded who is free from attraction or repulsion to religion, wealth, sensuality, and life and death too. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhogamoksha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "akankshin",
+      "ashtavakra",
+      "bhoga",
+      "bhogamokshanirakankshi"
+    ]
+  },
+  "bhogamokshanirakankshi": {
+    "key": "bhogamokshanirakankshi",
+    "term": "Bhogamokṣanirākāṅkṣī",
+    "altSpellings": [
+      "Bhogamokshanirakankshi",
+      "Bhogamoksha-nirakankshi",
+      "Bhogamoksha-nirakankshin"
+    ],
+    "devanagari": "भोगमोक्षनिराकाङ्क्षी",
+    "category": "Ontology",
+    "definition": "Those (great-souled men) who desires neither pleasure nor liberation.",
+    "explanation": "Bhogamokṣanirākāṅkṣī (भोगमोक्षनिराकाङ्क्षी) refers to “those (great-souled men) who desires neither pleasure nor liberation”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Those who desire pleasure and those who desire liberation are both found in Saṃsāra, but the great-souled man who desires neither pleasure nor liberation (bhogamokṣanirākāṅkṣī) is rare indeed. [ bhogamokṣanirākāṅkṣī viralo hi mahāśayaḥ ] [...] In brief, the great-souled man who has come to know the Truth is without desire for either pleasure or liberation (bhogamokṣanirākāṅkṣī), and is always and everywhere free from attachment. [ bhogamokṣanirākāṅkṣī sadā sarvatra nīrasaḥ ]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhogamokshanirakankshi#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "akankshin",
+      "ashtavakra",
+      "bhoga",
+      "bhogamoksha"
+    ]
+  },
+  "bhojyamana": {
+    "key": "bhojyamana",
+    "term": "Bhojyamāna",
+    "altSpellings": [
+      "Bhojyamana",
+      "Bhojya-mana"
+    ],
+    "devanagari": "भोज्यमान",
+    "category": "Ontology",
+    "definition": "One who is feted.",
+    "explanation": "Bhojyamāna (भोज्यमान) refers to “one who is feted”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? [...] Whether feted (bhojyamāna) or tormented [ dhīrastu bhojyamāno'pi pīḍyamāno'pi sarvadā ], the wise man is always aware of his supreme self-nature and is neither pleased nor disappointed. The great souled person sees even his own body in action as if it were some-one else's, so how should he be disturbed by praise or blame?”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhojyamana#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bhoktri": {
+    "key": "bhoktri",
+    "term": "Bhoktṛ",
+    "altSpellings": [
+      "Bhoktri"
+    ],
+    "devanagari": "भोक्तृ",
+    "category": "Ontology",
+    "definition": "The “reaper” (of the consequences).",
+    "explanation": "Bhoktṛ (भोक्तृ) refers to the “reaper” (of the consequences), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are unattached and formless, the witness of everything—so be happy. Righteousness and unrighteousness, pleasure and pain are purely of the mind and are no concern of yours. You are neither the doer nor the reaper of the consequences (bhoktṛ), so you are always free [ na kartā'si na bhoktā'si mukta evā'si sarvadā ]. You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhoktri#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhrama": {
+    "key": "bhrama",
+    "term": "Bhrāma",
+    "altSpellings": [
+      "Bhrama"
+    ],
+    "devanagari": "भ्रम",
+    "category": "Epistemology",
+    "definition": "Illusion.",
+    "explanation": "Bhrama (भ्रम) refers to “illusion” (due to which one is involved in Saṃsāra), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] It is from illusion (bhrama) that you seem to be involved in saṃsāra [ asaṅgo niḥspṛhaḥ śānto bhramātsaṃsāravāniva ]. Meditate on yourself as motionless awareness, free from any dualism, giving up the mistaken idea that you are just a derivative consciousness, or anything external or internal. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhrama#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhramabhuta": {
+    "key": "bhramabhuta",
+    "term": "Bhramabhūta",
+    "altSpellings": [
+      "Bhramabhuta",
+      "Bhrama-bhuta"
+    ],
+    "devanagari": "भ्रमभूत",
+    "category": "Epistemology",
+    "definition": "That which is the product of illusion.",
+    "explanation": "Bhramabhūta (भ्रमभूत) refers to “that which is the product of illusion”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] What remains to be done by the man who is pure awareness and has abandoned everything that can be expressed in words from the highest heaven to the earth itself? The pure man who has experienced the Indescribable attains peace by his own nature, realising that all this is nothing but illusion (bhramabhūta), and that nothing is. [ bhramabhūtamidaṃ sarvaṃ kiñcinnāstīti niścayī ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhramabhuta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhrama",
+      "bhuta"
+    ]
+  },
+  "bhramagocara": {
+    "key": "bhramagocara",
+    "term": "Bhramagocara",
+    "altSpellings": [
+      "Bhrama-gocara"
+    ],
+    "devanagari": "भ्रमगोचर",
+    "category": "Epistemology",
+    "definition": "The “objects (perceived due to) mistaken (perception)” (which ignorant persons derive pleasure from).",
+    "explanation": "Bhramagocara (भ्रमगोचर) refers to the “objects (perceived due to) mistaken (perception)” (which ignorant persons derive pleasure from), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? Truly, when one does not know oneself, one takes pleasure in the objects of mistaken perception (bhramagocara) (viṣaya-bhramagocara) [ ātmā'jñānādaho prītirviṣayabhramagocare ], just as greed arises for the mistaken silver in one who does not know mother of pearl for what it is. All this wells up like waves in the sea. Recognizing, ‘I am That’, why run around like someone in need? [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhramagocara#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhrama",
+      "atman"
+    ]
+  },
+  "bhramara": {
+    "key": "bhramara",
+    "term": "Bhrāmara",
+    "altSpellings": [
+      "Bhramara"
+    ],
+    "devanagari": "भ्रमर",
+    "category": "Ontology",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhramara (भ्रमर) or Bhramaragītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhramara-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhramara#vedanta",
+    "relatedTerms": [
+      "bhrama",
+      "bhramaragita"
+    ]
+  },
+  "bhramaragita": {
+    "key": "bhramaragita",
+    "term": "Bhramaragītā",
+    "altSpellings": [
+      "Bhramaragita",
+      "Bhramara-gita"
+    ],
+    "devanagari": "भ्रमरगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Bhramaragītā (भ्रमरगीता) or simply Bhramara refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Bhramaragītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhramaragita#vedanta",
+    "relatedTerms": [
+      "bhrama",
+      "bhramara"
+    ]
+  },
+  "bhranta": {
+    "key": "bhranta",
+    "term": "Bhrānta",
+    "altSpellings": [
+      "Bhranta",
+      "Bhramta"
+    ],
+    "devanagari": "भ्रान्त",
+    "category": "Ontology",
+    "definition": "(one who acts like a) madman.",
+    "explanation": "Bhrānta (भ्रान्त) refers to “(one who acts like a) madman”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Realising my supreme self-nature in the Person of the Witness, the Lord, and the state of desirelessness in bondage or liberation, I feel no inclination for liberation. The various states of one who is empty of uncertainty within, and who outwardly wanders about as he pleases like a madman (bhrānta), can only be known by someone in the same condition [ bhrāntasyeva daśāstāstāstādṛśā eva jānate ]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhranta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhranti": {
+    "key": "bhranti",
+    "term": "Bhrānti",
+    "altSpellings": [
+      "Bhranti",
+      "Bhramti"
+    ],
+    "devanagari": "भ्रान्ति",
+    "category": "Epistemology",
+    "definition": "An “illusion” (i.",
+    "explanation": "Bhrānti (भ्रान्ति) refers to an “illusion” (i.e., the illusory world or Saṃsāra), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Knowing that all this is an illusion (bhrānti) [ bhrāntimātramidaṃ viśvaṃ na kiñciditi niścayī ], one becomes free from desire, pure receptivity and at peace, as if nothing existed. Only one thing has existed, exists and will exist in the ocean of being. You have no bondage or liberation. Live happily and fulfilled. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhranti#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "bhrisha": {
+    "key": "bhrisha",
+    "term": "Bhṛśa",
+    "altSpellings": [
+      "Bhrisha",
+      "Bhṛśā"
+    ],
+    "devanagari": "भृश",
+    "category": "Ontology",
+    "definition": "Constantly.",
+    "explanation": "Bhṛśa (भृश) refers to “constantly” (practicing one-pointedness), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] A stupid man is bewildered when he hears the real truth, while even a clever man is humbled by it just like the fool. The ignorant make a great effort (bhṛśa) to practise one-pointedness and the stopping of thought [ ekāgratā nirodho vā mūḍhairabhyasyate bhṛśam ], while the wise see nothing to be done and remain in themselves like those asleep. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhrisha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "ekagrata"
+    ]
+  },
+  "bhritya": {
+    "key": "bhritya",
+    "term": "Bhṛtya",
+    "altSpellings": [
+      "Bhritya"
+    ],
+    "devanagari": "भृत्य",
+    "category": "Ontology",
+    "definition": "Servants.",
+    "explanation": "Bhṛtya (भृत्य) refers to “servants” (the ridicule of whom does not effect a true Yogī), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no attachment in the heart of a wise man whether he sees or pays homage to a learned Brahmin, a celestial being, a holy place, a woman, a king or a friend. A yogi is not in the least put out even when humiliated by the ridicule of servants (bhṛtya), sons, wives, grandchildren or other relatives. [ bhṛtyaiḥ putraiḥ kalatraiśca dauhitraiścāpi gotrajaiḥ ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhritya#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bhukta": {
+    "key": "bhukta",
+    "term": "Bhukta",
+    "altSpellings": [],
+    "devanagari": "भुक्त",
+    "category": "Ontology",
+    "definition": "Having enjoyed.",
+    "explanation": "Bhukta (भुक्त) refers to “having enjoyed” (objects of enjoyment)—as opposed to Abhukta (“having not enjoyed”), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] None of these senses please a man who has found satisfaction within, just as Nimba leaves do not please the elephant that has a taste for Sallaki leaves. Not attached to the things he has enjoyed (bhukta) [ yastu bhogeṣu bhukteṣu na bhavatyadhivāsitaḥ ], and not hankering after the things he has not enjoyed (abhukta), such a man is hard to find. [ abhukteṣu nirākāṅkṣī tādṛśo bhavadurlabhaḥ ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhukta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "abhukta",
+      "adhivasita",
+      "akankshin",
+      "ashtavakra",
+      "bhava",
+      "bhavadurlabha"
+    ]
+  },
+  "bhupati": {
+    "key": "bhupati",
+    "term": "Bhūpati",
+    "altSpellings": [
+      "Bhupati",
+      "Bhu-pati"
+    ],
+    "devanagari": "भूपति",
+    "category": "Ontology",
+    "definition": "A “king” (seeing which does not provoke attachment for a wise man).",
+    "explanation": "Bhūpati (भूपति) refers to a “king” (seeing which does not provoke attachment for a wise man), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no attachment in the heart of a wise man whether he sees or pays homage to a learned Brahmin, a celestial being, a holy place, a woman, a king (bhūpati) or a friend. [ śrotriyaṃ devatāṃ tīrthamaṅganāṃ bhūpatiṃ priyam ] A yogi is not in the least put out even when humiliated by the ridicule of servants, sons, wives, grandchildren or other relatives. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhupati#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "angana",
+      "ashtavakra"
+    ]
+  },
+  "bhuta": {
+    "key": "bhuta",
+    "term": "Bhūta",
+    "altSpellings": [
+      "Bhuta",
+      "Bhu-ta",
+      "Bhūtā",
+      "Bhuṭa"
+    ],
+    "devanagari": "भूत",
+    "category": "Ontology",
+    "definition": "The “past” (which does not affect a true Yogī).",
+    "explanation": "Bhūta (भूत) refers to the “past” (which does not affect a true Yogī), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is no past (bhūta), future (bhaviṣyat) or present (vartamāna). [ kva bhūtaṃ kva bhaviṣyadvā vartamānamapi kva vā ] There is no space or even eternity. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhuta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhavishyat"
+    ]
+  },
+  "bhutacaitanyavada": {
+    "key": "bhutacaitanyavada",
+    "term": "Bhūtacaitanyavāda",
+    "altSpellings": [
+      "Bhutacaitanyavada",
+      "Bhutacaitanya-vada"
+    ],
+    "devanagari": "भूतचैतन्यवाद",
+    "category": "School",
+    "definition": "The theory that matter is conscious.",
+    "explanation": "Bhūtacaitanyavāda (भूतचैतन्यवाद) refers to “the theory that matter is conscious”.—It represents a keyword in Advaita-Vedānta philosophy mentioned in the glossary attached to “ A critical study of Ānandajñāna’s Tarkasaṅgraha (by Satyan Sharma)”.",
+    "sources": [
+      "Shodhganga: A critical study of Anandajnana’s Tarkasangraha"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhutacaitanyavada#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ajnana",
+      "ananda",
+      "bhuta"
+    ]
+  },
+  "bhutagrama": {
+    "key": "bhutagrama",
+    "term": "Bhūtagrāma",
+    "altSpellings": [
+      "Bhutagrama",
+      "Bhuta-grama"
+    ],
+    "devanagari": "भूतग्राम",
+    "category": "Ontology",
+    "definition": "All (four) categories of beings.",
+    "explanation": "Bhūtagrāma (भूतग्राम) refers to “all (four) categories of beings”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Who can prevent the great-souled person who has known this whole world as himself from living as he pleases? Of all four categories of beings (bhūtagrāma), from Brahma down to the last clump of grass, only the man of knowledge is capable of eliminating desire and aversion. Rare is the man who knows himself as the undivided Lord of the world, and no fear occurs to him who knows this from anything”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhutagrama#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bhuta",
+      "brahma"
+    ]
+  },
+  "bhutamatra": {
+    "key": "bhutamatra",
+    "term": "Bhūtamātra",
+    "altSpellings": [
+      "Bhutamatra",
+      "Bhuta-matra",
+      "Bhūtamātrā"
+    ],
+    "devanagari": "भूतमात्र",
+    "category": "Ontology",
+    "definition": "Nothing more than the elements.",
+    "explanation": "Bhūtamātra (भूतमात्र) refers to “nothing more than the elements”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Is he not a Guru who, endowed with dispassion and equanimity, achieves full knowledge of the nature of consciousness, and leads others out of saṃsāra If you would just see the transformations of the elements as nothing more than the elements (bhūtamātra) [ paśya bhūtavikārāṃstvaṃ bhūtamātrānyathārthataḥ ], then you would immediately be freed from all bonds and established in your own nature. One’s inclinations are saṃsāra Knowing this, abandon them. The renunciation of them is the renunciation of it. Now you can remain as you are”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhutamatra#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra",
+      "bhuta"
+    ]
+  },
+  "bhutavikara": {
+    "key": "bhutavikara",
+    "term": "Bhūtavikāra",
+    "altSpellings": [
+      "Bhutavikara",
+      "Bhuta-vikara"
+    ],
+    "devanagari": "भूतविकार",
+    "category": "Ontology",
+    "definition": "The “transformations of the elements”.",
+    "explanation": "Bhūtavikāra (भूतविकार) refers to the “transformations of the elements”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Is he not a Guru who, endowed with dispassion and equanimity, achieves full knowledge of the nature of consciousness, and leads others out of saṃsāra If you would just see the transformations of the elements (bhūtavikāra) as nothing more than the elements [ paśya bhūtavikārāṃstvaṃ bhūtamātrānyathārthataḥ ], then you would immediately be freed from all bonds and established in your own nature. One’s inclinations are saṃsāra Knowing this, abandon them. The renunciation of them is the renunciation of it. Now you can remain as you are”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhutavikara#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "ashtavakra",
+      "bhuta",
+      "bhutamatra"
+    ]
+  },
+  "bhutayajna": {
+    "key": "bhutayajna",
+    "term": "Bhūtayajña",
+    "altSpellings": [
+      "Bhutayajna",
+      "Bhuta-yajna"
+    ],
+    "devanagari": "भूतयज्ञ",
+    "category": "Sādhanā & Ethics",
+    "definition": "The “duty towards sub-human creatures and nature” and represents one of the Pañcamahāyajñas or “five-fold duties” fulfilling which is part of the Kriyā (“action”) aspect of the spiritual disciplines (sādhana-saptaka).",
+    "explanation": "Bhūtayajña (भूतयज्ञ) refers to the “duty towards sub-human creatures and nature” and represents one of the Pañcamahāyajñas or “five-fold duties” fulfilling which is part of the Kriyā (“action”) aspect of the spiritual disciplines (sādhana-saptaka), which are part of the religious practices of Rāmānuja’s ethics (sādhanās) for attaining liberation.—Action (kriyā) means that the devotee (mumukṣu) should fulfill the (pañcamahāyajñas).—Bhūtayajña refers to the duty towards sub-human creatures and nature. Animals and plants play a major role in human welfare. They are God’s creation. Their destruction and over-exploitation should be avoided and human beings should live in harmony with nature and one’s environment.",
+    "sources": [
+      "Pondicherry University: Consciousness in Viśiṣṭādvaita and Dvaita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhutayajna#vedanta",
+    "relatedTerms": [
+      "moksa",
+      "bhuta"
+    ]
+  },
+  "bhuvanakallola": {
+    "key": "bhuvanakallola",
+    "term": "Bhuvanakallola",
+    "altSpellings": [
+      "Bhuvana-kallola"
+    ],
+    "devanagari": "भुवनकल्लोल",
+    "category": "Ontology",
+    "definition": "The “waves of the worlds”.",
+    "explanation": "Bhuvanakallola (भुवनकल्लोल) refers to the “waves of the worlds”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Truly it is in the limitless ocean of myself, that stimulated by the colourful waves of the worlds (bhuvanakallola) everything suddenly arises [ aho bhuvanakallolairvicitrairdrāksamutthitam ] in the wind of consciousness. It is in the limitless ocean of myself, that the wind of thought subsides, and the trader-like living beings' world bark is wrecked by lack of goods. How wonderful it is that in the limitless ocean of myself the waves of living beings arise, collide, play and disappear, according to their natures”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bhuvanakallola#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bilva": {
+    "key": "bilva",
+    "term": "Bilvā",
+    "altSpellings": [
+      "Bilva",
+      "Vilva",
+      "Vilvā"
+    ],
+    "devanagari": "बिल्व",
+    "category": "Ontology",
+    "definition": "The Wood-apple (or bael) tree.",
+    "explanation": "Bilva (बिल्व) refers to the Wood-apple (or bael) tree, Aegle marmelos sacred to Lord Śiva.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bilva#vedanta",
+    "relatedTerms": []
+  },
+  "bodha": {
+    "key": "bodha",
+    "term": "Bodhā",
+    "altSpellings": [
+      "Bodha"
+    ],
+    "devanagari": "बोध",
+    "category": "Epistemology",
+    "definition": "The “awareness” (and is used to describe one’s own self.",
+    "explanation": "Bodha (बोध) refers to the “awareness” (and is used to describe one’s own self—Ātma), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Realising, ‘I am not the body, nor is the body mine. I am awareness (bodha)’ [ nāhaṃ deho na me deho bodho'hamiti niścayī ], one attains the supreme state and no longer remembers things done or undone. Realising, ‘It is just me, from Brahma down to the last clump of grass’, one becomes free from uncertainty, pure, at peace and unconcerned about what has been attained or not. Realising that all this varied and wonderful world is nothing, one becomes pure receptivity, free from inclinations, and as if nothing existed, one finds peace”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "brahma",
+      "atman"
+    ]
+  },
+  "bodhamatra": {
+    "key": "bodhamatra",
+    "term": "Bodhamātra",
+    "altSpellings": [
+      "Bodhamatra",
+      "Bodha-matra"
+    ],
+    "devanagari": "बोधमात्र",
+    "category": "Epistemology",
+    "definition": "Pure, all-encompassing luminousness.",
+    "explanation": "[Google Books: Aṣṭāvakragītā: The Classical Text of Ātmādvaita by Aṣṭāvakra] Bodhamātra (बोधमात्र) or Cit refers to “pure, all-encompassing luminousness”, according to the Aṣṭāvakragītā chapter 2.—Man’s ignorance and attachment foster the sense of duality, the source of all misery and bondage (cf. II, 16, 8. 20). Its nature is pure, all-encompassing luminousness (cit or bodhamātra). The self is all that exists. When the universe manifests itself, verily it is the Self which shines (cf. II, 8), In the infinite ocean, the formless and tranquil Self, the wind of the finite mind generates the playful waves of manifold forms—the phenomena of the universe and empirical selves (jīvas). These all return to the ocean of the Self and vanish as illusion is overcome (cf. II, 4, 23-25). The Self is simply marvellous (cf. II, 11-14, 25). • [Google Books: Studies on the Moksopaya] Bodhamātra (बोधमात्र) refers to the “state of mere knowledge”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge [i.e., bodhamātra ] is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature, then there would be a permanent nonperception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge [i.e., bodhamātra ], then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge [i.e., bodhamātra ], just as wind is mere movement and the ocean mere water. (17)”. • [Wikisource: Ashtavakra Gita] Bodhamātra (बोधमात्र) refers to “pure awareness”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] I am pure awareness (bodhamātra) though through ignorance I have imagined myself to have additional attributes [ bodhamātro'hamajñānādupādhiḥ kalpito mayā ]. By continually reflecting like this, my dwelling place is in the Unimagined. For me there is neither bondage nor liberation. The illusion has lost its basis and ceased. Truly all this exists in me, though ultimately it does not even exist in me. [...]”.",
+    "sources": [
+      "Google Books: Aṣṭāvakragītā: The Classical Text of Ātmādvaita by Aṣṭāvakra",
+      "Google Books: Studies on the Moksopaya",
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodhamatra#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "jiva",
+      "ashtavakra",
+      "bodha",
+      "cit",
+      "drashtri",
+      "darshana",
+      "drishya"
+    ]
+  },
+  "bodharupa": {
+    "key": "bodharupa",
+    "term": "Bodharūpa",
+    "altSpellings": [
+      "Bodharupa",
+      "Bodha-rupa",
+      "Bodharūpā"
+    ],
+    "devanagari": "बोधरूप",
+    "category": "Epistemology",
+    "definition": "That which has knowledge as their nature.",
+    "explanation": "Bodharūpa (बोधरूप) [=Bodharūpatā?] refers to “that which has knowledge as their nature”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature [i.e., bodharūpatā ], then there would be a permanent non-perception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge, then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge, just as wind is mere movement and the ocean mere water. (17)”.",
+    "sources": [
+      "Google Books: Studies on the Moksopaya"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodharupa#vedanta",
+    "relatedTerms": [
+      "bodha",
+      "bodharupata",
+      "drashtri",
+      "darshana",
+      "drishya"
+    ]
+  },
+  "bodharupata": {
+    "key": "bodharupata",
+    "term": "Bodharūpatā",
+    "altSpellings": [
+      "Bodharupata",
+      "Bodha-rupata"
+    ],
+    "devanagari": "बोधरूपता",
+    "category": "Epistemology",
+    "definition": "That which has knowledge as their nature.",
+    "explanation": "Bodharūpatā (काष्ठ) [=Bodharūpa?] refers to “that which has knowledge as their nature”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature [i.e., bodharūpatā ], then there would be a permanent non-perception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge, then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge, just as wind is mere movement and the ocean mere water. (17)”.",
+    "sources": [
+      "Google Books: Studies on the Moksopaya"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodharupata#vedanta",
+    "relatedTerms": [
+      "bodha",
+      "bodharupa",
+      "drashtri",
+      "darshana",
+      "drishya"
+    ]
+  },
+  "bodhatman": {
+    "key": "bodhatman",
+    "term": "Bodhātman",
+    "altSpellings": [
+      "Bodhatman",
+      "Bodhātmā",
+      "Bodhatma",
+      "Bodha-atman",
+      "Bodha-atma"
+    ],
+    "devanagari": "बोधात्मन्",
+    "category": "Ontology",
+    "definition": "Awareness itself.",
+    "explanation": "Bodhatman (बोधत्मन्) refers to “awareness itself”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Desire and anger are objects of the mind, but the mind is not yours, nor ever has been. You are choiceless, awareness itself (bodhātmā) and unchanging - so live happily [ nirvikalpo'si bodhātmā nirvikāraḥ sukhaṃ cara ]. Recognising oneself in all beings, and all beings in oneself, be happy, free from the sense of responsibility and free from preoccupation with ‘me’. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodhatman#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra",
+      "bodha"
+    ]
+  },
+  "bodhita": {
+    "key": "bodhita",
+    "term": "Bodhita",
+    "altSpellings": [],
+    "devanagari": "बोधित",
+    "category": "Ontology",
+    "definition": "Being awakened.",
+    "explanation": "Bodhita (बोधित) refers to “being awakened” (from a dream), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “He who by nature is empty minded, and who thinks of things only unintentionally, is freed from deliberate remembering like one awakened (bodhita) from a dream [ nidrito bodhita iva kṣīṇasaṃsmaraṇo hi saḥ ]. When my desire has been eliminated, I have no wealth, friends, robber senses, scriptures or knowledge? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bodhita#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "brahma": {
+    "key": "brahma",
+    "term": "Brahmā",
+    "altSpellings": [
+      "Brahma",
+      "Brāhma"
+    ],
+    "devanagari": "ब्रह्म",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Brahma (ब्रह्म) or Brahmagītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Brahma-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahma#vedanta",
+    "relatedTerms": [
+      "brahmagita",
+      "caturvidha",
+      "dehavat",
+      "dream",
+      "duhkhabhaj",
+      "duhkhajihasa",
+      "dvitiya"
+    ]
+  },
+  "brahmagita": {
+    "key": "brahmagita",
+    "term": "Brahmagītā",
+    "altSpellings": [
+      "Brahmagita",
+      "Brahman-gita"
+    ],
+    "devanagari": "ब्रह्मगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Brahmagītā (ब्रह्मगीता) or simply Brahma refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Brahmagītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmagita#vedanta",
+    "relatedTerms": [
+      "brahma"
+    ]
+  },
+  "brahmajnanin": {
+    "key": "brahmajnanin",
+    "term": "Brahmajñānin",
+    "altSpellings": [
+      "Brahmajnanin",
+      "Brahmajñāni",
+      "Brahman-jnanin",
+      "Brahmajnani",
+      "Brahman-jnani"
+    ],
+    "devanagari": "ब्रह्मज्ञानी",
+    "category": "Ontology",
+    "definition": "The “knowers of Brahman ”.",
+    "explanation": "Brahmajñānī (ब्रह्मज्ञानी) refers to the “knowers of Brahman ”, according to the commentary on the Kuṇḍika-upaniṣad verse 28.—The worshippers of the pure, resplendent Brahman (śabala-brahma) enter the world of Brahma (brahmaloka), that is, the sphere of Hiraṇyagarbha, along the path of the Sun (sūryamārga or uttarāyaṇa-mārga) by exiting from the crown of the head (brahma-randhra) through the suṣumṇā canal; and there they are engaged in their quest for the attributeless Brahman till the end of the kalpa (till pralaya or great dissolution, takes place). Having lived there till such time, they ultimately merge with Brahman on the attenuation of their subtle desires and attractions (vāsanā-kṣaya). Thereafter they never return to the plane of relative existence. This is the gradual liberation (krama-mukti) attained by the knowers of Brahman with attributes (saviśeṣa brahmajñānī). On the other hand, the knowers of the attributeless, absolute Brahman (nirviśeṣa brahmajñānī) will attain direct, instant liberation (sadyo-mukti), here and now (ihaiva).",
+    "sources": [
+      "Google Books: Sannyasa Upanishad"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmajnanin#vedanta",
+    "relatedTerms": [
+      "brahman",
+      "moksa",
+      "brahma",
+      "brahmarandhra"
+    ]
+  },
+  "brahmana": {
+    "key": "brahmana",
+    "term": "Brāhmaṇa",
+    "altSpellings": [
+      "Brahmana",
+      "Brahmaṇa",
+      "Brahma-na"
+    ],
+    "devanagari": "ब्राह्मण",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Brāhmaṇa (ब्राह्मण) or Brāhmaṇagītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Brāhmaṇa-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmana#vedanta",
+    "relatedTerms": [
+      "brahma",
+      "brahmanagita"
+    ]
+  },
+  "brahmanagita": {
+    "key": "brahmanagita",
+    "term": "Brāhmaṇagītā",
+    "altSpellings": [
+      "Brahmanagita",
+      "Brahmana-gita"
+    ],
+    "devanagari": "ब्राह्मणगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four Gītās commonly referred to in Hindu scriptures.",
+    "explanation": "Brāhmaṇagītā (ब्राह्मणगीता) or simply Brāhmaṇa refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Brāhmaṇagītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmanagita#vedanta",
+    "relatedTerms": [
+      "brahma",
+      "brahmana"
+    ]
+  },
+  "brahmandamandala": {
+    "key": "brahmandamandala",
+    "term": "Brahmāṇḍamaṇḍala",
+    "altSpellings": [
+      "Brahmandamandala",
+      "Brahmanda-mandala"
+    ],
+    "devanagari": "ब्रह्माण्डमण्डल",
+    "category": "Ontology",
+    "definition": "The “whole round world” (which is considered to consist of one’s true Self.",
+    "explanation": "Brahmāṇḍamaṇḍala (ब्रह्माण्डमण्डल) refers to the “whole round world” (which is considered to consist of one’s true Self—Ātman), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “He who is content, with purified senses, and always enjoys solitude, has gained the fruit of knowledge and the fruit of the practice of yoga too. The knower of truth is never distressed in this world, for the whole round world (brahmāṇḍamaṇḍala) is full of himself alone. [ yata ekena tenedaṃ pūrṇaṃ brahmāṇḍamaṇḍalam ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmandamandala#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "atman",
+      "ashtavakra",
+      "brahma"
+    ]
+  },
+  "brahmarandhra": {
+    "key": "brahmarandhra",
+    "term": "Brahmarandhra",
+    "altSpellings": [
+      "Brahman-randhra",
+      "Brahma-randhra",
+      "Brahmaramdhra"
+    ],
+    "devanagari": "ब्रह्मरन्ध्र",
+    "category": "Ontology",
+    "definition": "The “crown of the head”.",
+    "explanation": "Brahmarandhra (ब्रह्मरन्ध्र) refers to the “crown of the head”, according to the commentary on the Kuṇḍika-upaniṣad verse 28.—The worshippers of the pure, resplendent Brahman (śabala-brahma) enter the world of Brahma (brahmaloka), that is, the sphere of Hiraṇyagarbha, along the path of the Sun (sūryamārga or uttarāyaṇa-mārga) by exiting from the crown of the head (brahma-randhra) through the suṣumṇā canal; and there they are engaged in their quest for the attributeless Brahman till the end of the kalpa (till pralaya or great dissolution, takes place). Having lived there till such time, they ultimately merge with Brahman on the attenuation of their subtle desires and attractions (vāsanā-kṣaya). Thereafter they never return to the plane of relative existence. This is the gradual liberation (krama-mukti) attained by the knowers of Brahman with attributes (saviśeṣa brahmajñānī). On the other hand, the knowers of the attributeless, absolute Brahman (nirviśeṣa brahmajñānī) will attain direct, instant liberation (sadyo-mukti), here and now (ihaiva).",
+    "sources": [
+      "Google Books: Sannyasa Upanishad"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmarandhra#vedanta",
+    "relatedTerms": [
+      "brahman",
+      "moksa",
+      "brahma"
+    ]
+  },
+  "brahmasamstha": {
+    "key": "brahmasamstha",
+    "term": "Brahmasaṃsthā",
+    "altSpellings": [
+      "Brahmasamstha",
+      "Brahmasaṃstha",
+      "Brahman-samstha"
+    ],
+    "devanagari": "ब्रह्मसंस्था",
+    "category": "Ontology",
+    "definition": "The “basis of Brahman”.",
+    "explanation": "Brahmasaṃsthā (ब्रह्मसंस्था) refers to the “basis of Brahman”, according to Mādhavavidyāraṇya’s Śaṅkaradigvijaya 5.97.—Accordingly, “I [Śaṅkara] desire to know the basis of Brahman (brahmasaṃsthā) from the great sage Gauḍapāda, [who was] the student of the son of Vyāsa. Because of my devotion to [this] one aim, I have found you [my guru, Govinda,] who is full of all good qualities, who has obtained the supreme truth and whose greatness extends [throughout the land]”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmasamstha#vedanta",
+    "relatedTerms": [
+      "brahmasutrabhashya",
+      "brahman",
+      "aranya",
+      "avidya",
+      "brahma"
+    ]
+  },
+  "brahmasutrabhashya": {
+    "key": "brahmasutrabhashya",
+    "term": "Brahmasūtrabhāṣya",
+    "altSpellings": [
+      "Brahmasutrabhashya",
+      "Brahmasutra-bhashya",
+      "Brahma Sūtra Bhāṣya",
+      "Śāṅkara Bhāṣya"
+    ],
+    "devanagari": "ब्रह्मसूत्रभाष्य",
+    "category": "Scripture",
+    "definition": "Śaṅkarācārya’s foundational Advaita commentary on the Brahma Sūtras.",
+    "explanation": "The name of a Commentary on the Brahma-sūtra by Śāṅkara. Quite a good number of sub-commentaries have been written on the Śāṅkara Bhāṣya. These are as follows: Brahmavidyābharaṇa by Advaitānanda Pradīpa by Ananta Krishna Śāstri Śārīraka-nyāya-maṇi-mālā by Ananyānubhava Prakaṭārtha-vivaraṇa by Anubhūtisvarūpācārya Nyāya-nirṇaya by Ānanda Giri Bhāṣya-siddhānta-saṅgraha by Upaniṣad-brahmendra Ānuguṇya-siddhi by Kṛṣṇa-Śāstri Ratna-prabhā by Rāmānanda Bhāṣya-bhāva-prakāśikā by Citsukhācārya Vidyā-śrī by Jñānottama Bhāṣyānuprabhā (or Bhāṣya-bhānu-prabhā), by Tryambaka Śāstri Bhāṣya-vārttika by Nārāyaṇa-Sarasvatī Pañcapādikā by Padmapāda Bhāṣya-vārttika by Bālakṛṣṇānanda Bhāṣyārtha-saṅgraha by Brahmānanda Yati Bhāmatī by Vācaspati Miśra Subodhinī by Śivanārāyaṇa Bhāṣya-siddhānta-saṅgraha by Kṛṣṇānubhūti Bhāṣya-nyāya-saṅgraha by Prakāśātman",
+    "sources": [
+      "Google Books: Bhāmatī and Vivaraṇa Schools of Advaita Vedānta"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brahmasutrabhashya#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "atman",
+      "ananda",
+      "ananta",
+      "anubhutisvarupacarya",
+      "avidya",
+      "bhamati",
+      "bhasya",
+      "bhava",
+      "brahma",
+      "citsukha"
+    ]
+  },
+  "brihadaranyakopanishad": {
+    "key": "brihadaranyakopanishad",
+    "term": "Bṛhadāraṇyakopaniṣad",
+    "altSpellings": [
+      "Brihadaranyakopanishad",
+      "Brihadaranyaka Upanishad",
+      "Bṛhadāraṇyaka Upaniṣad"
+    ],
+    "devanagari": "बृहदारण्यकोपनिषद्",
+    "category": "Scripture",
+    "definition": "The largest and foremost Mukhya Upaniṣad expounding Yājñavalkya’s Neti Neti teaching of Brahman.",
+    "explanation": "The Bṛhadāraṇyaka is the biggest and most important one among principal Upaniṣads and contains numerous discussions of teachers, pupils, questioners and others. It is marked by philosophical speculations not opposed to but in conformity with a vigorous performance of rituals. The Bṛhadāraṇyaka reveals to us the towering personality of the great Upaniṣadic thinker Yājñavalkya who affirmed neti neti i.e. indescibability of the Brahman, the ultimate Truth. It is on this basis that Śaṅkara built up his theory of Non-dualistic Vedānta.",
+    "sources": [
+      "Google Books: Bṛhadāraṇyaka-Upaniṣad"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/brihadaranyakopanishad#vedanta",
+    "relatedTerms": [
+      "brahmasutrabhashya",
+      "brahman",
+      "aranya",
+      "brahma"
+    ]
+  },
+  "bubhuksha": {
+    "key": "bubhuksha",
+    "term": "Bubhukṣā",
+    "altSpellings": [
+      "Bubhuksha"
+    ],
+    "devanagari": "बुभुक्षा",
+    "category": "Sādhanā & Ethics",
+    "definition": "One’s thirst for pleasure.",
+    "explanation": "Bubhukṣā (बुभुक्षा) refers to “one’s thirst for pleasure”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things. Rare indeed, my son, is the lucky man whose observation of the world’s behaviour has led to the extinction of his thirst for living, thirst for pleasure (bubhukṣā) and thirst for knowledge [ jīvitecchā bubhukṣā ca bubhutsopaśamaṃ gatāḥ ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bubhuksha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "bubhukshu": {
+    "key": "bubhukshu",
+    "term": "Bubhukṣu",
+    "altSpellings": [
+      "Bubhukshu"
+    ],
+    "devanagari": "बुभुक्षु",
+    "category": "Sādhanā & Ethics",
+    "definition": "Those who desire pleasure.",
+    "explanation": "Bubhukṣu (बुभुक्षु) refers to “those who desire pleasure”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Those who desire pleasure (bubhukṣu) and those who desire liberation are both found in Saṃsāra [ bubhukṣuriha saṃsāre mumukṣurapi dṛśyate ], but the great-souled man who desires neither pleasure nor liberation is rare indeed. It is only the noble minded who is free from attraction or repulsion to religion, wealth, sensuality, and life and death too. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bubhukshu#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "asamsara",
+      "moksa",
+      "ashtavakra"
+    ]
+  },
+  "bubhutsa": {
+    "key": "bubhutsa",
+    "term": "Bubhutsā",
+    "altSpellings": [
+      "Bubhutsa"
+    ],
+    "devanagari": "बुभुत्सा",
+    "category": "Sādhanā & Ethics",
+    "definition": "One’s thirst for knowledge.",
+    "explanation": "Bubhutsā (बुभुत्सा) refers to “one’s thirst for knowledge”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things. Rare indeed, my son, is the lucky man whose observation of the world’s behaviour has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge (bubhutsā) [ jīvitecchā bubhukṣā ca bubhutsopaśamaṃ gatāḥ ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/bubhutsa#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bubhuksha"
+    ]
+  },
+  "budbuda": {
+    "key": "budbuda",
+    "term": "Budbudā",
+    "altSpellings": [
+      "Budbuda"
+    ],
+    "devanagari": "बुद्बुद",
+    "category": "Ontology",
+    "definition": "Bubbles.",
+    "explanation": "Budbuda (बुद्बुद) refers to “bubbles” (not being any different from water), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. Just as waves, foam and bubbles (budbuda) are not different from water [ yathā na toyato bhinnāstaraṅgāḥ phenabudbudāḥ ], so all this which has emanated from oneself, is no other than oneself. In the same way that cloth is found to be just thread when analysed, so when all this is analysed it is found to be no other than oneself. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/budbuda#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "ashtavakra"
+    ]
+  },
+  "buddhasvarupa": {
+    "key": "buddhasvarupa",
+    "term": "Buddhasvarūpa",
+    "altSpellings": [
+      "Buddhasvarupa",
+      "Buddha-svarupa"
+    ],
+    "devanagari": "बुद्धस्वरूप",
+    "category": "Ontology",
+    "definition": "Consisting of (pure) awareness.",
+    "explanation": "Buddhasvarūpa (बुद्धस्वरूप) refers to “consisting of (pure) awareness”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] You are really unbound and actionless, self-illuminating and spotless already The cause of your bondage is that you are still resorting to stilling the mind. All of this is really filled by you and strung out in you, for what you consist of is pure awareness (śuddha-buddhasvarūpa)—so don’t be small minded [ śuddhabuddhasvarūpastvaṃ mā gamaḥ kṣudracittatām ]. [...] ”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/buddhasvarupa#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "bandha",
+      "ashtavakra"
+    ]
+  },
+  "buddhi": {
+    "key": "buddhi",
+    "term": "Buddhi",
+    "altSpellings": [],
+    "devanagari": "बुद्धि",
+    "category": "Epistemology",
+    "definition": "Unfathomable awareness or intellect.",
+    "explanation": "Buddhi (बुद्धि) refers to “(unfathomable) awareness”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] You are unconditioned and changeless, formless and immovable, unfathomable awareness (agādha-buddhi) and unperturbable, so hold to nothing but consciousness [ agādhabuddhirakṣubdho bhava cinmātravāsanaḥ ]. Recognise that the apparent is unreal, while the unmanifest is abiding. Through this initiation into truth you will escape falling into unreality again. [...] ”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/buddhi#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "bandha",
+      "agadha",
+      "agadhabuddhi",
+      "ashtavakra",
+      "bhava",
+      "cinta",
+      "cintarupa",
+      "citta",
+      "cittavritti",
+      "devata"
+    ]
+  },
+  "buddhimat": {
+    "key": "buddhimat",
+    "term": "Buddhimān",
+    "altSpellings": [
+      "Buddhimat",
+      "Buddhiman"
+    ],
+    "devanagari": "बुद्धिमान्",
+    "category": "Epistemology",
+    "definition": "An “intelligent man”.",
+    "explanation": "Buddhimān (बुद्धिमान्) refers to an “intelligent man”, according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “While a man of pure intelligence (sattva-buddhimān) may achieve the goal by the most casual of instruction [ yathātathopadeśena kṛtārthaḥ sattvabuddhimān ], another may seek knowledge all his life and still remain bewildered. Liberation is distaste for the objects of the senses. Bondage is love of the senses. This is knowledge. Now do as you please. This awareness of the truth makes an eloquent, clever and energetic man dumb, stupid and lazy, so it is avoided by those whose aim is enjoyment [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/buddhimat#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "moksa",
+      "bandha",
+      "ashtavakra",
+      "buddhi"
+    ]
+  },
+  "buddhiparyanta": {
+    "key": "buddhiparyanta",
+    "term": "Buddhiparyanta",
+    "altSpellings": [
+      "Buddhi-paryanta"
+    ],
+    "devanagari": "बुद्धिपर्यन्त",
+    "category": "Ontology",
+    "definition": "That which will continue until self-realisation.",
+    "explanation": "Buddhiparyanta (बुद्धिपर्यन्त) refers to “that which will continue until self-realisation” (i.e., Saṃsāra—the illusory world), according to the Aṣṭāvakragītā (5th century BC) an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Pure illusion reigns in Saṃsāra which will continue until self realisation (buddhiparyanta) [ buddhiparyantasaṃsāre māyāmātraṃ vivartate ], but the enlightened man lives in the beauty of freedom from me and mine, from the sense of responsibility and from any attachment. For the seer who knows himself as imperishable and beyond pain there is neither knowledge, a world nor the sense that I am the body or the body mine. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/buddhiparyanta#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "ashtavakra-gita",
+      "maya",
+      "asamsara",
+      "ashtavakra",
+      "buddhi"
+    ]
+  },
+  "caitanya": {
+    "key": "caitanya",
+    "term": "Caitanya",
+    "altSpellings": [],
+    "devanagari": "चैतन्य",
+    "category": "Epistemology",
+    "definition": "Pure consciousness.",
+    "explanation": "Caitanya (चैतन्य) refers to “(pure) consciousness” (and is used to describe one’s own self—Ātma), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? [...] After hearing of oneself as pure consciousness (śuddha-caitanya) and the supremely beautiful [śrutvāpi śuddhacaitanyamātmānamatisundaram], is one to go on lusting after sordid sexual objects? When the sage has realized that he himself is in all beings, and all beings are in him, it is astonishing that the sense of individuality should be able to continue. [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/caitanya#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita",
+      "brahman",
+      "cit",
+      "cidakasha",
+      "cidatman",
+      "cidrupa",
+      "cinmatra",
+      "cinmaya",
+      "citsukha"
+    ]
+  },
+  "cakita": {
+    "key": "cakita",
+    "term": "Cakita",
+    "altSpellings": [],
+    "devanagari": "चकित",
+    "category": "Sādhanā & Ethics",
+    "definition": "Frightened (refuge-seekers).",
+    "explanation": "Cakita (चकित) refers to the “frightened (refuge-seekers)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Seeing the tigers of the senses, the frightened (cakita) refuge-seekers [viṣayadvīpino vīkṣya cakitāḥ śaraṇārthinaḥ] at once enter the cave in search of cessation of thought and one-pointedness. Seeing the desireless lion the elephants of the senses silently run away, or, if they cannot, serve him like courtiers. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cakita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "ekagryasiddhi"
+    ]
+  },
+  "cakra": {
+    "key": "cakra",
+    "term": "Cakra",
+    "altSpellings": [
+      "Cakrā",
+      "Cākra",
+      "Chakra"
+    ],
+    "devanagari": "चक्र",
+    "category": "Sādhanā & Ethics",
+    "definition": "Wheel; subtle spiritual centre of consciousness.",
+    "explanation": "Cakra (चक्र) refers to “wheel”.—Any of the nerve plexes or centres of force and consciousness located with in the inner bodies of man. In the physical body there are corresponding nerve plexes, ganglia and glands. The seven principal cakras are situated along the spinal cord from the base to the cranial chamber. Additionally seven cakras exist below the spine. They are seats of instinctive consciousness, the origin of jealousy, hatred, envy, guilt, sorrow etc. They constitute the lower or hellish world, called Naraka or Pātāla. Thus there are 14 major cakras in all. The seven upper cakras are:—mūlādhāra (base of spine): memory time and space; svādhiṣṭhana (below navel): reason; maṇipūra (solar plexus): will power; anāhata (heart centre): direct cognition; viśuddha (throat): divine love; ājñā (third eye): divine sight; sahasrāra (crown of head): illumination, Godliness. The seven lower cakras are:—atala (hips): fear and lust; vitala (thighs); raging anger; sutala (knees); retaliatory jealousy; talātala (calves): prolonged mental confusion; rasātala (ankles): selfishness; mahātala (feet); absence of consciousness; pātāla (located in the soles of the feet): murder and malice.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cakra#vedanta",
+    "relatedTerms": []
+  },
+  "cara": {
+    "key": "cara",
+    "term": "Cara",
+    "altSpellings": [
+      "Cāra"
+    ],
+    "devanagari": "चर",
+    "category": "Ontology",
+    "definition": "Whatever is moving.",
+    "explanation": "Cara (चर) refers to “whatever is moving”, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality which is [comprising of] whatever is moving (cara) and motionless is [just] a visible object of the mind. For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cara#vedanta",
+    "relatedTerms": []
+  },
+  "caracara": {
+    "key": "caracara",
+    "term": "Carācara",
+    "altSpellings": [
+      "Caracara",
+      "Cara-acara"
+    ],
+    "devanagari": "चराचर",
+    "category": "Ontology",
+    "definition": "Whatever is moving and motionless.",
+    "explanation": "Carācara (चराचर) refers to “whatever is moving and motionless”, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality which is [comprising of] whatever is moving and motionless (carācara) is [just] a visible object of the mind. For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/caracara#vedanta",
+    "relatedTerms": []
+  },
+  "caritartha": {
+    "key": "caritartha",
+    "term": "Caritārtha",
+    "altSpellings": [
+      "Caritartha",
+      "Carita-artha",
+      "Caritarthatva"
+    ],
+    "devanagari": "चरितार्थ",
+    "category": "Sādhanā & Ethics",
+    "definition": "One who has reached the goal.",
+    "explanation": "Caritārtha (चरितार्थ) refers to “one who has reached the goal” (i.e., those who have fulfilled their desired end), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Beggar or king, he excels who is without desire, and whose opinion of things is rid of “good” and “bad”. There is neither dissolute behaviour nor virtue, nor even discrimination of the truth for the sage who has reached the goal (caritārtha) and is the very embodiment of guileless sincerity. [nirvyājārjavabhūtasya caritārthasya yoginaḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/caritartha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "catu": {
+    "key": "catu",
+    "term": "Cāṭu",
+    "altSpellings": [
+      "Catu",
+      "Caṭu",
+      "Cātu"
+    ],
+    "devanagari": "चाटु",
+    "category": "Sādhanā & Ethics",
+    "definition": "Flattering words.",
+    "explanation": "Cāṭu (चाटु) refers to “flattering words”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Seeing the desireless lion the elephants of the senses silently run away, or, if they cannot, serve him like courtiers (kṛta-cāṭu) [palāyante na śaktāste sevante kṛtacāṭavaḥ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/catu#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "caturvidha": {
+    "key": "caturvidha",
+    "term": "Caturvidha",
+    "altSpellings": [
+      "Catur-vidha"
+    ],
+    "devanagari": "चतुर्विध",
+    "category": "Ontology",
+    "definition": "Four categories (of beings).",
+    "explanation": "Caturvidha (चतुर्विध) refers to the “four categories (of beings)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Who can prevent the great-souled person who has known this whole world as himself from living as he pleases? Of all four categories (caturvidha) of beings, from Brahma down to the last clump of grass, only the man of knowledge is capable of eliminating desire and aversion. Rare is the man who knows himself as the undivided Lord of the world, and no fear occurs to him who knows this from anything”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/caturvidha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "brahma"
+    ]
+  },
+  "ceshta": {
+    "key": "ceshta",
+    "term": "Ceṣṭā",
+    "altSpellings": [
+      "Ceshta",
+      "Cheshtaa",
+      "Ceṣṭa"
+    ],
+    "devanagari": "चेष्टा",
+    "category": "Sādhanā & Ethics",
+    "definition": "Behaviour (of the world).",
+    "explanation": "Ceṣṭā (चेष्टा) refers to the “behaviour (of the world)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things. Rare indeed, my son, is the lucky man whose observation of the world’s behaviour (loka-ceṣṭā) [kasyāpi tāta dhanyasya lokaceṣṭāvalokanāt] has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ceshta#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "ceshtamana": {
+    "key": "ceshtamana",
+    "term": "Ceṣṭamāna",
+    "altSpellings": [
+      "Ceshtamana",
+      "Ceshta-mana"
+    ],
+    "devanagari": "चेष्टमान",
+    "category": "Sādhanā & Ethics",
+    "definition": "Being active.",
+    "explanation": "Ceṣṭamāna (चेष्टमान) refers to “being active”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? [...] Whether feted or tormented, the wise man is always aware of his supreme self-nature and is neither pleased nor disappointed. The great souled person sees even his own body in action (ceṣṭamāna) as if it were some-one else's [ceṣṭamānaṃ śarīraṃ svaṃ paśyatyanyaśarīravat], so how should he be disturbed by praise or blame?”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ceshtamana#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "ceshtitum": {
+    "key": "ceshtitum",
+    "term": "Ceṣṭitum",
+    "altSpellings": [
+      "Ceshtitum"
+    ],
+    "devanagari": "चेष्टितुम्",
+    "category": "Sādhanā & Ethics",
+    "definition": "To act.",
+    "explanation": "Ceṣṭitum (चेष्टितुम्) means “to act” (i.e., the acting of the mind), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The mind of the liberated man is not upset or pleased. It shines unmoving, desireless, and free from doubt. He whose mind does not set out to meditate or act (ceṣṭitum), meditates and acts [nirdhyātuṃ ceṣṭituṃ vāpi yaccittaṃ na pravartate] without an object. A stupid man is bewildered when he hears the real truth, while even a clever man is humbled by it just like the fool”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ceshtitum#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cetana": {
+    "key": "cetana",
+    "term": "Cetana",
+    "altSpellings": [
+      "Cetanā",
+      "Cetana-na"
+    ],
+    "devanagari": "चेतन",
+    "category": "Epistemology",
+    "definition": "Being conscious; sentient awareness.",
+    "explanation": "Cetana (चेतन) refers to “(being) conscious” (and is used to describe one’s own self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are one, conscious (cetana) and pure, while all this is just inert non-being [tvamekaścetanaḥ śuddho jaḍaṃ viśvamasattathā]. Ignorance itself is nothing, so what need have you of desire to understand? Kingdoms, children, wives, bodies, pleasures - these have all been lost to you life after life, attached to them though you were. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cetana#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "chandogyopanishad": {
+    "key": "chandogyopanishad",
+    "term": "Chāndogyopaniṣad",
+    "altSpellings": [
+      "Chandogyopanishad",
+      "Chāndogya Upaniṣad",
+      "Chandogya Upanishad"
+    ],
+    "devanagari": "छान्दोग्योपनिषद्",
+    "category": "Scripture",
+    "definition": "Principal Sāmavedic Upaniṣad expounding Sadvidyā, Bhūmāvidyā, and Daharavidyā of Brahman.",
+    "explanation": "Chāndogyopaniṣad (छान्दोग्योपनिषद्).—From the first to the fifth adhyāya the following topics are expounded for the benefit of persons of inferior and not-so-inferior qualifications: three kinds of upāsanas namely, aṅgāvabaddhopāsanā which leads to the fruits of karma, svatantrapratīkopāsanā which bestows material welfare, and ahaṅgrahopāsanā which leads to krama-mukti. In the sixth, seventh, and eighth adhyāyas are expounded in order sadvidyā, bhūmāvidya, and prājāpatyavidyā. These have their fruition in sadyomukti or immediate release. These relate to the realisation of nirguṇa Brahman which is sacchidānanda and are expounded for persons of superior qualification. In the eighth adhyāya, for the benefit of persons of intermediate qualification, daharavidyā which relates to saguna Brahman is explained again.",
+    "sources": [
+      "archive.org: Preceptors of Advaita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/chandogyopanishad#vedanta",
+    "relatedTerms": [
+      "brahman",
+      "moksa",
+      "advaita",
+      "bhasya"
+    ]
+  },
+  "cheda": {
+    "key": "cheda",
+    "term": "Cheda",
+    "altSpellings": [],
+    "devanagari": "छेद",
+    "category": "Ontology",
+    "definition": "Having cut (the root).",
+    "explanation": "============================================================ Cheda: 37 definitions | https://www.wisdomlib.org/definition/cheda#vedanta ============================================================ Vedanta (school of philosophy) Cheda (छेद) refers to “having cut (the root)” (of the unhappiness of the world), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Even when living without any support and eager for achievement, the stupid are still nourishing Saṃsāra, while the wise have cut at the very root (mūla-ccheda) of its unhappiness. [etasyānarthamūlasya mūlacchedaḥ kṛto budhaiḥ] The stupid does not find peace because he is wanting it, while the wise discriminating the truth is always peaceful minded. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cheda#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "chinnasamshaya": {
+    "key": "chinnasamshaya",
+    "term": "Chinnasaṃśaya",
+    "altSpellings": [
+      "Chinnasamshaya",
+      "Chinna-samshaya",
+      "Chinnasaṃsaya"
+    ],
+    "devanagari": "छिन्नसंशय",
+    "category": "Epistemology",
+    "definition": "One who is rid of doubts.",
+    "explanation": "Chinnasaṃśaya (छिन्नसंशय) refers to “one who is rid of doubts”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Let his body rise or fall. The great-souled one gives it no thought, having forgotten all about Saṃsāra in coming to rest on the ground of his true nature. The wise man has the joy of being complete in himself and without possessions, acting as he pleases, free from duality and rid of doubts (chinnasaṃśaya), and without attachment to any creature. [akiñcanaḥ kāmacāro nirdvandvaśchinnasaṃśayaḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/chinnasamshaya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cidakasha": {
+    "key": "cidakasha",
+    "term": "Cidākāśa",
+    "altSpellings": [
+      "Cidakasha",
+      "Cid-akasha"
+    ],
+    "devanagari": "चिदाकाश",
+    "category": "Epistemology",
+    "definition": "Infinite consciousness.",
+    "explanation": "Cidākāśa (चिदाकाश) refers to “infinite consciousness” and is used to describe one’s true self, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Let the world wave rise or subside according to its own nature in you, the great ocean. It is no gain or loss to you. My son, you consist of pure consciousness, and the world is not separate from you. So who is to accept or reject it, and how, and why? How can there be either birth, karma or responsibility in that one unchanging, peaceful, unblemished and infinite consciousness (cidākāśa) which is you? [ekasminnavyaye śānte cidākāśe'male tvayi] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cidakasha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman",
+      "brahman",
+      "cit",
+      "caitanya"
+    ]
+  },
+  "cidakriya": {
+    "key": "cidakriya",
+    "term": "Cidakriya",
+    "altSpellings": [
+      "Cid-akriya"
+    ],
+    "devanagari": "चिदक्रिय",
+    "category": "Epistemology",
+    "definition": "Actionless consciousness.",
+    "explanation": "Cidakriya (चिदक्रिय) refers to “actionless consciousness” and is used to describe the Ātman (one’s own self), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] Your real nature is as the one perfect, free, and actionless consciousness (cidakriya), the all-pervading witness—unattached to anything, desireless and at peace. It is from illusion that you seem to be involved in saṃsāra. Meditate on yourself as motionless awareness, free from any dualism, giving up the mistaken idea that you are just a derivative consciousness, or anything external or internal. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cidakriya#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cidatman": {
+    "key": "cidatman",
+    "term": "Cidātman",
+    "altSpellings": [
+      "Cidatman",
+      "Cidatma",
+      "Cit-atman",
+      "Chidātman",
+      "Chidatman",
+      "Cidātmā"
+    ],
+    "devanagari": "चिदात्मन्",
+    "category": "Epistemology",
+    "definition": "One whose very nature is consciousness.",
+    "explanation": "Cidātman (चिदात्मन्) refers to “one whose very nature is consciousness”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] I have recognized that all this and my body are nothing, While my true self is nothing but pure consciousness, so what can the imagination work on now? The body, heaven and hell, bondage and liberation, and fear too, All this is pure imagination. What is there left to do for me whose very nature is consciousness (cidātman)? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cidatman#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman",
+      "brahman",
+      "cit",
+      "caitanya"
+    ]
+  },
+  "cidrasa": {
+    "key": "cidrasa",
+    "term": "Cidrasa",
+    "altSpellings": [
+      "Cid-rasa"
+    ],
+    "devanagari": "चिद्रस",
+    "category": "Epistemology",
+    "definition": "Consisting of consciousness.",
+    "explanation": "Cidrasa (चिद्रस) refers to “consisting of consciousness” (and is used to describe one’s own self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] Knowledge, what is to be known, and the knower—these three do not exist in reality. I am the spotless reality in which they appear because of ignorance. Truly dualism is the root of suffering. There is no other remedy for it than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness (cidrasa) [dṛśyametanmṛṣā sarvameko'haṃ cidraso'malaḥ]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cidrasa#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cidrupa": {
+    "key": "cidrupa",
+    "term": "Cidrūpa",
+    "altSpellings": [
+      "Cidrupa",
+      "Cidrūpā",
+      "Cit-rupa"
+    ],
+    "devanagari": "चिद्रूप",
+    "category": "Epistemology",
+    "definition": "That which consists of consciousness.",
+    "explanation": "Cidrūpa (चिद्रूप) refers to “that which consists of consciousness”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “If you are seeking liberation, my son, shun the objects of the senses like poison. Practise tolerance, sincerity, compassion, contentment and truthfulness like nectar. You are neither earth, water, fire, air or even ether. For liberation know yourself as consisting of consciousness (cidrūpa), the witness of these [eṣāṃ sākṣiṇamātmānaṃ cidrūpaṃ viddhi muktaye]. If only you will remain resting in consciousness, seeing yourself as distinct from the body, then even now you will become happy, peaceful and free from bonds. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cidrupa#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman",
+      "brahman",
+      "cit",
+      "caitanya"
+    ]
+  },
+  "cinmatra": {
+    "key": "cinmatra",
+    "term": "Cinmātra",
+    "altSpellings": [
+      "Cinmatra",
+      "Cit-matra"
+    ],
+    "devanagari": "चिन्मात्र",
+    "category": "Epistemology",
+    "definition": "Pure consciousness.",
+    "explanation": "Cinmātra (चिन्मात्र) refers to “pure consciousness” (and is used to describe one’s own self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] It is in the infinite ocean of myself that the imagination called the world takes place. I am supremely peaceful and formless, and as such I remain. My true nature is not contained in objects, nor does any object exist in it, for it is infinite and spotless. So it is unattached, desireless and at peace, and as such I remain. Truly I am but pure consciousness (cinmātra), and the world is like a conjuror’s show [aho cinmātramevāhamindrajālopamaṃ jagat], so how could I imagine there is anything there to take up or reject?”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinmatra#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita",
+      "brahman",
+      "cit",
+      "caitanya"
+    ]
+  },
+  "cinmatrarupa": {
+    "key": "cinmatrarupa",
+    "term": "Cinmātrarūpa",
+    "altSpellings": [
+      "Cinmatrarupa",
+      "Cinmatra-rupa"
+    ],
+    "devanagari": "चिन्मात्ररूप",
+    "category": "Epistemology",
+    "definition": "Pure consciousness.",
+    "explanation": "Cinmātrarūpa (चिन्मात्ररूप) refers to “pure consciousness” and is used to describe one’s true self, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Let the world wave rise or subside according to its own nature in you, the great ocean. It is no gain or loss to you. My son, you consist of pure consciousness (cinmātrarūpa), and the world is not separate from you [tāta cinmātrarūpo'si na te bhinnamidaṃ jagat]. So who is to accept or reject it, and how, and why? How can there be either birth, karma or responsibility in that one unchanging, peaceful, unblemished and infinite consciousness which is you? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinmatrarupa#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cinmatrarupi": {
+    "key": "cinmatrarupi",
+    "term": "Cinmātrarūpī",
+    "altSpellings": [
+      "Cinmatrarupi",
+      "Cinmatra-rupi",
+      "Cinmātrarūpin",
+      "Cinmatra-rupin",
+      "Cinmatrarupin"
+    ],
+    "devanagari": "चिन्मात्ररूपी",
+    "category": "Epistemology",
+    "definition": "One who consists of pure consciousness.",
+    "explanation": "Cinmātrarūpī (चिन्मात्ररूपी) refers to the “one who consist of pure consciousness” and is used to describe one’s true Self, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The body invested with the senses stands still, and comes and goes. You yourself neither come nor go, so why bother about them? Let the body last to the end of the Age, or let it come to an end right now. What have you gained or lost, who consist of pure consciousness (cinmātrarūpī) [kva vṛddhiḥ kva ca vā hānistava cinmātrarūpiṇaḥ]? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinmatrarupi#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cinmaya": {
+    "key": "cinmaya",
+    "term": "Cinmaya",
+    "altSpellings": [],
+    "devanagari": "चिन्मय",
+    "category": "Epistemology",
+    "definition": "Pure consciousness.",
+    "explanation": "Cinmaya (चिन्मय) refers to “pure consciousness” (which is not to be disturbed with the affirmation and negating of things), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Being pure consciousness (cinmaya), do not disturb your mind with thoughts of for and against [mā saṃkalpavikalpābhyāṃ cittaṃ kṣobhaya cinmaya]. Be at peace and remain happily in yourself, the essence of joy. Give up the practice of concentration completely and hold nothing in your mind. You are free in your very nature, so what will you achieve by working your brain? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinmaya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman",
+      "brahman",
+      "cit",
+      "caitanya"
+    ]
+  },
+  "cinmurta": {
+    "key": "cinmurta",
+    "term": "Cinmūrta",
+    "altSpellings": [
+      "Cinmurta",
+      "Cid-murta"
+    ],
+    "devanagari": "चिन्मूर्त",
+    "category": "Sādhanā & Ethics",
+    "definition": "Being free from preoccupation with ‘me’.",
+    "explanation": "Cinmūrta (चिन्मूर्त) refers to “being free from preoccupation with ‘me’”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Your nature is the consciousness (cinmūrta), in which the whole world wells up, like waves in the sea. That is what you are, without any doubt, so be free of disturbance [tattvameva na sandehaścinmūrte vijvaro bhava]. Have faith, my son, have faith. Don't let yourself be deluded in this, sir. You are yourself the Lord, whose property is knowledge, and are beyond natural causation. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinmurta#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "bhava"
+    ]
+  },
+  "cinta": {
+    "key": "cinta",
+    "term": "Cintā",
+    "altSpellings": [
+      "Cinta",
+      "Cimta",
+      "Cimṭā",
+      "Ciṇṭā"
+    ],
+    "devanagari": "चिन्ता",
+    "category": "Epistemology",
+    "definition": "Thinking; mental thought.",
+    "explanation": "[Wikisource: Ashtavakra Gita] 1) Cintā (चिन्ता) refers to “thinking” (from which originates all suffering), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Realising that suffering arises from nothing other than thinking (cintā) [cintayā jāyate duḥkhaṃ nānyatheheti niścayī], dropping all desires one rids oneself of it, and is happy and at peace everywhere. Realising, ‘I am not the body, nor is the body mine. I am awareness’, one attains the supreme state and no longer remembers things done or undone. [...]”. 2) Cintā (चिन्ता) refers to “thought” (which does not affect a true Yogī).—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is no self (ātmā) or non-self, no good or evil, no thought (cintā) or even absence of thought (acintā). [kva cintā kva ca vā'cintā svamahimni sthitasya me] [...]”. • [ORA: Amanaska (king of all yogas): (Advaita Vedanta)] Cintā (चिन्ता) refers to “thoughts”, according to the Māṇḍūkyopaniṣatkārikā 3.37.—Accordingly, while discussing the no-mind state: “Devoid of all expression and having transcended all thought (sarva-cintā), Samādhi is very peaceful, its light perpetually [illuminates], [and it is] immovable and fearless”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita",
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cinta#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman",
+      "acinta",
+      "citta",
+      "cittavritti",
+      "buddhi",
+      "antahkarana",
+      "cintarupa",
+      "deep-sleep",
+      "expression",
+      "ekagrya"
+    ]
+  },
+  "cintanurodhi": {
+    "key": "cintanurodhi",
+    "term": "Cintānurodhī",
+    "altSpellings": [
+      "Cintanurodhi",
+      "Cinta-anurodhin",
+      "Cinta-anurodhi"
+    ],
+    "devanagari": "चिन्तानुरोधी",
+    "category": "Epistemology",
+    "definition": "Conforming to certain thoughts.",
+    "explanation": "Cintānurodhī (चिन्तानुरोधी) refers to “conforming to certain thoughts”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] ‘This action was done by the body but not by me’. The pure-natured person thinking like this (cintānurodhī), is not acting even when acting. [iti cintānurodhī yaḥ kurvannapi karoti na] He who acts without being able to say why, but not because he is a fool, he is one liberated while still alive, happy and blessed. He thrives even in Saṃsāra. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cintanurodhi#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cintarupa": {
+    "key": "cintarupa",
+    "term": "Cintārūpa",
+    "altSpellings": [
+      "Cintarupa",
+      "Cinta-rupa"
+    ],
+    "devanagari": "चिन्तारूप",
+    "category": "Epistemology",
+    "definition": "Form of (one’s own) thought.",
+    "explanation": "Cintārūpa (चिन्तारूप) refers to the “form of (one’s own) thought”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established. [...] Trying to think the unthinkable, is doing something unnatural to thought (cintārūpa) [acintyaṃ cintyamāno'pi cintārūpaṃ bhajatyasau]. Abandoning such a practice therefore, I am now established. He who has achieved this has achieved the goal of life. He who is of such a nature has done what has to be done”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cintarupa#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "citta",
+      "cinta",
+      "cittavritti",
+      "buddhi",
+      "antahkarana"
+    ]
+  },
+  "cintasaha": {
+    "key": "cintasaha",
+    "term": "Cintāsaha",
+    "altSpellings": [
+      "Cintasaha",
+      "Cinta-asaha"
+    ],
+    "devanagari": "चिन्तासह",
+    "category": "Epistemology",
+    "definition": "Becoming averse to thinking.",
+    "explanation": "Cintāsaha (चिन्तासह) refers to “becoming averse to thinking”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “First of all I was averse to physical activity, then to lengthy speech, and finally to thinking itself (cintāsaha), which is why I am now established [atha cintāsahastasmādevamevāhamāsthitaḥ]. In the absence of delight in sound and the other senses, and by the fact that I am myself not an object of the senses, my mind is focused and free from distraction—which is why I am now established. Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cintasaha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cintasamutthita": {
+    "key": "cintasamutthita",
+    "term": "Cintāsamutthita",
+    "altSpellings": [
+      "Cintasamutthita",
+      "Cinta-samutthita"
+    ],
+    "devanagari": "चिन्तासमुत्थित",
+    "category": "Epistemology",
+    "definition": "Having transcended (all) thought.",
+    "explanation": "Cintāsamutthita (चिन्तासमुत्थित) refers to “having transcended (all) thought”, according to the Māṇḍūkyopaniṣatkārikā 3.37.—Accordingly, while discussing the no-mind state: “Devoid of all expression and having transcended all thought (cintāsamutthita), Samādhi is very peaceful, its light perpetually [illuminates], [and it is] immovable and fearless”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cintasamutthita#vedanta",
+    "relatedTerms": [
+      "expression"
+    ]
+  },
+  "cintyamana": {
+    "key": "cintyamana",
+    "term": "Cintyamāna",
+    "altSpellings": [
+      "Cintyamana"
+    ],
+    "devanagari": "चिन्त्यमान",
+    "category": "Epistemology",
+    "definition": "Trying to think.",
+    "explanation": "Cintyamāna (चिन्त्यमान) refers to “trying to think” (the unthinkable), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established. [...] Trying to think the unthinkable (acintya), is doing something unnatural to thought [acintyaṃ cintyamāno'pi cintārūpaṃ bhajatyasau]. Abandoning such a practice therefore, I am now established. He who has achieved this has achieved the goal of life. He who is of such a nature has done what has to be done”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cintyamana#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "acintya"
+    ]
+  },
+  "cit": {
+    "key": "cit",
+    "term": "Cit",
+    "altSpellings": [
+      "Cid",
+      "Ciṭ"
+    ],
+    "devanagari": "चित्",
+    "category": "Epistemology",
+    "definition": "Pure consciousness; all-encompassing luminous awareness.",
+    "explanation": "[Google Books: Aṣṭāvakragītā: The Classical Text of Ātmādvaita by Aṣṭāvakra] Cit (चित्) or Bodhamātra refers to “pure, all-encompassing luminousness”, according to the Aṣṭāvakragītā chapter 2.—Man’s ignorance and attachment foster the sense of duality, the source of all misery and bondage (cf. II, 16, 8. 20). Its nature is pure, all-encompassing luminousness (cit or bodhamātra). The self is all that exists. When the universe manifests itself, verily it is the Self which shines (cf. II, 8), In the infinite ocean, the formless and tranquil Self, the wind of the finite mind generates the playful waves of manifold forms—the phenomena of the universe and empirical selves (jīvas). These all return to the ocean of the Self and vanish as illusion is overcome (cf. II, 4, 23-25). The Self is simply marvellous (cf. II, 11-14, 25). • [Wikisource: Ashtavakra Gita] Cit (चित्) refers to “consciousness” (represented as the “witness” of the five elements), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are neither earth, water, fire, air or even ether. For liberation know yourself as consisting of consciousness (cid-rūpa), the witness of these. If only you will remain resting in consciousness (cit), seeing yourself as distinct from the body [yadi dehaṃ pṛthakkṛtya citi viśrāmya tiṣṭhasi], then even now you will become happy, peaceful and free from bonds. You do not belong to the Brahmin or any other caste, you are not at any stage, nor are you anything that the eye can see. You are unattached and formless, the witness of everything—so be happy. [...]”.",
+    "sources": [
+      "Google Books: Aṣṭāvakragītā: The Classical Text of Ātmādvaita by Aṣṭāvakra",
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cit#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "ashtavakra",
+      "bodhamatra",
+      "advaita",
+      "atman",
+      "brahman",
+      "caitanya",
+      "cidakasha",
+      "cidatman",
+      "cidrupa",
+      "cinmatra",
+      "cinmaya"
+    ]
+  },
+  "citsukha": {
+    "key": "citsukha",
+    "term": "Citsukha",
+    "altSpellings": [
+      "Citsukhācārya",
+      "Citsukha Muni"
+    ],
+    "devanagari": "चित्सुख",
+    "category": "Preceptor",
+    "definition": "12th-century Advaita preceptor and dialectician, author of Tattvapradīpikā (Citsukhī).",
+    "explanation": "Citsukha, c. 12th century CE, was a disciple of Jñānottama. He was a master of destructive dialectic in the mould of Śrīharṣa, as exhibited in his magnum opus, the Tattvapradīpikā (popularly known as the Citsukhī). He also wrote commentaries on the Khaṇḍana-khaṇḍa-khādya, the Brahmasiddhi and the Naiṣkarmyasiddhi.",
+    "sources": [
+      "Hindupedia: Later Advaitins"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/citsukha#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "advaita-vedanta",
+      "brahmasutrabhashya",
+      "caitanya",
+      "cit"
+    ]
+  },
+  "citta": {
+    "key": "citta",
+    "term": "Citta",
+    "altSpellings": [
+      "Cittā",
+      "Cīṭṭā",
+      "Chitta",
+      "Cīttā"
+    ],
+    "devanagari": "चित्त",
+    "category": "Epistemology",
+    "definition": "Mind.",
+    "explanation": "Citta (चित्त) refers to the “mind”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Bondage is when the mind (citta) longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something. Liberation is when the mind (citta) does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything. Bondage is when the mind (citta) is tangled in one of the senses, and liberation is when the mind (citta) is not tangled in any of the senses. When there is no 'me' that is liberation, and when there is 'me' there is bondage. Considering this earnestly, do not hold on and do not reject”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/citta#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "cinta",
+      "cittavritti",
+      "buddhi",
+      "antahkarana",
+      "cintarupa",
+      "ekagrata"
+    ]
+  },
+  "cittasvikrita": {
+    "key": "cittasvikrita",
+    "term": "Cittasvīkṛta",
+    "altSpellings": [
+      "Cittasvikrita",
+      "Citta-svikrita"
+    ],
+    "devanagari": "चित्तस्वीकृत",
+    "category": "Epistemology",
+    "definition": "Mind-made objects.",
+    "explanation": "Cittasvīkṛta (चित्तस्वीकृत) refers to “mind-made objects”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “By relinquishing the sense of rejection and acceptance, and with pleasure and disappointment ceasing today, Brahmin, I am now established. Life in a community, then going beyond such a state, meditation and the elimination of mind-made objects (cittasvīkṛta-varjana) [āśramānāśramaṃ dhyānaṃ cittasvīkṛtavarjanam] - by means of these I have seen my error, and I am now established. Just as the performance of actions is due to ignorance, so their abandonment is too. By fully recognising this truth, I am now established. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cittasvikrita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cittata": {
+    "key": "cittata",
+    "term": "Cittatā",
+    "altSpellings": [
+      "Cittata"
+    ],
+    "devanagari": "चित्तता",
+    "category": "Epistemology",
+    "definition": "Having a particular mindset.",
+    "explanation": "Cittatā (चित्तता) refers to “having a particular mindset” (e.g., kṣudracittatā—“small-minded”), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] All of this is really filled by you and strung out in you, for what you consist of is pure awareness—so don’t be small minded (kṣudra-cittatā) [śuddhabuddhasvarūpastvaṃ mā gamaḥ kṣudracittatām]. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cittata#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cittavata": {
+    "key": "cittavata",
+    "term": "Cittavāta",
+    "altSpellings": [
+      "Cittavata",
+      "Citta-vata"
+    ],
+    "devanagari": "चित्तवात",
+    "category": "Epistemology",
+    "definition": "Wind of consciousness.",
+    "explanation": "Cittavāta (चित्तवात) refers to the “wind of consciousness”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Truly it is in the limitless ocean of myself, that stimulated by the colourful waves of the worlds everything suddenly arises in the wind of consciousness (cittavāta) [mayyanantamahāmbhodhau cittavāte samudyate]. It is in the limitless ocean of myself, that the wind of thought (cittavāta) subsides, and the trader-like living beings' world bark is wrecked by lack of goods. How wonderful it is that in the limitless ocean of myself the waves of living beings arise, collide, play and disappear, according to their natures”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cittavata#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "cittavritti": {
+    "key": "cittavritti",
+    "term": "Cittavṛtti",
+    "altSpellings": [
+      "Cittavritti",
+      "Citta-vritti"
+    ],
+    "devanagari": "चित्तवृत्ति",
+    "category": "Epistemology",
+    "definition": "Mind waves.",
+    "explanation": "Cittavṛtti (चित्तवृत्ति) refers to “mind waves”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] By inner freedom one attains happiness, by inner freedom one reaches the Supreme, by inner freedom one comes to absence of thought, by inner freedom to the Ultimate State. When one sees oneself as neither the doer nor the reaper of the consequences, then all mind waves (cittavṛtti) come to an end. [tadā kṣīṇā bhavantyeva samastāścittavṛttayaḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/cittavritti#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "citta",
+      "cinta",
+      "buddhi",
+      "antahkarana",
+      "cintarupa"
+    ]
+  },
+  "dagdhantara": {
+    "key": "dagdhantara",
+    "term": "Dagdhāntara",
+    "altSpellings": [
+      "Dagdhantara"
+    ],
+    "devanagari": "दग्धान्तर",
+    "category": "Ontology",
+    "definition": "Being burnt inside.",
+    "explanation": "Dagdhāntara (दग्धान्तर) refers to the “being burnt inside” (by the pain of things that need doing), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] How can there be happiness, for one who is burnt inside (dagdhāntara-ātman) by the blistering sun of the pain of things that need doing [kartavyaduḥkhamārtaṇḍajvālādagdhāntarātmanaḥ], without the rain of the nectar of peace? This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dagdhantara#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "atman"
+    ]
+  },
+  "dagdhantaratman": {
+    "key": "dagdhantaratman",
+    "term": "Dagdhāntarātman",
+    "altSpellings": [
+      "Dagdhantaratman",
+      "Dagdhantara-atma",
+      "Dagdhantara-atman",
+      "Dagdhāntarātmā",
+      "Dagdhantaratma"
+    ],
+    "devanagari": "दग्धान्तरात्मन्",
+    "category": "Ontology",
+    "definition": "One who is burnt inside.",
+    "explanation": "Dagdhāntarātman (दग्धान्तरात्मन्) refers to the “one who is burnt inside” (by the pain of things that need doing), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] How can there be happiness, for one who is burnt inside (dagdhāntarātman) by the blistering sun of the pain of things that need doing [kartavyaduḥkhamārtaṇḍajvālādagdhāntarātmanaḥ], without the rain of the nectar of peace? This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dagdhantaratman#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "daiva": {
+    "key": "daiva",
+    "term": "Daiva",
+    "altSpellings": [],
+    "devanagari": "दैव",
+    "category": "Ontology",
+    "definition": "Fate.",
+    "explanation": "Daiva (दैव) refers to “fate” (from which originate fortune and misfortune), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Realising that misfortune and fortune come in their turn from fate (daiva) [āpadaḥ saṃpadaḥ kāle daivādeveti niścayī], one is contented, one's senses under control, and does not like or dislike. Realising that pleasure and pain, birth and death are from fate, and that one's desires cannot be achieved, one remains inactive, and even when acting does not get attached. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/daiva#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "daksha": {
+    "key": "daksha",
+    "term": "Dakṣa",
+    "altSpellings": [
+      "Daksha",
+      "Daksa",
+      "Dakṣā",
+      "Dākṣa"
+    ],
+    "devanagari": "दक्ष",
+    "category": "Ontology",
+    "definition": "Clever.",
+    "explanation": "Dakṣa (दक्ष) refers to the “clever” (and is used to describe the self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] How wonderful I am! Glory be to me! There is no one so clever (dakṣa) as me! I who have borne all that is forever [aho ahaṃ namo mahyaṃ dakṣo nāstīha matsamaḥ], without even touching it with my body! How wonderful I am! Glory be to me! I who possess nothing at all, or alternatively possess everything that speech and mind can refer to. [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/daksha#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "damshita": {
+    "key": "damshita",
+    "term": "Daṃśita",
+    "altSpellings": [
+      "Damshita",
+      "Ḍaṃsita",
+      "Daṃsita"
+    ],
+    "devanagari": "दंशित",
+    "category": "Ontology",
+    "definition": "Having been bitten.",
+    "explanation": "Daṃśita (दंशित) refers to “having been bitten” (by the black snake of the self-opinion), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. Since you have been bitten (daṃśita) by the black snake of the self-opinion that 'I am the doer' [ahaṃ kartetyahammānamahākṛṣṇāhidaṃśitaḥ], drink the nectar of faith in the fact that 'I am not the doer', and be happy. Burn down the forest of ignorance with the fire of the understanding that 'I am the one pure awareness', and be happy and free from distress. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/damshita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "danti": {
+    "key": "danti",
+    "term": "Dantin",
+    "altSpellings": [
+      "Danti",
+      "Damti",
+      "Dantī",
+      "Dānti"
+    ],
+    "devanagari": "दन्तिन्",
+    "category": "Ontology",
+    "definition": "Elephants (metaphor for the senses).",
+    "explanation": "Dantin (दन्तिन्) refers to the “elephants (of the senses)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Seeing the tigers of the senses, the frightened refuge-seekers at once enter the cave in search of cessation of thought and one-pointedness. Seeing the desireless lion the elephants of the senses (viṣaya-dantin) [nirvāsanaṃ hariṃ dṛṣṭvā tūṣṇīṃ viṣayadantinaḥ] silently run away, or, if they cannot, serve him like courtiers. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/danti#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "drishtva",
+      "ekagryasiddhi"
+    ]
+  },
+  "darada": {
+    "key": "darada",
+    "term": "Dārada",
+    "altSpellings": [
+      "Darada",
+      "Dara-da",
+      "Daradā"
+    ],
+    "devanagari": "दारद",
+    "category": "Ontology",
+    "definition": "Wife.",
+    "explanation": "Dārada (दारद) refers to “wife” (to be regarded with an indifferent view, for those seeking liberation), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Abandoning desire, the enemy, along with gain, itself so full of loss, and the good deeds which are the cause of the other two—practice indifference to everything. Look on such things as friends, land, money, property, wife (dārada), and bequests [mitrakṣetradhanāgāradāradāyādisaṃpadaḥ] as nothing but a dream or a three or five-day conjuror's show. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/darada#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "darshana": {
+    "key": "darshana",
+    "term": "Darśana",
+    "altSpellings": [
+      "Darshana"
+    ],
+    "devanagari": "दर्शन",
+    "category": "Epistemology",
+    "definition": "Perception.",
+    "explanation": "Darśana (दर्शन) refers to “perception”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge [i.e., bodhamātra] is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature, then there would be a permanent nonperception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge, then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge, just as wind is mere movement and the ocean mere water. (17)”.",
+    "sources": [
+      "Google Books: Studies on the Moksopaya"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/darshana#vedanta",
+    "relatedTerms": [
+      "drashtri",
+      "drishya",
+      "bodhamatra"
+    ]
+  },
+  "dashaspada": {
+    "key": "dashaspada",
+    "term": "Daśāspada",
+    "altSpellings": [
+      "Dashaspada",
+      "Dasha-aspada"
+    ],
+    "devanagari": "दशास्पद",
+    "category": "Ontology",
+    "definition": "State.",
+    "explanation": "Daśāspada (दशास्पद) refers to the “state” (of lack of discrimination), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] So long as desire, which is the state (daśāspada) of lack of discrimination, remains [spṛhā jīvati yāvadvai nirvicāradaśāspadam], the sense of revulsion and attraction will remain, which is the root and branch of Saṃsāra. Desire springs from usage, and aversion from abstention, but the wise man is free from the pairs of opposites like a child, and becomes established. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dashaspada#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dasyu": {
+    "key": "dasyu",
+    "term": "Dasyu",
+    "altSpellings": [],
+    "devanagari": "दस्यु",
+    "category": "Ontology",
+    "definition": "Robbers (in the form of sense-objects).",
+    "explanation": "Dasyu (दस्यु) refers to “robbers (in the form of sense-objects)” (which do not exist for those having eliminated their desire), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “He who by nature is empty minded, and who thinks of things only unintentionally, is freed from deliberate remembering like one awakened from a dream. When my desire has been eliminated, I have no wealth, friends, robber senses (viṣaya-dasyu) [kva dhanāni kva mitrāṇi kva me viṣayadasyavaḥ], scriptures or knowledge? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dasyu#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dauhitra": {
+    "key": "dauhitra",
+    "term": "Dauhitra",
+    "altSpellings": [],
+    "devanagari": "दौहित्र",
+    "category": "Ontology",
+    "definition": "Grandchildren.",
+    "explanation": "Dauhitra (दौहित्र) refers to “grandchildren” (the ridicule of whom does not effect a true Yogī), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no attachment in the heart of a wise man whether he sees or pays homage to a learned Brahmin, a celestial being, a holy place, a woman, a king or a friend. A yogi is not in the least put out even when humiliated by the ridicule of servants, sons, wives, grandchildren (dauhitra) or other relatives. [bhṛtyaiḥ putraiḥ kalatraiśca dauhitraiścāpi gotrajaiḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dauhitra#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "daya": {
+    "key": "daya",
+    "term": "Dayā",
+    "altSpellings": [
+      "Daya",
+      "Dāya"
+    ],
+    "devanagari": "दया",
+    "category": "Sādhanā & Ethics",
+    "definition": "Compassion.",
+    "explanation": "Dayā (दया) refers to “compassion” (which is to be practiced for one desiring Mukti—liberation), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “If you are seeking liberation, my son, shun the objects of the senses like poison. Practise tolerance, sincerity, compassion (dayā), contentment and truthfulness like nectar [kṣamārjavadayātoṣasatyaṃ pīyūṣavadbhaja]. You are neither earth, water, fire, air or even ether. For liberation know yourself as consisting of consciousness, the witness of these. If only you will remain resting in consciousness, seeing yourself as distinct from the body, then even now you will become happy, peaceful and free from bonds. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/daya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dayini": {
+    "key": "dayini",
+    "term": "Dāyinī",
+    "altSpellings": [
+      "Dayini"
+    ],
+    "devanagari": "दायिनी",
+    "category": "Hermeneutics",
+    "definition": "Resulting in; bringing the fruits of inaction.",
+    "explanation": "Dāyinī (दायिनी) refers to “those actions which results in” (the fruits of inaction), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Even abstention from action leads to action in a fool, while even the action of the wise man brings (dāyinī) the fruits of inaction. [pravṛttirapi dhīrasya nivṛttiphaladāyinī] A fool often shows aversion towards his belongings, but for him whose attachment to the body has dropped away, there is neither attachment nor aversion. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dayini#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "deep-sleep": {
+    "key": "deep-sleep",
+    "term": "Deep Sleep",
+    "altSpellings": [
+      "Deep sleep",
+      "Suṣupta",
+      "Sushupta"
+    ],
+    "devanagari": "सुषुप्त",
+    "category": "Epistemology",
+    "definition": "Deep dreamless sleep state of consciousness (Suṣupta).",
+    "explanation": "Deep Sleep is denoted by the Sanskrit term Suṣupta, according to the Māṇḍūkyopaniṣatkārikā 3.37.—Accordingly, while discussing the no-mind state: “The mode of [this no-mind] mind which is restrained, free of thought and intelligent should be known. The other [mode of mind] in deep sleep (suṣupta) is not the same as that”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/deep-sleep#vedanta",
+    "relatedTerms": [
+      "anandamaya",
+      "dream",
+      "cinta",
+      "asvapna",
+      "dhimat"
+    ]
+  },
+  "deha": {
+    "key": "deha",
+    "term": "Deha",
+    "altSpellings": [],
+    "devanagari": "देह",
+    "category": "Ontology",
+    "definition": "Body.",
+    "explanation": "Deha (देह) refers to the “body” (which a true Yogī is not concerned with), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “In my unblemished nature there are no elements, no body (deha), no faculties, no mind. [kva bhūtāni kva deho vā kvendriyāṇi kva vā manaḥ] There is no void and no anguish. For me, free from the sense of dualism, there are no scriptures, no self-knowledge, no mind free from an object, no satisfaction and no freedom from desire. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/deha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dehabhimana": {
+    "key": "dehabhimana",
+    "term": "Dehābhimāna",
+    "altSpellings": [
+      "Dehabhimana",
+      "Deha-abhimana"
+    ],
+    "devanagari": "देहाभिमान",
+    "category": "Ontology",
+    "definition": "Identification (of the self) with the body.",
+    "explanation": "Dehābhimāna (देहाभिमान) refers to the “identification (of the self) with the body”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] Meditate on yourself as motionless awareness, free from any dualism, giving up the mistaken idea that you are just a derivative consciousness, or anything external or internal. You have long been trapped in the snare of identification with the body (dehābhimāna) [dehābhimānapāśena ciraṃ baddho'si putraka]. Sever it with the knife of knowledge that 'I am awareness', and be happy, my son. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dehabhimana#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dehastha": {
+    "key": "dehastha",
+    "term": "Dehastha",
+    "altSpellings": [
+      "Deha-stha"
+    ],
+    "devanagari": "देहस्थ",
+    "category": "Ontology",
+    "definition": "Identifying oneself with one’s body.",
+    "explanation": "Dehastha (देहस्थ) refers to “identifying oneself with one’s body”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Recognising that in reality no action is ever committed, I live as I please, just doing what presents itself to be done. Yogis who identify themselves with their bodies (dehastha-yogin) are insistent on fulfilling and avoiding certain actions [karmanaiṣkarmyanirbandhabhāvā dehasthayoginaḥ], but I live as I please abandoning attachment and rejection. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dehastha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dehasthayogi"
+    ]
+  },
+  "dehasthayogi": {
+    "key": "dehasthayogi",
+    "term": "Dehasthayogin",
+    "altSpellings": [
+      "Dehasthayogi",
+      "Dehasthayogī",
+      "Dehastha-yogi",
+      "Dehastha-yogin"
+    ],
+    "devanagari": "देहस्थयोगिन्",
+    "category": "Ontology",
+    "definition": "Yogīs who identify themselves with their bodies.",
+    "explanation": "Dehasthayogin (देहस्थयोगिन्) refers to “Yogis who identify themselves with their bodies”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Recognising that in reality no action is ever committed, I live as I please, just doing what presents itself to be done. Yogis who identify themselves with their bodies (dehasthayogin) are insistent on fulfilling and avoiding certain actions [karmanaiṣkarmyanirbandhabhāvā dehasthayoginaḥ], but I live as I please abandoning attachment and rejection. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dehasthayogi#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dehastha"
+    ]
+  },
+  "dehavat": {
+    "key": "dehavat",
+    "term": "Dehavān",
+    "altSpellings": [
+      "Dehavat",
+      "Dehavan"
+    ],
+    "devanagari": "देहवान्",
+    "category": "Ontology",
+    "definition": "Having a body.",
+    "explanation": "Dehavān (देहवान्) refers to “having a body”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] How wonderful I am! Glory be to me, for whom there is no destruction, remaining even beyond the destruction of the world from Brahma down to the last clump of grass. How wonderful I am! Glory be to me, solitary even though with a body (dehavān) [aho ahaṃ namo mahyameko'haṃ dehavānapi], neither going or coming anywhere, I who abide forever, filling all that is. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dehavat#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "brahma"
+    ]
+  },
+  "desha": {
+    "key": "desha",
+    "term": "Deśa",
+    "altSpellings": [
+      "Desha",
+      "Desa",
+      "Deśā"
+    ],
+    "devanagari": "देश",
+    "category": "Ontology",
+    "definition": "Space.",
+    "explanation": "Deśa (देश) refers to “space” (which does not affect a true Yogī), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is no past, future or present. There is no space (deśa) or even eternity. [kva deśaḥ kva ca vā nityaṃ svamahimni sthitasya me] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/desha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "devata": {
+    "key": "devata",
+    "term": "Devatā",
+    "altSpellings": [
+      "Devata",
+      "Devāṭa",
+      "Devaṭa",
+      "Deva-ata"
+    ],
+    "devanagari": "देवता",
+    "category": "Ontology",
+    "definition": "Shining divine intelligence or celestial presiding deity.",
+    "explanation": "[archive.org: The Taittiriya-upanishad] Devatā (देवता):—Mitra is the Devatātman,—the Shining One, the Intelligence, the Self identifying Himself with, and manifesting Himself as, day and prāṇa or upward current of life-breath. Varuṇa is the Intelligence concerned with night and apāna or downward current of life-breath, Aryaman with the eye and the sun, Indra with strength, Bṛhaspati with speech and buddhi or intellect, Viṣṇu with the feet. These and others are the Devatās working in the individual organism. May all these Devatās be propitious to us. It is only when these are propitious to us that wisdom can be studied, retained in memory and imparted to others without any obstacle. Hence the prayer to them to be propitious. (See Taittirīya-Upaniṣad 1.1 with Śaṅkarāchārya’s commentary) • [Wikisource: Ashtavakra Gita] Devatā (देवता) refers to a “celestial being” (seeing which does not provoke attachment for a wise man), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no attachment in the heart of a wise man whether he sees or pays homage to a learned Brahmin, a celestial being (devatā), a holy place, a woman, a king or a friend. [śrotriyaṃ devatāṃ tīrthamaṅganāṃ bhūpatiṃ priyam] A yogi is not in the least put out even when humiliated by the ridicule of servants, sons, wives, grandchildren or other relatives. [...]”.",
+    "sources": [
+      "archive.org: The Taittiriya-upanishad",
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/devata#vedanta",
+    "relatedTerms": [
+      "buddhi",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "devayajna": {
+    "key": "devayajna",
+    "term": "Devayajña",
+    "altSpellings": [
+      "Devayajna",
+      "Deva-yajna"
+    ],
+    "devanagari": "देवयज्ञ",
+    "category": "Sādhanā & Ethics",
+    "definition": "Performance of fire-sacrifice like agnihotra.",
+    "explanation": "Devayajña (देवयज्ञ) refers to “performance of fire-sacrifice like agnihotra” and represents one of the Pañcamahāyajñas or “five-fold duties” fulfilling which is part of the Kriyā (“action”) aspect of the spiritual disciplines (sādhana-saptaka), which are part of the religious practices of Rāmānuja’s ethics (sādhanās) for attaining liberation.—Action (kriyā) means that the devotee (mumukṣu) should fulfill the (pañcamahāyajñas).—Devayajña refers to the performance of fire-sacrifice like agnihotra.",
+    "sources": [
+      "Pondicherry University: Consciousness in Viśiṣṭādvaita and Dvaita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/devayajna#vedanta",
+    "relatedTerms": []
+  },
+  "devi": {
+    "key": "devi",
+    "term": "Devī",
+    "altSpellings": [
+      "Devi"
+    ],
+    "devanagari": "देवी",
+    "category": "Scripture",
+    "definition": "The Supreme Goddess or the Devīgītā among the sixty-four classical Gītās.",
+    "explanation": "Devī (देवी) or Devīgītā refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Devī-gītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/devi#vedanta",
+    "relatedTerms": [
+      "devigita",
+      "ekadasharudra"
+    ]
+  },
+  "devigita": {
+    "key": "devigita",
+    "term": "Devīgītā",
+    "altSpellings": [
+      "Devigita",
+      "Devi-gita"
+    ],
+    "devanagari": "देवीगीता",
+    "category": "Scripture",
+    "definition": "One of the sixty-four classical Gītās expounding Advaita-oriented Śākta doctrines.",
+    "explanation": "Devīgītā (देवीगीता) or simply Devī refers to one of the sixty-four Gītās commonly referred to in Hindu scriptures.—Gītā is the name given to certain sacred writings in verse (often in the form of a dialogue) which are devoted to the exposition of particular religious and theosophical doctrines. Most of these Gītās [i.e., Devīgītā] originate from the Mahābhārata or the various Purāṇas.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/devigita#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "devi"
+    ]
+  },
+  "dhairya": {
+    "key": "dhairya",
+    "term": "Dhairya",
+    "altSpellings": [
+      "Dhairyya"
+    ],
+    "devanagari": "धैर्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Fortitude.",
+    "explanation": "Dhairya (धैर्य) refers to “fortitude” (which is an absent characteristic of a true Yogī), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For the wise man who is always unchanging and fearless there is neither darkness nor light nor destruction, nor anything. There is neither fortitude (dhairya), prudence nor courage [kva dhairyaṃ kva vivekitvaṃ kva nirātaṅkatā'pi vā] for the yogi whose nature is beyond description and free of individuality. There is neither heaven nor hell nor even liberation during life. In a nutshell, in the sight of the seer nothing exists at all. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhairya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dhana": {
+    "key": "dhana",
+    "term": "Dhana",
+    "altSpellings": [
+      "Dhāna",
+      "Dhānā"
+    ],
+    "devanagari": "धन",
+    "category": "Ontology",
+    "definition": "Money.",
+    "explanation": "Dhana (धन) refers to “money” (to be regarded with an indifferent view, for those seeking liberation), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Abandoning desire, the enemy, along with gain, itself so full of loss, and the good deeds which are the cause of the other two—practice indifference to everything. Look on such things as friends, land, money (dhana), property, wife, and bequests [mitrakṣetradhanāgāradāradāyādisaṃpadaḥ] as nothing but a dream or a three or five-day conjuror's show. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhana#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dhanya": {
+    "key": "dhanya",
+    "term": "Dhanya",
+    "altSpellings": [
+      "Dhanyā",
+      "Dhānya",
+      "Dhānyā",
+      "Dhaṇya"
+    ],
+    "devanagari": "धन्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Observation.",
+    "explanation": "Dhanya (धन्य) refers to “observation” (of the world’s behaviour), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things. Rare indeed, my son, is the lucky man whose observation (dhanya) of the world’s behaviour [kasyāpi tāta dhanyasya lokaceṣṭāvalokanāt] has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhanya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dharasara": {
+    "key": "dharasara",
+    "term": "Dhārāsāra",
+    "altSpellings": [
+      "Dharasara",
+      "Dhārāsara",
+      "Dhara-asara"
+    ],
+    "devanagari": "धारासार",
+    "category": "Ontology",
+    "definition": "Torrential rain (of the nectar).",
+    "explanation": "Dhārāsāra (धारासार) refers to the “torrential rain (of the nectar)” (of peace), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] How can there be happiness, for one who is burnt inside by the blistering sun of the pain of things that need doing, without the rain of the nectar (pīyūṣa-dhārāsāra) of peace? [kutaḥ praśamapīyūṣadhārāsāramṛte sukham] This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dharasara#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dharma": {
+    "key": "dharma",
+    "term": "Dharma",
+    "altSpellings": [
+      "Dharmā",
+      "Dhārma"
+    ],
+    "devanagari": "धर्म",
+    "category": "Sādhanā & Ethics",
+    "definition": "Righteousness.",
+    "explanation": "[Wikisource: Ashtavakra Gita] 1) Dharma (धर्म) refers to “righteousness” (mentioned as being a mental concept to de discarded by those seeking Mukti—liberation), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are unattached and formless, the witness of everything—so be happy. Righteousness and unrighteousness (dharma-adharma), pleasure and pain are purely of the mind and are no concern of yours [dharmādharmau sukhaṃ duḥkhaṃ mānasāni na te bibho]. You are neither the doer nor the reaper of the consequences, so you are always free. You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...]”. 2) Dharma (धर्म) refers to “religion” (which does not affect a true Yogī).—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. For me, established in my own glory, there is no religion (dharma), sensuality, possessions, philosophy, duality or even non-duality. [...]”. • [Shodhganga: A critical study of Anandajnana’s Tarkasangraha] Dharma (धर्म) refers to “that which resides on a substratum”.—It represents a keyword in Advaita-Vedānta philosophy mentioned in the glossary attached to “A critical study of Ānandajñāna’s Tarkasaṅgraha (by Satyan Sharma)”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita",
+      "Shodhganga: A critical study of Anandajnana’s Tarkasangraha"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dharma#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dharmadharma",
+      "adharma",
+      "dharmin",
+      "atman",
+      "moksa"
+    ]
+  },
+  "dharmadharma": {
+    "key": "dharmadharma",
+    "term": "Dharmādharma",
+    "altSpellings": [
+      "Dharmadharma",
+      "Dharma-adharma"
+    ],
+    "devanagari": "धर्माधर्म",
+    "category": "Sādhanā & Ethics",
+    "definition": "Righteousness and unrighteousness.",
+    "explanation": "Dharmādharma (धर्माधर्म) refers to “righteousness and unrighteousness” (mentioned as being mental concepts to de discarded by those seeking Mukti—liberation), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are unattached and formless, the witness of everything—so be happy. Righteousness and unrighteousness (dharmādharma), pleasure and pain are purely of the mind and are no concern of yours [dharmādharmau sukhaṃ duḥkhaṃ mānasāni na te bibho]. You are neither the doer nor the reaper of the consequences, so you are always free. You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dharmadharma#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dharma"
+    ]
+  },
+  "dharmin": {
+    "key": "dharmin",
+    "term": "Dharmin",
+    "altSpellings": [
+      "Dharmini",
+      "Dharmiṇī"
+    ],
+    "devanagari": "धर्मिन्",
+    "category": "Epistemology",
+    "definition": "The substratum where a dharma resides.",
+    "explanation": "Dharmin (धर्मिन्) refers to “the substratum where a dharma resides”.—It represents a keyword in Advaita-Vedānta philosophy mentioned in the glossary attached to “A critical study of Ānandajñāna’s Tarkasaṅgraha (by Satyan Sharma)”.",
+    "sources": [
+      "Shodhganga: A critical study of Anandajnana’s Tarkasangraha"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dharmin#vedanta",
+    "relatedTerms": [
+      "dharma",
+      "advaita"
+    ]
+  },
+  "dhikkrita": {
+    "key": "dhikkrita",
+    "term": "Dhikkṛta",
+    "altSpellings": [
+      "Dhikkrita"
+    ],
+    "devanagari": "धिक्कृत",
+    "category": "Ontology",
+    "definition": "Being ridiculed.",
+    "explanation": "Dhikkṛta (धिक्कृत) refers to “being ridiculed” (by one’s servant, son, wife, etc.), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no attachment in the heart of a wise man whether he sees or pays homage to a learned Brahmin, a celestial being, a holy place, a woman, a king or a friend. A yogi is not in the least put out even when humiliated (dhikkṛta) by the ridicule (vihasya) of servants, sons, wives, grandchildren or other relatives. [bhṛtyaiḥ putraiḥ kalatraiśca dauhitraiścāpi gotrajaiḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhikkrita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dhimat": {
+    "key": "dhimat",
+    "term": "Dhīmat",
+    "altSpellings": [
+      "Dhimat",
+      "Dhīmān",
+      "Dhiman"
+    ],
+    "devanagari": "धीमत्",
+    "category": "Epistemology",
+    "definition": "Intelligent; restrained and free of thought.",
+    "explanation": "Dhīmat (धीमत्) refers to “(that which is) intelligent”, according to the Māṇḍūkyopaniṣatkārikā 3.37.—Accordingly, while discussing the no-mind state: “The mode of [this no-mind] mind which is restrained, free of thought and intelligent (dhīmat) should be known. The other [mode of mind] in deep sleep is not the same as that”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhimat#vedanta",
+    "relatedTerms": [
+      "deep-sleep"
+    ]
+  },
+  "dhira": {
+    "key": "dhira",
+    "term": "Dhīra",
+    "altSpellings": [
+      "Dhira",
+      "Dhi-ra",
+      "Dhīrā"
+    ],
+    "devanagari": "धीर",
+    "category": "Sādhanā & Ethics",
+    "definition": "A wise, steadfast person possessing self-knowledge.",
+    "explanation": "Dhīra (धीर) refers to a “wise person” (i.e., one knowing their own self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man (dhīra) possessing self-knowledge like you feel any pleasure in acquiring wealth? [tavātmajñānadhīrasya kathamarthārjane ratiḥ] Truly, when one does not know oneself, one takes pleasure in the objects of mistaken perception, just as greed arises for the mistaken silver in one who does not know mother of pearl for what it is. All this wells up like waves in the sea. Recognizing, ‘I am That’, why run around like someone in need? [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhira#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dhiradhi": {
+    "key": "dhiradhi",
+    "term": "Dhīradhī",
+    "altSpellings": [
+      "Dhiradhi",
+      "Dhira-dhi"
+    ],
+    "devanagari": "धीरधी",
+    "category": "Sādhanā & Ethics",
+    "definition": "Strong-minded person.",
+    "explanation": "Dhīradhī (धीरधी) refers to “strong-minded person”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? [...] Seeing this world as pure illusion, and devoid of any interest in it, how should the strong-minded person (dhīradhī), feel fear, even at the approach of death? [api sannihite mṛtyau kathaṃ trasyati dhīradhīḥ] Who is to be compared to the great souled person whose mind is free of desire even in disappointment, and who has found satisfaction in self-knowledge? [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhiradhi#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dhurina": {
+    "key": "dhurina",
+    "term": "Dhurīṇa",
+    "altSpellings": [
+      "Dhurina"
+    ],
+    "devanagari": "धुरीण",
+    "category": "Ontology",
+    "definition": "Foremost or supreme (one completely established in non-action).",
+    "explanation": "Dhurīṇa (धुरीण) refers to the “supremely (lazy man)” (i.e., that man of self-realization who is completely inactive), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] It is because of effort that everyone is in pain, but no-one realises it. By just this simple instruction, the lucky one attains tranquility. Happiness belongs to no-one but that supremely lazy man (ālasya-dhurīṇa) [tasyālasyadhurīṇasya sukhaṃ nā'nyasya kasyacit] for whom even opening and closing his eyes is a bother. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhurina#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "alasya"
+    ]
+  },
+  "dhyana": {
+    "key": "dhyana",
+    "term": "Dhyāna",
+    "altSpellings": [
+      "Dhyana",
+      "Dhyānā"
+    ],
+    "devanagari": "ध्यान",
+    "category": "Sādhanā & Ethics",
+    "definition": "Meditation; sustained effortless abidance in awareness of one’s true Self.",
+    "explanation": "Dhyāna (ध्यान, “meditation”) refers to sustained concentration.—Meditation (dhyāna) is the effortless abidance in the awareness of one’s True nature.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dhyana#vedanta",
+    "relatedTerms": [
+      "atman",
+      "brahman",
+      "cit",
+      "abhyasa",
+      "ekagrata",
+      "ekagrya"
+    ]
+  },
+  "diksa": {
+    "key": "diksa",
+    "term": "Dīkṣā",
+    "altSpellings": [
+      "Diksa",
+      "Diksha"
+    ],
+    "devanagari": "दीक्षा",
+    "category": "Sādhanā & Ethics",
+    "definition": "Initiation.",
+    "explanation": "Dīkṣā (दीक्षा) refers to “initiation”.—Solemn induction by which one is entered into a new realm of spiritual awareness and practice by a teacher or preceptor through bestowing of blessings. Denotes initial or deepened connection with the teacher and his lineage and is usually accompanied by ceremony.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/diksa#vedanta",
+    "relatedTerms": [
+      "ekadasharudra"
+    ]
+  },
+  "dina": {
+    "key": "dina",
+    "term": "Dīna",
+    "altSpellings": [
+      "Dina",
+      "Dinā",
+      "Dīnā",
+      "Ḍīna",
+      "Ḍiṅa",
+      "Ḍina",
+      "Ḍīṅa"
+    ],
+    "devanagari": "दीन",
+    "category": "Ontology",
+    "definition": "Someone in need.",
+    "explanation": "Dīna (दीन) refers to “someone in need”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? Truly, when one does not know oneself, one takes pleasure in the objects of mistaken perception, just as greed arises for the mistaken silver in one who does not know mother of pearl for what it is. All this wells up like waves in the sea. Recognizing, ‘I am That’, why run around like someone in need (dīna)? [so'hamasmīti vijñāya kiṃ dīna iva dhāvasi] [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dina#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dinata": {
+    "key": "dinata",
+    "term": "Dīnatā",
+    "altSpellings": [
+      "Dinata"
+    ],
+    "devanagari": "दीनता",
+    "category": "Sādhanā & Ethics",
+    "definition": "Humility.",
+    "explanation": "Dīnatā (दीनता) refers to “humility”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] There is no distinction between pleasure and pain, man and woman, success and failure for the wise man who looks on everything as equal. There is no aggression or compassion, no pride or humility (dīnatā), [na hiṃsā naiva kāruṇyaṃ nauddhatyaṃ na ca dīnatā] no wonder or confusion for the man whose days of running about are over. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dinata#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "draksamutthita": {
+    "key": "draksamutthita",
+    "term": "Drāksamutthita",
+    "altSpellings": [
+      "Draksamutthita",
+      "Drak-samutthita"
+    ],
+    "devanagari": "द्राक्समुत्थित",
+    "category": "Ontology",
+    "definition": "Sudden arising.",
+    "explanation": "Drāksamutthita (द्राक्समुत्थित) refers to the “sudden arising” (of the universe), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Truly it is in the limitless ocean of myself, that stimulated by the colourful waves of the worlds everything suddenly arises (drāksamutthita) [aho bhuvanakallolairvicitrairdrāksamutthitam] in the wind of consciousness. It is in the limitless ocean of myself, that the wind of thought subsides, and the trader-like living beings' world bark is wrecked by lack of goods. How wonderful it is that in the limitless ocean of myself the waves of living beings arise, collide, play and disappear, according to their natures”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/draksamutthita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "drashtri": {
+    "key": "drashtri",
+    "term": "Draṣṭṛ",
+    "altSpellings": [
+      "Drashtri"
+    ],
+    "devanagari": "द्रष्टृ",
+    "category": "Epistemology",
+    "definition": "Perceiver.",
+    "explanation": "[Google Books: Studies on the Moksopaya] Draṣṭṛ (द्रष्टृ) refers to the “perceiver”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge [i.e., bodhamātra] is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature, then there would be a permanent nonperception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge, then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge, just as wind is mere movement and the ocean mere water. (17)”. • [Wikisource: Ashtavakra Gita] Draṣṭṛ (द्रष्टृ) refers to the “(one) witness (of everything)” and is used to describe Ātman (one’s own self), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are unattached and formless, the witness of everything—so be happy. Righteousness and unrighteousness, pleasure and pain are purely of the mind and are no concern of yours. You are neither the doer nor the reaper of the consequences, so you are always free. You are the one witness (draṣṭṛ) of everything, and are always totally free [eko draṣṭā'si sarvasya muktaprāyo'si sarvadā]. The cause of your bondage is that you see the witness as something other than this. [...]”.",
+    "sources": [
+      "Google Books: Studies on the Moksopaya",
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drashtri#vedanta",
+    "relatedTerms": [
+      "darshana",
+      "drishya",
+      "bodhamatra",
+      "ashtavakra-gita",
+      "atman",
+      "advaita"
+    ]
+  },
+  "dravya": {
+    "key": "dravya",
+    "term": "Dravya",
+    "altSpellings": [],
+    "devanagari": "द्रव्य",
+    "category": "Epistemology",
+    "definition": "The substratum where guṇa and karman reside.",
+    "explanation": "Dravya (द्रव्य) refers to “the substratum where guṇa and karman reside”.—It represents a keyword in Advaita-Vedānta philosophy mentioned in the glossary attached to “A critical study of Ānandajñāna’s Tarkasaṅgraha (by Satyan Sharma)”.",
+    "sources": [
+      "Shodhganga: A critical study of Anandajnana’s Tarkasangraha"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dravya#vedanta",
+    "relatedTerms": [
+      "advaita"
+    ]
+  },
+  "dream": {
+    "key": "dream",
+    "term": "Dream",
+    "altSpellings": [
+      "Dreaming",
+      "Svapna"
+    ],
+    "devanagari": "स्वप्न",
+    "category": "Epistemology",
+    "definition": "Dream state of consciousness (Svapna) marked by mental duality.",
+    "explanation": "Dreaming is denoted by the Sanskrit term Svapna, according to the Māṇḍūkyopaniṣatkārikā 3.29.—Accordingly, while discussing the dream and waking states: “Just as in the case of dreaming (svapna), the mind, which is a reflection of duality, is active because of Māyā, so the waking mind, which is [also] a reflection of duality, is active because of Māyā. [...] That very [mind, free of thought and restrained,] is fearless Brahma, [which is] the light of gnosis [pervading] everywhere. [It is] unborn, devoid of sleep and dreaming (asvapa), unnamed, formless, manifested [all] at once and omniscient. [This statement] is not figurative in any way”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dream#vedanta",
+    "relatedTerms": [
+      "brahma",
+      "deep-sleep",
+      "dvayabhasa",
+      "dvaita",
+      "abhasa",
+      "drishtisrishtivada"
+    ]
+  },
+  "drishti": {
+    "key": "drishti",
+    "term": "Dṛṣṭi",
+    "altSpellings": [
+      "Drishti",
+      "Drishtin",
+      "Dṛṣṭin"
+    ],
+    "devanagari": "दृष्टि",
+    "category": "Epistemology",
+    "definition": "One of the senses.",
+    "explanation": "Dṛṣṭi (दृष्टि) refers to “one of the senses”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Bondage is when the mind is tangled in one of the senses (dṛṣṭi), and liberation is when the mind is not tangled in any of the senses (sarva-dṛṣṭi). When there is no 'me' that is liberation, and when there is 'me' there is bondage. Considering this earnestly, do not hold on and do not reject”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drishti#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "drishtisrishtivada": {
+    "key": "drishtisrishtivada",
+    "term": "Dṛṣṭisṛṣṭivāda",
+    "altSpellings": [
+      "Drishtisrishtivada",
+      "Drishti-srishti-vada"
+    ],
+    "devanagari": "दृष्टिसृष्टिवाद",
+    "category": "School",
+    "definition": "Advaita doctrine (Ekajīvavāda) holding that perceived objects exist only while perceived.",
+    "explanation": "Philosophical (vedānta) view. This is identical with the ekajīvavāda According to this view, the consciousness when reflected in avidyā is jīva and since avidyā is one, the jīva also is one. And the other individual souls and the insentient universe are like objects in a dream state; they have only apparent reality. The one and the only individual soul attains liberation after getting the intuitive knowledge of Brahman from the preceptor who is also fancied by him as an omniscient being. This view is said to be the principal view of the Vedānta.",
+    "sources": [
+      "archive.org: Preceptors of Advaita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drishtisrishtivada#vedanta",
+    "relatedTerms": [
+      "advaita",
+      "avidya",
+      "jiva",
+      "brahman",
+      "maya",
+      "dream"
+    ]
+  },
+  "drishtva": {
+    "key": "drishtva",
+    "term": "Dṛṣṭvā",
+    "altSpellings": [
+      "Drishtva"
+    ],
+    "devanagari": "दृष्ट्वा",
+    "category": "Ontology",
+    "definition": "Having seen.",
+    "explanation": "Dṛṣṭvā (दृष्ट्वा) refers to “having seen” (the variety of opinions of sages, saints, yogis, etc.), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] When was that age or time of life when the dualism of extremes did not exist for men? Abandoning them, a person who is happy to take whatever comes attains perfection. Who does not end up with indifference to such things and attain peace when he has seen (dṛṣṭvā) [dṛṣṭvā nirvedamāpannaḥ ko na śāmyati mānavaḥ] the differences of opinions among the great sages, saints and yogis? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drishtva#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "danti"
+    ]
+  },
+  "drishya": {
+    "key": "drishya",
+    "term": "Dṛśya",
+    "altSpellings": [
+      "Drishya"
+    ],
+    "devanagari": "दृश्य",
+    "category": "Epistemology",
+    "definition": "Perceived objects.",
+    "explanation": "[Google Books: Studies on the Moksopaya] Dṛśya (दृश्य) refers to “perceived objects”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (draṣṭṛ), perception (darśana) and perceived objects (dṛśya), the state of mere knowledge [i.e., bodhamātra] is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature, then there would be a permanent nonperception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge, then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge, just as wind is mere movement and the ocean mere water. (17)”. • [Wikisource: Ashtavakra Gita] Dṛśya (दृश्य) refers to the “realization” (that all this that we see is unreal), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] Knowledge, what is to be known, and the knower—these three do not exist in reality. I am the spotless reality in which they appear because of ignorance. Truly dualism is the root of suffering. There is no other remedy for it than the realization (dṛśya) that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness [dṛśyametanmṛṣā sarvameko'haṃ cidraso'malaḥ]. [...]”. • [ORA: Amanaska (king of all yogas): (Advaita Vedanta)] Dṛśya (दृश्य) refers to the “visible object (of the mind)”, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality which is [comprising of] whatever is moving and motionless is [just] a visible object of the mind (manas-dṛśya). For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.",
+    "sources": [
+      "Google Books: Studies on the Moksopaya",
+      "Wikisource: Ashtavakra Gita",
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drishya#vedanta",
+    "relatedTerms": [
+      "drashtri",
+      "darshana",
+      "bodhamatra",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "drishyabhava": {
+    "key": "drishyabhava",
+    "term": "Dṛśyabhāva",
+    "altSpellings": [
+      "Drishyabhava",
+      "Drishya-bhava"
+    ],
+    "devanagari": "दृश्यभाव",
+    "category": "Epistemology",
+    "definition": "Any knowable form of being.",
+    "explanation": "Dṛśyabhāva (दृश्यभाव) refers to “any knowable form of being”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The pure man who has experienced (sphuraṇa) the Indescribable attains peace by his own nature, realising that all this is nothing but illusion, and that nothing is. There are no rules, dispassion, renunciation or meditation for one who is pure receptivity by nature, and admits no knowable form of being (dṛśyabhāva)? [śuddhasphuraṇarūpasya dṛśyabhāvamapaśyataḥ] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/drishyabhava#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "duality": {
+    "key": "duality",
+    "term": "Duality",
+    "altSpellings": [],
+    "devanagari": "द्वैत",
+    "category": "Ontology",
+    "definition": "Perceived subject–object duality (Dvaita), arising from mental conceptualization.",
+    "explanation": "Duality is denoted by the Sanskrit term Dvaita, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality (dvaita) which is [comprising of] whatever is moving and motionless is [just] a visible object of the mind. For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duality#vedanta",
+    "relatedTerms": [
+      "dvaita",
+      "dvaya",
+      "dvayabhasa",
+      "advaita",
+      "maya"
+    ]
+  },
+  "duhkha": {
+    "key": "duhkha",
+    "term": "Duḥkha",
+    "altSpellings": [
+      "Duhkha",
+      "Duḥkhā"
+    ],
+    "devanagari": "दुःख",
+    "category": "Sādhanā & Ethics",
+    "definition": "Suffering.",
+    "explanation": "Duḥkha (दुःख) refers to “suffering” (being caused by dualism), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] Knowledge, what is to be known, and the knower—these three do not exist in reality. I am the spotless reality in which they appear because of ignorance. Truly dualism is the root of suffering (duḥkha). There is no other remedy for it [dvaitamūlamaho duḥkhaṃ nānyattasyā'sti bheṣajam] than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "duhkhabhaj": {
+    "key": "duhkhabhaj",
+    "term": "Duḥkhabhāj",
+    "altSpellings": [
+      "Duhkhabhaj",
+      "Duhkha-bhaj",
+      "Duḥkhabhāk",
+      "Duhkhabhak"
+    ],
+    "devanagari": "दुःखभाज्",
+    "category": "Sādhanā & Ethics",
+    "definition": "A sufferer; one who identifies with the physical body.",
+    "explanation": "Duḥkhabhāj (दुःखभाज्) refers to a “sufferer” (i.e., those who consider one’s body as one’s own self), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The passionate man wants to be rid of Saṃsāra so as to avoid pain, but the dispassionate man is without pain and feels no distress even in it. He who is proud about even liberation or his own body, and feels them his own, is neither a seer or a yogi. He is still just a sufferer (duḥkhabhāj). [na ca jñānī na vā yogī kevalaṃ duḥkhabhāgasau] If even Shiva, Vishnu or the lotus-born Brahma were your instructor, until you have forgotten everything you cannot be established within. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkhabhaj#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "brahma"
+    ]
+  },
+  "duhkhajihasa": {
+    "key": "duhkhajihasa",
+    "term": "Duḥkhajihāsa",
+    "altSpellings": [
+      "Duhkhajihasa",
+      "Duhkha-jihasa"
+    ],
+    "devanagari": "दुःखजिहास",
+    "category": "Sādhanā & Ethics",
+    "definition": "Those wishing to avoid pain.",
+    "explanation": "Duḥkhajihāsa (दुःखजिहास) refers to “those wishing to avoid pain” (i.e., those wishing to be rid of Saṃsāra), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The passionate man wants to be rid of Saṃsāra so as to avoid pain (duḥkhajihāsa) [hātumicchati saṃsāraṃ rāgī duḥkhajihāsayā], but the dispassionate man is without pain and feels no distress even in it. He who is proud about even liberation or his own body, and feels them his own, is neither a seer or a yogi. He is still just a sufferer. If even Shiva, Vishnu or the lotus-born Brahma were your instructor, until you have forgotten everything you cannot be established within. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkhajihasa#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "brahma"
+    ]
+  },
+  "duhkhamartanda": {
+    "key": "duhkhamartanda",
+    "term": "Duḥkhamārtaṇḍa",
+    "altSpellings": [
+      "Duhkhamartanda",
+      "Duhkha-martanda"
+    ],
+    "devanagari": "दुःखमार्तण्ड",
+    "category": "Sādhanā & Ethics",
+    "definition": "Blistering sun of the pain of things needing to be done.",
+    "explanation": "Duḥkhamārtaṇḍa (दुःखमार्तण्ड) refers to the “(blistering) sun of the pain” (of things that need doing), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] How can there be happiness, for one who is burnt inside by the blistering sun of the pain (duḥkhamārtaṇḍa) of things that need doing [kartavyaduḥkhamārtaṇḍajvālādagdhāntarātmanaḥ], without the rain of the nectar of peace? This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkhamartanda#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "duhkhasukha": {
+    "key": "duhkhasukha",
+    "term": "Duḥkhasukha",
+    "altSpellings": [
+      "Duhkhasukha",
+      "Duhkha-sukha"
+    ],
+    "devanagari": "दुःखसुख",
+    "category": "Sādhanā & Ethics",
+    "definition": "Pain and pleasure.",
+    "explanation": "Duḥkhasukha (दुःखसुख) refers to “pain and pleasure” (which the true self—Ātma does not distinguish), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] In spite of being in front of your eyes, all this, being insubstantial, does not exist in you, spotless as you are. It is an appearance like the snake in a rope, so you can go to your rest. Equal in pain and in pleasure (sama-duḥkhasukha), equal in hope and in disappointment [samaduḥkhasukhaḥ pūrṇa āśānairāśyayoḥ samaḥ], equal in life and in death, and complete as you are, you can go to your rest”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkhasukha#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "duhkhin": {
+    "key": "duhkhin",
+    "term": "Duḥkhin",
+    "altSpellings": [
+      "Duhkhin",
+      "Duḥkhī",
+      "Duhkhi"
+    ],
+    "devanagari": "दुःखिन्",
+    "category": "Sādhanā & Ethics",
+    "definition": "Those who are in pain.",
+    "explanation": "Duḥkhin (दुःखिन्) refers to “those who are in pain” (caused by effort), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] It is because of effort that everyone is in pain (duḥkhin), but no-one realises it. [āyāsātsakalo duḥkhī nainaṃ jānāti kaścana] By just this simple instruction, the lucky one attains tranquility. Happiness belongs to no-one but that supremely lazy man for whom even opening and closing his eyes is a bother. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/duhkhin#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dura": {
+    "key": "dura",
+    "term": "Dūra",
+    "altSpellings": [
+      "Dura"
+    ],
+    "devanagari": "दूर",
+    "category": "Ontology",
+    "definition": "Anything far away.",
+    "explanation": "Dūra (दूर) refers to “anything far away” (which does not affect a true Yogī), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me established in my own glory, there is nothing far away (dūra) and nothing near, nothing within or without, nothing large and nothing small. [kva dūraṃ kva samīpaṃ vā bāhyaṃ kvābhyantaraṃ kva vā] [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dura#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "durgraha": {
+    "key": "durgraha",
+    "term": "Durgraha",
+    "altSpellings": [
+      "Dur-graha",
+      "Durgrahā"
+    ],
+    "devanagari": "दुर्ग्रह",
+    "category": "Sādhanā & Ethics",
+    "definition": "Encountering difficulty or obstinate clinging.",
+    "explanation": "Durgraha (दुर्ग्रह) refers to “(encountering) difficulty” (in either activity or inactivity), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The wise man who just goes on doing what presents itself for him to do, encounters no difficulty (durgraha) in either activity or inactivity. [pravṛttau vā nivṛttau vā naiva dhīrasya durgrahaḥ] He who is desireless, self-reliant, independent and free of bonds functions like a dead leaf blown about by the wind of causality. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/durgraha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "durlabha": {
+    "key": "durlabha",
+    "term": "Durlabha",
+    "altSpellings": [
+      "Dur-labha",
+      "Durlabhā"
+    ],
+    "devanagari": "दुर्लभ",
+    "category": "Sādhanā & Ethics",
+    "definition": "Hard-to-achieve (state).",
+    "explanation": "Durlabha (दुर्लभ) refers to the “hard-to-achieve (state)” (of inner freedom, i.e., of having nothing), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “The inner freedom of having nothing is hard to achieve (durlabha), even with just a loin-cloth [akiñcanabhavaṃ svāsthyaṃ kaupīnatve'pi durlabham], but I live as I please abandoning both renunciation and acquisition. Sometimes one experiences distress because of one's body, sometimes because of one's tongue, and sometimes because of one's mind. Abandoning all of these, I live as I please in the goal of human existence. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/durlabha#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "durmitra": {
+    "key": "durmitra",
+    "term": "Durmitra",
+    "altSpellings": [
+      "Dur-mitra"
+    ],
+    "devanagari": "दुर्मित्र",
+    "category": "Sādhanā & Ethics",
+    "definition": "Enemy (of knowledge).",
+    "explanation": "Durmitra (दुर्मित्र) refers to the “enemy (of knowledge)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? [...] It is astonishing that one already very debilitated, and knowing very well that its arousal is the enemy of knowledge (jñāna-durmitra) [udbhūtaṃ jñānadurmitramavadhāryātidurbalaḥ] should still hanker after sensuality, even when approaching his last days. It is astonishing that one who is unattached to the things of this world or the next, who discriminates between the permanent and the impermanent, and who longs for liberation, should still feel fear for liberation. [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/durmitra#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dushta": {
+    "key": "dushta",
+    "term": "Duṣṭa",
+    "altSpellings": [
+      "Dushta"
+    ],
+    "devanagari": "दुष्ट",
+    "category": "Sādhanā & Ethics",
+    "definition": "Wicked persons.",
+    "explanation": "Duṣṭa (दुष्ट) refers to “wicked persons”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The dispassionate does not praise the good or blame the wicked (duṣṭa). [na śāntaṃ stauti niṣkāmo na duṣṭamapi nindati] Content and equal in pain and pleasure, he sees nothing that needs doing. The wise man does not dislike samsara or seek to know himself. Free from pleasure and impatience, he is not dead and he is not alive. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dushta#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dusita": {
+    "key": "dusita",
+    "term": "Dūṣita",
+    "altSpellings": [
+      "Dusita",
+      "Dūsita",
+      "Dushita"
+    ],
+    "devanagari": "दूषित",
+    "category": "Sādhanā & Ethics",
+    "definition": "Getting spoilt.",
+    "explanation": "Dūṣita (दूषित) refers to “getting spoilt” (by the three sorts of pain), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] All this is impermanent and spoilt (dūṣita) by the three sorts of pain [anityaṃ sarvamevedaṃ tāpatritayadūṣitam]. Recognising it to be insubstantial, comtemptible and only fit for rejection, one attains peace. When was that age or time of life when the dualism of extremes did not exist for men? Abandoning them, a person who is happy to take whatever comes attains perfection. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dusita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dvadashaditya": {
+    "key": "dvadashaditya",
+    "term": "Dvādaśāditya",
+    "altSpellings": [
+      "Dvadashaditya",
+      "Dvadasha-aditya"
+    ],
+    "devanagari": "द्वादशादित्य",
+    "category": "Scripture",
+    "definition": "The twelve solar deities (Ādityas): Mitra, Ravi, Sūrya, Bhānu, Gaga, Pūṣa, Hiraṇyagarbha, Marīci, Āditya, Savitā, Arka, and Bhāskara.",
+    "explanation": "Dvādaśāditya (द्वादशादित्य) refers to.— Mitra, Ravi, Sūrya, Bhānu, Gaga, Pūṣa, Hiraṇyagarbha, Marīci, Āditya, Savitā, Arka, Bhāskara.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvadashaditya#vedanta",
+    "relatedTerms": []
+  },
+  "dvaita": {
+    "key": "dvaita",
+    "term": "Dvaita",
+    "altSpellings": [],
+    "devanagari": "द्वैत",
+    "category": "School",
+    "definition": "Dualism or duality; doctrine of distinction between Brahman, jīva, and world.",
+    "explanation": "[Wikisource: Ashtavakra Gita] 1) Dvaita (द्वैत) refers to “dualism” (as the root of suffering), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] Truly dualism is the root (dvaita-mūla) of suffering. There is no other remedy for it [dvaitamūlamaho duḥkhaṃ nānyattasyā'sti bheṣajam] than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness. [...] Truly I do not see dualism (dvaita) even in a crowd of people (dvaita) [aho janasamūhe'pi na dvaitaṃ paśyato mama]. What pleasure should I have when it has turned into a wilderness? I am not the body, nor is the body mine. I am not a living being. I am consciousness. It was my thirst for living that was my bondage. [...]”. 2) Dvaita (द्वैत) refers to “duality” (which does not affect a true Yogī).—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. For me, established in my own glory, there is no religion, sensuality, possessions, philosophy, duality (dvaita) or even non-duality. [kva dvaitaṃ kva ca vā'dvaitaṃ svamahimni sthitasya me] [...]”. • [ORA: Amanaska (king of all yogas): (Advaita Vedanta)] Dvaita (द्वैत) refers to “duality”, according to the Māṇḍūkyopaniṣatkārikā 3.31-32.—Accordingly, while discussing duality and mental activity: “All this duality (dvaita) which is [comprising of] whatever is moving and motionless is [just] a visible object of the mind. For when [the state of] no-mind of mind [arises], duality is not perceived. [Why is this?] When the mind does not conceptualize because [one has] realized the truth of the self, then, it goes to the state of no mind. Therefore, in the absence of perceivable objects, there is no perception [of duality]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita",
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvaita#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dvaitamula",
+      "dvaya",
+      "duality",
+      "bheda",
+      "dvandva",
+      "dream"
+    ]
+  },
+  "dvaitamula": {
+    "key": "dvaitamula",
+    "term": "Dvaitamūla",
+    "altSpellings": [
+      "Dvaitamula",
+      "Dvaita-mula"
+    ],
+    "devanagari": "द्वैतमूल",
+    "category": "Ontology",
+    "definition": "Dualism as the root (of suffering).",
+    "explanation": "Dvaitamūla (द्वैतमूल) refers to “dualism as the root (of suffering)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] Knowledge, what is to be known, and the knower—these three do not exist in reality. I am the spotless reality in which they appear because of ignorance. Truly dualism is the root (dvaitamūla) of suffering. There is no other remedy for it [dvaitamūlamaho duḥkhaṃ nānyattasyā'sti bheṣajam] than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvaitamula#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dvaita"
+    ]
+  },
+  "dvandva": {
+    "key": "dvandva",
+    "term": "Dvandva",
+    "altSpellings": [
+      "Dvamdva"
+    ],
+    "devanagari": "द्वन्द्व",
+    "category": "Ontology",
+    "definition": "Dualism (of things done and undone).",
+    "explanation": "Dvandva (द्वन्द्व) refers to the “dualism (of things done and undone)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing when the dualism (dvandva) of things done and undone has been put to rest, or the person for whom they occur has [kṛtākṛte ca dvandvāni kadā śāntāni kasya vā], then you can here and now go beyond renunciation and obligations by indifference to such things. Rare indeed, my son, is the lucky man whose observation of the world's behaviour has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvandva#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "dvaita"
+    ]
+  },
+  "dvaya": {
+    "key": "dvaya",
+    "term": "Dvaya",
+    "altSpellings": [
+      "Dvāya"
+    ],
+    "devanagari": "द्वय",
+    "category": "Ontology",
+    "definition": "Dualism.",
+    "explanation": "Dvaya (द्वय) refers to “dualism” (which the true Yogī is not concerned with), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “In my unblemished nature there are no elements, no body, no faculties, no mind. There is no void and no anguish. [...] There is no being or non-being, no unity (eka) or dualism (dvaya). [kva cāsti kva ca vā nāsti kvāsti caikaṃ kva ca dvayam] What more is there to say? Nothing arises out of me. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvaya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "duality",
+      "dvaita",
+      "eka"
+    ]
+  },
+  "dvayabhasa": {
+    "key": "dvayabhasa",
+    "term": "Dvayābhāsa",
+    "altSpellings": [
+      "Dvayabhasa",
+      "Dvaya-abhasa"
+    ],
+    "devanagari": "द्वयाभास",
+    "category": "Epistemology",
+    "definition": "Reflection or appearance of duality in the waking and dream minds.",
+    "explanation": "Dvayābhāsa (द्वयाभास) refers to a “reflection of duality”, according to the Māṇḍūkyopaniṣatkārikā 3.29.—Accordingly, while discussing the dream and waking states: “Just as in the case of dreaming, the mind, which is a reflection of duality (dvayābhāsa), is active because of Māyā, so the waking mind, which is [also] a reflection of duality (dvayābhāsa), is active because of Māyā”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvayabhasa#vedanta",
+    "relatedTerms": [
+      "dream",
+      "duality"
+    ]
+  },
+  "dveshtri": {
+    "key": "dveshtri",
+    "term": "Dveṣṭṛ",
+    "altSpellings": [
+      "Dveshtri"
+    ],
+    "devanagari": "द्वेष्टृ",
+    "category": "Sādhanā & Ethics",
+    "definition": "Those who have aversion.",
+    "explanation": "Dveṣṭṛ (द्वेष्टृ) refers to “those who have aversion” (towards the sense-objects), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] When the mind is freed from such pairs of opposites as, ‘I have done this’, and ‘I have not done that’, it becomes indifferent to merit, wealth, sensuality and liberation. One man is abstemious and averse to the senses (viṣaya-dveṣṭṛ), another is greedy and attached to them [virakto viṣayadveṣṭā rāgī viṣayalolupaḥ], but he who is free from both taking and rejecting is neither abstemious nor greedy. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dveshtri#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "dvipin": {
+    "key": "dvipin",
+    "term": "Dvīpin",
+    "altSpellings": [
+      "Dvipin",
+      "Dvipi",
+      "Dvīpi",
+      "Dvīpī"
+    ],
+    "devanagari": "द्वीपिन्",
+    "category": "Ontology",
+    "definition": "Tigers (metaphor for the senses).",
+    "explanation": "Dvīpin (द्वीपिन्) refers to the “tigers (of the senses)”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Seeing the tigers of the senses (viṣaya-dvīpin), the frightened refuge-seekers [viṣayadvīpino vīkṣya cakitāḥ śaraṇārthinaḥ] at once enter the cave in search of cessation of thought and one-pointedness. Seeing the desireless lion the elephants of the senses silently run away, or, if they cannot, serve him like courtiers. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvipin#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "ekagryasiddhi"
+    ]
+  },
+  "dvitiya": {
+    "key": "dvitiya",
+    "term": "Dvitīya",
+    "altSpellings": [
+      "Dvitiya"
+    ],
+    "devanagari": "द्वितीय",
+    "category": "Ontology",
+    "definition": "Duality.",
+    "explanation": "Dvitīya (द्वितीय) refers to “duality”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] He by whom the Supreme Brahma is seen may think ‘I am Brahma’, but what is he to think who is without thought, and who sees no duality (dvitīya). [kiṃ cintayati niścinto dvitīyaṃ yo na paśyati] He by whom inner distraction is seen may put an end to it, but the noble one is not distracted. When there is nothing to achieve, what is he to do? [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/dvitiya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "brahma"
+    ]
+  },
+  "eka": {
+    "key": "eka",
+    "term": "Eka",
+    "altSpellings": [],
+    "devanagari": "एक",
+    "category": "Ontology",
+    "definition": "One.",
+    "explanation": "Eka (एक) refers to “one” (and is used to describe one’s own self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Knowing yourself as truly one (eka) and indestructible [avināśinamātmānamekaṃ vijñāya tattvataḥ], how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth? Truly, when one does not know oneself, one takes pleasure in the objects of mistaken perception, just as greed arises for the mistaken silver in one who does not know mother of pearl for what it is. All this wells up like waves in the sea. Recognizing, ‘I am That’, why run around like someone in need? [...]”",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/eka#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita",
+      "advaya",
+      "brahman",
+      "dvaya",
+      "ekarupa"
+    ]
+  },
+  "ekadasharudra": {
+    "key": "ekadasharudra",
+    "term": "Ekādaśarudra",
+    "altSpellings": [
+      "Ekadasharudra",
+      "Ēkādaśarudra",
+      "Ekādaśarudrā",
+      "Ekadasha-rudra"
+    ],
+    "devanagari": "एकादशरुद्र",
+    "category": "Scripture",
+    "definition": "Eleven Rudras.",
+    "explanation": "Ekādaśarudra (एकादशरुद्र) refers to “eleven Rudras”.—Eleven Rudras considered sacred are the following; Mahādeva; Śiva; Mahā-rudra; Śaṅkara; Nīlalohita; Īśāna-rudra; Vijaya-rudra; Bhīma-rudra; Devadeva; Bhavodbhava; Ādityātmaka Śrī Rudra. Their consorts are Dhī-devī, Dhṛti-devī, Usnā-devī (or Rasalā-devī), Umā-devī, Nīyut-devī, Sarpi-devī, Īlā-devī, Ambikā-devī, Lerāvatī-devī, Sudhā-devī, Dīkṣā-devī.",
+    "sources": [
+      "Shodhganga: Siva Gita A Critical Study"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekadasharudra#vedanta",
+    "relatedTerms": [
+      "devi",
+      "diksa"
+    ]
+  },
+  "ekagrata": {
+    "key": "ekagrata",
+    "term": "Ekāgratā",
+    "altSpellings": [
+      "Ekagrata"
+    ],
+    "devanagari": "एकाग्रता",
+    "category": "Sādhanā & Ethics",
+    "definition": "One-pointedness.",
+    "explanation": "Ekāgratā (एकाग्रता) refers to “one-pointedness”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] A stupid man is bewildered when he hears the real truth, while even a clever man is humbled by it just like the fool. The ignorant make a great effort to practise one-pointedness (ekāgratā) and the stopping of thought [ekāgratā nirodho vā mūḍhairabhyasyate bhṛśam], while the wise see nothing to be done and remain in themselves like those asleep. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekagrata#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "ekagrya",
+      "ekagryasiddhi",
+      "dhyana",
+      "citta"
+    ]
+  },
+  "ekagrya": {
+    "key": "ekagrya",
+    "term": "Ekāgrya",
+    "altSpellings": [
+      "Ekagrya",
+      "Eka-agrya"
+    ],
+    "devanagari": "एकाग्र्य",
+    "category": "Sādhanā & Ethics",
+    "definition": "Having a focused mind.",
+    "explanation": "Ekāgrya (एकाग्र्य) refers to “having a focused mind”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “First of all I was averse to physical activity, then to lengthy speech, and finally to thinking itself, which is why I am now established. In the absence of delight in sound and the other senses, and by the fact that I am myself not an object of the senses, my mind is focused (ekāgrya) and free from distraction—which is why I am now established [vikṣepaikāgryahṛdaya evamevāhamāsthitaḥ]. Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekagrya#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "ekagrata",
+      "ekagryasiddhi",
+      "dhyana",
+      "cinta"
+    ]
+  },
+  "ekagryasiddhi": {
+    "key": "ekagryasiddhi",
+    "term": "Ekāgryasiddhi",
+    "altSpellings": [
+      "Ekagryasiddhi",
+      "Ekagrya-siddhi"
+    ],
+    "devanagari": "एकाग्र्यसिद्धि",
+    "category": "Sādhanā & Ethics",
+    "definition": "Attainment of one-pointedness.",
+    "explanation": "Ekāgryasiddhi (एकाग्र्यसिद्धि) refers to the “attainment of one-pointedness”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] Seeing the tigers of the senses, the frightened refuge-seekers at once enter the cave in search of cessation of thought and one-pointedness (ekāgryasiddhi). [viśanti jhaṭiti kroḍaṃ nirodhaikāgryasiddhaye] Seeing the desireless lion the elephants of the senses silently run away, or, if they cannot, serve him like courtiers. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekagryasiddhi#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita",
+      "ekagrata",
+      "ekagrya",
+      "dvipin",
+      "danti",
+      "cakita"
+    ]
+  },
+  "ekakin": {
+    "key": "ekakin",
+    "term": "Ekākī",
+    "altSpellings": [
+      "Ekakin",
+      "Ekaki",
+      "Ekākin",
+      "Ēkākin"
+    ],
+    "devanagari": "एकाकी",
+    "category": "Sādhanā & Ethics",
+    "definition": "One who enjoys solitude.",
+    "explanation": "Ekākī (एकाकी) refers to “(one who enjoys) solitude”, according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “He who is content, with purified senses, and always enjoys solitude (ekākī) [tṛptaḥ svacchendriyo nityamekākī ramate tu yaḥ], has gained the fruit of knowledge and the fruit of the practice of yoga too. The knower of truth is never distressed in this world, for the whole round world is full of himself alone. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekakin#vedanta",
+    "relatedTerms": [
+      "ashtavakra-gita",
+      "advaita"
+    ]
+  },
+  "ekarupa": {
+    "key": "ekarupa",
+    "term": "Ekarūpa",
+    "altSpellings": [
+      "Ekarupa",
+      "Ekarūpā",
+      "Eka-rupa"
+    ],
+    "devanagari": "एकरूप",
+    "category": "Ontology",
+    "definition": "Pure, uniform, unalloyed (happiness of the Self).",
+    "explanation": "Ekarūpa (एकरूप) refers to “pure (happiness)” (used to describe the true Self—Ātman), according to the Aṣṭāvakragītā (5th century BC), an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “Praise be to that by the awareness of which delusion itself becomes dream-like, to that which is pure (ekarūpa) happiness, peace and light. [tasmai sukhaikarūpāya namaḥ śāntāya tejase] One may get all sorts of pleasure by the acquisition of various objects of enjoyment, but one cannot be happy except by the renunciation of everything. [...]”.",
+    "sources": [
+      "Wikisource: Ashtavakra Gita"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/ekarupa#vedanta",
+    "relatedTerms": [
+      "atman",
+      "ashtavakra-gita",
+      "advaita",
+      "eka"
+    ]
+  },
+  "expression": {
+    "key": "expression",
+    "term": "Expression",
+    "altSpellings": [
+      "Expressions"
+    ],
+    "devanagari": "अभिलाप",
+    "category": "Hermeneutics",
+    "definition": "Verbal expression (Abhilāpa), transcended in fearless Samādhi.",
+    "explanation": "Expressions are denoted in the Sanskrit language as Abhilāpa, according to the Māṇḍūkyopaniṣatkārikā 3.37.—Accordingly, while discussing the no-mind state: “Devoid of all expression (sarva-abhilāpa) and having transcended all thought, Samādhi is very peaceful, its light perpetually [illuminates], [and it is] immovable and fearless”.",
+    "sources": [
+      "ORA: Amanaska (king of all yogas): (Advaita Vedanta)"
+    ],
+    "sourceUrl": "https://www.wisdomlib.org/definition/expression#vedanta",
+    "relatedTerms": [
+      "abhilapa",
+      "abhilapavigata",
+      "cinta",
+      "acintya"
     ]
   }
 };

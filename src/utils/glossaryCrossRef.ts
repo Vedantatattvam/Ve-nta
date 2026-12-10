@@ -62,6 +62,9 @@ const STRICT_DIACRITIC_ONLY_KEYS = new Set([
   "asat",
   "arti",
   "asha",
+  "catu",
+  "dina",
+  "dura",
 ]);
 
 function escapeRegex(s: string): string {
@@ -70,7 +73,7 @@ function escapeRegex(s: string): string {
 
 function buildSearchPatternsForEntry(entry: GlossaryTerm): {
   latinRe: RegExp | null;
-  devaTerms: string[];
+  devaRe: RegExp | null;
 } {
   const key = entry.key || normalizeGlossaryKey(entry.term);
   const candidates = new Set<string>();
@@ -102,27 +105,35 @@ function buildSearchPatternsForEntry(entry: GlossaryTerm): {
       ? new RegExp(`(?<![\\p{L}\\p{M}])(?:${uniqueLatin.map(escapeRegex).join("|")})(?![\\p{L}\\p{M}])`, "iu")
       : null;
 
-  const devaTerms: string[] = [];
+  let devaRe: RegExp | null = null;
   if (entry.devanagari && /[\u0900-\u097F]/.test(entry.devanagari)) {
     const cleanDeva = entry.devanagari.trim();
     if (cleanDeva.length >= 2) {
-      devaTerms.push(cleanDeva);
+      const variants = new Set<string>([cleanDeva]);
+      if (cleanDeva.endsWith("द्")) {
+        variants.add(cleanDeva.slice(0, -2) + "त्");
+      }
+      const devaPatterns = Array.from(variants).map((v) => {
+        const escaped = escapeRegex(v);
+        // Allow short inflectional suffixes on longer (>= 5 char) stems (e.g. चित्तवृत्तिः, चिदाकाशस्य),
+        // while keeping strict word boundaries on short stems (e.g. चित्, चर, अणु) to prevent false matches like किञ्चित्
+        return v.length >= 5 ? `${escaped}[\\p{L}\\p{M}]{0,3}` : escaped;
+      });
+      devaRe = new RegExp(`(?<![\\p{L}\\p{M}])(?:${devaPatterns.join("|")})(?![\\p{L}\\p{M}])`, "u");
     }
   }
 
-  return { latinRe, devaTerms };
+  return { latinRe, devaRe };
 }
 
 function matchesEntry(
   text: string | undefined,
   latinRe: RegExp | null,
-  devaTerms: string[]
+  devaRe: RegExp | null
 ): boolean {
   if (!text) return false;
   if (latinRe && latinRe.test(text)) return true;
-  for (const dt of devaTerms) {
-    if (text.includes(dt)) return true;
-  }
+  if (devaRe && devaRe.test(text)) return true;
   return false;
 }
 
@@ -145,7 +156,7 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
   const cached = CROSS_REF_CACHE.get(cacheKey);
   if (cached) return cached;
 
-  const { latinRe, devaTerms } = buildSearchPatternsForEntry(entry);
+  const { latinRe, devaRe } = buildSearchPatternsForEntry(entry);
 
   const granthas: GranthaCrossRef[] = [];
   const verses: VerseCrossRef[] = [];
@@ -154,8 +165,8 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
 
   // 1 & 2. Granthas and Verses
   for (const g of PRESEEDED_GRANTHAS) {
-    const gMeta = `${g.title} ${g.transliteratedTitle} ${g.author} ${g.school} ${g.description}`;
-    if (matchesEntry(gMeta, latinRe, devaTerms)) {
+    const gMeta = `${g.title} ${g.transliteratedTitle} ${g.author} ${g.school} ${g.description} ${g.foundationalText || ""} ${g.refutationsDet || ""} ${g.supportsDet || ""}`;
+    if (matchesEntry(gMeta, latinRe, devaRe)) {
       granthas.push({
         textId: g.id,
         title: g.title,
@@ -173,19 +184,27 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
         const sanskritText = `${v.mulaSanskrit} ${v.mulaIast} ${v.padaccheda || ""}`;
         const transText = `${v.englishTranslation || ""} ${v.title || ""}`;
         const bhashyaText = `${v.bhashyaExtract || ""} ${v.commentaryNotes || ""} ${(v.bhashyas || [])
-          .map((b) => `${b.name} ${b.englishExplanation || ""} ${b.commentaryNotes || ""}`)
+          .map(
+            (b) =>
+              `${b.name} ${b.devanagariName || ""} ${b.author || ""} ${b.mulaExtract || ""} ${b.mulaIast || ""} ${b.englishExplanation || ""} ${b.commentaryNotes || ""} ${(b.tikas || [])
+                .map(
+                  (t) =>
+                    `${t.name} ${t.devanagariName || ""} ${t.author || ""} ${t.mulaExtract || ""} ${t.mulaIast || ""} ${t.englishExplanation || ""} ${t.dialecticalNotes || ""}`
+                )
+                .join(" ")}`
+          )
           .join(" ")}`;
 
         let matchSource: VerseCrossRef["matchSource"] | null = null;
         let excerpt = "";
 
-        if (matchesEntry(sanskritText, latinRe, devaTerms)) {
+        if (matchesEntry(sanskritText, latinRe, devaRe)) {
           matchSource = "Sanskrit";
           excerpt = (v.mulaIast || v.mulaSanskrit).slice(0, 140);
-        } else if (matchesEntry(transText, latinRe, devaTerms)) {
+        } else if (matchesEntry(transText, latinRe, devaRe)) {
           matchSource = "Translation";
           excerpt = (v.englishTranslation || "").slice(0, 140);
-        } else if (matchesEntry(bhashyaText, latinRe, devaTerms)) {
+        } else if (matchesEntry(bhashyaText, latinRe, devaRe)) {
           matchSource = "Bhāṣya";
           excerpt = (v.bhashyaExtract || v.commentaryNotes || v.englishTranslation || "").slice(0, 140);
         }
@@ -215,7 +234,7 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
       .map((g) => `${g.name} ${g.devanagariName} ${g.keyWorks.join(" ")} ${g.primaryDoctrines.join(" ")} ${g.historicalContext}`)
       .join(" ");
 
-    if (matchesEntry(coreText, latinRe, devaTerms)) {
+    if (matchesEntry(coreText, latinRe, devaRe)) {
       traditions.push({
         paramparaId: p.id,
         name: p.name,
@@ -223,9 +242,9 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
         founderOrPreceptor: p.founderOrPreceptor,
         matchedIn: p.coreDoctrine.slice(0, 120),
       });
-    } else if (matchesEntry(guruText, latinRe, devaTerms)) {
+    } else if (matchesEntry(guruText, latinRe, devaRe)) {
       const matchedGuru = p.keyGurus.find((g) =>
-        matchesEntry(`${g.name} ${g.keyWorks.join(" ")} ${g.primaryDoctrines.join(" ")} ${g.historicalContext}`, latinRe, devaTerms)
+        matchesEntry(`${g.name} ${g.keyWorks.join(" ")} ${g.primaryDoctrines.join(" ")} ${g.historicalContext}`, latinRe, devaRe)
       );
       traditions.push({
         paramparaId: p.id,
@@ -240,7 +259,7 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
   // 4a. Early Vedānta Pre-Śaṅkara Thinkers
   for (const t of EARLY_VEDANTA_RESEARCH.preSankaraThinkers) {
     const text = `${t.name} ${t.devanagariName} ${t.philosophicalSchool} ${t.coreDoctrine} ${t.epistemologyAndOntology} ${t.nakamuraAnalysis} ${t.keyExtantFragmentsOrWorks.join(" ")}`;
-    if (matchesEntry(text, latinRe, devaTerms)) {
+    if (matchesEntry(text, latinRe, devaRe)) {
       scholars.push({
         kind: "early",
         id: t.id,
@@ -255,7 +274,7 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
   // 4b. Bengal Vedānta Thinkers & Scholars
   for (const s of BENGAL_VEDANTA_RESEARCH.scholars) {
     const text = `${s.name} ${s.bengaliName || ""} ${s.traditionOrSchool} ${s.keyContribution} ${s.majorWorks.join(" ")}`;
-    if (matchesEntry(text, latinRe, devaTerms)) {
+    if (matchesEntry(text, latinRe, devaRe)) {
       scholars.push({
         kind: "bengal",
         id: s.id,

@@ -1,0 +1,87 @@
+============================================================
+Bodhamatra, Bodha-matra, Bodhamātra: 8 definitions | https://www.wisdomlib.org/definition/bodhamatra#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(B)
+next»
+]
+— 
+
+Bodhamatra in
+Vedanta glossary
+
+Bodhamātra (बोधमात्र) or
+Cit
+refers to “pure, all-encompassing luminousness”, according to the Aṣṭāvakragītā chapter 2.—Man’s ignorance and attachment foster the sense of duality, the source of all misery and bondage (cf. II, 16, 8. 20). Its nature is pure, all-encompassing luminousness (
+cit
+or
+bodhamātra
+). The self is all that exists. When the universe manifests itself, verily it is the Self which shines (cf. II, 8), In the infinite ocean, the formless and tranquil Self, the wind of the finite mind generates the playful waves of manifold forms—the phenomena of the universe and empirical selves (
+jīvas
+). These all return to the ocean of the Self and vanish as illusion is overcome (cf. II, 4, 23-25). The Self is simply marvellous (cf. II, 11-14, 25).
+
+Source
+:
+Google Books: Aṣṭāvakragītā: The Classical Text of Ātmādvaita by Aṣṭāvakra
+
+Bodhamātra (बोधमात्र) refers to the “state of mere knowledge”, according to the 10th century Mokṣopāya or Mokṣopāyaśāstra 6.182.13-17.—Accordingly, “With regard to each of [the three:] perceiver (
+draṣṭṛ
+), perception (
+darśana
+) and perceived objects (
+dṛśya
+), the state of mere knowledge [i.e.,
+bodhamātra
+] is the essence; therefore there is not in the least a difference from it (i.e. knowledge), like a flower in space (is not different from space). (13) What is of the same kind becomes one. Therefore mutual perception [of things] determines their unity. (14) If wood, stones and other [material objects] did not have knowledge as their nature, then there would be a permanent nonperception of these, which would even be nonexistent. (15) When the whole beauty of perceptible objects has but one form of mere knowledge [i.e.,
+bodhamātra
+], then, whether it is different or identical, it becomes known through knowledge. (16) This whole [group of] perceptible objects in the world has expanded [as] mere knowledge [i.e.,
+bodhamātra
+], just as wind is mere movement and the ocean mere water. (17)”.
+
+Source
+:
+Google Books: Studies on the Moksopaya
+
+Bodhamātra (बोधमात्र) refers to “pure awareness”, according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] I am pure awareness (
+bodhamātra
+) though through ignorance I have imagined myself to have additional attributes [
+bodhamātro'hamajñānādupādhiḥ kalpito mayā
+]. By continually reflecting like this, my dwelling place is in the Unimagined. For me there is neither bondage nor liberation. The illusion has lost its basis and ceased. Truly all this exists in me, though ultimately it does not even exist in me. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+bodhamatra
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});
