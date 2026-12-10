@@ -2,7 +2,7 @@
   "entities": {
     "UserProfile": {
       "title": "UserProfile",
-      "description": "Authenticated user account profile with strict PII isolation.",
+      "description": "Authenticated user account profile with strict PII isolation (readable only by profile owner, admin, or owner).",
       "type": "object",
       "properties": {
         "uid": {
@@ -70,29 +70,95 @@
       },
       "required": ["uid", "displayName", "email", "role", "createdAt", "updatedAt"]
     },
-    "AdminRole": {
-      "title": "AdminRole",
-      "description": "Trusted database record granting curator/admin privileges.",
+    "RoleAssignment": {
+      "title": "RoleAssignment",
+      "description": "Firestore-backed role document keyed by lower-case verified email for owner, admin, and volunteer reviewer scopes (PII-protected).",
       "type": "object",
       "properties": {
-        "uid": {
+        "email": {
           "type": "string",
-          "minLength": 1,
-          "maxLength": 128
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
         },
         "role": {
           "type": "string",
-          "enum": ["admin"]
+          "enum": ["owner", "admin", "reviewer"]
         },
-        "grantedByUid": {
+        "languages": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "description": "List of language codes (e.g. ['en', 'sa', 'bn']) or ['all']."
+        },
+        "texts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "description": "List of canonical textIds or ['all']."
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "addedBy": {
           "type": "string",
-          "minLength": 1,
-          "maxLength": 128
+          "minLength": 3,
+          "maxLength": 200
         },
-        "createdAt": {
+        "addedAt": {
           "type": "string",
           "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "showInPublicCredits": {
+          "type": "boolean"
         }
+      },
+      "required": ["email", "role", "languages", "texts", "active", "addedBy", "addedAt"]
+    },
+    "PublicReviewerCredit": {
+      "title": "PublicReviewerCredit",
+      "description": "Zero-PII public credit entry for /reviewers acknowledgement page (contains displayName only, never email).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "role": { "type": "string", "enum": ["owner", "admin", "reviewer"] },
+        "languages": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+        },
+        "texts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+        },
+        "active": { "type": "boolean" },
+        "approvedCount": { "type": "integer" },
+        "editedCount": { "type": "integer" },
+        "rejectedCount": { "type": "integer" },
+        "lastActiveAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "displayName", "role", "languages", "texts", "active", "updatedAt"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Legacy trusted database record granting admin privileges.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "role": { "type": "string", "enum": ["admin"] },
+        "grantedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
       },
       "required": ["uid", "role", "grantedByUid", "createdAt"]
     },
@@ -101,111 +167,35 @@
       "description": "Per-user cross-session reading and proofreading activity history.",
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "userId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "textId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
-        "textTitle": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 200
-        },
-        "chapterId": {
-          "type": "string",
-          "maxLength": 120
-        },
-        "chapterTitle": {
-          "type": "string",
-          "maxLength": 240
-        },
-        "verseId": {
-          "type": "string",
-          "maxLength": 120
-        },
-        "verseNumber": {
-          "type": "string",
-          "maxLength": 60
-        },
-        "actionType": {
-          "type": "string",
-          "enum": ["read", "proofread_submitted"]
-        },
-        "visitedAt": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "updatedAt": {
-          "type": "string",
-          "format": "date-time"
-        }
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "textId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "textTitle": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "chapterId": { "type": "string", "maxLength": 120 },
+        "chapterTitle": { "type": "string", "maxLength": 240 },
+        "verseId": { "type": "string", "maxLength": 120 },
+        "verseNumber": { "type": "string", "maxLength": 60 },
+        "actionType": { "type": "string", "enum": ["read", "proofread_submitted"] },
+        "visitedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": ["id", "userId", "textId", "textTitle", "actionType", "visitedAt", "updatedAt"]
     },
     "ProofreadSubmission": {
       "title": "ProofreadSubmission",
-      "description": "User-submitted proofreading correction request awaiting or resolved by curator review.",
+      "description": "User-submitted proofreading correction request awaiting or resolved by reviewer/admin review.",
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "submitterUid": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "submitterName": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
-        "submitterEmail": {
-          "type": "string",
-          "format": "email",
-          "minLength": 3,
-          "maxLength": 200
-        },
-        "textId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
-        "textTitle": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 200
-        },
-        "chapterId": {
-          "type": "string",
-          "maxLength": 120
-        },
-        "chapterTitle": {
-          "type": "string",
-          "maxLength": 240
-        },
-        "verseId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
-        "verseNumber": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 60
-        },
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "submitterUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "submitterName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "submitterEmail": { "type": "string", "format": "email", "minLength": 3, "maxLength": 200 },
+        "textId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "textTitle": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "chapterId": { "type": "string", "maxLength": 120 },
+        "chapterTitle": { "type": "string", "maxLength": 240 },
+        "verseId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "verseNumber": { "type": "string", "minLength": 1, "maxLength": 60 },
         "field": {
           "type": "string",
           "enum": [
@@ -218,45 +208,19 @@
             "commentaryNotes"
           ]
         },
-        "originalText": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 12000
+        "originalText": { "type": "string", "minLength": 0, "maxLength": 12000 },
+        "proposedText": { "type": "string", "minLength": 1, "maxLength": 12000 },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "reviewerUid": { "type": "string", "maxLength": 128 },
+        "reviewerNote": { "type": "string", "maxLength": 2000 },
+        "approvedCorrectionId": { "type": "string", "maxLength": 128 },
+        "approvals": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 128 }
         },
-        "proposedText": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 12000
-        },
-        "reason": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 2000
-        },
-        "status": {
-          "type": "string",
-          "enum": ["pending", "approved", "rejected"]
-        },
-        "reviewerUid": {
-          "type": "string",
-          "maxLength": 128
-        },
-        "reviewerNote": {
-          "type": "string",
-          "maxLength": 2000
-        },
-        "approvedCorrectionId": {
-          "type": "string",
-          "maxLength": 128
-        },
-        "createdAt": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "updatedAt": {
-          "type": "string",
-          "format": "date-time"
-        }
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": [
         "id",
@@ -278,28 +242,13 @@
     },
     "ApprovedCorrection": {
       "title": "ApprovedCorrection",
-      "description": "Curator-approved text correction publicly displayed as a live overlay on sacred texts (contains zero PII).",
+      "description": "Approved text correction publicly displayed as a live overlay on sacred texts (contains zero PII).",
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "textId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
-        "chapterId": {
-          "type": "string",
-          "maxLength": 120
-        },
-        "verseId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 120
-        },
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "textId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "chapterId": { "type": "string", "maxLength": 120 },
+        "verseId": { "type": "string", "minLength": 1, "maxLength": 120 },
         "field": {
           "type": "string",
           "enum": [
@@ -312,34 +261,12 @@
             "commentaryNotes"
           ]
         },
-        "originalText": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 12000
-        },
-        "correctedText": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 12000
-        },
-        "submissionId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "approvedByUid": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "createdAt": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "updatedAt": {
-          "type": "string",
-          "format": "date-time"
-        }
+        "originalText": { "type": "string", "minLength": 0, "maxLength": 12000 },
+        "correctedText": { "type": "string", "minLength": 1, "maxLength": 12000 },
+        "submissionId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "approvedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": [
         "id",
@@ -356,46 +283,17 @@
     },
     "DriveSyncState": {
       "title": "DriveSyncState",
-      "description": "Metadata linking the proofreading registry to the curator's Google Drive Spreadsheet.",
+      "description": "Metadata linking the proofreading registry to the admin/owner Google Drive Spreadsheet.",
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "spreadsheetFileId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 200
-        },
-        "spreadsheetUrl": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 500
-        },
-        "fileName": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 200
-        },
-        "syncedCount": {
-          "type": "integer"
-        },
-        "lastSyncedByUid": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128
-        },
-        "catalogSignature": {
-          "type": "string",
-          "maxLength": 200,
-          "description": "Deterministic signature of text catalog, commentaries, translations, and approved edits at last sync."
-        },
-        "updatedAt": {
-          "type": "string",
-          "format": "date-time"
-        }
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "spreadsheetFileId": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "spreadsheetUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "syncedCount": { "type": "integer" },
+        "lastSyncedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "catalogSignature": { "type": "string", "maxLength": 200 },
+        "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": [
         "id",
@@ -407,9 +305,21 @@
         "updatedAt"
       ]
     },
+    "ModerationSettings": {
+      "title": "ModerationSettings",
+      "description": "Dashboard moderation settings including Two-person check toggle.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "enum": ["moderation"] },
+        "twoPersonCheck": { "type": "boolean" },
+        "updatedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "twoPersonCheck", "updatedByUid", "updatedAt"]
+    },
     "Correction": {
       "title": "Correction",
-      "description": "Common Core overlay queue for verse corrections and scholar layer reviews across all 23 languages (zero PII).",
+      "description": "Common Core overlay queue for verse corrections, AI-generated unreviewed outputs, and scholar layer reviews across all 23 languages (zero PII).",
       "type": "object",
       "properties": {
         "id": { "type": "string", "minLength": 1, "maxLength": 128 },
@@ -446,6 +356,13 @@
         "reason": { "type": "string", "maxLength": 2000 },
         "reviewerNote": { "type": "string", "maxLength": 2000 },
         "reviewId": { "type": "string", "maxLength": 128 },
+        "sourceType": { "type": "string", "enum": ["reader_suggestion", "ai_generated", "legacy_proofread"] },
+        "submitterName": { "type": "string", "maxLength": 120 },
+        "approvals": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 128 }
+        },
+        "editedByReviewer": { "type": "boolean" },
         "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": [
@@ -465,7 +382,7 @@
     },
     "Review": {
       "title": "Review",
-      "description": "Curator-approved scholar review for generated translations and Sanskrit study layers, publicly displayed as Human-Reviewed (zero PII).",
+      "description": "Approved scholar review for generated translations and Sanskrit study layers, publicly displayed as Human-Reviewed (zero PII: never exposes emails).",
       "type": "object",
       "properties": {
         "id": { "type": "string", "minLength": 1, "maxLength": 128 },
@@ -490,6 +407,7 @@
         "language": { "type": "string", "minLength": 1, "maxLength": 24 },
         "text": { "type": "string", "minLength": 1, "maxLength": 24000 },
         "reviewerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reviewerName": { "type": "string", "maxLength": 120 },
         "approvedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
         "approvedAt": { "type": "string", "format": "date-time" },
         "scriptVariant": { "type": "string", "maxLength": 32 },
@@ -506,16 +424,59 @@
         "approvedBy",
         "approvedAt"
       ]
+    },
+    "AuditLogEntry": {
+      "title": "AuditLogEntry",
+      "description": "Immutable append-only moderation and governance audit log entry.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "action": {
+          "type": "string",
+          "enum": [
+            "approve",
+            "first_approve",
+            "edit_and_approve",
+            "reject",
+            "role_add",
+            "role_update",
+            "role_pause",
+            "role_resume",
+            "role_remove",
+            "two_person_toggle"
+          ]
+        },
+        "itemId": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "by": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "byUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "byRole": { "type": "string", "enum": ["owner", "admin", "reviewer"] },
+        "at": { "type": "string", "format": "date-time" },
+        "before": { "type": "string", "maxLength": 16000 },
+        "after": { "type": "string", "maxLength": 16000 },
+        "textId": { "type": "string", "maxLength": 120 },
+        "language": { "type": "string", "maxLength": 24 },
+        "layer": { "type": "string", "maxLength": 64 },
+        "note": { "type": "string", "maxLength": 2000 }
+      },
+      "required": ["id", "action", "itemId", "by", "byUid", "byRole", "at", "before", "after"]
     }
   },
   "firestore": {
     "/users/{userId}": {
       "schema": { "$ref": "#/entities/UserProfile" },
-      "description": "Private user profiles (PII-protected; readable only by owner or admin)."
+      "description": "Private user profiles (PII-protected; readable only by profile owner, admin, or owner)."
+    },
+    "/roles/{email}": {
+      "schema": { "$ref": "#/entities/RoleAssignment" },
+      "description": "Firestore-backed RBAC assignments keyed by lower-case verified email (owner, admin, reviewer)."
+    },
+    "/publicReviewers/{reviewerKey}": {
+      "schema": { "$ref": "#/entities/PublicReviewerCredit" },
+      "description": "Public zero-PII acknowledgement list showing opted-in reviewers by display name only."
     },
     "/admins/{userId}": {
       "schema": { "$ref": "#/entities/AdminRole" },
-      "description": "Trusted admin role assignments."
+      "description": "Legacy trusted admin role assignments preserved for backwards compatibility."
     },
     "/users/{userId}/history/{historyId}": {
       "schema": { "$ref": "#/entities/ReadingHistoryItem" },
@@ -523,23 +484,27 @@
     },
     "/proofreadSubmissions/{submissionId}": {
       "schema": { "$ref": "#/entities/ProofreadSubmission" },
-      "description": "Proofreading suggestions submitted by verified users and moderated by curator/admin."
+      "description": "Proofreading suggestions submitted by verified users and moderated by owner/admin/scoped reviewer."
     },
     "/approvedCorrections/{correctionId}": {
       "schema": { "$ref": "#/entities/ApprovedCorrection" },
-      "description": "Publicly readable approved proofreading corrections applied live to sacred texts."
+      "description": "Publicly readable approved proofreading corrections applied live to sacred texts (zero PII)."
     },
     "/corrections/{correctionId}": {
       "schema": { "$ref": "#/entities/Correction" },
-      "description": "Common Core unified corrections and translation/layer review queue (zero PII)."
+      "description": "Common Core unified corrections, AI-generated unreviewed items, and translation/layer review queue (zero PII)."
     },
     "/reviews/{reviewId}": {
       "schema": { "$ref": "#/entities/Review" },
-      "description": "Publicly readable curator-approved Human-Reviewed layer outputs keyed by text, verse, layer, and language."
+      "description": "Publicly readable approved Human-Reviewed layer outputs keyed by text, verse, layer, and language (zero PII)."
+    },
+    "/auditLog/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLogEntry" },
+      "description": "Immutable append-only moderation and role governance audit log."
     },
     "/appSettings/{settingId}": {
-      "schema": { "$ref": "#/entities/DriveSyncState" },
-      "description": "Admin-managed Google Drive spreadsheet sync metadata."
+      "schema": { "$ref": "#/entities/ModerationSettings" },
+      "description": "Owner/admin settings for moderation (two-person check) and Google Drive sync."
     }
   }
 }

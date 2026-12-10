@@ -26,6 +26,7 @@ export interface ProofreadSubmissionRecord {
   reviewerUid?: string;
   reviewerNote?: string;
   approvedCorrectionId?: string;
+  approvals?: string[];
   createdAt?: any;
   updatedAt?: any;
 }

@@ -4,6 +4,7 @@ import {
   BengalVedantaScholar 
 } from '../bengalVedantaData';
 import { useBharatiyaLipi } from '../context/BharatiyaLipiContext';
+import { GlossaryAutoText, VerseGlossaryStrip } from './GlossaryHover';
 import { 
   BookOpen, 
   Search, 
@@ -508,8 +509,13 @@ export const BengalVedantaFacility: React.FC<BengalVedantaFacilityProps> = ({
                 Philosophical & Historical Contribution
               </h4>
               <div className="p-4 rounded-xl bg-[#FAF5EC] border border-[#bf953f]/35 text-[#2D2319] text-sm leading-relaxed font-serif">
-                {selectedScholar.keyContribution}
+                <GlossaryAutoText text={selectedScholar.keyContribution} />
               </div>
+              <VerseGlossaryStrip
+                text={`${selectedScholar.traditionOrSchool} ${selectedScholar.keyContribution} ${selectedScholar.majorWorks.join(" ")}`}
+                label="Scholar Glossary"
+                maxTerms={8}
+              />
             </div>
 
             {/* Major Works */}
@@ -521,7 +527,7 @@ export const BengalVedantaFacility: React.FC<BengalVedantaFacilityProps> = ({
                 {selectedScholar.majorWorks.map((work, idx) => (
                   <li key={idx} className="flex items-start gap-2 text-sm text-[#3b2e21] p-2.5 rounded-lg bg-[#FFFDF8] border border-[#bf953f]/30 font-serif">
                     <BookOpen className="w-4 h-4 text-[#8c6011] mt-0.5 flex-shrink-0" />
-                    <span>{work}</span>
+                    <span><GlossaryAutoText text={work} /></span>
                   </li>
                 ))}
               </ul>

@@ -6,7 +6,7 @@ import ReactMarkdown from "react-markdown";
 import { Sparkles, Scale, Columns, ListFilter, AlertCircle } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import { AiProvenanceBadge } from "./AiProvenanceBadge";
-import { GlossaryHover } from "./GlossaryHover";
+import { GlossaryHover, VerseGlossaryStrip } from "./GlossaryHover";
 import { AcademicPdfExportButton } from "./AcademicPdfExportButton";
 import { exportComparativeAnalysisToPdf } from "../utils/academicPdfExport";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
@@ -272,6 +272,12 @@ export default function ComparativeUtility({ initialVerseOrSutra }: ComparativeU
           <div className="markdown-body">
             <ReactMarkdown>{state.result}</ReactMarkdown>
           </div>
+
+          <VerseGlossaryStrip
+            text={`${state.verseOrSutra} ${state.result}`}
+            label="Terms Referenced"
+            maxTerms={10}
+          />
         </div>
       )}
     </div>

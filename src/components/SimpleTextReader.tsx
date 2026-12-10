@@ -13,6 +13,7 @@ import GlobalTextSearch from "./GlobalTextSearch";
 import SimpleGranthaTree from "./SimpleGranthaTree";
 import FooterSocialShare from "./FooterSocialShare";
 import { PWAInstallButton } from "./PWAInstallButton";
+import { VerseGlossaryStrip } from "./GlossaryHover";
 import {
   DEFAULT_TRANSLATION_LANGUAGE,
   ReaderDisplayMode,
@@ -45,7 +46,8 @@ import {
   Quote,
   ArrowRight,
   ArrowLeft,
-  GitFork
+  GitFork,
+  ShieldCheck,
 } from "lucide-react";
 
 interface SimpleTextReaderProps {
@@ -56,6 +58,7 @@ interface SimpleTextReaderProps {
   onSwitchToScholarly: (textId?: string, chapterId?: string, subView?: "reader" | "catalog") => void;
   siteVersion: "simple" | "scholarly";
   onToggleSiteVersion: (version: "simple" | "scholarly") => void;
+  onOpenRoute?: (tab: "admin" | "reviewer_guide" | "reviewers") => void;
 }
 
 interface GranthaCategoryGroup {
@@ -115,6 +118,7 @@ export default function SimpleTextReader({
   onSwitchToScholarly,
   siteVersion,
   onToggleSiteVersion,
+  onOpenRoute,
 }: SimpleTextReaderProps) {
   const { transliterate, activeLipi, getTypographyStyle } = useBharatiyaLipi();
   const {
@@ -122,6 +126,8 @@ export default function SimpleTextReader({
     getVerseApprovedCorrections,
     openProofreadModal,
     recordReadingVisit,
+    isStaff,
+    waitingQueueCount,
   } = useAuthProofread();
 
   // Active sub-tab in simple mode: "pathanam" (Grantha Pāṭhanam Tree), "reader" (Sacred Text), or "catalogue" (Granthasūcī)
@@ -646,6 +652,22 @@ export default function SimpleTextReader({
                 ⌘K
               </kbd>
             </button>
+
+            {/* Staff Queue Shortcut ("My review queue") — shown ONLY to owner / admin / active reviewer */}
+            {isStaff && onOpenRoute && (
+              <button
+                type="button"
+                onClick={() => onOpenRoute("admin")}
+                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-900 text-xs font-serif font-bold transition cursor-pointer shadow-xs whitespace-nowrap"
+                title="Open Review Dashboard & Moderation Queue (/admin)"
+              >
+                <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+                <span className="hidden sm:inline">My review queue</span>
+                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold tabular-nums bg-emerald-700 text-white">
+                  {waitingQueueCount}
+                </span>
+              </button>
+            )}
 
             {/* Version Switcher Pill (Simple / Scholarly) */}
             <div 
@@ -1346,8 +1368,16 @@ export default function SimpleTextReader({
                                         renderScript={(s) => transliterate(s, activeLipi)}
                                         forceExpanded={sanskritLayers.wordByWord}
                                       />
-                                    </div>
-                                  )}
+                                      </div>
+                                    )}
+
+                                  <div className="max-w-3xl mx-auto text-left">
+                                    <VerseGlossaryStrip
+                                      text={`${effectiveMula || ""} ${verse.mulaIast || ""} ${effectiveEng || ""}`}
+                                      label="Glossary & Cross-References"
+                                      maxTerms={8}
+                                    />
+                                  </div>
                                 </div>
                               );
                             })()}
@@ -1702,9 +1732,43 @@ export default function SimpleTextReader({
       {/* Clean Minimal Simple Mode Footer */}
       <footer className="max-w-5xl mx-auto px-4 sm:px-6 pb-10 pt-6 mt-6 border-t border-[#bf953f]/30">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#6e5842]">
-          <span className="font-serif">
-            <strong className="text-[#8c6011]">vedāntatattvaṁ</strong> • Simple Sacred Text Reader
-          </span>
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+            <span className="font-serif">
+              <strong className="text-[#8c6011]">vedāntatattvaṁ</strong> • Simple Sacred Text Reader
+            </span>
+            {onOpenRoute && (
+              <>
+                <span>•</span>
+                <button
+                  type="button"
+                  onClick={() => onOpenRoute("reviewer_guide")}
+                  className="text-[#8c6011] hover:underline font-serif font-semibold cursor-pointer"
+                >
+                  Reviewer Guide
+                </button>
+                <span>•</span>
+                <button
+                  type="button"
+                  onClick={() => onOpenRoute("reviewers")}
+                  className="text-[#8c6011] hover:underline font-serif font-semibold cursor-pointer"
+                >
+                  Reviewers
+                </button>
+                {isStaff && (
+                  <>
+                    <span>•</span>
+                    <button
+                      type="button"
+                      onClick={() => onOpenRoute("admin")}
+                      className="text-emerald-800 hover:underline font-serif font-semibold cursor-pointer"
+                    >
+                      Review Dashboard
+                    </button>
+                  </>
+                )}
+              </>
+            )}
+          </div>
           <span className="font-mono text-[11px] text-[#735d45]">
             © 2026 VedantaTattvam.com
           </span>

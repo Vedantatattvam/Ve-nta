@@ -16,6 +16,9 @@ import EarlyVedantaFacility from "./components/EarlyVedantaFacility";
 import { BharatiyaLipiFacility } from "./components/BharatiyaLipiFacility";
 import AboutUsFacility from "./components/AboutUsFacility";
 import AccountProofreadHub from "./components/AccountProofreadHub";
+import { AdminReviewDashboard } from "./components/AdminReviewDashboard";
+import { ReviewerGuidePage } from "./components/ReviewerGuidePage";
+import { ReviewersAcknowledgementsPage } from "./components/ReviewersAcknowledgementsPage";
 import ProofreadModal from "./components/ProofreadModal";
 import ProfileRegistrationModal from "./components/ProfileRegistrationModal";
 import { GlossaryDrawer } from "./components/GlossaryDrawer";
@@ -24,6 +27,7 @@ import SimpleTextReader from "./components/SimpleTextReader";
 import FooterSocialShare from "./components/FooterSocialShare";
 import { OfflineIndicator } from "./components/OfflineIndicator";
 import { useBharatiyaLipi } from "./context/BharatiyaLipiContext";
+import { useAuthProofread } from "./context/AuthProofreadContext";
 import {
   AppNavState,
   parseCurrentLocation,
@@ -50,11 +54,15 @@ import {
   Compass,
   Grid,
   Minimize2,
-  Eye
+  Eye,
+  ShieldCheck,
+  BookOpenCheck,
+  Award,
 } from "lucide-react";
 
 export default function App() {
   const { transliterate, activeLipi } = useBharatiyaLipi();
+  const { isStaff } = useAuthProofread();
 
   // Initial navigation state parsed from real /text/... path, query, or legacy hash
   const initialNav = typeof window !== "undefined" ? parseCurrentLocation() : { tab: "home" as TabType };
@@ -88,8 +96,21 @@ export default function App() {
 
   const [isSideNavOpen, setIsSideNavOpen] = useState(false);
   const [isGlossaryOpen, setIsGlossaryOpen] = useState(false);
+  const [glossaryTermKey, setGlossaryTermKey] = useState<string | null>(null);
   const [isToolsMenuExpanded, setIsToolsMenuExpanded] = useState(false);
   const [isFocusedReadingMode, setIsFocusedReadingMode] = useState(false);
+
+  // Global listener allowing any GlossaryHover / VerseGlossaryStrip / Search hit to open GlossaryDrawer
+  useEffect(() => {
+    const handleOpenGlossaryEvent = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ termKey?: string }>).detail;
+      setGlossaryTermKey(detail?.termKey || null);
+      setIsGlossaryOpen(true);
+    };
+    window.addEventListener("vedanta:open-glossary", handleOpenGlossaryEvent as EventListener);
+    return () =>
+      window.removeEventListener("vedanta:open-glossary", handleOpenGlossaryEvent as EventListener);
+  }, []);
 
   // Two versions of the site:
   // 1. "scholarly" - The comprehensive facility with all comparative tools, trees, and analysis
@@ -99,7 +120,7 @@ export default function App() {
       const hash = window.location.hash || "";
       const pathname = window.location.pathname || "/";
       if (hash.includes("mode=simple") || hash.includes("/simple")) return "simple";
-      if (/^\/text\//i.test(pathname) || initialNav.subView === "reader") {
+      if (/^\/(text|admin|reviewer-guide|reviewers)\b/i.test(pathname) || initialNav.subView === "reader") {
         return "scholarly";
       }
       const isLandingHash = !hash || hash === "#" || hash === "#/" || hash === "#/home";
@@ -415,6 +436,33 @@ export default function App() {
         description: found.description,
       };
     }
+    if (tab === "admin") {
+      return {
+        title: "Review & Volunteer Dashboard",
+        sanskrit: "समीक्षा-संशोधन-मञ्चः",
+        icon: ShieldCheck,
+        badge: "Moderation",
+        description: "Editorial queue, volunteer reviewer scopes, two-person check, and audit log",
+      };
+    }
+    if (tab === "reviewer_guide") {
+      return {
+        title: "Reviewer Guide",
+        sanskrit: "समीक्षक-मार्गदर्शिका",
+        icon: BookOpenCheck,
+        badge: "Editorial Guide",
+        description: "Editorial criteria, Pāṇinian standards, and read-only source guarantee",
+      };
+    }
+    if (tab === "reviewers") {
+      return {
+        title: "Reviewers & Acknowledgements",
+        sanskrit: "विद्वत्-समीक्षक-कृतज्ञता",
+        icon: Award,
+        badge: "Credits",
+        description: "Public acknowledgements for scholarly volunteer reviewers and editors",
+      };
+    }
     return {
       title: "Paramparā Knowledge Tree",
       sanskrit: "वेदान्त-परम्परा-ज्ञानवृक्षः",
@@ -459,11 +507,25 @@ export default function App() {
           }}
           siteVersion={siteVersion}
           onToggleSiteVersion={handleToggleSiteVersion}
+          onOpenRoute={(tab) => {
+            handleToggleSiteVersion("scholarly");
+            handleNavigateToTab(tab);
+          }}
         />
         <ProofreadModal
           onViewHistory={() => {
             handleToggleSiteVersion("scholarly");
             handleNavigateToTab("proofread");
+          }}
+        />
+        <GlossaryDrawer
+          isOpen={isGlossaryOpen}
+          onClose={() => setIsGlossaryOpen(false)}
+          selectedTermKey={glossaryTermKey}
+          onSelectTermKey={setGlossaryTermKey}
+          onNavigate={(tab, payload) => {
+            handleToggleSiteVersion("scholarly");
+            handleNavigateToTab(tab, payload);
           }}
         />
         <ProfileRegistrationModal />
@@ -480,7 +542,10 @@ export default function App() {
           activeTab={activeTab}
           onSelectTab={handleNavigateToTab}
           onOpenDrawer={() => setIsSideNavOpen(true)}
-          onOpenGlossary={() => setIsGlossaryOpen(true)}
+          onOpenGlossary={() => {
+            setGlossaryTermKey(null);
+            setIsGlossaryOpen(true);
+          }}
           canGoBack={canGoBack}
           canGoForward={canGoForward}
           onGoBack={handleGoBack}
@@ -505,8 +570,13 @@ export default function App() {
         </button>
       )}
 
-      {/* Main Scholarly Header is hidden on clean Homepage (Prarambha) and Focused Reading Mode */}
-      {!isMappingFocusActive && activeTab !== "home" && activeTab !== "tree" && (
+      {/* Main Scholarly Header is hidden on clean Homepage (Prarambha), Editorial Pages, and Focused Reading Mode */}
+      {!isMappingFocusActive &&
+        activeTab !== "home" &&
+        activeTab !== "tree" &&
+        activeTab !== "admin" &&
+        activeTab !== "reviewer_guide" &&
+        activeTab !== "reviewers" && (
         <Header onSelectSearchResult={handleNavigateToTab} />
       )}
 
@@ -540,8 +610,13 @@ export default function App() {
           ? "max-w-7xl px-3 sm:px-4 md:px-6 pt-5 space-y-6"
           : "max-w-7xl px-3 sm:px-4 md:px-6 space-y-6"
       }`}>
-        {/* 2. Active Facility Primary Banner with Quick Facility Switcher & Collapsible Tools Menu (Hidden on Homepage, Tree & Focused Reading Mode) */}
-        {!isMappingFocusActive && activeTab !== "home" && activeTab !== "tree" && (
+        {/* 2. Active Facility Primary Banner with Quick Facility Switcher & Collapsible Tools Menu (Hidden on Homepage, Tree, Editorial Pages & Focused Reading Mode) */}
+        {!isMappingFocusActive &&
+          activeTab !== "home" &&
+          activeTab !== "tree" &&
+          activeTab !== "admin" &&
+          activeTab !== "reviewer_guide" &&
+          activeTab !== "reviewers" && (
         <div className="bg-[#FFFDF8] rounded-2xl border border-[#bf953f]/40 shadow-[0_4px_16px_rgba(160,110,20,0.06)] overflow-hidden transition-all">
           <div className="flex flex-wrap items-center justify-between gap-3 p-3.5 sm:p-4">
             <div className="flex items-center gap-3">
@@ -771,6 +846,34 @@ export default function App() {
               }
             />
           )}
+          {activeTab === "admin" && (
+            <AdminReviewDashboard
+              onNavigate={(path) => {
+                if (path === "/reviewer-guide") handleNavigateToTab("reviewer_guide");
+                else if (path === "/reviewers") handleNavigateToTab("reviewers");
+                else handleNavigateToTab("home");
+              }}
+            />
+          )}
+          {activeTab === "reviewer_guide" && (
+            <ReviewerGuidePage
+              isStaff={isStaff}
+              onNavigate={(path) => {
+                if (path === "/admin") handleNavigateToTab("admin");
+                else if (path === "/reviewers") handleNavigateToTab("reviewers");
+                else handleNavigateToTab("home");
+              }}
+            />
+          )}
+          {activeTab === "reviewers" && (
+            <ReviewersAcknowledgementsPage
+              onNavigate={(path) => {
+                if (path === "/admin") handleNavigateToTab("admin");
+                else if (path === "/reviewer-guide") handleNavigateToTab("reviewer_guide");
+                else handleNavigateToTab("home");
+              }}
+            />
+          )}
           {activeTab === "about_us" && (
             <AboutUsFacility onNavigateToTab={handleNavigateToTab} />
           )}
@@ -782,7 +885,10 @@ export default function App() {
           onClose={() => setIsSideNavOpen(false)}
           activeTab={activeTab}
           onSelectTab={handleNavigateToTab}
-          onOpenGlossary={() => setIsGlossaryOpen(true)}
+          onOpenGlossary={() => {
+            setGlossaryTermKey(null);
+            setIsGlossaryOpen(true);
+          }}
           onSwitchToSimpleVersion={() => handleToggleSiteVersion("simple")}
           currentTabName={currentTabFacility?.title || "VedantaTattvam Repository"}
         />
@@ -791,6 +897,9 @@ export default function App() {
         <GlossaryDrawer
           isOpen={isGlossaryOpen ? true : undefined}
           onClose={() => setIsGlossaryOpen(false)}
+          selectedTermKey={glossaryTermKey}
+          onSelectTermKey={setGlossaryTermKey}
+          onNavigate={handleNavigateToTab}
         />
 
         {/* Global Proofreading Submission & Registration Modals */}
@@ -817,6 +926,34 @@ export default function App() {
                       <span>About Us (Mission & Vision)</span>
                       <ChevronRight className="w-3 h-3" />
                     </button>
+                    <span>•</span>
+                    <button
+                      type="button"
+                      onClick={() => handleNavigateToTab("reviewer_guide")}
+                      className="hover:underline font-bold cursor-pointer"
+                    >
+                      Reviewer Guide
+                    </button>
+                    <span>•</span>
+                    <button
+                      type="button"
+                      onClick={() => handleNavigateToTab("reviewers")}
+                      className="hover:underline font-bold cursor-pointer"
+                    >
+                      Reviewers
+                    </button>
+                    {isStaff && (
+                      <>
+                        <span>•</span>
+                        <button
+                          type="button"
+                          onClick={() => handleNavigateToTab("admin")}
+                          className="hover:underline font-bold text-emerald-800 cursor-pointer"
+                        >
+                          Review Dashboard
+                        </button>
+                      </>
+                    )}
                     <span>•</span>
                     <span className="text-[#6e5842]">Site designed & developed by Buddhodev Ghosh</span>
                     <span>•</span>

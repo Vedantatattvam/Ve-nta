@@ -1,0 +1,55 @@
+============================================================
+Avihvalamana, Avihvala-mana: 1 definition | https://www.wisdomlib.org/definition/avihvalamana#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(A)
+next»
+]
+— 
+
+Avihvalamana in
+Vedanta glossary
+
+Avihvalamana (अविह्वलमन) refers to “one is equally unperturbed in mind” (at the sight of a desirable woman), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The liberated man is free from desires everywhere. He does not blame, does not praise, does not rejoice, is not disappointed, and neither gives nor takes. When a great-souled one is equally unperturbed in mind (
+avihvalamana
+) and self-possessed [
+avihvalamanāḥ svastho mukta eva mahāśayaḥ
+] at the sight of a woman full of desire and at approaching death, he is truly liberated. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+avihvalamana
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

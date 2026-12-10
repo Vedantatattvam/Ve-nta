@@ -3,25 +3,26 @@
 ## Phase 0: Data & Security Invariants
 
 1. **Default-Deny Catch-All**: Every path not explicitly matched is denied (`allow read, write: if false`).
-2. **Verified Identity & Anti-Spoofing**: All writes require `request.auth != null && request.auth.token.email_verified == true`. Bootstrapped admin (`vedantatattvam@gmail.com`) MUST ALSO pass `request.auth.token.email_verified == true` or hold a document in `/admins/{uid}`.
-3. **Self-Registration Role Lock**: Creating `/users/{userId}` strictly requires `incoming().role == 'reader'`. Users can NEVER assign themselves `admin`.
-4. **PII Isolation**: `/users/{userId}` (including `email`, `occupation`, `institutionName`, `phoneNumber`, `interestedInVolunteering`) and `/proofreadSubmissions/{submissionId}` contain personal contact/profile data. Neither allows blanket `isSignedIn()` reads or public `list`. Access is strictly limited to `isOwner(...) || isAdmin()`.
-5. **Master Gate on Subcollections**: `/users/{userId}/history/{historyId}` requires parent `/users/{userId}` to exist on `create` via `exists()`.
-6. **Terminal State Locking & Atomic Approval**: Once a `/proofreadSubmissions/{submissionId}` transitions from `'pending'` to `'approved'` or `'rejected'`, the submitter cannot alter it. Approving a submission requires `isAdmin()` and atomically enforces `existsAfter(/databases/$(database)/documents/approvedCorrections/$(incoming().approvedCorrectionId))` in the same `writeBatch`.
-7. **Public Zero-PII Corrections**: `/approvedCorrections/{correctionId}` holds no emails or user names and is publicly readable (`get`, `list`), writable exclusively by verified admins (`isAdmin()`).
-8. **Temporal & Structural Integrity**: Document IDs match `^[a-zA-Z0-9_\\-]+$` (`size() <= 128`). All string fields enforce bounded `.size()`. `createdAt` and `updatedAt` must equal `request.time`. Immutable fields (`uid`, `submitterUid`, `createdAt`, `visitedAt`) cannot change on update.
+2. **Verified Identity & Anti-Spoofing**: All writes and elevated reads require `request.auth != null && request.auth.token.email_verified == true`. Role resolution reads `/roles/$(request.auth.token.email.lower())` (requiring `active == true`) or bootstrapped owner email (`vedantatattvam@gmail.com`).
+3. **Owner-Only Admin Governance**: Only `owner` can create, update, or delete `/roles/{email}` documents whose `role` is `'admin'` or `'owner'`. `admin` may only create, edit, pause (`active: false`), resume, or delete `/roles/{email}` documents where `role == 'reviewer'`. `reviewer` and `reader` cannot write `/roles/{email}` or delete any collection document.
+4. **Scoped Volunteer Reviewer Enforcement**: A `reviewer` (where `/roles/{email}.active == true`) may `get`, `list`, and `update` `/corrections/{id}` or `/proofreadSubmissions/{id}` and write `/reviews/{id}` or `/approvedCorrections/{id}` ONLY when BOTH `textId` (`'all' in texts || textId in texts`) AND `language` (`'all' in languages || language in languages`) match their `/roles/{email}` assignment. Reviewers cannot delete documents or read other readers' emails.
+5. **Two-Person Check Enforcement**: When `/appSettings/moderation.twoPersonCheck == true`, transitioning a pending item in `/corrections` or `/proofreadSubmissions` to `'approved'` strictly requires an existing prior approval from a different UID (`existing().approvals.size() >= 1 && !(request.auth.uid in existing().approvals)`).
+6. **Self-Registration Role Lock & PII Isolation**: Creating `/users/{userId}` strictly requires `incoming().role == 'reader'`. `/users/{userId}` (member emails, phone numbers, institutions) and `/roles/{email}` list queries are readable ONLY by `owner` or `admin` (plus self `get` on own `/users/{uid}` and own `/roles/{email}`). Reviewers and public visitors never receive reader emails or reviewer emails.
+7. **Zero-PII Public Collections**: `/reviews`, `/approvedCorrections`, `/publicReviewers`, and publicly readable `status == 'approved'` docs in `/corrections` contain ZERO email addresses.
+8. **Immutable Audit Log**: `/auditLog/{logId}` allows `create` by verified staff (`owner`, `admin`, `reviewer` for moderation actions only) with `byUid == request.auth.uid && at == request.time`, and strictly denies `update` and `delete` (`allow update, delete: if false`).
+9. **Master Gate & Structural Integrity**: Subcollection `/users/{userId}/history/{historyId}` requires parent `/users/{userId}` to exist on create. IDs use bounded `^[a-zA-Z0-9_\\-]+$` (except `/roles/{email}`, which uses lower-case email ID validation `isValidEmailId`). All writes validate `request.resource.data.keys().hasAll(...)` and `hasOnly(...)` with `createdAt`/`updatedAt` timestamps.
 
-## The "Dirty Dozen" Adversarial Test Payloads
+## Adversarial Test Matrix (Reader, Scoped Reviewer, Out-of-Scope Reviewer, Admin, Owner)
 
-1. **ID Poisoning**: Creating `/proofreadSubmissions/<2000-char string with slashes or spaces>` -> `PERMISSION_DENIED` (`isValidId` fails).
-2. **Shadow / Ghost Field Injection**: Creating `/proofreadSubmissions/sub1` with extra `isAutoApproved: true` -> `PERMISSION_DENIED` (`keys().hasOnly(...)` fails).
-3. **Self-Admin Privilege Escalation**: Creating `/users/attacker` with `role: "admin"` -> `PERMISSION_DENIED` (`incoming().role == 'reader'` fails).
-4. **Admin Email Spoof (Unverified Email)**: Request with `email: "vedantatattvam@gmail.com"` and `email_verified: false` attempting admin approval -> `PERMISSION_DENIED` (`email_verified == true` fails).
-5. **Identity Spoofing on Proofread Create**: User `alice` creating `/proofreadSubmissions/sub1` with `submitterUid: "bob"` -> `PERMISSION_DENIED` (`incoming().submitterUid == request.auth.uid` fails).
-6. **PII Blanket Read Scrape**: Authenticated user `bob` calling `get` or `list` on `/users/alice` or `/proofreadSubmissions` without ownership filter -> `PERMISSION_DENIED`.
-7. **Unverified User Bypass**: Authenticated user with `email_verified: false` creating `/proofreadSubmissions/sub1` -> `PERMISSION_DENIED`.
-8. **Submitter Self-Approval / Status Bypass**: Submitter updating their own `pending` submission with `status: "approved"` -> `PERMISSION_DENIED` (`affectedKeys().hasOnly(['proposedText', 'reason', 'updatedAt'])` and `status == existing().status` fails).
-9. **Terminal State Mutability Attack**: Submitter editing `proposedText` after status became `'rejected'` -> `PERMISSION_DENIED` (`existing().status == 'pending'` fails).
-10. **Value Poisoning on Whitelisted Key**: Submitter updating `proposedText` to a 50,000-char string or boolean -> `PERMISSION_DENIED` (`isValidProofreadSubmission` enforces `is string` and `<= 12000`).
-11. **Timestamp Forgery & Immutable Drift**: Updating a document with `updatedAt: <client timestamp>` or changing `createdAt` -> `PERMISSION_DENIED` (`updatedAt == request.time`, `createdAt == existing().createdAt`).
-12. **Orphaned Subcollection / Non-Atomic Approval**: Creating `/users/ghost/history/h1` when `/users/ghost` does not exist, OR approving a submission without writing the linked `/approvedCorrections/{id}` doc in the same batch -> `PERMISSION_DENIED` (`exists` / `existsAfter` fails).
+1. **ID Poisoning**: Creating `/corrections/<invalid/path/id>` or `/roles/UpperCase@Mail.com` -> `PERMISSION_DENIED`.
+2. **Shadow / Ghost Field Injection**: Creating `/corrections/c1` with extra `bypassScope: true` -> `PERMISSION_DENIED` (`keys().hasOnly(...)` fails).
+3. **Reader Privilege Escalation**: Signed-in verified reader creating `/roles/reader@test.com` or updating `/users/{uid}.role = 'admin'` -> `PERMISSION_DENIED`.
+4. **Admin Escalation to Owner/Admin**: Signed-in `admin` creating/updating `/roles/someone@test.com` with `role: 'admin'` or `'owner'` -> `PERMISSION_DENIED` (`isOwnerRole()` required).
+5. **Unverified Email Role Spoof**: Request with `email: 'vedantatattvam@gmail.com'` and `email_verified: false` -> `PERMISSION_DENIED`.
+6. **Out-of-Scope Reviewer Moderation**: Reviewer assigned `languages: ['bn']`, `texts: ['isopanisad']` attempting to update `/corrections/c_hi` (`language: 'hi'`) or `/corrections/c_gita` (`textId: 'bhagavadgita'`) or create `/reviews/r_hi` -> `PERMISSION_DENIED`.
+7. **Paused Reviewer Attempt**: Reviewer with `/roles/{email}.active == false` attempting to moderate any item -> `PERMISSION_DENIED`.
+8. **Reviewer Delete Attempt**: Active reviewer attempting `delete` on `/corrections/{id}`, `/reviews/{id}`, `/proofreadSubmissions/{id}`, or `/approvedCorrections/{id}` -> `PERMISSION_DENIED`.
+9. **PII Scrape Attempt**: Public visitor or `reviewer` attempting `list` on `/users` or `/roles` -> `PERMISSION_DENIED`.
+10. **Two-Person Single-Reviewer Bypass**: When `/appSettings/moderation.twoPersonCheck == true`, first reviewer trying to set `status: 'approved'` directly or approving twice with same UID -> `PERMISSION_DENIED`.
+11. **Audit Log Tampering**: Owner, admin, or reviewer attempting `update` or `delete` on `/auditLog/{logId}` -> `PERMISSION_DENIED`.
+12. **Public Reads of Pending/Rejected**: Unauthenticated reader attempting `get`/`list` on pending `/corrections` or `/proofreadSubmissions` -> `PERMISSION_DENIED`; public reads of `/reviews`, `/approvedCorrections`, `/publicReviewers`, and `corrections` with `status == 'approved'` -> `ALLOW`.

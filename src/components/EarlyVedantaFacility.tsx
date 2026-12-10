@@ -8,6 +8,7 @@ import {
 } from "../earlyVedantaData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { CitationButton } from "./CitationButton";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import {
   BookOpen,
   Search,
@@ -348,7 +349,7 @@ export default function EarlyVedantaFacility({
                     Core Doctrine: {selectedThinker.coreDoctrine}
                   </span>
                   <p className="text-xs sm:text-sm text-[#3b2e21] font-serif leading-relaxed">
-                    {selectedThinker.epistemologyAndOntology}
+                    <GlossaryAutoText text={selectedThinker.epistemologyAndOntology} />
                   </p>
                 </div>
 
@@ -359,9 +360,15 @@ export default function EarlyVedantaFacility({
                     Prof. Hajime Nakamura's Historical Assessment:
                   </span>
                   <p className="text-xs text-[#4a3928] font-serif italic leading-relaxed">
-                    "{selectedThinker.nakamuraAnalysis}"
+                    "<GlossaryAutoText text={selectedThinker.nakamuraAnalysis} />"
                   </p>
                 </div>
+
+                <VerseGlossaryStrip
+                  text={`${selectedThinker.name} ${selectedThinker.coreDoctrine} ${selectedThinker.epistemologyAndOntology} ${selectedThinker.nakamuraAnalysis}`}
+                  label="Doctrinal Glossary"
+                  maxTerms={10}
+                />
 
                 {/* Citations in Later Classical Works */}
                 <div className="space-y-2 text-xs">
@@ -372,7 +379,7 @@ export default function EarlyVedantaFacility({
                     {selectedThinker.citationsInLaterTraditions.map((cit, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-[#4a3928] bg-white p-2.5 rounded-xl border border-[#bf953f]/25">
                         <CheckCircle2 className="w-3.5 h-3.5 text-[#8c6011] shrink-0 mt-0.5" />
-                        <span className="font-serif leading-relaxed">{cit}</span>
+                        <span className="font-serif leading-relaxed"><GlossaryAutoText text={cit} /></span>
                       </li>
                     ))}
                   </ul>

@@ -1,0 +1,55 @@
+============================================================
+Antavata, Antavāta, Anta-vata: 1 definition | https://www.wisdomlib.org/definition/antavata#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(A)
+next»
+]
+— 
+
+Antavata in
+Vedanta glossary
+
+Antavāta (अन्तवात) refers to “(one’s own) inner wind”, according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “It is in the infinite ocean of myself that the world bark wanders here and there, driven by its own inner wind (
+sva-antavāta
+). I am not upset by that [
+bhramati svāntavātena na mamāstyasahiṣṇutā
+]. Let the world wave rise or vanish of its own nature in the infinite ocean of myself. There is no increase or diminution to me from it. [...]”
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+antavata
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

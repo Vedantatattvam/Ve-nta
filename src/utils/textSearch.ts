@@ -1,8 +1,16 @@
 import { PRESEEDED_GRANTHAS } from "../data";
 import { PARAMPARA_TRADITIONS } from "../paramparaData";
 import { BENGAL_VEDANTA_RESEARCH } from "../bengalVedantaData";
+import { getAllGlossaryEntries, normalizeGlossaryKey } from "../glossary";
 
-export type SearchFilterScope = "all" | "only_verse_mantra" | "commentary" | "grantha" | "thinker" | "verse";
+export type SearchFilterScope =
+  | "all"
+  | "only_verse_mantra"
+  | "commentary"
+  | "grantha"
+  | "thinker"
+  | "verse"
+  | "glossary";
 
 export interface SearchOptions {
   filterType?: SearchFilterScope;
@@ -11,8 +19,9 @@ export interface SearchOptions {
 
 export interface SearchResultItem {
   id: string;
-  type: "verse" | "mantra" | "sutra" | "bhashya" | "grantha" | "thinker" | "tradition";
+  type: "verse" | "mantra" | "sutra" | "bhashya" | "grantha" | "thinker" | "tradition" | "glossary";
   textId?: string;
+  glossaryKey?: string;
   textTitle: string;
   transliteratedTitle?: string;
   chapterId?: string;
@@ -20,7 +29,17 @@ export interface SearchResultItem {
   verseId?: string;
   verseNumber?: string;
   verseTitle?: string;
-  matchedField: "mulaSanskrit" | "mulaIast" | "englishTranslation" | "bhashya" | "title" | "author" | "doctrine" | "padaccheda" | "anvaya";
+  matchedField:
+    | "mulaSanskrit"
+    | "mulaIast"
+    | "englishTranslation"
+    | "bhashya"
+    | "title"
+    | "author"
+    | "doctrine"
+    | "padaccheda"
+    | "anvaya"
+    | "glossary";
   matchedSnippet: string;
   sanskritSnippet?: string;
   englishSnippet?: string;
@@ -68,10 +87,57 @@ export function searchAllVedanticTexts(
   const isCommentaryOnly = filterType === "commentary";
   const isGranthaOnly = filterType === "grantha";
   const isThinkerOnly = filterType === "thinker";
+  const isGlossaryOnly = filterType === "glossary";
 
   const rawQ = query.trim().toLowerCase();
   const normQ = normalizeSanskritSearch(query);
   const results: SearchResultItem[] = [];
+
+  // 0. Search in Vedānta Glossary (when "all" or "glossary")
+  if (filterType === "all" || isGlossaryOnly) {
+    const gNormQ = normalizeGlossaryKey(query);
+    for (const gt of getAllGlossaryEntries()) {
+      const termLower = gt.term.toLowerCase();
+      const termNorm = normalizeGlossaryKey(gt.term);
+      const exactTitleMatch =
+        termLower === rawQ ||
+        (gNormQ.length >= 2 && termNorm === gNormQ) ||
+        gt.devanagari === query.trim();
+      const headwordMatch =
+        termLower.includes(rawQ) ||
+        (gNormQ.length >= 2 && termNorm.includes(gNormQ)) ||
+        gt.devanagari.includes(query.trim()) ||
+        (gt.altSpellings &&
+          gt.altSpellings.some(
+            (a) =>
+              a.toLowerCase().includes(rawQ) ||
+              (gNormQ.length >= 2 && normalizeGlossaryKey(a).includes(gNormQ))
+          ));
+      const bodyMatch =
+        isGlossaryOnly &&
+        (gt.definition.toLowerCase().includes(rawQ) ||
+          gt.explanation.toLowerCase().includes(rawQ));
+
+      if (exactTitleMatch || headwordMatch || bodyMatch) {
+        results.push({
+          id: `glossary_${gt.key || termNorm}`,
+          type: "glossary",
+          glossaryKey: gt.key || termNorm,
+          textTitle: gt.term,
+          transliteratedTitle: gt.devanagari,
+          matchedField: "glossary",
+          matchedSnippet: gt.definition,
+          sanskritSnippet: gt.devanagari,
+          englishSnippet: gt.definition + " — " + gt.explanation.slice(0, 140),
+          authorOrSchool: `Vedānta Glossary • ${gt.category}`,
+          schoolTag: gt.category,
+        });
+      }
+    }
+    if (isGlossaryOnly) {
+      return results.slice(0, maxResults);
+    }
+  }
 
   // 1. Search in Granthas (Texts, Chapters, and Verses)
   for (const grantha of PRESEEDED_GRANTHAS) {

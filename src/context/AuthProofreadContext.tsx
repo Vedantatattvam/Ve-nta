@@ -14,6 +14,7 @@ import {
   getDoc,
   setDoc,
   updateDoc,
+  deleteDoc,
   onSnapshot,
   query,
   where,
@@ -21,6 +22,8 @@ import {
   limit,
   serverTimestamp,
   writeBatch,
+  increment,
+  Unsubscribe,
 } from "firebase/firestore";
 import {
   db,
@@ -46,6 +49,11 @@ import {
   computeCatalogInventory,
   buildCatalogInventoryCsv,
 } from "../utils/catalogInventory";
+import {
+  StoredAnalysisRecord,
+  getAllCachedRecords,
+  markCachedRecordReviewed,
+} from "../services/multilingualLibraryService";
 import { PRESEEDED_GRANTHAS } from "../data";
 import { GranthaVerse } from "../types";
 
@@ -84,6 +92,67 @@ export type CommonCoreLayer =
   | "word_by_word"
   | "grammatical_note";
 
+export type StaffRoleType = "owner" | "admin" | "reviewer";
+export type EffectiveRoleType = StaffRoleType | "reader";
+
+export interface RoleAssignmentRecord {
+  email: string;
+  displayName?: string;
+  role: StaffRoleType;
+  languages: string[];
+  texts: string[];
+  active: boolean;
+  addedBy: string;
+  addedAt?: any;
+  updatedAt?: any;
+  note?: string;
+  showInPublicCredits?: boolean;
+}
+
+export interface PublicReviewerCreditRecord {
+  id: string;
+  displayName: string;
+  role: StaffRoleType;
+  languages: string[];
+  texts: string[];
+  active: boolean;
+  approvedCount?: number;
+  editedCount?: number;
+  rejectedCount?: number;
+  lastActiveAt?: any;
+  updatedAt?: any;
+}
+
+export type AuditActionType =
+  | "approve"
+  | "first_approve"
+  | "edit_and_approve"
+  | "reject"
+  | "role_add"
+  | "role_update"
+  | "role_pause"
+  | "role_resume"
+  | "role_remove"
+  | "two_person_toggle";
+
+export interface AuditLogEntryRecord {
+  id: string;
+  action: AuditActionType;
+  itemId: string;
+  by: string;
+  byUid: string;
+  byRole: StaffRoleType;
+  at?: any;
+  before: string;
+  after: string;
+  textId?: string;
+  language?: string;
+  layer?: string;
+  note?: string;
+}
+
+export type ModerationOutcome = "approved" | "first_approval" | "rejected";
+
 export interface CorrectionRecord {
   id: string;
   textId: string;
@@ -104,6 +173,10 @@ export interface CorrectionRecord {
   reason?: string;
   reviewerNote?: string;
   reviewId?: string;
+  sourceType?: "reader_suggestion" | "ai_generated" | "legacy_proofread";
+  submitterName?: string;
+  approvals?: string[];
+  editedByReviewer?: boolean;
   updatedAt?: any;
 }
 
@@ -115,6 +188,7 @@ export interface ReviewRecord {
   language: string;
   text: string;
   reviewerId: string;
+  reviewerName?: string;
   approvedBy: string;
   approvedAt?: any;
   scriptVariant?: string;
@@ -164,7 +238,16 @@ interface AuthProofreadContextValue {
   authReady: boolean;
   userProfile: UserProfileRecord | null;
   profileLoaded: boolean;
+  effectiveRole: EffectiveRoleType;
+  isOwner: boolean;
   isAdmin: boolean;
+  isReviewer: boolean;
+  isStaff: boolean;
+  myRoleDoc: RoleAssignmentRecord | null;
+  allRoles: RoleAssignmentRecord[];
+  publicReviewers: PublicReviewerCreditRecord[];
+  auditLog: AuditLogEntryRecord[];
+  twoPersonCheck: boolean;
   hasDriveToken: boolean;
   isSigningIn: boolean;
   signInWithGoogle: () => Promise<void>;
@@ -185,6 +268,7 @@ interface AuthProofreadContextValue {
   allCorrections: CorrectionRecord[];
   mySubmissions: ProofreadSubmissionRecord[];
   allSubmissions: ProofreadSubmissionRecord[];
+  localAiRecords: StoredAnalysisRecord[];
   missingCorrectionsSubmissions: ProofreadSubmissionRecord[];
   readingHistory: ReadingHistoryItem[];
   driveSyncState: DriveSyncStateRecord | null;
@@ -192,6 +276,9 @@ interface AuthProofreadContextValue {
   catalogInventory: CatalogInventoryResult;
   catalogNeedsDriveSync: boolean;
   pendingCount: number;
+  waitingQueueCount: number;
+  isItemInScope: (textId: string, language: string) => boolean;
+  canModerateItem: (textId: string, language: string) => boolean;
   getApprovedCorrection: (
     textId: string,
     verseId: string,
@@ -239,7 +326,7 @@ interface AuthProofreadContextValue {
     decision: "approved" | "rejected";
     finalText?: string;
     reviewerNote?: string;
-  }) => Promise<void>;
+  }) => Promise<ModerationOutcome>;
   submitLayerReview: (params: {
     textId: string;
     textTitle?: string;
@@ -254,12 +341,45 @@ interface AuthProofreadContextValue {
     reason?: string;
     approveImmediately?: boolean;
   }) => Promise<{ correctionId: string; status: "pending" | "approved" }>;
+  enqueueAiGeneratedForReview: (params: {
+    textId: string;
+    textTitle?: string;
+    verseId: string;
+    verseNumber?: string;
+    layer: CommonCoreLayer;
+    language: string;
+    scriptVariant?: string;
+    oldValue: string;
+    newValue: string;
+  }) => Promise<void>;
   moderateCorrection: (params: {
     correction: CorrectionRecord;
     decision: "approved" | "rejected";
     finalText?: string;
     reviewerNote?: string;
+  }) => Promise<ModerationOutcome>;
+  approveLocalAiRecord: (params: {
+    record: StoredAnalysisRecord;
+    decision: "approved" | "rejected";
+    finalText?: string;
+    reviewerNote?: string;
+    oldValue?: string;
+    textTitle?: string;
+    verseNumber?: string;
+  }) => Promise<ModerationOutcome>;
+  setTwoPersonCheck: (enabled: boolean) => Promise<void>;
+  upsertRoleAssignment: (params: {
+    email: string;
+    displayName?: string;
+    role: StaffRoleType;
+    languages: string[];
+    texts: string[];
+    active: boolean;
+    note?: string;
+    showInPublicCredits?: boolean;
   }) => Promise<void>;
+  toggleRoleActive: (email: string, active: boolean) => Promise<void>;
+  removeRoleAssignment: (email: string) => Promise<void>;
   syncSubmissionToCorrections: (submission: ProofreadSubmissionRecord) => Promise<void>;
   syncAllMissingToCorrections: () => Promise<number>;
   syncSubmissionsToDrive: (options?: {
@@ -280,14 +400,10 @@ const AuthProofreadContext = createContext<
   AuthProofreadContextValue | undefined
 >(undefined);
 
-/**
- * Generates deterministic ID matching ^[a-zA-Z0-9_-]+$ and <= 128 chars
- */
 export function sanitizeFirestoreId(raw: string): string {
   const cleaned = raw.replace(/[^a-zA-Z0-9_-]/g, "_").replace(/_+/g, "_");
   if (!cleaned) return "item";
   if (cleaned.length <= 120) return cleaned;
-  // Deterministic short hash suffix to prevent truncation collisions
   let hash = 0;
   for (let i = 0; i < raw.length; i++) {
     hash = (hash * 31 + raw.charCodeAt(i)) >>> 0;
@@ -303,6 +419,17 @@ export function makeCorrectionId(
   return sanitizeFirestoreId(`${textId}__${verseId}__${field}`);
 }
 
+export function makeAiCorrectionId(
+  textId: string,
+  verseId: string,
+  layer: CommonCoreLayer,
+  language: string,
+  scriptVariant?: string
+): string {
+  const sv = scriptVariant ? `__${scriptVariant}` : "";
+  return sanitizeFirestoreId(`ai__${textId}__${verseId}__${layer}__${language}${sv}`);
+}
+
 export function makeReviewId(
   textId: string,
   verseId: string,
@@ -312,6 +439,17 @@ export function makeReviewId(
 ): string {
   const variant = scriptVariant ? `__${scriptVariant}` : "";
   return sanitizeFirestoreId(`${textId}__${verseId}__${layer}__${language}${variant}`);
+}
+
+function makePublicReviewerPlaceholderId(email: string): string {
+  return sanitizeFirestoreId(`role_${email.toLowerCase()}`);
+}
+
+function safePublicDisplayName(rawName: string | undefined, fallbackEmail?: string): string {
+  const base = (rawName || "").trim();
+  const withoutAt = base.includes("@") ? base.split("@")[0] : base;
+  const candidate = withoutAt.trim() || (fallbackEmail ? fallbackEmail.split("@")[0] : "Volunteer Scholar");
+  return candidate.replace(/@/g, "").slice(0, 120) || "Volunteer Scholar";
 }
 
 function defaultLanguageForField(field: ProofreadField): string {
@@ -324,6 +462,14 @@ function getTimestampMillis(ts: any): number {
   if (typeof ts.toMillis === "function") return ts.toMillis();
   if (ts instanceof Date) return ts.getTime();
   return 0;
+}
+
+function chunkArray<T>(arr: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < arr.length; i += size) {
+    out.push(arr.slice(i, i + size));
+  }
+  return out;
 }
 
 const PENDING_CORRECTION_QUEUE_KEY = "vt_pending_correction_mirrors_v1";
@@ -388,50 +534,83 @@ export function AuthProofreadProvider({
   const [isSigningIn, setIsSigningIn] = useState(false);
   const [profileReadyUid, setProfileReadyUid] = useState<string | null>(null);
 
-  const [userProfile, setUserProfile] = useState<UserProfileRecord | null>(
-    null
-  );
+  const [userProfile, setUserProfile] = useState<UserProfileRecord | null>(null);
   const [profileLoaded, setProfileLoaded] = useState(false);
   const [isRegistrationModalOpen, setIsRegistrationModalOpen] = useState(false);
-  const [dismissedRegistrationPrompt, setDismissedRegistrationPrompt] =
-    useState(false);
+  const [dismissedRegistrationPrompt, setDismissedRegistrationPrompt] = useState(false);
   const [allUsers, setAllUsers] = useState<UserProfileRecord[]>([]);
 
-  const [approvedCorrections, setApprovedCorrections] = useState<
-    ApprovedCorrectionRecord[]
-  >([]);
+  const [myRoleDoc, setMyRoleDoc] = useState<RoleAssignmentRecord | null>(null);
+  const [allRoles, setAllRoles] = useState<RoleAssignmentRecord[]>([]);
+  const [publicReviewers, setPublicReviewers] = useState<PublicReviewerCreditRecord[]>([]);
+  const [auditLog, setAuditLog] = useState<AuditLogEntryRecord[]>([]);
+  const [twoPersonCheck, setTwoPersonCheckState] = useState<boolean>(false);
+  const [localCacheTick, setLocalCacheTick] = useState<number>(0);
+
+  const [approvedCorrections, setApprovedCorrections] = useState<ApprovedCorrectionRecord[]>([]);
   const [approvedReviews, setApprovedReviews] = useState<ReviewRecord[]>([]);
   const [myCorrections, setMyCorrections] = useState<CorrectionRecord[]>([]);
   const [allCorrections, setAllCorrections] = useState<CorrectionRecord[]>([]);
-  const [mySubmissions, setMySubmissions] = useState<
-    ProofreadSubmissionRecord[]
-  >([]);
-  const [allSubmissions, setAllSubmissions] = useState<
-    ProofreadSubmissionRecord[]
-  >([]);
-  const [readingHistory, setReadingHistory] = useState<ReadingHistoryItem[]>(
-    []
-  );
-  const [driveSyncState, setDriveSyncState] =
-    useState<DriveSyncStateRecord | null>(null);
-  const [catalogDriveSyncState, setCatalogDriveSyncState] =
-    useState<DriveSyncStateRecord | null>(null);
+  const [mySubmissions, setMySubmissions] = useState<ProofreadSubmissionRecord[]>([]);
+  const [allSubmissions, setAllSubmissions] = useState<ProofreadSubmissionRecord[]>([]);
+  const [readingHistory, setReadingHistory] = useState<ReadingHistoryItem[]>([]);
+  const [driveSyncState, setDriveSyncState] = useState<DriveSyncStateRecord | null>(null);
+  const [catalogDriveSyncState, setCatalogDriveSyncState] = useState<DriveSyncStateRecord | null>(null);
 
-  const [proofreadModalTarget, setProofreadModalTarget] =
-    useState<ProofreadDraftTarget | null>(null);
+  const [proofreadModalTarget, setProofreadModalTarget] = useState<ProofreadDraftTarget | null>(null);
   const [asyncError, setAsyncError] = useState<string | null>(null);
 
-  // Guard against duplicate history writes in the same session within 2 minutes
   const recentVisitTimestampsRef = useRef<Map<string, number>>(new Map());
   const profilePromiseRef = useRef<Promise<void> | null>(null);
+  const enqueuedAiIdsRef = useRef<Set<string>>(new Set());
 
-  const isEmailAdmin = Boolean(
-    user?.emailVerified &&
-      user.email?.toLowerCase() === ADMIN_EMAIL.toLowerCase()
+  const callerLowerEmail = useMemo(
+    () => (user?.emailVerified && user.email ? user.email.toLowerCase() : ""),
+    [user]
   );
-  const isAdmin = isEmailAdmin || isAdminFromDoc;
 
-  // Ensure /users/{uid} exists cleanly before any history/submission writes
+  const isBootstrappedOwner = Boolean(
+    callerLowerEmail && callerLowerEmail === ADMIN_EMAIL.toLowerCase()
+  );
+
+  const effectiveRole: EffectiveRoleType = useMemo(() => {
+    if (!user?.emailVerified) return "reader";
+    if (isBootstrappedOwner) return "owner";
+    if (myRoleDoc && myRoleDoc.active) {
+      if (myRoleDoc.role === "owner") return "owner";
+      if (myRoleDoc.role === "admin") return "admin";
+      if (myRoleDoc.role === "reviewer") return "reviewer";
+    }
+    if (isAdminFromDoc) return "admin";
+    return "reader";
+  }, [user?.emailVerified, isBootstrappedOwner, myRoleDoc, isAdminFromDoc]);
+
+  const isOwner = effectiveRole === "owner";
+  const isAdmin = effectiveRole === "owner" || effectiveRole === "admin";
+  const isReviewer = effectiveRole === "reviewer";
+  const isStaff = isAdmin || isReviewer;
+
+  const isItemInScope = useCallback(
+    (textId: string, language: string): boolean => {
+      if (isAdmin) return true;
+      if (!isReviewer || !myRoleDoc || !myRoleDoc.active) return false;
+      const langMatch =
+        myRoleDoc.languages.includes("all") || myRoleDoc.languages.includes(language);
+      const textMatch =
+        myRoleDoc.texts.includes("all") || myRoleDoc.texts.includes(textId);
+      return langMatch && textMatch;
+    },
+    [isAdmin, isReviewer, myRoleDoc]
+  );
+
+  const canModerateItem = useCallback(
+    (textId: string, language: string): boolean => {
+      if (!user || !user.emailVerified) return false;
+      return isItemInScope(textId, language);
+    },
+    [user, isItemInScope]
+  );
+
   const ensureUserProfile = useCallback(async (currentUser: User) => {
     if (!currentUser.emailVerified || !currentUser.email) return;
     const userPath = `users/${currentUser.uid}`;
@@ -472,7 +651,7 @@ export function AuthProofreadProvider({
     }
   }, []);
 
-  // 1. Auth State Listener + Profile Sync + Admin Role Lookup
+  // 1. Auth State Listener + Profile Sync + Legacy /admins Lookup
   useEffect(() => {
     const unsubscribe = initAuthListener((nextUser, tokenAvailable) => {
       setUser(nextUser);
@@ -481,6 +660,10 @@ export function AuthProofreadProvider({
 
       if (!nextUser) {
         setIsAdminFromDoc(false);
+        setMyRoleDoc(null);
+        setAllRoles([]);
+        setAuditLog([]);
+        setTwoPersonCheckState(false);
         setProfileReadyUid(null);
         setUserProfile(null);
         setProfileLoaded(false);
@@ -502,7 +685,6 @@ export function AuthProofreadProvider({
         console.error("Failed to sync user profile:", err);
       });
 
-      // Check optional /admins/{uid} grant
       getDoc(doc(db, "admins", nextUser.uid))
         .then((snap) => {
           setIsAdminFromDoc(snap.exists());
@@ -515,7 +697,39 @@ export function AuthProofreadProvider({
     return () => unsubscribe();
   }, [ensureUserProfile]);
 
-  // 2. Public listener: Approved Corrections (Zero-PII overlay visible to all visitors)
+  // 1b. Live subscription to caller's own /roles/{lowerEmail}
+  useEffect(() => {
+    if (!authReady || !user || !callerLowerEmail) {
+      setMyRoleDoc(null);
+      return;
+    }
+
+    const roleRef = doc(db, "roles", callerLowerEmail);
+    const unsubRole = onSnapshot(
+      roleRef,
+      (snap) => {
+        if (snap.exists()) {
+          setMyRoleDoc({
+            ...(snap.data() as RoleAssignmentRecord),
+            email: snap.id,
+          });
+        } else {
+          setMyRoleDoc(null);
+        }
+      },
+      (error) => {
+        if (error?.code === "permission-denied" || error?.code === "unavailable") {
+          setMyRoleDoc(null);
+          return;
+        }
+        handleFirestoreError(error, OperationType.GET, `roles/${callerLowerEmail}`);
+      }
+    );
+
+    return () => unsubRole();
+  }, [authReady, user, callerLowerEmail]);
+
+  // 2. Public listeners: Approved Corrections, Human-Reviewed /reviews & /publicReviewers
   useEffect(() => {
     const path = "approvedCorrections";
     const correctionsQuery = query(collection(db, path), limit(500));
@@ -529,12 +743,11 @@ export function AuthProofreadProvider({
         setApprovedCorrections(items);
       },
       (error) => {
-        if (error?.code === "unavailable") {
-          return;
-        }
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.LIST, path);
       }
     );
+
     const reviewsPath = "reviews";
     const reviewsQuery = query(collection(db, reviewsPath), limit(1000));
     const unsubReviews = onSnapshot(
@@ -547,16 +760,32 @@ export function AuthProofreadProvider({
         setApprovedReviews(items);
       },
       (error) => {
-        if (error?.code === "unavailable" || error?.code === "permission-denied") {
-          return;
-        }
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
         handleFirestoreError(error, OperationType.LIST, reviewsPath);
+      }
+    );
+
+    const pubRevPath = "publicReviewers";
+    const pubRevQuery = query(collection(db, pubRevPath), limit(300));
+    const unsubPubReviewers = onSnapshot(
+      pubRevQuery,
+      (snapshot) => {
+        const items: PublicReviewerCreditRecord[] = snapshot.docs.map((d) => ({
+          ...(d.data() as PublicReviewerCreditRecord),
+          id: d.id,
+        }));
+        setPublicReviewers(items);
+      },
+      (error) => {
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
+        handleFirestoreError(error, OperationType.LIST, pubRevPath);
       }
     );
 
     return () => {
       unsub();
       unsubReviews();
+      unsubPubReviewers();
     };
   }, []);
 
@@ -648,9 +877,7 @@ export function AuthProofreadProvider({
         setMyCorrections(items);
       },
       (error) => {
-        if (error?.code === "unavailable" || error?.code === "permission-denied") {
-          return;
-        }
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
         handleFirestoreError(error, OperationType.LIST, correctionsPath);
       }
     );
@@ -663,13 +890,81 @@ export function AuthProofreadProvider({
     };
   }, [authReady, user, dismissedRegistrationPrompt]);
 
-  // 4. Admin listeners: All Proofreading Submissions, Registered Members & Drive Sync State
+  // 4. Staff Shared Listeners: /appSettings/moderation & /auditLog
   useEffect(() => {
-    if (!authReady || !user || !isAdmin) return;
+    if (!authReady || !user || !isStaff) {
+      setAuditLog([]);
+      setTwoPersonCheckState(false);
+      return;
+    }
 
-    const usersPath = "users";
+    const unsubModerationSetting = onSnapshot(
+      doc(db, "appSettings", "moderation"),
+      (snap) => {
+        if (snap.exists()) {
+          setTwoPersonCheckState(Boolean(snap.data()?.twoPersonCheck));
+        } else {
+          setTwoPersonCheckState(false);
+        }
+      },
+      (error) => {
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
+        handleFirestoreError(error, OperationType.GET, "appSettings/moderation");
+      }
+    );
+
+    const unsubAuditLog = onSnapshot(
+      query(collection(db, "auditLog"), orderBy("at", "desc"), limit(400)),
+      (snapshot) => {
+        const items: AuditLogEntryRecord[] = snapshot.docs.map((d) => ({
+          id: d.id,
+          ...(d.data() as Omit<AuditLogEntryRecord, "id">),
+        }));
+        setAuditLog(items);
+      },
+      (error) => {
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
+        handleFirestoreError(error, OperationType.LIST, "auditLog");
+      }
+    );
+
+    return () => {
+      unsubModerationSetting();
+      unsubAuditLog();
+    };
+  }, [authReady, user, isStaff]);
+
+  // 5. Admin & Owner Listeners: All /roles, /users, /proofreadSubmissions, /corrections, Drive Sync
+  useEffect(() => {
+    if (!authReady || !user || !isAdmin) {
+      if (!isReviewer) {
+        setAllCorrections([]);
+        setAllSubmissions([]);
+      }
+      if (!isAdmin) {
+        setAllRoles([]);
+        setAllUsers([]);
+      }
+      return;
+    }
+
+    const unsubRoles = onSnapshot(
+      query(collection(db, "roles"), limit(300)),
+      (snapshot) => {
+        const items: RoleAssignmentRecord[] = snapshot.docs.map((d) => ({
+          ...(d.data() as RoleAssignmentRecord),
+          email: d.id,
+        }));
+        setAllRoles(items);
+      },
+      (error) => {
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
+        handleFirestoreError(error, OperationType.LIST, "roles");
+      }
+    );
+
     const unsubUsers = onSnapshot(
-      query(collection(db, usersPath), orderBy("createdAt", "desc")),
+      query(collection(db, "users"), orderBy("createdAt", "desc")),
       (snapshot) => {
         const items: UserProfileRecord[] = snapshot.docs.map((d) => ({
           ...(d.data() as UserProfileRecord),
@@ -678,17 +973,12 @@ export function AuthProofreadProvider({
         setAllUsers(items);
       },
       (error) => {
-        handleFirestoreError(error, OperationType.LIST, usersPath);
+        handleFirestoreError(error, OperationType.LIST, "users");
       }
     );
 
-    const subsPath = "proofreadSubmissions";
-    const allSubsQuery = query(
-      collection(db, subsPath),
-      orderBy("createdAt", "desc")
-    );
     const unsubAllSubs = onSnapshot(
-      allSubsQuery,
+      query(collection(db, "proofreadSubmissions"), orderBy("createdAt", "desc")),
       (snapshot) => {
         const items: ProofreadSubmissionRecord[] = snapshot.docs.map((d) => ({
           id: d.id,
@@ -697,11 +987,10 @@ export function AuthProofreadProvider({
         setAllSubmissions(items);
       },
       (error) => {
-        handleFirestoreError(error, OperationType.LIST, subsPath);
+        handleFirestoreError(error, OperationType.LIST, "proofreadSubmissions");
       }
     );
 
-    const syncDocPath = "appSettings/driveSync";
     const unsubSync = onSnapshot(
       doc(db, "appSettings", "driveSync"),
       (snap) => {
@@ -715,11 +1004,10 @@ export function AuthProofreadProvider({
         }
       },
       (error) => {
-        handleFirestoreError(error, OperationType.GET, syncDocPath);
+        handleFirestoreError(error, OperationType.GET, "appSettings/driveSync");
       }
     );
 
-    const catalogSyncPath = "appSettings/catalogDriveSync";
     const unsubCatalogSync = onSnapshot(
       doc(db, "appSettings", "catalogDriveSync"),
       (snap) => {
@@ -733,13 +1021,12 @@ export function AuthProofreadProvider({
         }
       },
       (error) => {
-        handleFirestoreError(error, OperationType.GET, catalogSyncPath);
+        handleFirestoreError(error, OperationType.GET, "appSettings/catalogDriveSync");
       }
     );
 
-    const allCorrectionsPath = "corrections";
     const unsubAllCorrections = onSnapshot(
-      query(collection(db, allCorrectionsPath), orderBy("createdAt", "desc")),
+      query(collection(db, "corrections"), orderBy("createdAt", "desc")),
       (snapshot) => {
         const items: CorrectionRecord[] = snapshot.docs.map((d) => ({
           id: d.id,
@@ -748,21 +1035,226 @@ export function AuthProofreadProvider({
         setAllCorrections(items);
       },
       (error) => {
-        if (error?.code === "unavailable" || error?.code === "permission-denied") {
-          return;
-        }
-        handleFirestoreError(error, OperationType.LIST, allCorrectionsPath);
+        if (error?.code === "unavailable" || error?.code === "permission-denied") return;
+        handleFirestoreError(error, OperationType.LIST, "corrections");
       }
     );
 
     return () => {
+      unsubRoles();
       unsubUsers();
       unsubAllSubs();
       unsubAllCorrections();
       unsubSync();
       unsubCatalogSync();
     };
-  }, [authReady, user, isAdmin]);
+  }, [authReady, user, isAdmin, isReviewer]);
+
+  // 6. Scoped Active Reviewer Listeners (strictly matches Firestore list constraints)
+  useEffect(() => {
+    if (!authReady || !user || isAdmin || !isReviewer || !myRoleDoc || !myRoleDoc.active) {
+      return;
+    }
+
+    const langs = myRoleDoc.languages || [];
+    const texts = myRoleDoc.texts || [];
+    if (langs.length === 0 || texts.length === 0) {
+      setAllCorrections([]);
+      setAllSubmissions([]);
+      return;
+    }
+
+    const hasAllLangs = langs.includes("all");
+    const hasAllTexts = texts.includes("all");
+
+    const corrBuckets = new Map<string, CorrectionRecord[]>();
+    const subBuckets = new Map<string, ProofreadSubmissionRecord[]>();
+    const unsubs: Unsubscribe[] = [];
+
+    const flushCorrections = () => {
+      const merged = new Map<string, CorrectionRecord>();
+      corrBuckets.forEach((arr) => {
+        arr.forEach((item) => merged.set(item.id, item));
+      });
+      setAllCorrections(
+        Array.from(merged.values()).sort(
+          (a, b) => getTimestampMillis(b.createdAt) - getTimestampMillis(a.createdAt)
+        )
+      );
+    };
+
+    const flushSubmissions = () => {
+      const merged = new Map<string, ProofreadSubmissionRecord>();
+      subBuckets.forEach((arr) => {
+        arr.forEach((item) => merged.set(item.id, item));
+      });
+      setAllSubmissions(
+        Array.from(merged.values()).sort(
+          (a, b) => getTimestampMillis(b.createdAt) - getTimestampMillis(a.createdAt)
+        )
+      );
+    };
+
+    // A) Scoped /corrections queries
+    const registerCorrectionsQuery = (key: string, q: ReturnType<typeof query>) => {
+      const unsub = onSnapshot(
+        q,
+        (snap) => {
+          corrBuckets.set(
+            key,
+            snap.docs.map((d) => ({
+              id: d.id,
+              ...(d.data() as Omit<CorrectionRecord, "id">),
+            }))
+          );
+          flushCorrections();
+        },
+        (err) => {
+          if (err?.code === "permission-denied" || err?.code === "unavailable") return;
+          handleFirestoreError(err, OperationType.LIST, "corrections");
+        }
+      );
+      unsubs.push(unsub);
+    };
+
+    if (hasAllLangs && hasAllTexts) {
+      registerCorrectionsQuery(
+        "all",
+        query(collection(db, "corrections"), orderBy("createdAt", "desc"), limit(400))
+      );
+    } else if (hasAllTexts) {
+      chunkArray(langs, 10).forEach((chunk, idx) => {
+        registerCorrectionsQuery(
+          `lang_${idx}`,
+          query(collection(db, "corrections"), where("language", "in", chunk), limit(300))
+        );
+      });
+    } else if (hasAllLangs) {
+      chunkArray(texts, 10).forEach((chunk, idx) => {
+        registerCorrectionsQuery(
+          `text_${idx}`,
+          query(collection(db, "corrections"), where("textId", "in", chunk), limit(300))
+        );
+      });
+    } else {
+      texts.forEach((textId) => {
+        chunkArray(langs, 10).forEach((langChunk, idx) => {
+          registerCorrectionsQuery(
+            `tl_${textId}_${idx}`,
+            query(
+              collection(db, "corrections"),
+              where("textId", "==", textId),
+              where("language", "in", langChunk),
+              limit(200)
+            )
+          );
+        });
+      });
+    }
+
+    // B) Scoped /proofreadSubmissions queries (fields map cleanly to 'sa' or 'en')
+    const eligibleFields: ProofreadField[] = [];
+    if (hasAllLangs || langs.includes("sa")) {
+      eligibleFields.push("mulaSanskrit", "mulaIast", "padaccheda", "anvaya", "bhashyaExtract");
+    }
+    if (hasAllLangs || langs.includes("en")) {
+      eligibleFields.push("englishTranslation", "commentaryNotes");
+    }
+
+    const registerSubsQuery = (key: string, q: ReturnType<typeof query>) => {
+      const unsub = onSnapshot(
+        q,
+        (snap) => {
+          subBuckets.set(
+            key,
+            snap.docs.map((d) => ({
+              id: d.id,
+              ...(d.data() as Omit<ProofreadSubmissionRecord, "id">),
+            }))
+          );
+          flushSubmissions();
+        },
+        (err) => {
+          if (err?.code === "permission-denied" || err?.code === "unavailable") return;
+          handleFirestoreError(err, OperationType.LIST, "proofreadSubmissions");
+        }
+      );
+      unsubs.push(unsub);
+    };
+
+    if (eligibleFields.length === 0) {
+      setAllSubmissions([]);
+    } else if (hasAllLangs && hasAllTexts) {
+      registerSubsQuery(
+        "all",
+        query(collection(db, "proofreadSubmissions"), orderBy("createdAt", "desc"), limit(400))
+      );
+    } else if (hasAllTexts) {
+      chunkArray(eligibleFields, 10).forEach((fieldChunk, idx) => {
+        registerSubsQuery(
+          `f_${idx}`,
+          query(collection(db, "proofreadSubmissions"), where("field", "in", fieldChunk), limit(300))
+        );
+      });
+    } else if (hasAllLangs) {
+      chunkArray(texts, 10).forEach((textChunk, idx) => {
+        registerSubsQuery(
+          `t_${idx}`,
+          query(collection(db, "proofreadSubmissions"), where("textId", "in", textChunk), limit(300))
+        );
+      });
+    } else {
+      texts.forEach((textId) => {
+        chunkArray(eligibleFields, 10).forEach((fieldChunk, idx) => {
+          registerSubsQuery(
+            `tf_${textId}_${idx}`,
+            query(
+              collection(db, "proofreadSubmissions"),
+              where("textId", "==", textId),
+              where("field", "in", fieldChunk),
+              limit(200)
+            )
+          );
+        });
+      });
+    }
+
+    return () => {
+      unsubs.forEach((u) => u());
+    };
+  }, [authReady, user, isAdmin, isReviewer, myRoleDoc]);
+
+  // 7. Keep signed-in active reviewer's zero-PII /publicReviewers/{uid} record in sync when opted in
+  useEffect(() => {
+    if (!authReady || !user || !user.emailVerified || !isReviewer || !myRoleDoc?.active) return;
+    if (myRoleDoc.showInPublicCredits === false) return;
+
+    const uidDocExists = publicReviewers.some((r) => r.id === user.uid);
+    if (uidDocExists) return;
+
+    const placeholderId = makePublicReviewerPlaceholderId(myRoleDoc.email);
+    const placeholder = publicReviewers.find((r) => r.id === placeholderId);
+
+    const safeName = safePublicDisplayName(
+      myRoleDoc.displayName || user.displayName || undefined,
+      myRoleDoc.email
+    );
+
+    void setDoc(doc(db, "publicReviewers", user.uid), {
+      id: user.uid,
+      displayName: safeName,
+      role: "reviewer",
+      languages: myRoleDoc.languages,
+      texts: myRoleDoc.texts,
+      active: true,
+      approvedCount: placeholder?.approvedCount || 0,
+      editedCount: placeholder?.editedCount || 0,
+      rejectedCount: placeholder?.rejectedCount || 0,
+      updatedAt: serverTimestamp(),
+    }).catch(() => {
+      // ignore background credit sync failure
+    });
+  }, [authReady, user, isReviewer, myRoleDoc, publicReviewers]);
 
   // Flush any queued correction mirrors persisted locally from transient network failures
   useEffect(() => {
@@ -796,6 +1288,7 @@ export function AuthProofreadProvider({
             ...(item.chapterId ? { chapterId: item.chapterId } : {}),
             verseNumber: item.verseNumber,
             reason: item.reason,
+            sourceType: "reader_suggestion",
             updatedAt: serverTimestamp(),
           });
         } catch (err: any) {
@@ -814,7 +1307,6 @@ export function AuthProofreadProvider({
     };
   }, [authReady, user]);
 
-  // Fast O(1) lookup map for approved corrections
   const approvedMap = useMemo(() => {
     const map = new Map<string, ApprovedCorrectionRecord>();
     approvedCorrections.forEach((item) => {
@@ -823,12 +1315,10 @@ export function AuthProofreadProvider({
     return map;
   }, [approvedCorrections]);
 
-  // Fast O(1) lookup map for public Human-Reviewed Firestore /reviews
   const approvedReviewMap = useMemo(() => {
     const map = new Map<string, ReviewRecord>();
     approvedReviews.forEach((item) => {
       map.set(item.id, item);
-      // Also index without scriptVariant as a clean fallback
       const baseKey = makeReviewId(item.textId, item.verseId, item.layer, item.language);
       if (!map.has(baseKey)) {
         map.set(baseKey, item);
@@ -887,6 +1377,97 @@ export function AuthProofreadProvider({
       return typeof fallbackVal === "string" ? fallbackVal : "";
     },
     [getApprovedCorrection, getApprovedReview]
+  );
+
+  const actorDisplayName = useCallback((): string => {
+    if (!user) return "Curator";
+    return safePublicDisplayName(
+      myRoleDoc?.displayName || userProfile?.displayName || user.displayName || undefined,
+      user.email || undefined
+    );
+  }, [user, myRoleDoc?.displayName, userProfile?.displayName]);
+
+  const actorStaffRole = useCallback((): StaffRoleType => {
+    if (effectiveRole === "owner") return "owner";
+    if (effectiveRole === "admin") return "admin";
+    return "reviewer";
+  }, [effectiveRole]);
+
+  const addAuditToBatch = useCallback(
+    (
+      batch: ReturnType<typeof writeBatch>,
+      params: {
+        action: AuditActionType;
+        itemId: string;
+        before: string;
+        after: string;
+        textId?: string;
+        language?: string;
+        layer?: string;
+        note?: string;
+      }
+    ) => {
+      if (!user) return;
+      const logId = sanitizeFirestoreId(
+        `log_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`
+      );
+      batch.set(doc(db, "auditLog", logId), {
+        id: logId,
+        action: params.action,
+        itemId: params.itemId.slice(0, 200),
+        by: actorDisplayName().slice(0, 200),
+        byUid: user.uid,
+        byRole: actorStaffRole(),
+        at: serverTimestamp(),
+        before: (params.before || "").slice(0, 16000),
+        after: (params.after || "").slice(0, 16000),
+        ...(params.textId ? { textId: params.textId.slice(0, 120) } : {}),
+        ...(params.language ? { language: params.language.slice(0, 24) } : {}),
+        ...(params.layer ? { layer: params.layer.slice(0, 64) } : {}),
+        ...(params.note ? { note: params.note.slice(0, 2000) } : {}),
+      });
+    },
+    [user, actorDisplayName, actorStaffRole]
+  );
+
+  const updateOwnPublicReviewerStats = useCallback(
+    (
+      batch: ReturnType<typeof writeBatch>,
+      statType: "approved" | "edited" | "rejected"
+    ) => {
+      if (!user || !isStaff) return;
+      if (myRoleDoc && myRoleDoc.showInPublicCredits === false) return;
+      if (!isReviewer && myRoleDoc?.showInPublicCredits !== true) return;
+
+      const existingOwn = publicReviewers.find((r) => r.id === user.uid);
+      const revRef = doc(db, "publicReviewers", user.uid);
+      const fieldUpdates = {
+        ...(statType === "approved" ? { approvedCount: increment(1) } : {}),
+        ...(statType === "edited" ? { editedCount: increment(1) } : {}),
+        ...(statType === "rejected" ? { rejectedCount: increment(1) } : {}),
+        lastActiveAt: serverTimestamp(),
+        updatedAt: serverTimestamp(),
+      };
+
+      if (existingOwn) {
+        batch.update(revRef, fieldUpdates);
+      } else {
+        batch.set(revRef, {
+          id: user.uid,
+          displayName: actorDisplayName(),
+          role: actorStaffRole(),
+          languages: myRoleDoc?.languages || ["all"],
+          texts: myRoleDoc?.texts || ["all"],
+          active: true,
+          approvedCount: statType === "approved" ? 1 : 0,
+          editedCount: statType === "edited" ? 1 : 0,
+          rejectedCount: statType === "rejected" ? 1 : 0,
+          lastActiveAt: serverTimestamp(),
+          updatedAt: serverTimestamp(),
+        });
+      }
+    },
+    [user, isStaff, isReviewer, myRoleDoc, publicReviewers, actorDisplayName, actorStaffRole]
   );
 
   const signInWithGoogle = useCallback(async () => {
@@ -971,7 +1552,6 @@ export function AuthProofreadProvider({
         `${params.textId}__${params.chapterId || "root"}__${params.verseId || "overview"}__${actionType}`
       );
 
-      // Avoid repetitive Firestore writes for the same verse within 90 seconds
       const now = Date.now();
       const lastRecorded = recentVisitTimestampsRef.current.get(historyId);
       if (actionType === "read" && lastRecorded && now - lastRecorded < 90_000) {
@@ -979,7 +1559,6 @@ export function AuthProofreadProvider({
       }
       recentVisitTimestampsRef.current.set(historyId, now);
 
-      // Ensure parent /users/{uid} exists first (Master Gate invariant)
       if (profileReadyUid !== user.uid) {
         if (profilePromiseRef.current) {
           await profilePromiseRef.current;
@@ -994,18 +1573,10 @@ export function AuthProofreadProvider({
       try {
         const existingSnap = await getDoc(historyRef);
         const optionalFields = {
-          ...(params.chapterId
-            ? { chapterId: params.chapterId.slice(0, 120) }
-            : {}),
-          ...(params.chapterTitle
-            ? { chapterTitle: params.chapterTitle.slice(0, 240) }
-            : {}),
-          ...(params.verseId
-            ? { verseId: params.verseId.slice(0, 120) }
-            : {}),
-          ...(params.verseNumber
-            ? { verseNumber: params.verseNumber.slice(0, 60) }
-            : {}),
+          ...(params.chapterId ? { chapterId: params.chapterId.slice(0, 120) } : {}),
+          ...(params.chapterTitle ? { chapterTitle: params.chapterTitle.slice(0, 240) } : {}),
+          ...(params.verseId ? { verseId: params.verseId.slice(0, 120) } : {}),
+          ...(params.verseNumber ? { verseNumber: params.verseNumber.slice(0, 60) } : {}),
         };
 
         if (existingSnap.exists()) {
@@ -1071,12 +1642,8 @@ export function AuthProofreadProvider({
           submitterEmail: user.email.slice(0, 200),
           textId: params.textId.slice(0, 120),
           textTitle: params.textTitle.slice(0, 200),
-          ...(params.chapterId
-            ? { chapterId: params.chapterId.slice(0, 120) }
-            : {}),
-          ...(params.chapterTitle
-            ? { chapterTitle: params.chapterTitle.slice(0, 240) }
-            : {}),
+          ...(params.chapterId ? { chapterId: params.chapterId.slice(0, 120) } : {}),
+          ...(params.chapterTitle ? { chapterTitle: params.chapterTitle.slice(0, 240) } : {}),
           verseId: params.verseId.slice(0, 120),
           verseNumber: params.verseNumber.slice(0, 60),
           field: params.field,
@@ -1088,7 +1655,6 @@ export function AuthProofreadProvider({
           updatedAt: serverTimestamp(),
         });
 
-        // Reliable mirror to Common Core /corrections collection with exponential backoff + localStorage retry queue
         const mirrorPayload: QueuedCorrectionMirror = {
           id: submissionId,
           textId: params.textId.slice(0, 120),
@@ -1114,6 +1680,12 @@ export function AuthProofreadProvider({
               createdAt: serverTimestamp(),
               reviewedBy: null,
               reviewedAt: null,
+              sourceType: "reader_suggestion",
+              submitterName: (
+                user.displayName ||
+                user.email.split("@")[0] ||
+                "Reader"
+              ).slice(0, 120),
               updatedAt: serverTimestamp(),
             });
             mirrored = true;
@@ -1149,6 +1721,77 @@ export function AuthProofreadProvider({
     [user, profileReadyUid, ensureUserProfile, recordReadingVisit]
   );
 
+  const enqueueAiGeneratedForReview = useCallback(
+    async (params: {
+      textId: string;
+      textTitle?: string;
+      verseId: string;
+      verseNumber?: string;
+      layer: CommonCoreLayer;
+      language: string;
+      scriptVariant?: string;
+      oldValue: string;
+      newValue: string;
+    }) => {
+      setLocalCacheTick((t) => t + 1);
+      if (!user || !user.emailVerified || !params.newValue.trim()) return;
+
+      const reviewId = makeReviewId(
+        params.textId,
+        params.verseId,
+        params.layer,
+        params.language,
+        params.scriptVariant
+      );
+      if (approvedReviewMap.has(reviewId)) return;
+
+      const correctionId = makeAiCorrectionId(
+        params.textId,
+        params.verseId,
+        params.layer,
+        params.language,
+        params.scriptVariant
+      );
+      if (enqueuedAiIdsRef.current.has(correctionId)) return;
+      if (allCorrections.some((c) => c.id === correctionId)) {
+        enqueuedAiIdsRef.current.add(correctionId);
+        return;
+      }
+      enqueuedAiIdsRef.current.add(correctionId);
+
+      try {
+        const corrRef = doc(db, "corrections", correctionId);
+        const existingSnap = await getDoc(corrRef);
+        if (existingSnap.exists()) return;
+
+        await setDoc(corrRef, {
+          id: correctionId,
+          textId: params.textId.slice(0, 120),
+          verseId: params.verseId.slice(0, 120),
+          layer: params.layer,
+          language: params.language.slice(0, 24),
+          oldValue: (params.oldValue || "").slice(0, 24000),
+          newValue: params.newValue.trim().slice(0, 24000),
+          userId: user.uid,
+          status: "pending",
+          createdAt: serverTimestamp(),
+          reviewedBy: null,
+          reviewedAt: null,
+          ...(params.textTitle ? { textTitle: params.textTitle.slice(0, 200) } : {}),
+          ...(params.verseNumber ? { verseNumber: params.verseNumber.slice(0, 60) } : {}),
+          ...(params.scriptVariant ? { scriptVariant: params.scriptVariant.slice(0, 32) } : {}),
+          reason: "AI-generated output awaiting scholarly verification",
+          sourceType: "ai_generated",
+          submitterName: "AI Draft",
+          updatedAt: serverTimestamp(),
+        });
+      } catch {
+        // Non-blocking background queueing; local cache still exposes item in /admin
+      }
+    },
+    [user, approvedReviewMap, allCorrections]
+  );
+
   const submitLayerReview = useCallback(
     async (params: {
       textId: string;
@@ -1176,7 +1819,14 @@ export function AuthProofreadProvider({
         await ensureUserProfile(user);
       }
 
-      const canApproveNow = Boolean(isAdmin && params.approveImmediately);
+      const inScope = canModerateItem(params.textId, params.language);
+      const canApproveImmediately = Boolean(
+        inScope && params.approveImmediately && !twoPersonCheck
+      );
+      const needsFirstApprovalOnly = Boolean(
+        inScope && params.approveImmediately && twoPersonCheck
+      );
+
       const correctionId = sanitizeFirestoreId(
         `corr_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`
       );
@@ -1190,6 +1840,8 @@ export function AuthProofreadProvider({
       const batch = writeBatch(db);
       const corrRef = doc(db, "corrections", correctionId);
 
+      const wasEdited = trimmedNew !== (params.oldValue || "").trim();
+
       batch.set(corrRef, {
         id: correctionId,
         textId: params.textId.slice(0, 120),
@@ -1199,41 +1851,33 @@ export function AuthProofreadProvider({
         oldValue: (params.oldValue || "").slice(0, 24000),
         newValue: trimmedNew,
         userId: user.uid,
-        status: canApproveNow ? "approved" : "pending",
+        status: canApproveImmediately ? "approved" : "pending",
         createdAt: serverTimestamp(),
-        reviewedBy: canApproveNow ? user.uid : null,
-        reviewedAt: canApproveNow ? serverTimestamp() : null,
-        ...(params.textTitle
-          ? { textTitle: params.textTitle.slice(0, 200) }
-          : {}),
-        ...(params.chapterId
-          ? { chapterId: params.chapterId.slice(0, 120) }
-          : {}),
-        ...(params.verseNumber
-          ? { verseNumber: params.verseNumber.slice(0, 60) }
-          : {}),
-        ...(params.scriptVariant
-          ? { scriptVariant: params.scriptVariant.slice(0, 32) }
-          : {}),
-        ...(params.reason?.trim()
-          ? { reason: params.reason.trim().slice(0, 2000) }
-          : {}),
-        ...(canApproveNow ? { reviewId } : {}),
+        reviewedBy: canApproveImmediately ? user.uid : null,
+        reviewedAt: canApproveImmediately ? serverTimestamp() : null,
+        ...(params.textTitle ? { textTitle: params.textTitle.slice(0, 200) } : {}),
+        ...(params.chapterId ? { chapterId: params.chapterId.slice(0, 120) } : {}),
+        ...(params.verseNumber ? { verseNumber: params.verseNumber.slice(0, 60) } : {}),
+        ...(params.scriptVariant ? { scriptVariant: params.scriptVariant.slice(0, 32) } : {}),
+        ...(params.reason?.trim() ? { reason: params.reason.trim().slice(0, 2000) } : {}),
+        sourceType: "reader_suggestion",
+        submitterName: actorDisplayName(),
+        ...(needsFirstApprovalOnly ? { approvals: [user.uid] } : {}),
+        ...(canApproveImmediately ? { reviewId, editedByReviewer: wasEdited } : {}),
         updatedAt: serverTimestamp(),
       });
 
-      if (canApproveNow) {
+      if (canApproveImmediately) {
         const revRef = doc(db, "reviews", reviewId);
         const existingRev = approvedReviewMap.get(reviewId);
         if (existingRev) {
           batch.update(revRef, {
             text: trimmedNew,
             reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
-            ...(params.scriptVariant
-              ? { scriptVariant: params.scriptVariant.slice(0, 32) }
-              : {}),
+            ...(params.scriptVariant ? { scriptVariant: params.scriptVariant.slice(0, 32) } : {}),
             correctionId,
             updatedAt: serverTimestamp(),
           });
@@ -1246,25 +1890,60 @@ export function AuthProofreadProvider({
             language: params.language.slice(0, 24),
             text: trimmedNew,
             reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
-            ...(params.scriptVariant
-              ? { scriptVariant: params.scriptVariant.slice(0, 32) }
-              : {}),
+            ...(params.scriptVariant ? { scriptVariant: params.scriptVariant.slice(0, 32) } : {}),
             correctionId,
             updatedAt: serverTimestamp(),
           });
         }
+
+        addAuditToBatch(batch, {
+          action: wasEdited ? "edit_and_approve" : "approve",
+          itemId: correctionId,
+          before: params.oldValue || "",
+          after: trimmedNew,
+          textId: params.textId,
+          language: params.language,
+          layer: params.layer,
+          note: params.reason,
+        });
+        updateOwnPublicReviewerStats(batch, wasEdited ? "edited" : "approved");
+      } else if (needsFirstApprovalOnly) {
+        addAuditToBatch(batch, {
+          action: "first_approve",
+          itemId: correctionId,
+          before: params.oldValue || "",
+          after: trimmedNew,
+          textId: params.textId,
+          language: params.language,
+          layer: params.layer,
+          note: "1st of 2 approvals recorded (two-person check active)",
+        });
       }
 
       try {
         await batch.commit();
-        return { correctionId, status: canApproveNow ? "approved" : "pending" };
+        return {
+          correctionId,
+          status: canApproveImmediately ? "approved" : "pending",
+        };
       } catch (error) {
         handleFirestoreError(error, OperationType.WRITE, `corrections/${correctionId}`);
       }
     },
-    [user, isAdmin, profileReadyUid, ensureUserProfile, approvedReviewMap]
+    [
+      user,
+      profileReadyUid,
+      ensureUserProfile,
+      canModerateItem,
+      twoPersonCheck,
+      approvedReviewMap,
+      actorDisplayName,
+      addAuditToBatch,
+      updateOwnPublicReviewerStats,
+    ]
   );
 
   const moderateCorrection = useCallback(
@@ -1273,25 +1952,74 @@ export function AuthProofreadProvider({
       decision: "approved" | "rejected";
       finalText?: string;
       reviewerNote?: string;
-    }) => {
-      if (!user || !isAdmin) {
-        throw new Error("Curator/admin authorization is required.");
+    }): Promise<ModerationOutcome> => {
+      const { correction, decision, finalText, reviewerNote } = params;
+      if (!user || !canModerateItem(correction.textId, correction.language)) {
+        throw new Error(
+          "You do not have permission to moderate this text or language."
+        );
       }
 
-      const { correction, decision, finalText, reviewerNote } = params;
       const effectiveText = (
         finalText !== undefined ? finalText : correction.newValue
       )
         .trim()
         .slice(0, 24000);
+      const wasEdited = effectiveText !== (correction.newValue || "").trim();
       const safeNote = reviewerNote?.trim()
         ? reviewerNote.trim().slice(0, 2000)
+        : decision === "rejected"
+        ? "Rejected by reviewer"
         : undefined;
 
       const batch = writeBatch(db);
       const corrRef = doc(db, "corrections", correction.id);
 
       if (decision === "approved") {
+        const existingApprovals = Array.isArray(correction.approvals)
+          ? correction.approvals
+          : [];
+
+        if (twoPersonCheck) {
+          if (existingApprovals.includes(user.uid)) {
+            throw new Error(
+              "You have already recorded the first approval. A second reviewer must approve."
+            );
+          }
+
+          if (existingApprovals.length === 0) {
+            const nextApprovals = [user.uid];
+            batch.update(corrRef, {
+              newValue: effectiveText,
+              status: "pending",
+              reviewedBy: user.uid,
+              reviewedAt: serverTimestamp(),
+              approvals: nextApprovals,
+              editedByReviewer: Boolean(correction.editedByReviewer || wasEdited),
+              ...(safeNote ? { reviewerNote: safeNote } : {}),
+              updatedAt: serverTimestamp(),
+            });
+            addAuditToBatch(batch, {
+              action: "first_approve",
+              itemId: correction.id,
+              before: correction.newValue,
+              after: effectiveText,
+              textId: correction.textId,
+              language: correction.language,
+              layer: correction.layer,
+              note: safeNote || "1st of 2 approvals recorded",
+            });
+
+            try {
+              await batch.commit();
+              return "first_approval";
+            } catch (error) {
+              handleFirestoreError(error, OperationType.UPDATE, `corrections/${correction.id}`);
+            }
+          }
+        }
+
+        const nextApprovals = Array.from(new Set([...existingApprovals, user.uid]));
         const reviewId = makeReviewId(
           correction.textId,
           correction.verseId,
@@ -1301,11 +2029,13 @@ export function AuthProofreadProvider({
         );
         const revRef = doc(db, "reviews", reviewId);
         const existingRev = approvedReviewMap.get(reviewId);
+        const finalEditedFlag = Boolean(correction.editedByReviewer || wasEdited);
 
         if (existingRev) {
           batch.update(revRef, {
             text: effectiveText,
-            reviewerId: correction.userId,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
             ...(correction.scriptVariant
@@ -1322,7 +2052,8 @@ export function AuthProofreadProvider({
             layer: correction.layer,
             language: correction.language.slice(0, 24),
             text: effectiveText,
-            reviewerId: correction.userId,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
             ...(correction.scriptVariant
@@ -1338,10 +2069,31 @@ export function AuthProofreadProvider({
           status: "approved",
           reviewedBy: user.uid,
           reviewedAt: serverTimestamp(),
+          approvals: nextApprovals,
+          editedByReviewer: finalEditedFlag,
           ...(safeNote ? { reviewerNote: safeNote } : {}),
           reviewId,
           updatedAt: serverTimestamp(),
         });
+
+        addAuditToBatch(batch, {
+          action: finalEditedFlag ? "edit_and_approve" : "approve",
+          itemId: correction.id,
+          before: correction.oldValue || correction.newValue,
+          after: effectiveText,
+          textId: correction.textId,
+          language: correction.language,
+          layer: correction.layer,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, finalEditedFlag ? "edited" : "approved");
+
+        try {
+          await batch.commit();
+          return "approved";
+        } catch (error) {
+          handleFirestoreError(error, OperationType.UPDATE, `corrections/${correction.id}`);
+        }
       } else {
         batch.update(corrRef, {
           status: "rejected",
@@ -1350,15 +2102,36 @@ export function AuthProofreadProvider({
           ...(safeNote ? { reviewerNote: safeNote } : {}),
           updatedAt: serverTimestamp(),
         });
-      }
 
-      try {
-        await batch.commit();
-      } catch (error) {
-        handleFirestoreError(error, OperationType.UPDATE, `corrections/${correction.id}`);
+        addAuditToBatch(batch, {
+          action: "reject",
+          itemId: correction.id,
+          before: correction.newValue,
+          after: "[REJECTED]",
+          textId: correction.textId,
+          language: correction.language,
+          layer: correction.layer,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, "rejected");
+
+        try {
+          await batch.commit();
+          return "rejected";
+        } catch (error) {
+          handleFirestoreError(error, OperationType.UPDATE, `corrections/${correction.id}`);
+        }
       }
     },
-    [user, isAdmin, approvedReviewMap]
+    [
+      user,
+      canModerateItem,
+      twoPersonCheck,
+      approvedReviewMap,
+      actorDisplayName,
+      addAuditToBatch,
+      updateOwnPublicReviewerStats,
+    ]
   );
 
   const reviewProofread = useCallback(
@@ -1367,25 +2140,92 @@ export function AuthProofreadProvider({
       decision: "approved" | "rejected";
       finalText?: string;
       reviewerNote?: string;
-    }) => {
-      if (!user || !isAdmin) {
-        throw new Error("Curator/admin authorization is required.");
+    }): Promise<ModerationOutcome> => {
+      const { submission, decision, finalText, reviewerNote } = params;
+      const lang = defaultLanguageForField(submission.field);
+      if (!user || !canModerateItem(submission.textId, lang)) {
+        throw new Error(
+          "You do not have permission to moderate this text or language."
+        );
       }
 
-      const { submission, decision, finalText, reviewerNote } = params;
       const effectiveProposed = (
         finalText !== undefined ? finalText : submission.proposedText
       )
         .trim()
         .slice(0, 12000);
+      const wasEdited = effectiveProposed !== (submission.proposedText || "").trim();
+      const safeNote = reviewerNote?.trim()
+        ? reviewerNote.trim().slice(0, 2000)
+        : decision === "rejected"
+        ? "Rejected by reviewer"
+        : undefined;
 
       const batch = writeBatch(db);
       const subRef = doc(db, "proofreadSubmissions", submission.id);
-      const safeNote = reviewerNote?.trim()
-        ? reviewerNote.trim().slice(0, 2000)
-        : undefined;
 
       if (decision === "approved") {
+        const existingApprovals = Array.isArray(submission.approvals)
+          ? submission.approvals
+          : [];
+
+        if (twoPersonCheck) {
+          if (existingApprovals.includes(user.uid)) {
+            throw new Error(
+              "You have already recorded the first approval. A second reviewer must approve."
+            );
+          }
+
+          if (existingApprovals.length === 0) {
+            const nextApprovals = [user.uid];
+            batch.update(subRef, {
+              proposedText: effectiveProposed,
+              status: "pending",
+              reviewerUid: user.uid,
+              approvals: nextApprovals,
+              ...(safeNote ? { reviewerNote: safeNote } : {}),
+              updatedAt: serverTimestamp(),
+            });
+
+            const commonCorr = allCorrections.find((c) => c.id === submission.id);
+            if (commonCorr) {
+              batch.update(doc(db, "corrections", submission.id), {
+                newValue: effectiveProposed,
+                status: "pending",
+                reviewedBy: user.uid,
+                reviewedAt: serverTimestamp(),
+                approvals: nextApprovals,
+                editedByReviewer: wasEdited,
+                ...(safeNote ? { reviewerNote: safeNote } : {}),
+                updatedAt: serverTimestamp(),
+              });
+            }
+
+            addAuditToBatch(batch, {
+              action: "first_approve",
+              itemId: submission.id,
+              before: submission.proposedText,
+              after: effectiveProposed,
+              textId: submission.textId,
+              language: lang,
+              layer: submission.field,
+              note: safeNote || "1st of 2 approvals recorded",
+            });
+
+            try {
+              await batch.commit();
+              return "first_approval";
+            } catch (error) {
+              handleFirestoreError(
+                error,
+                OperationType.WRITE,
+                `proofreadSubmissions/${submission.id}`
+              );
+            }
+          }
+        }
+
+        const nextApprovals = Array.from(new Set([...existingApprovals, user.uid]));
         const correctionId = makeCorrectionId(
           submission.textId,
           submission.verseId,
@@ -1406,9 +2246,7 @@ export function AuthProofreadProvider({
           batch.set(correctionRef, {
             id: correctionId,
             textId: submission.textId.slice(0, 120),
-            ...(submission.chapterId
-              ? { chapterId: submission.chapterId.slice(0, 120) }
-              : {}),
+            ...(submission.chapterId ? { chapterId: submission.chapterId.slice(0, 120) } : {}),
             verseId: submission.verseId.slice(0, 120),
             field: submission.field,
             originalText: submission.originalText.slice(0, 12000),
@@ -1424,20 +2262,25 @@ export function AuthProofreadProvider({
           proposedText: effectiveProposed,
           status: "approved",
           reviewerUid: user.uid,
+          approvals: nextApprovals,
           ...(safeNote ? { reviewerNote: safeNote } : {}),
           approvedCorrectionId: correctionId,
           updatedAt: serverTimestamp(),
         });
 
-        // Also sync Common Core /corrections and /reviews alongside /approvedCorrections
-        const lang = defaultLanguageForField(submission.field);
-        const reviewId = makeReviewId(submission.textId, submission.verseId, submission.field, lang);
+        const reviewId = makeReviewId(
+          submission.textId,
+          submission.verseId,
+          submission.field,
+          lang
+        );
         const revRef = doc(db, "reviews", reviewId);
         const existingRev = approvedReviewMap.get(reviewId);
         if (existingRev) {
           batch.update(revRef, {
             text: effectiveProposed,
-            reviewerId: submission.submitterUid,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
             correctionId: submission.id,
@@ -1451,7 +2294,8 @@ export function AuthProofreadProvider({
             layer: submission.field,
             language: lang,
             text: effectiveProposed,
-            reviewerId: submission.submitterUid,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
             approvedBy: user.uid,
             approvedAt: serverTimestamp(),
             correctionId: submission.id,
@@ -1460,13 +2304,16 @@ export function AuthProofreadProvider({
         }
 
         const commonCorrRef = doc(db, "corrections", submission.id);
-        const existingCommonCorr = allCorrections.some((c) => c.id === submission.id);
+        const existingCommonCorr = allCorrections.find((c) => c.id === submission.id);
+        const finalEditedFlag = Boolean(existingCommonCorr?.editedByReviewer || wasEdited);
         if (existingCommonCorr) {
           batch.update(commonCorrRef, {
             newValue: effectiveProposed,
             status: "approved",
             reviewedBy: user.uid,
             reviewedAt: serverTimestamp(),
+            approvals: nextApprovals,
+            editedByReviewer: finalEditedFlag,
             ...(safeNote ? { reviewerNote: safeNote } : {}),
             reviewId,
             updatedAt: serverTimestamp(),
@@ -1491,8 +2338,34 @@ export function AuthProofreadProvider({
             reason: submission.reason.trim().slice(0, 2000),
             ...(safeNote ? { reviewerNote: safeNote } : {}),
             reviewId,
+            approvals: nextApprovals,
+            editedByReviewer: finalEditedFlag,
+            sourceType: "legacy_proofread",
             updatedAt: serverTimestamp(),
           });
+        }
+
+        addAuditToBatch(batch, {
+          action: finalEditedFlag ? "edit_and_approve" : "approve",
+          itemId: submission.id,
+          before: submission.originalText || submission.proposedText,
+          after: effectiveProposed,
+          textId: submission.textId,
+          language: lang,
+          layer: submission.field,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, finalEditedFlag ? "edited" : "approved");
+
+        try {
+          await batch.commit();
+          return "approved";
+        } catch (error) {
+          handleFirestoreError(
+            error,
+            OperationType.WRITE,
+            `proofreadSubmissions/${submission.id}`
+          );
         }
       } else {
         batch.update(subRef, {
@@ -1502,7 +2375,6 @@ export function AuthProofreadProvider({
           updatedAt: serverTimestamp(),
         });
 
-        const lang = defaultLanguageForField(submission.field);
         const commonCorrRef = doc(db, "corrections", submission.id);
         const existingCommonCorr = allCorrections.some((c) => c.id === submission.id);
         if (existingCommonCorr) {
@@ -1532,22 +2404,545 @@ export function AuthProofreadProvider({
             verseNumber: submission.verseNumber.slice(0, 60),
             reason: submission.reason.trim().slice(0, 2000),
             ...(safeNote ? { reviewerNote: safeNote } : {}),
+            sourceType: "legacy_proofread",
             updatedAt: serverTimestamp(),
           });
         }
+
+        addAuditToBatch(batch, {
+          action: "reject",
+          itemId: submission.id,
+          before: submission.proposedText,
+          after: "[REJECTED]",
+          textId: submission.textId,
+          language: lang,
+          layer: submission.field,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, "rejected");
+
+        try {
+          await batch.commit();
+          return "rejected";
+        } catch (error) {
+          handleFirestoreError(
+            error,
+            OperationType.WRITE,
+            `proofreadSubmissions/${submission.id}`
+          );
+        }
       }
+    },
+    [
+      user,
+      canModerateItem,
+      twoPersonCheck,
+      approvedMap,
+      approvedReviewMap,
+      allCorrections,
+      actorDisplayName,
+      addAuditToBatch,
+      updateOwnPublicReviewerStats,
+    ]
+  );
+
+  const approveLocalAiRecord = useCallback(
+    async (params: {
+      record: StoredAnalysisRecord;
+      decision: "approved" | "rejected";
+      finalText?: string;
+      reviewerNote?: string;
+      oldValue?: string;
+      textTitle?: string;
+      verseNumber?: string;
+    }): Promise<ModerationOutcome> => {
+      const { record, decision, finalText, reviewerNote, oldValue, textTitle, verseNumber } =
+        params;
+      if (!user || !canModerateItem(record.textId, record.targetLanguage)) {
+        throw new Error(
+          "You do not have permission to moderate this text or language."
+        );
+      }
+
+      const rawBase =
+        record.analysisType === "word_by_word" && record.wordByWordItems?.length
+          ? JSON.stringify(record.wordByWordItems)
+          : record.content;
+      const effectiveText = (finalText !== undefined ? finalText : rawBase)
+        .trim()
+        .slice(0, 24000);
+      const wasEdited = effectiveText !== rawBase.trim();
+      const safeNote = reviewerNote?.trim()
+        ? reviewerNote.trim().slice(0, 2000)
+        : decision === "rejected"
+        ? "Rejected by reviewer"
+        : undefined;
+
+      const corrId = makeAiCorrectionId(
+        record.textId,
+        record.verseId,
+        record.analysisType,
+        record.targetLanguage,
+        record.scriptVariant
+      );
+      const existingCorr = allCorrections.find((c) => c.id === corrId);
+      if (existingCorr) {
+        const res = await moderateCorrection({
+          correction: existingCorr,
+          decision,
+          finalText: effectiveText,
+          reviewerNote: safeNote,
+        });
+        if (res === "approved") {
+          markCachedRecordReviewed(record.key, effectiveText, actorDisplayName());
+          setLocalCacheTick((t) => t + 1);
+        }
+        return res;
+      }
+
+      const batch = writeBatch(db);
+      const corrRef = doc(db, "corrections", corrId);
+
+      if (decision === "approved" && twoPersonCheck) {
+        batch.set(corrRef, {
+          id: corrId,
+          textId: record.textId.slice(0, 120),
+          verseId: record.verseId.slice(0, 120),
+          layer: record.analysisType,
+          language: record.targetLanguage.slice(0, 24),
+          oldValue: (oldValue || "").slice(0, 24000),
+          newValue: effectiveText,
+          userId: user.uid,
+          status: "pending",
+          createdAt: serverTimestamp(),
+          reviewedBy: null,
+          reviewedAt: null,
+          ...(textTitle ? { textTitle: textTitle.slice(0, 200) } : {}),
+          ...(verseNumber ? { verseNumber: verseNumber.slice(0, 60) } : {}),
+          ...(record.scriptVariant ? { scriptVariant: record.scriptVariant.slice(0, 32) } : {}),
+          sourceType: "ai_generated",
+          submitterName: "AI Draft",
+          approvals: [user.uid],
+          editedByReviewer: wasEdited,
+          ...(safeNote ? { reviewerNote: safeNote } : {}),
+          updatedAt: serverTimestamp(),
+        });
+        addAuditToBatch(batch, {
+          action: "first_approve",
+          itemId: corrId,
+          before: rawBase,
+          after: effectiveText,
+          textId: record.textId,
+          language: record.targetLanguage,
+          layer: record.analysisType,
+          note: safeNote || "1st of 2 approvals recorded",
+        });
+        try {
+          await batch.commit();
+          return "first_approval";
+        } catch (error) {
+          handleFirestoreError(error, OperationType.WRITE, `corrections/${corrId}`);
+        }
+      }
+
+      if (decision === "approved") {
+        const reviewId = makeReviewId(
+          record.textId,
+          record.verseId,
+          record.analysisType,
+          record.targetLanguage,
+          record.scriptVariant
+        );
+        const revRef = doc(db, "reviews", reviewId);
+        const existingRev = approvedReviewMap.get(reviewId);
+
+        batch.set(corrRef, {
+          id: corrId,
+          textId: record.textId.slice(0, 120),
+          verseId: record.verseId.slice(0, 120),
+          layer: record.analysisType,
+          language: record.targetLanguage.slice(0, 24),
+          oldValue: (oldValue || "").slice(0, 24000),
+          newValue: effectiveText,
+          userId: user.uid,
+          status: "approved",
+          createdAt: serverTimestamp(),
+          reviewedBy: user.uid,
+          reviewedAt: serverTimestamp(),
+          ...(textTitle ? { textTitle: textTitle.slice(0, 200) } : {}),
+          ...(verseNumber ? { verseNumber: verseNumber.slice(0, 60) } : {}),
+          ...(record.scriptVariant ? { scriptVariant: record.scriptVariant.slice(0, 32) } : {}),
+          sourceType: "ai_generated",
+          submitterName: "AI Draft",
+          approvals: [user.uid],
+          editedByReviewer: wasEdited,
+          reviewId,
+          ...(safeNote ? { reviewerNote: safeNote } : {}),
+          updatedAt: serverTimestamp(),
+        });
+
+        if (existingRev) {
+          batch.update(revRef, {
+            text: effectiveText,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
+            approvedBy: user.uid,
+            approvedAt: serverTimestamp(),
+            ...(record.scriptVariant ? { scriptVariant: record.scriptVariant.slice(0, 32) } : {}),
+            correctionId: corrId,
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          batch.set(revRef, {
+            id: reviewId,
+            textId: record.textId.slice(0, 120),
+            verseId: record.verseId.slice(0, 120),
+            layer: record.analysisType,
+            language: record.targetLanguage.slice(0, 24),
+            text: effectiveText,
+            reviewerId: user.uid,
+            reviewerName: actorDisplayName(),
+            approvedBy: user.uid,
+            approvedAt: serverTimestamp(),
+            ...(record.scriptVariant ? { scriptVariant: record.scriptVariant.slice(0, 32) } : {}),
+            correctionId: corrId,
+            updatedAt: serverTimestamp(),
+          });
+        }
+
+        addAuditToBatch(batch, {
+          action: wasEdited ? "edit_and_approve" : "approve",
+          itemId: corrId,
+          before: rawBase,
+          after: effectiveText,
+          textId: record.textId,
+          language: record.targetLanguage,
+          layer: record.analysisType,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, wasEdited ? "edited" : "approved");
+
+        try {
+          await batch.commit();
+          markCachedRecordReviewed(record.key, effectiveText, actorDisplayName());
+          setLocalCacheTick((t) => t + 1);
+          return "approved";
+        } catch (error) {
+          handleFirestoreError(error, OperationType.WRITE, `corrections/${corrId}`);
+        }
+      } else {
+        batch.set(corrRef, {
+          id: corrId,
+          textId: record.textId.slice(0, 120),
+          verseId: record.verseId.slice(0, 120),
+          layer: record.analysisType,
+          language: record.targetLanguage.slice(0, 24),
+          oldValue: (oldValue || "").slice(0, 24000),
+          newValue: effectiveText,
+          userId: user.uid,
+          status: "rejected",
+          createdAt: serverTimestamp(),
+          reviewedBy: user.uid,
+          reviewedAt: serverTimestamp(),
+          ...(textTitle ? { textTitle: textTitle.slice(0, 200) } : {}),
+          ...(verseNumber ? { verseNumber: verseNumber.slice(0, 60) } : {}),
+          ...(record.scriptVariant ? { scriptVariant: record.scriptVariant.slice(0, 32) } : {}),
+          sourceType: "ai_generated",
+          submitterName: "AI Draft",
+          ...(safeNote ? { reviewerNote: safeNote } : {}),
+          updatedAt: serverTimestamp(),
+        });
+
+        addAuditToBatch(batch, {
+          action: "reject",
+          itemId: corrId,
+          before: rawBase,
+          after: "[REJECTED]",
+          textId: record.textId,
+          language: record.targetLanguage,
+          layer: record.analysisType,
+          note: safeNote,
+        });
+        updateOwnPublicReviewerStats(batch, "rejected");
+
+        try {
+          await batch.commit();
+          setLocalCacheTick((t) => t + 1);
+          return "rejected";
+        } catch (error) {
+          handleFirestoreError(error, OperationType.WRITE, `corrections/${corrId}`);
+        }
+      }
+    },
+    [
+      user,
+      canModerateItem,
+      allCorrections,
+      moderateCorrection,
+      twoPersonCheck,
+      approvedReviewMap,
+      actorDisplayName,
+      addAuditToBatch,
+      updateOwnPublicReviewerStats,
+    ]
+  );
+
+  const setTwoPersonCheck = useCallback(
+    async (enabled: boolean) => {
+      if (!user || !isAdmin) {
+        throw new Error("Only admins or owners can toggle the two-person check.");
+      }
+      const batch = writeBatch(db);
+      const settingRef = doc(db, "appSettings", "moderation");
+      const settingSnap = await getDoc(settingRef);
+      if (settingSnap.exists()) {
+        batch.update(settingRef, {
+          twoPersonCheck: Boolean(enabled),
+          updatedByUid: user.uid,
+          updatedAt: serverTimestamp(),
+        });
+      } else {
+        batch.set(settingRef, {
+          id: "moderation",
+          twoPersonCheck: Boolean(enabled),
+          updatedByUid: user.uid,
+          updatedAt: serverTimestamp(),
+        });
+      }
+      addAuditToBatch(batch, {
+        action: "two_person_toggle",
+        itemId: "appSettings/moderation",
+        before: String(twoPersonCheck),
+        after: String(Boolean(enabled)),
+        note: enabled
+          ? "Two-person check enabled (requires 2 distinct moderators)"
+          : "Two-person check disabled (single approval publishes live)",
+      });
 
       try {
         await batch.commit();
       } catch (error) {
-        handleFirestoreError(
-          error,
-          OperationType.WRITE,
-          `proofreadSubmissions/${submission.id}`
-        );
+        handleFirestoreError(error, OperationType.WRITE, "appSettings/moderation");
       }
     },
-    [user, isAdmin, approvedMap, approvedReviewMap, allCorrections]
+    [user, isAdmin, twoPersonCheck, addAuditToBatch]
+  );
+
+  const upsertRoleAssignment = useCallback(
+    async (params: {
+      email: string;
+      displayName?: string;
+      role: StaffRoleType;
+      languages: string[];
+      texts: string[];
+      active: boolean;
+      note?: string;
+      showInPublicCredits?: boolean;
+    }) => {
+      if (!user || !isAdmin) {
+        throw new Error("Admin or owner privileges are required to manage roles.");
+      }
+      const normalizedEmail = params.email.trim().toLowerCase();
+      if (!/^[^@/ ]+@[^@/ ]+\.[^@/ ]+$/.test(normalizedEmail)) {
+        throw new Error("Please enter a valid lowercase email address.");
+      }
+      if (!isOwner && params.role !== "reviewer") {
+        throw new Error("Only the site owner can assign or edit admin and owner roles.");
+      }
+      const existing = allRoles.find((r) => r.email === normalizedEmail);
+      if (!isOwner && existing && existing.role !== "reviewer") {
+        throw new Error("Only the site owner can modify an existing admin or owner.");
+      }
+
+      const safeLangs =
+        params.languages.length === 0 || params.languages.includes("all")
+          ? ["all"]
+          : Array.from(new Set(params.languages)).slice(0, 30);
+      const safeTexts =
+        params.texts.length === 0 || params.texts.includes("all")
+          ? ["all"]
+          : Array.from(new Set(params.texts)).slice(0, 100);
+      const safeName = params.displayName?.trim()
+        ? safePublicDisplayName(params.displayName, normalizedEmail)
+        : existing?.displayName || safePublicDisplayName(undefined, normalizedEmail);
+      const showCredits = params.showInPublicCredits !== false;
+
+      const batch = writeBatch(db);
+      const roleRef = doc(db, "roles", normalizedEmail);
+
+      if (existing) {
+        batch.update(roleRef, {
+          email: normalizedEmail,
+          displayName: safeName,
+          role: params.role,
+          languages: safeLangs,
+          texts: safeTexts,
+          active: Boolean(params.active),
+          addedBy: existing.addedBy,
+          addedAt: existing.addedAt,
+          updatedAt: serverTimestamp(),
+          ...(params.note?.trim() ? { note: params.note.trim().slice(0, 500) } : {}),
+          showInPublicCredits: showCredits,
+        });
+      } else {
+        batch.set(roleRef, {
+          email: normalizedEmail,
+          displayName: safeName,
+          role: params.role,
+          languages: safeLangs,
+          texts: safeTexts,
+          active: Boolean(params.active),
+          addedBy: (user.email || user.uid).slice(0, 200),
+          addedAt: serverTimestamp(),
+          updatedAt: serverTimestamp(),
+          ...(params.note?.trim() ? { note: params.note.trim().slice(0, 500) } : {}),
+          showInPublicCredits: showCredits,
+        });
+      }
+
+      // Maintain zero-PII public credit entry
+      const matchedUser = allUsers.find(
+        (u) => u.email?.toLowerCase() === normalizedEmail
+      );
+      const placeholderId = makePublicReviewerPlaceholderId(normalizedEmail);
+      const targetPubId = matchedUser?.uid || placeholderId;
+      const pubRef = doc(db, "publicReviewers", targetPubId);
+      const existingPub = publicReviewers.find((r) => r.id === targetPubId);
+
+      if (showCredits) {
+        if (existingPub) {
+          batch.update(pubRef, {
+            displayName: safeName,
+            role: params.role,
+            languages: safeLangs,
+            texts: safeTexts,
+            active: Boolean(params.active),
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          batch.set(pubRef, {
+            id: targetPubId,
+            displayName: safeName,
+            role: params.role,
+            languages: safeLangs,
+            texts: safeTexts,
+            active: Boolean(params.active),
+            approvedCount: 0,
+            editedCount: 0,
+            rejectedCount: 0,
+            updatedAt: serverTimestamp(),
+          });
+        }
+        if (matchedUser?.uid && publicReviewers.some((r) => r.id === placeholderId)) {
+          batch.delete(doc(db, "publicReviewers", placeholderId));
+        }
+      } else if (existingPub) {
+        batch.delete(pubRef);
+      }
+
+      addAuditToBatch(batch, {
+        action: existing ? "role_update" : "role_add",
+        itemId: normalizedEmail,
+        before: existing ? `${existing.role} (${existing.active ? "active" : "paused"})` : "none",
+        after: `${params.role} [${safeLangs.join(",")}] [${safeTexts.join(",")}] (${params.active ? "active" : "paused"})`,
+        note: params.note,
+      });
+
+      try {
+        await batch.commit();
+      } catch (error) {
+        handleFirestoreError(error, OperationType.WRITE, `roles/${normalizedEmail}`);
+      }
+    },
+    [user, isAdmin, isOwner, allRoles, allUsers, publicReviewers, addAuditToBatch]
+  );
+
+  const toggleRoleActive = useCallback(
+    async (email: string, active: boolean) => {
+      const normalizedEmail = email.trim().toLowerCase();
+      const existing = allRoles.find((r) => r.email === normalizedEmail);
+      if (!existing) return;
+      if (!user || !isAdmin) {
+        throw new Error("Admin or owner privileges are required.");
+      }
+      if (!isOwner && existing.role !== "reviewer") {
+        throw new Error("Only the site owner can pause or resume admins or owners.");
+      }
+
+      const batch = writeBatch(db);
+      batch.update(doc(db, "roles", normalizedEmail), {
+        active: Boolean(active),
+        updatedAt: serverTimestamp(),
+      });
+
+      const matchedUser = allUsers.find(
+        (u) => u.email?.toLowerCase() === normalizedEmail
+      );
+      const placeholderId = makePublicReviewerPlaceholderId(normalizedEmail);
+      [matchedUser?.uid, placeholderId].forEach((pid) => {
+        if (pid && publicReviewers.some((r) => r.id === pid)) {
+          batch.update(doc(db, "publicReviewers", pid), {
+            active: Boolean(active),
+            updatedAt: serverTimestamp(),
+          });
+        }
+      });
+
+      addAuditToBatch(batch, {
+        action: active ? "role_resume" : "role_pause",
+        itemId: normalizedEmail,
+        before: String(existing.active),
+        after: String(Boolean(active)),
+      });
+
+      try {
+        await batch.commit();
+      } catch (error) {
+        handleFirestoreError(error, OperationType.UPDATE, `roles/${normalizedEmail}`);
+      }
+    },
+    [user, isAdmin, isOwner, allRoles, allUsers, publicReviewers, addAuditToBatch]
+  );
+
+  const removeRoleAssignment = useCallback(
+    async (email: string) => {
+      const normalizedEmail = email.trim().toLowerCase();
+      const existing = allRoles.find((r) => r.email === normalizedEmail);
+      if (!existing) return;
+      if (!user || !isAdmin) {
+        throw new Error("Admin or owner privileges are required.");
+      }
+      if (!isOwner && existing.role !== "reviewer") {
+        throw new Error("Only the site owner can remove admin or owner assignments.");
+      }
+
+      const batch = writeBatch(db);
+      batch.delete(doc(db, "roles", normalizedEmail));
+
+      const matchedUser = allUsers.find(
+        (u) => u.email?.toLowerCase() === normalizedEmail
+      );
+      const placeholderId = makePublicReviewerPlaceholderId(normalizedEmail);
+      [matchedUser?.uid, placeholderId].forEach((pid) => {
+        if (pid && publicReviewers.some((r) => r.id === pid)) {
+          batch.delete(doc(db, "publicReviewers", pid));
+        }
+      });
+
+      addAuditToBatch(batch, {
+        action: "role_remove",
+        itemId: normalizedEmail,
+        before: `${existing.role} [${existing.languages.join(",")}]`,
+        after: "[REMOVED]",
+      });
+
+      try {
+        await batch.commit();
+      } catch (error) {
+        handleFirestoreError(error, OperationType.DELETE, `roles/${normalizedEmail}`);
+      }
+    },
+    [user, isAdmin, isOwner, allRoles, allUsers, publicReviewers, addAuditToBatch]
   );
 
   const missingCorrectionsSubmissions = useMemo(() => {
@@ -1589,6 +2984,7 @@ export function AuthProofreadProvider({
         reason: submission.reason.trim().slice(0, 2000),
         ...(submission.reviewerNote ? { reviewerNote: submission.reviewerNote.slice(0, 2000) } : {}),
         ...(reviewId ? { reviewId } : {}),
+        sourceType: "legacy_proofread",
         updatedAt: serverTimestamp(),
       });
 
@@ -1602,6 +2998,7 @@ export function AuthProofreadProvider({
           language: lang,
           text: submission.proposedText.trim().slice(0, 24000),
           reviewerId: submission.submitterUid,
+          reviewerName: actorDisplayName(),
           approvedBy: user.uid,
           approvedAt: serverTimestamp(),
           correctionId: submission.id,
@@ -1615,7 +3012,7 @@ export function AuthProofreadProvider({
         handleFirestoreError(error, OperationType.WRITE, `corrections/${submission.id}`);
       }
     },
-    [user, isAdmin, approvedReviewMap]
+    [user, isAdmin, approvedReviewMap, actorDisplayName]
   );
 
   const syncAllMissingToCorrections = useCallback(async (): Promise<number> => {
@@ -1810,24 +3207,87 @@ export function AuthProofreadProvider({
     }
   }, [user, isAdmin, catalogDriveSyncState]);
 
-  const pendingCount = useMemo(() => {
-    const subs = isAdmin ? allSubmissions : mySubmissions;
-    const subIds = new Set(subs.map((s) => s.id));
-    const corrs = (isAdmin ? allCorrections : myCorrections).filter(
-      (c) => !subIds.has(c.id)
+  const localAiRecords = useMemo(() => {
+    void localCacheTick;
+    return getAllCachedRecords().filter(
+      (r) =>
+        r.reviewStatus === "ai_generated" &&
+        !approvedReviewMap.has(
+          makeReviewId(
+            r.textId,
+            r.verseId,
+            r.analysisType,
+            r.targetLanguage,
+            r.scriptVariant
+          )
+        )
     );
+  }, [localCacheTick, approvedReviewMap]);
+
+  const waitingQueueCount = useMemo(() => {
+    if (!isStaff) return 0;
+    const subs = allSubmissions.filter(
+      (s) =>
+        s.status === "pending" &&
+        isItemInScope(s.textId, defaultLanguageForField(s.field))
+    );
+    const subIds = new Set(allSubmissions.map((s) => s.id));
+    const corrs = allCorrections.filter(
+      (c) =>
+        !subIds.has(c.id) &&
+        c.status === "pending" &&
+        isItemInScope(c.textId, c.language)
+    );
+    const existingCorrKeys = new Set(
+      allCorrections.map((c) =>
+        makeAiCorrectionId(
+          c.textId,
+          c.verseId,
+          c.layer,
+          c.language,
+          c.scriptVariant
+        )
+      )
+    );
+    const extraLocalAi = localAiRecords.filter((r) => {
+      const id = makeAiCorrectionId(
+        r.textId,
+        r.verseId,
+        r.analysisType,
+        r.targetLanguage,
+        r.scriptVariant
+      );
+      return !existingCorrKeys.has(id) && isItemInScope(r.textId, r.targetLanguage);
+    });
+
+    return subs.length + corrs.length + extraLocalAi.length;
+  }, [isStaff, allSubmissions, allCorrections, localAiRecords, isItemInScope]);
+
+  const pendingCount = useMemo(() => {
+    if (isStaff) return waitingQueueCount;
+    const subIds = new Set(mySubmissions.map((s) => s.id));
+    const corrs = myCorrections.filter((c) => !subIds.has(c.id));
     return (
-      subs.filter((s) => s.status === "pending").length +
+      mySubmissions.filter((s) => s.status === "pending").length +
       corrs.filter((c) => c.status === "pending").length
     );
-  }, [isAdmin, allSubmissions, mySubmissions, allCorrections, myCorrections]);
+  }, [isStaff, waitingQueueCount, mySubmissions, myCorrections]);
 
   const value: AuthProofreadContextValue = {
     user,
     authReady,
     userProfile,
     profileLoaded,
+    effectiveRole,
+    isOwner,
     isAdmin,
+    isReviewer,
+    isStaff,
+    myRoleDoc,
+    allRoles,
+    publicReviewers,
+    auditLog,
+    twoPersonCheck,
     hasDriveToken,
     isSigningIn,
     signInWithGoogle,
@@ -1846,6 +3306,7 @@ export function AuthProofreadProvider({
     allCorrections,
     mySubmissions,
     allSubmissions,
+    localAiRecords,
     missingCorrectionsSubmissions,
     readingHistory,
     driveSyncState,
@@ -1853,6 +3314,9 @@ export function AuthProofreadProvider({
     catalogInventory,
     catalogNeedsDriveSync,
     pendingCount,
+    waitingQueueCount,
+    isItemInScope,
+    canModerateItem,
     getApprovedCorrection,
     getApprovedReview,
     getVerseApprovedCorrections,
@@ -1861,7 +3325,13 @@ export function AuthProofreadProvider({
     submitProofread,
     reviewProofread,
     submitLayerReview,
+    enqueueAiGeneratedForReview,
     moderateCorrection,
+    approveLocalAiRecord,
+    setTwoPersonCheck,
+    upsertRoleAssignment,
+    toggleRoleActive,
+    removeRoleAssignment,
     syncSubmissionToCorrections,
     syncAllMissingToCorrections,
     syncSubmissionsToDrive,

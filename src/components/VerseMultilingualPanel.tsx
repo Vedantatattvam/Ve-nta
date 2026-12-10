@@ -29,6 +29,7 @@ import {
   AiProvenanceBadge,
   ProvenanceBadgeStatus,
 } from "./AiProvenanceBadge";
+import { GlossaryAutoText } from "./GlossaryHover";
 
 interface VerseMultilingualTranslationBlockProps {
   textId: string;
@@ -72,7 +73,9 @@ export const VerseMultilingualTranslationBlock: React.FC<
 }) => {
   const {
     user,
-    isAdmin,
+    canModerateItem,
+    twoPersonCheck,
+    enqueueAiGeneratedForReview,
     signInWithGoogle,
     isSigningIn,
     getApprovedReview,
@@ -158,6 +161,19 @@ export const VerseMultilingualTranslationBlock: React.FC<
         forceRefresh,
       });
       setRecord(rec);
+      if (rec && rec.reviewStatus === "ai_generated" && rec.content?.trim()) {
+        void enqueueAiGeneratedForReview({
+          textId,
+          textTitle: contextTitle || textId,
+          verseId,
+          verseNumber: verseNumber || verseId,
+          layer: "translation",
+          language: translationLang,
+          scriptVariant: resolvedVariant,
+          oldValue: curatedEnglish || "",
+          newValue: rec.content,
+        });
+      }
     } catch (err: any) {
       setError(sanitizeClientErrorMessage(err?.message, true));
     } finally {
@@ -268,7 +284,7 @@ export const VerseMultilingualTranslationBlock: React.FC<
         message:
           res.status === "approved"
             ? "Approved and published live as Human-Reviewed for all readers."
-            : "Submitted to the shared Review Queue for curator approval.",
+            : "Saved to the shared Review Queue (pending approval).",
       });
     } catch (err: any) {
       setReviewFeedback({
@@ -468,7 +484,7 @@ export const VerseMultilingualTranslationBlock: React.FC<
                     {submittingReview && <Loader2 className="w-3 h-3 animate-spin" />}
                     <span>Submit for Approval</span>
                   </button>
-                  {isAdmin && (
+                  {canModerateItem(textId, translationLang) && (
                     <button
                       type="button"
                       disabled={submittingReview || !draftText.trim()}
@@ -476,7 +492,7 @@ export const VerseMultilingualTranslationBlock: React.FC<
                       className="inline-flex items-center gap-1 px-3 py-1 rounded-md bg-emerald-700 hover:bg-emerald-800 text-white text-[11px] font-semibold cursor-pointer disabled:opacity-50"
                     >
                       <ShieldCheck className="w-3 h-3" />
-                      <span>Approve &amp; Publish</span>
+                      <span>{twoPersonCheck ? "1st Approve" : "Approve & Publish"}</span>
                     </button>
                   )}
                 </div>
@@ -498,7 +514,7 @@ export const VerseMultilingualTranslationBlock: React.FC<
             fontSize: `${(compact ? 0.96 : 1.02) * typo.fontSizeScale}rem`,
           }}
         >
-          {displayText}
+          {translationLang === "en" ? <GlossaryAutoText text={displayText} /> : displayText}
         </p>
       )}
 
@@ -611,7 +627,9 @@ export const VerseSanskritLayerBlock: React.FC<VerseSaralaSanskritBlockProps> = 
 }) => {
   const {
     user,
-    isAdmin,
+    canModerateItem,
+    twoPersonCheck,
+    enqueueAiGeneratedForReview,
     signInWithGoogle,
     isSigningIn,
     getApprovedReview,
@@ -675,7 +693,23 @@ export const VerseSanskritLayerBlock: React.FC<VerseSaralaSanskritBlockProps> = 
         existingAnvaya,
         forceRefresh,
       });
-      if (bundle[layer]) setRecord(bundle[layer]!);
+      const gen = bundle[layer];
+      if (gen) {
+        setRecord(gen);
+        if (gen.reviewStatus === "ai_generated" && gen.content?.trim()) {
+          void enqueueAiGeneratedForReview({
+            textId,
+            textTitle: contextTitle || textId,
+            verseId,
+            verseNumber: verseNumber || verseId,
+            layer,
+            language: "sa",
+            scriptVariant: "deva",
+            oldValue: existingCurated || "",
+            newValue: gen.content,
+          });
+        }
+      }
     } catch (err: any) {
       setError(sanitizeClientErrorMessage(err?.message, true));
     } finally {
@@ -729,7 +763,7 @@ export const VerseSanskritLayerBlock: React.FC<VerseSaralaSanskritBlockProps> = 
         message:
           res.status === "approved"
             ? "Approved and published live as Human-Reviewed for all readers."
-            : "Submitted to the shared Review Queue for curator approval.",
+            : "Saved to the shared Review Queue (pending approval).",
       });
     } catch (err: any) {
       setReviewFeedback({
@@ -904,7 +938,7 @@ export const VerseSanskritLayerBlock: React.FC<VerseSaralaSanskritBlockProps> = 
                 >
                   Submit for Approval
                 </button>
-                {isAdmin && (
+                {canModerateItem(textId, "sa") && (
                   <button
                     type="button"
                     disabled={submittingReview || !draftText.trim()}
@@ -912,7 +946,7 @@ export const VerseSanskritLayerBlock: React.FC<VerseSaralaSanskritBlockProps> = 
                     className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-emerald-700 hover:bg-emerald-800 text-white text-[11px] font-semibold cursor-pointer disabled:opacity-50"
                   >
                     <ShieldCheck className="w-3 h-3" />
-                    <span>Approve &amp; Publish</span>
+                    <span>{twoPersonCheck ? "1st Approve" : "Approve & Publish"}</span>
                   </button>
                 )}
               </div>

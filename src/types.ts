@@ -1,4 +1,4 @@
-export type TabType = "home" | "tree" | "mapping" | "bengal_vedanta" | "early_vedanta" | "bharatiya_lipi" | "comparative_council" | "comparative" | "translation" | "qa" | "ocr" | "sastrartha" | "proofread" | "about_us";
+export type TabType = "home" | "tree" | "mapping" | "bengal_vedanta" | "early_vedanta" | "bharatiya_lipi" | "comparative_council" | "comparative" | "translation" | "qa" | "ocr" | "sastrartha" | "proofread" | "about_us" | "admin" | "reviewer_guide" | "reviewers";
 
 export type ParamparaId = 
   | "all"

@@ -1,0 +1,59 @@
+============================================================
+Anuddharsha, Anuddharṣa, An-uddharsha: 1 definition | https://www.wisdomlib.org/definition/anuddharsha#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(A)
+next»
+]
+— 
+
+Anuddharsha in
+Vedanta glossary
+
+Anuddharṣa (अनुद्धर्ष) refers to “non-exultation” and represents one of the seven moral and spiritual disciplines (
+sādhana-saptaka
+), according to the religious practices of Rāmānuja’s ethics (
+sādhanās
+) for attaining liberation.—non-exultation (
+anuddharṣa
+) involves a capacity to resist excitement and exultation, and maintain mental equipoise under, all circumstances. [...] Rāmānuja emphasizes that persistent and sincere practise of these ethical disciplines [e.g.,
+anuddharṣa
+], together with detachment, discrimination, and performance of one’s duties, practise of attention and constant contemplation on God, will purify the mind of an aspirant and produce competence for realizing God as one’s inner self.
+
+Source
+:
+Pondicherry University: Consciousness in Viśiṣṭādvaita and Dvaita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+anuddharsha
+or
+anuddharsa
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

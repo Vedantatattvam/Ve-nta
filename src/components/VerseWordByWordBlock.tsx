@@ -126,7 +126,9 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
 }) => {
   const {
     user,
-    isAdmin,
+    canModerateItem,
+    twoPersonCheck,
+    enqueueAiGeneratedForReview,
     signInWithGoogle,
     isSigningIn,
     getApprovedReview,
@@ -251,6 +253,24 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
         forceRefresh,
       });
       setRecord(rec);
+      if (
+        rec &&
+        rec.reviewStatus === "ai_generated" &&
+        rec.wordByWordItems &&
+        rec.wordByWordItems.length > 0
+      ) {
+        void enqueueAiGeneratedForReview({
+          textId,
+          textTitle: contextTitle || textId,
+          verseId,
+          verseNumber: verseNumber || verseId,
+          layer: "word_by_word",
+          language: activeLang,
+          scriptVariant: activeScriptVariant,
+          oldValue: "",
+          newValue: JSON.stringify(rec.wordByWordItems),
+        });
+      }
     } catch (err: any) {
       setError(sanitizeClientErrorMessage(err?.message, true));
     } finally {
@@ -376,7 +396,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
         message:
           res.status === "approved"
             ? "Approved and published live as Human-Reviewed for all readers."
-            : "Submitted to the shared Review Queue for curator approval.",
+            : "Saved to the shared Review Queue (pending approval).",
       });
     } catch (err: any) {
       setReviewFeedback({
@@ -741,7 +761,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                   {submittingReview && <Loader2 className="w-3 h-3 animate-spin" />}
                   <span>Submit for Approval</span>
                 </button>
-                {isAdmin && (
+                {canModerateItem(textId, activeLang) && (
                   <button
                     type="button"
                     disabled={submittingReview}
@@ -749,7 +769,7 @@ export const VerseWordByWordBlock: React.FC<VerseWordByWordBlockProps> = ({
                     className="inline-flex items-center gap-1 px-3 py-1 rounded-md bg-emerald-700 hover:bg-emerald-800 text-white text-[11px] font-semibold cursor-pointer disabled:opacity-50"
                   >
                     <ShieldCheck className="w-3 h-3" />
-                    <span>Approve &amp; Publish</span>
+                    <span>{twoPersonCheck ? "1st Approve" : "Approve & Publish"}</span>
                   </button>
                 )}
               </div>

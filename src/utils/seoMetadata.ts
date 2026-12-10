@@ -287,6 +287,36 @@ export function getScholarlySeoMetadata(input: ScholarlySeoInput): PageSeoMetada
     };
   }
 
+  if (activeTab === "admin") {
+    return {
+      title: formatPageTitle("Review Dashboard & Volunteer Moderation"),
+      description: formatMetaDescription(
+        "Scholarly review queue, side-by-side textual diffs, audit history, volunteer reviewer permissions, and editorial statistics on vedāntatattvaṁ."
+      ),
+      canonicalPath: "/admin",
+    };
+  }
+
+  if (activeTab === "reviewer_guide") {
+    return {
+      title: formatPageTitle("Volunteer Reviewer Guide"),
+      description: formatMetaDescription(
+        "Editorial criteria for volunteer scholars reviewing translations and Sanskrit study layers on vedāntatattvaṁ without altering original source texts."
+      ),
+      canonicalPath: "/reviewer-guide",
+    };
+  }
+
+  if (activeTab === "reviewers") {
+    return {
+      title: formatPageTitle("Reviewers & Acknowledgements"),
+      description: formatMetaDescription(
+        "Acknowledgements honoring the volunteer scholars and reviewers helping verify Vedānta translations and commentaries on vedāntatattvaṁ."
+      ),
+      canonicalPath: "/reviewers",
+    };
+  }
+
   return {
     title: "vedāntatattvaṁ – Vedānta Texts & Philosophy Research",
     description: formatMetaDescription(

@@ -1,0 +1,59 @@
+============================================================
+Adrasteia: 1 definition | https://www.wisdomlib.org/definition/adrasteia#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(A)
+next»
+]
+— 
+
+Adrasteia in
+Vedanta glossary
+
+Adrasteia (or Adrasta, Adrastia).—The word
+adrastea
+occurs in Greek literature so far back as the 8th century B.C.; and it is customary to derive it from
+didrasko
+and take it as signifying “that which is not inclined to run away”. May we venture to make a sugestion that the word Adrastea seems very much to be the Greek counterpart of the Sanskrit “
+adṛṣṭa
+” which also signifies necessity? One does no know how, but it seems probable that, the idea of
+adṛṣṭa
+was conveyed to the Greek people at a time when the Greek and the Indian Aryas lived together.
+
+Chronos and Adrastea produced a gigantic egg which dividedin the midst, and with its upper half formed the sky, and with the lower the earth, and how out of the egg came Phanes, the shining God, containing within himself the germs of all the other gods. It is interesting to note that behind Chronos and Adrastea, as we have them in this myth, are ideas of time and necessity respectively.
+
+Source
+:
+A constructive survey of Upanishadic Philosophy: The development of Upanishadic Cosmogony
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+adrasteia
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

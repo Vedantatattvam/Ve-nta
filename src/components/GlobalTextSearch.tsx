@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { searchAllVedanticTexts, SearchResultItem, SearchFilterScope } from "../utils/textSearch";
 import { TabType } from "../types";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { openGlossaryDrawer } from "../glossary";
 import {
   getSearchHistory,
   saveSearchHistory,
@@ -82,6 +83,12 @@ const SEARCH_FILTER_OPTIONS: {
     label: "Bengal Scholars",
     shortLabel: "Scholars",
     desc: "Bengal Vedānta masters & modern researchers",
+  },
+  {
+    id: "glossary",
+    label: "Glossary & Terms",
+    shortLabel: "Glossary",
+    desc: "280+ Vedāntic concepts, Sanskrit terms & site-wide cross-references",
   },
 ];
 
@@ -180,6 +187,7 @@ export default function GlobalTextSearch({
     if (filterType === "commentary") return r.type === "bhashya" || r.matchedField === "bhashya";
     if (filterType === "grantha") return r.type === "grantha" || r.type === "tradition";
     if (filterType === "thinker") return r.type === "thinker";
+    if (filterType === "glossary") return r.type === "glossary";
     return true;
   });
 
@@ -190,7 +198,9 @@ export default function GlobalTextSearch({
     setIsOpen(false);
     setQuery("");
 
-    if (item.type === "verse" || item.type === "mantra" || item.type === "sutra" || item.type === "bhashya") {
+    if (item.type === "glossary") {
+      openGlossaryDrawer(item.glossaryKey || item.textTitle);
+    } else if (item.type === "verse" || item.type === "mantra" || item.type === "sutra" || item.type === "bhashya") {
       onSelectResult("mapping", {
         textId: item.textId,
         chapterId: item.chapterId,
@@ -237,7 +247,10 @@ export default function GlobalTextSearch({
     if (filterType === "thinker") {
       return "Search Bengal scholars & preceptors (e.g. 'Baladeva Vidyābhūṣaṇa', 'Anirvān')...";
     }
-    return "Search all Vedāntic texts, sūtras, verses, mantras, or bhāṣyas (e.g. 'Athāto', 'सर्ववेदान्त', 'Tat Tvam Asi')...";
+    if (filterType === "glossary") {
+      return "Search Vedānta glossary terms & cross-references (e.g. 'Adhyāropa', 'Abhāsa', 'Avidyā', 'Appayya')...";
+    }
+    return "Search all Vedāntic texts, sūtras, verses, mantras, bhāṣyas, or glossary terms...";
   };
 
   const isVerseOnly = filterType === "only_verse_mantra";
@@ -442,6 +455,8 @@ export default function GlobalTextSearch({
                                 ? "Bhāṣya Commentary"
                                 : item.matchedField === "englishTranslation"
                                 ? "Translation"
+                                : item.matchedField === "glossary"
+                                ? "Glossary & Cross-Ref"
                                 : "Title/Number"}
                             </span>
                           </div>

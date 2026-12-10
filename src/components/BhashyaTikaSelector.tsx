@@ -15,6 +15,7 @@ import {
   X,
 } from "lucide-react";
 import VedicChantButton from "./VedicChantButton";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 
 interface BhashyaTikaSelectorProps {
   verse: GranthaVerse;
@@ -720,12 +721,12 @@ export default function BhashyaTikaSelector({
                         <div className="text-[10px] font-mono text-[#8c6011] uppercase tracking-wide font-bold">
                           Scholarly Exegesis & Philosophical Analysis:
                         </div>
-                        <p
+                          <p
                           className={`font-serif text-[#3d2f21] leading-relaxed whitespace-pre-line ${
                             isFocused ? "text-sm sm:text-base" : "text-xs sm:text-sm"
                           }`}
                         >
-                          {bhashya.englishExplanation}
+                          <GlossaryAutoText text={bhashya.englishExplanation} />
                         </p>
                       </div>
                     )}
@@ -738,10 +739,16 @@ export default function BhashyaTikaSelector({
                           <strong className="text-[#8c6011] font-mono uppercase tracking-wider text-[10px] block mb-0.5">
                             Dialectical Insight:
                           </strong>
-                          {bhashya.commentaryNotes}
+                          <GlossaryAutoText text={bhashya.commentaryNotes} />
                         </div>
                       </div>
                     )}
+
+                    <VerseGlossaryStrip
+                      text={`${bhashya.mulaExtract || ""} ${bhashya.englishExplanation || ""} ${bhashya.commentaryNotes || ""}`}
+                      label="Commentary Terms"
+                      maxTerms={8}
+                    />
 
                     {/* Nested Ṭīkā Section (उपटीकाः — Sub-commentaries) */}
                     {showTikas && activeTikas.length > 0 && (
@@ -809,7 +816,7 @@ export default function BhashyaTikaSelector({
                               {/* Ṭīkā English Explanation */}
                               {tika.englishExplanation && (
                                 <p className="text-[11px] text-[#543b14] font-serif leading-relaxed whitespace-pre-line">
-                                  {tika.englishExplanation}
+                                  <GlossaryAutoText text={tika.englishExplanation} />
                                 </p>
                               )}
 

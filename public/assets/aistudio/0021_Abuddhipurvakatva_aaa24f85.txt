@@ -1,0 +1,60 @@
+============================================================
+Abuddhipurvakatva, Abuddhipūrvakatva, Abuddhi-purvakatva: 2 definitions | https://www.wisdomlib.org/definition/abuddhipurvakatva#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(A)
+next»
+]
+— 
+
+Abuddhipurvakatva in
+Vedanta glossary
+
+[
+The following represents an unverified English translation. For all purposes consult the original Chinese text.
+]
+
+Abuddhipūrvakatva (अबुद्धिपूर्वकत्व) refers to “(the state of of creation as) having occurred without prior deliberate intellection” according to the Yogavāsiṣṭha (with the Tātparyaprakāśa commentary)—an extensive Sanskrit philosophical work dealing with concepts of reality, illusion, creation, and liberation. In chapter 168, Vasiṣṭha discusses the nature of cosmic creation, using repeated analogies to demonstrate that the world’s manifestation is fundamentally illusory and not grounded in conscious intention or rational deliberation—a position contrary to the idea that creation occurs with full knowledge or purpose. The term “
+abuddhipūrvakatva
+” arises specifically to describe the unpremeditated, non-cognitive, or unintentional nature of the world’s projection. the Tātparyaprakāśa says: “To establish the illusoriness (
+mithyātva
+) of creation, [the text] supports the
+abuddhipūrvakatva
+(non-cognitive or unintentional character) of creation with examples. For instance, just as a tree creates the diversity of its branches without any prior intention or understanding, in the same way, the unchanging Reality (
+aja—
+the unborn Supreme Self or Paramātman) superimposes the appearance of manifold creation upon empty space, all without any deliberate intellection"
+
+Source
+: Wisdom Library: Yoga-Vasishtha (with the Tatparya-prakasha) (ai)
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+abuddhipurvakatva
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

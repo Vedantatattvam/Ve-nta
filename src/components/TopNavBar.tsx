@@ -18,6 +18,7 @@ import {
   BookOpen,
   GraduationCap,
   History,
+  ShieldCheck,
 } from "lucide-react";
 
 interface TopNavBarProps {
@@ -51,7 +52,7 @@ export default function TopNavBar({
 }: TopNavBarProps) {
   const [isSearchModalOpen, setIsSearchModalOpen] = useState(false);
   const { transliterate, activeLipi } = useBharatiyaLipi();
-  const { user, isAdmin, pendingCount, isSigningIn, signInWithGoogle } = useAuthProofread();
+  const { user, isStaff, waitingQueueCount, pendingCount, isSigningIn, signInWithGoogle } = useAuthProofread();
 
   return (
     <nav className="sticky top-0 z-40 bg-[#FFFDF8]/95 backdrop-blur-md border-b border-[#bf953f]/30 shadow-[0_4px_20px_rgba(160,110,20,0.08)] transition-all">
@@ -222,6 +223,32 @@ export default function TopNavBar({
               </button>
             )}
 
+            {/* Staff Queue Shortcut ("My review queue") — shown ONLY to owner / admin / active reviewer */}
+            {isStaff && (
+              <button
+                type="button"
+                onClick={() => onSelectTab("admin")}
+                className={`flex items-center gap-1.5 px-2.5 py-1 rounded-xl border text-xs font-serif font-bold transition cursor-pointer shadow-xs whitespace-nowrap ${
+                  activeTab === "admin"
+                    ? "bg-emerald-800 text-white border-emerald-900"
+                    : "bg-emerald-50 hover:bg-emerald-100 border-emerald-300 text-emerald-900"
+                }`}
+                title="Open Review Dashboard & Moderation Queue (/admin)"
+              >
+                <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+                <span className="hidden sm:inline">My review queue</span>
+                <span
+                  className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold tabular-nums ${
+                    activeTab === "admin"
+                      ? "bg-white/20 text-white"
+                      : "bg-emerald-700 text-white"
+                  }`}
+                >
+                  {waitingQueueCount}
+                </span>
+              </button>
+            )}
+
             {/* Account / Google Sign-In / History & Proofreading Trigger */}
             {user ? (
               <button
@@ -249,8 +276,8 @@ export default function TopNavBar({
                 </span>
                 {pendingCount > 0 && (
                   <span
-                    className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold ${
-                      isAdmin
+                    className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold tabular-nums ${
+                      isStaff
                         ? "bg-amber-700 text-white"
                         : "bg-[#FAF1E2] text-[#8c6011] border border-[#bf953f]/40"
                     }`}

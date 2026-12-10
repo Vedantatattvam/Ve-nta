@@ -3,13 +3,13 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Pillar 4 / Phase 4.1: Global Safety Net catch-all
+    // Default-Deny Global Catch-All
     match /{document=**} {
       allow read, write: if false;
     }
 
     // =========================================================================
-    // Global Helpers
+    // Global Auth, Role & Structural Helpers
     // =========================================================================
 
     function isSignedIn() {
@@ -18,6 +18,18 @@ service cloud.firestore {
 
     function isVerifiedUser() {
       return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function hasVerifiedEmail() {
+      return isVerifiedUser()
+        && ('email' in request.auth.token)
+        && request.auth.token.email is string
+        && request.auth.token.email.size() >= 3
+        && request.auth.token.email.size() <= 200;
+    }
+
+    function callerEmail() {
+      return request.auth.token.email.lower();
     }
 
     function isOwner(userId) {
@@ -36,11 +48,66 @@ service cloud.firestore {
       return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
     }
 
-    function isAdmin() {
-      return isVerifiedUser() && (
-        request.auth.token.email == 'vedantatattvam@gmail.com' ||
-        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
-      );
+    function isValidEmailId(id) {
+      return id is string
+        && id.size() >= 3
+        && id.size() <= 200
+        && id == id.lower()
+        && id.matches('^[^@/ ]+@[^@/ ]+\\.[^@/ ]+$');
+    }
+
+    // Bootstrapped owner email + dynamic Firestore /roles/{lowerEmail}
+    function isBootstrappedOwner() {
+      return hasVerifiedEmail() && callerEmail() == 'vedantatattvam@gmail.com';
+    }
+
+    function hasRoleDoc() {
+      return hasVerifiedEmail()
+        && exists(/databases/$(database)/documents/roles/$(callerEmail()));
+    }
+
+    function getRoleDoc() {
+      return get(/databases/$(database)/documents/roles/$(callerEmail())).data;
+    }
+
+    function isOwnerRole() {
+      return isBootstrappedOwner()
+        || (hasRoleDoc() && getRoleDoc().active == true && getRoleDoc().role == 'owner');
+    }
+
+    function isAdminRole() {
+      return isOwnerRole()
+        || (hasRoleDoc() && getRoleDoc().active == true && getRoleDoc().role == 'admin')
+        || (isVerifiedUser() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isActiveReviewer() {
+      return hasRoleDoc() && getRoleDoc().active == true && getRoleDoc().role == 'reviewer';
+    }
+
+    function isStaff() {
+      return isAdminRole() || isActiveReviewer();
+    }
+
+    function isInReviewerScope(textId, language) {
+      return isActiveReviewer()
+        && ('languages' in getRoleDoc()) && getRoleDoc().languages is list
+        && ('texts' in getRoleDoc()) && getRoleDoc().texts is list
+        && ('all' in getRoleDoc().languages || language in getRoleDoc().languages)
+        && ('all' in getRoleDoc().texts || textId in getRoleDoc().texts);
+    }
+
+    function canModerateItem(textId, language) {
+      return isAdminRole() || isInReviewerScope(textId, language);
+    }
+
+    function legacyFieldLanguage(field) {
+      return (field == 'englishTranslation' || field == 'commentaryNotes') ? 'en' : 'sa';
+    }
+
+    function isTwoPersonCheckEnabled() {
+      return exists(/databases/$(database)/documents/appSettings/moderation)
+        && get(/databases/$(database)/documents/appSettings/moderation).data.twoPersonCheck == true;
     }
 
     // =========================================================================
@@ -65,6 +132,45 @@ service cloud.firestore {
         && (!('profileCompleted' in data) || (data.profileCompleted is bool))
         && (data.role == 'reader' || data.role == 'admin')
         && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRoleDoc(data) {
+      return data.keys().hasAll(['email', 'role', 'languages', 'texts', 'active', 'addedBy', 'addedAt'])
+        && data.keys().hasOnly([
+          'email', 'displayName', 'role', 'languages', 'texts', 'active',
+          'addedBy', 'addedAt', 'updatedAt', 'note', 'showInPublicCredits'
+        ])
+        && isValidEmailId(data.email)
+        && (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120))
+        && (data.role == 'owner' || data.role == 'admin' || data.role == 'reviewer')
+        && data.languages is list && data.languages.size() >= 1 && data.languages.size() <= 30
+        && data.texts is list && data.texts.size() >= 1 && data.texts.size() <= 100
+        && data.active is bool
+        && data.addedBy is string && data.addedBy.size() >= 1 && data.addedBy.size() <= 200
+        && data.addedAt is timestamp
+        && (!('updatedAt' in data) || data.updatedAt is timestamp)
+        && (!('note' in data) || (data.note is string && data.note.size() <= 500))
+        && (!('showInPublicCredits' in data) || data.showInPublicCredits is bool);
+    }
+
+    function isValidPublicReviewer(data) {
+      return data.keys().hasAll(['id', 'displayName', 'role', 'languages', 'texts', 'active', 'updatedAt'])
+        && data.keys().hasOnly([
+          'id', 'displayName', 'role', 'languages', 'texts', 'active',
+          'approvedCount', 'editedCount', 'rejectedCount', 'lastActiveAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && !data.displayName.matches('.*@.*')
+        && (data.role == 'owner' || data.role == 'admin' || data.role == 'reviewer')
+        && data.languages is list && data.languages.size() >= 1 && data.languages.size() <= 30
+        && data.texts is list && data.texts.size() >= 1 && data.texts.size() <= 100
+        && data.active is bool
+        && (!('approvedCount' in data) || (data.approvedCount is int && data.approvedCount >= 0 && data.approvedCount <= 1000000))
+        && (!('editedCount' in data) || (data.editedCount is int && data.editedCount >= 0 && data.editedCount <= 1000000))
+        && (!('rejectedCount' in data) || (data.rejectedCount is int && data.rejectedCount >= 0 && data.rejectedCount <= 1000000))
+        && (!('lastActiveAt' in data) || data.lastActiveAt is timestamp)
         && data.updatedAt is timestamp;
     }
 
@@ -117,7 +223,7 @@ service cloud.firestore {
           'textId', 'textTitle', 'chapterId', 'chapterTitle',
           'verseId', 'verseNumber', 'field',
           'originalText', 'proposedText', 'reason', 'status',
-          'reviewerUid', 'reviewerNote', 'approvedCorrectionId',
+          'reviewerUid', 'reviewerNote', 'approvedCorrectionId', 'approvals',
           'createdAt', 'updatedAt'
         ])
         && isValidId(data.id)
@@ -138,6 +244,7 @@ service cloud.firestore {
         && (!('reviewerUid' in data) || isValidId(data.reviewerUid))
         && (!('reviewerNote' in data) || (data.reviewerNote is string && data.reviewerNote.size() <= 2000))
         && (!('approvedCorrectionId' in data) || isValidId(data.approvedCorrectionId))
+        && (!('approvals' in data) || (data.approvals is list && data.approvals.size() <= 10))
         && data.createdAt is timestamp
         && data.updatedAt is timestamp;
     }
@@ -185,218 +292,14 @@ service cloud.firestore {
         && data.updatedAt is timestamp;
     }
 
-    // =========================================================================
-    // Collection Rules
-    // =========================================================================
-
-    match /users/{userId} {
-      // PII-protected: only owner or admin can read single doc; only admin can list
-      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
-      allow list: if isAdmin();
-
-      allow create: if isVerifiedUser()
-        && isValidId(userId)
-        && isOwner(userId)
-        && isValidUserProfile(incoming())
-        && incoming().uid == userId
-        && incoming().role == 'reader'
-        && incoming().createdAt == request.time
-        && incoming().updatedAt == request.time;
-
-      allow update: if isVerifiedUser()
-        && isValidId(userId)
-        && isValidUserProfile(incoming())
-        && incoming().uid == existing().uid
-        && incoming().createdAt == existing().createdAt
-        && incoming().updatedAt == request.time
-        && (
-          (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly([
-            'displayName', 'email', 'photoURL', 'role',
-            'occupation', 'interestedInVolunteering', 'institutionName',
-            'phoneNumber', 'profileCompleted', 'updatedAt'
-          ])) ||
-          (isOwner(userId) && incoming().role == existing().role && incoming().diff(existing()).affectedKeys().hasOnly([
-            'displayName', 'email', 'photoURL',
-            'occupation', 'interestedInVolunteering', 'institutionName',
-            'phoneNumber', 'profileCompleted', 'updatedAt'
-          ]))
-        );
-
-      allow delete: if isAdmin() && isValidId(userId);
-
-      // Personal per-user reading & activity history subcollection
-      match /history/{historyId} {
-        allow get: if isValidId(userId) && isValidId(historyId) && (isOwner(userId) || isAdmin());
-        allow list: if isOwner(userId) || isAdmin();
-
-        allow create: if isVerifiedUser()
-          && isValidId(userId)
-          && isValidId(historyId)
-          && isOwner(userId)
-          && isValidReadingHistoryItem(incoming())
-          && incoming().id == historyId
-          && incoming().userId == userId
-          && incoming().visitedAt == request.time
-          && incoming().updatedAt == request.time
-          && exists(/databases/$(database)/documents/users/$(userId));
-
-        allow update: if isVerifiedUser()
-          && isValidId(userId)
-          && isValidId(historyId)
-          && isValidReadingHistoryItem(incoming())
-          && incoming().id == existing().id
-          && incoming().userId == existing().userId
-          && incoming().visitedAt == existing().visitedAt
-          && incoming().updatedAt == request.time
-          && (
-            (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly(['chapterId', 'chapterTitle', 'verseId', 'verseNumber', 'actionType', 'updatedAt'])) ||
-            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly(['chapterId', 'chapterTitle', 'verseId', 'verseNumber', 'actionType', 'updatedAt']))
-          );
-
-        allow delete: if isValidId(userId) && isValidId(historyId) && (isOwner(userId) || isAdmin());
-      }
+    function isValidModerationSettings(data) {
+      return data.keys().hasAll(['id', 'twoPersonCheck', 'updatedByUid', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'twoPersonCheck', 'updatedByUid', 'updatedAt'])
+        && data.id == 'moderation'
+        && data.twoPersonCheck is bool
+        && isValidId(data.updatedByUid)
+        && data.updatedAt is timestamp;
     }
-
-    match /admins/{userId} {
-      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
-      allow list: if isAdmin();
-      allow create: if isAdmin()
-        && isValidId(userId)
-        && isValidAdminRole(incoming())
-        && incoming().uid == userId
-        && incoming().grantedByUid == request.auth.uid
-        && incoming().createdAt == request.time;
-      allow update: if isAdmin()
-        && isValidId(userId)
-        && isValidAdminRole(incoming())
-        && incoming().uid == existing().uid
-        && incoming().createdAt == existing().createdAt
-        && incoming().diff(existing()).affectedKeys().hasOnly(['role', 'grantedByUid']);
-      allow delete: if isAdmin() && isValidId(userId);
-    }
-
-    match /proofreadSubmissions/{submissionId} {
-      // PII-protected (contains submitterEmail): submitter sees own, admin sees all
-      allow get: if isValidId(submissionId) && isSignedIn() && (existing().submitterUid == request.auth.uid || isAdmin());
-      allow list: if isSignedIn() && (resource.data.submitterUid == request.auth.uid || isAdmin());
-
-      allow create: if isVerifiedUser()
-        && isValidId(submissionId)
-        && isValidProofreadSubmission(incoming())
-        && incoming().id == submissionId
-        && incoming().submitterUid == request.auth.uid
-        && incoming().status == 'pending'
-        && !('reviewerUid' in incoming())
-        && !('reviewerNote' in incoming())
-        && !('approvedCorrectionId' in incoming())
-        && incoming().createdAt == request.time
-        && incoming().updatedAt == request.time
-        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
-
-      allow update: if isVerifiedUser()
-        && isValidId(submissionId)
-        && isValidProofreadSubmission(incoming())
-        && incoming().id == existing().id
-        && incoming().submitterUid == existing().submitterUid
-        && incoming().submitterName == existing().submitterName
-        && incoming().submitterEmail == existing().submitterEmail
-        && incoming().textId == existing().textId
-        && incoming().verseId == existing().verseId
-        && incoming().field == existing().field
-        && incoming().originalText == existing().originalText
-        && incoming().createdAt == existing().createdAt
-        && incoming().updatedAt == request.time
-        && (
-          // Action 1: Curator / Admin moderates (approve or reject)
-          (
-            isAdmin()
-            && incoming().reviewerUid == request.auth.uid
-            && incoming().diff(existing()).affectedKeys().hasOnly([
-              'proposedText', 'status', 'reviewerUid', 'reviewerNote', 'approvedCorrectionId', 'updatedAt'
-            ])
-            && (
-              incoming().status == 'rejected' ||
-              incoming().status == 'pending' ||
-              (
-                incoming().status == 'approved'
-                && ('approvedCorrectionId' in incoming())
-                && existsAfter(/databases/$(database)/documents/approvedCorrections/$(incoming().approvedCorrectionId))
-              )
-            )
-          ) ||
-          // Action 2: Submitter edits own still-pending draft (locked once approved/rejected)
-          (
-            existing().submitterUid == request.auth.uid
-            && existing().status == 'pending'
-            && incoming().status == 'pending'
-            && incoming().diff(existing()).affectedKeys().hasOnly(['proposedText', 'reason', 'updatedAt'])
-          )
-        );
-
-      allow delete: if isValidId(submissionId) && isVerifiedUser() && (
-        isAdmin() ||
-        (existing().submitterUid == request.auth.uid && existing().status == 'pending')
-      );
-    }
-
-    match /approvedCorrections/{correctionId} {
-      // Zero-PII public corrections rendered live on sacred texts
-      allow get: if isValidId(correctionId);
-      allow list: if true;
-
-      allow create: if isAdmin()
-        && isValidId(correctionId)
-        && isValidApprovedCorrection(incoming())
-        && incoming().id == correctionId
-        && incoming().approvedByUid == request.auth.uid
-        && incoming().createdAt == request.time
-        && incoming().updatedAt == request.time
-        && exists(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId));
-
-      allow update: if isAdmin()
-        && isValidId(correctionId)
-        && isValidApprovedCorrection(incoming())
-        && incoming().id == existing().id
-        && incoming().textId == existing().textId
-        && incoming().verseId == existing().verseId
-        && incoming().field == existing().field
-        && incoming().createdAt == existing().createdAt
-        && incoming().updatedAt == request.time
-        && incoming().approvedByUid == request.auth.uid
-        && incoming().diff(existing()).affectedKeys().hasOnly([
-          'originalText', 'correctedText', 'submissionId', 'approvedByUid', 'updatedAt'
-        ]);
-
-      allow delete: if isAdmin() && isValidId(correctionId);
-    }
-
-    match /appSettings/{settingId} {
-      allow get: if isValidId(settingId) && isAdmin();
-      allow list: if false;
-
-      allow create: if isAdmin()
-        && isValidId(settingId)
-        && isValidDriveSyncState(incoming())
-        && incoming().id == settingId
-        && incoming().lastSyncedByUid == request.auth.uid
-        && incoming().updatedAt == request.time;
-
-      allow update: if isAdmin()
-        && isValidId(settingId)
-        && isValidDriveSyncState(incoming())
-        && incoming().id == existing().id
-        && incoming().lastSyncedByUid == request.auth.uid
-        && incoming().updatedAt == request.time
-        && incoming().diff(existing()).affectedKeys().hasOnly([
-          'spreadsheetFileId', 'spreadsheetUrl', 'fileName', 'syncedCount', 'lastSyncedByUid', 'catalogSignature', 'updatedAt'
-        ]);
-
-      allow delete: if isAdmin() && isValidId(settingId);
-    }
-
-    // =========================================================================
-    // Common Core Collections: /corrections & /reviews (zero PII)
-    // =========================================================================
 
     function isValidCommonCoreLayer(layer) {
       return layer == 'mulaSanskrit'
@@ -423,7 +326,8 @@ service cloud.firestore {
           'oldValue', 'newValue', 'userId', 'status',
           'createdAt', 'reviewedBy', 'reviewedAt',
           'textTitle', 'chapterId', 'verseNumber', 'scriptVariant',
-          'reason', 'reviewerNote', 'reviewId', 'updatedAt'
+          'reason', 'reviewerNote', 'reviewId',
+          'sourceType', 'submitterName', 'approvals', 'editedByReviewer', 'updatedAt'
         ])
         && isValidId(data.id)
         && data.textId is string && data.textId.size() >= 1 && data.textId.size() <= 120
@@ -444,6 +348,10 @@ service cloud.firestore {
         && (!('reason' in data) || (data.reason is string && data.reason.size() <= 2000))
         && (!('reviewerNote' in data) || (data.reviewerNote is string && data.reviewerNote.size() <= 2000))
         && (!('reviewId' in data) || isValidId(data.reviewId))
+        && (!('sourceType' in data) || (data.sourceType == 'reader_suggestion' || data.sourceType == 'ai_generated' || data.sourceType == 'legacy_proofread'))
+        && (!('submitterName' in data) || (data.submitterName is string && data.submitterName.size() <= 120))
+        && (!('approvals' in data) || (data.approvals is list && data.approvals.size() <= 10))
+        && (!('editedByReviewer' in data) || data.editedByReviewer is bool)
         && (!('updatedAt' in data) || data.updatedAt is timestamp);
     }
 
@@ -454,7 +362,7 @@ service cloud.firestore {
         ])
         && data.keys().hasOnly([
           'id', 'textId', 'verseId', 'layer', 'language',
-          'text', 'reviewerId', 'approvedBy', 'approvedAt',
+          'text', 'reviewerId', 'reviewerName', 'approvedBy', 'approvedAt',
           'scriptVariant', 'correctionId', 'updatedAt'
         ])
         && (!('id' in data) || isValidId(data.id))
@@ -464,6 +372,7 @@ service cloud.firestore {
         && data.language is string && data.language.size() >= 1 && data.language.size() <= 24
         && data.text is string && data.text.size() >= 1 && data.text.size() <= 24000
         && isValidId(data.reviewerId)
+        && (!('reviewerName' in data) || (data.reviewerName is string && data.reviewerName.size() <= 120 && !data.reviewerName.matches('.*@.*')))
         && isValidId(data.approvedBy)
         && data.approvedAt is timestamp
         && (!('scriptVariant' in data) || (data.scriptVariant is string && data.scriptVariant.size() <= 32))
@@ -471,17 +380,419 @@ service cloud.firestore {
         && (!('updatedAt' in data) || data.updatedAt is timestamp);
     }
 
-    match /corrections/{correctionId} {
-      // Approved corrections are public; pending/rejected are visible only to submitter or curator/admin
-      allow get: if isValidId(correctionId) && (
-        existing().status == 'approved'
-        || isAdmin()
-        || (isVerifiedUser() && existing().userId == request.auth.uid)
+    function isValidAuditAction(action) {
+      return action == 'approve'
+        || action == 'first_approve'
+        || action == 'edit_and_approve'
+        || action == 'reject'
+        || action == 'role_add'
+        || action == 'role_update'
+        || action == 'role_pause'
+        || action == 'role_resume'
+        || action == 'role_remove'
+        || action == 'two_person_toggle';
+    }
+
+    function isValidAuditLogEntry(data) {
+      return data.keys().hasAll([
+          'id', 'action', 'itemId', 'by', 'byUid', 'byRole', 'at', 'before', 'after'
+        ])
+        && data.keys().hasOnly([
+          'id', 'action', 'itemId', 'by', 'byUid', 'byRole', 'at', 'before', 'after',
+          'textId', 'language', 'layer', 'note'
+        ])
+        && isValidId(data.id)
+        && isValidAuditAction(data.action)
+        && data.itemId is string && data.itemId.size() >= 1 && data.itemId.size() <= 200
+        && data.by is string && data.by.size() >= 1 && data.by.size() <= 200
+        && isValidId(data.byUid)
+        && (data.byRole == 'owner' || data.byRole == 'admin' || data.byRole == 'reviewer')
+        && data.at is timestamp
+        && data.before is string && data.before.size() <= 16000
+        && data.after is string && data.after.size() <= 16000
+        && (!('textId' in data) || (data.textId is string && data.textId.size() <= 120))
+        && (!('language' in data) || (data.language is string && data.language.size() <= 24))
+        && (!('layer' in data) || (data.layer is string && data.layer.size() <= 64))
+        && (!('note' in data) || (data.note is string && data.note.size() <= 2000));
+    }
+
+    // =========================================================================
+    // Collection Rules
+    // =========================================================================
+
+    match /roles/{emailId} {
+      // Only owner/admin can list all roles; any verified user can get their own role doc
+      allow get: if isValidEmailId(emailId) && (
+        isAdminRole() || (hasVerifiedEmail() && callerEmail() == emailId)
+      );
+      allow list: if isAdminRole();
+
+      allow create: if isValidEmailId(emailId)
+        && isValidRoleDoc(incoming())
+        && incoming().email == emailId
+        && incoming().addedAt == request.time
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && (
+          isOwnerRole()
+          || (isAdminRole() && incoming().role == 'reviewer')
+        );
+
+      allow update: if isValidEmailId(emailId)
+        && isValidRoleDoc(incoming())
+        && incoming().email == existing().email
+        && incoming().addedBy == existing().addedBy
+        && incoming().addedAt == existing().addedAt
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && (
+          isOwnerRole()
+          || (isAdminRole() && existing().role == 'reviewer' && incoming().role == 'reviewer')
+        );
+
+      allow delete: if isValidEmailId(emailId) && (
+        isOwnerRole()
+        || (isAdminRole() && existing().role == 'reviewer')
+      );
+    }
+
+    match /publicReviewers/{reviewerId} {
+      // Public zero-PII display names for /reviewers acknowledgements page
+      allow get: if isValidId(reviewerId);
+      allow list: if true;
+
+      allow create: if isValidId(reviewerId)
+        && isValidPublicReviewer(incoming())
+        && incoming().id == reviewerId
+        && incoming().updatedAt == request.time
+        && (
+          isAdminRole()
+          || (isActiveReviewer() && reviewerId == request.auth.uid && incoming().role == 'reviewer')
+        );
+
+      allow update: if isValidId(reviewerId)
+        && isValidPublicReviewer(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && (
+          isAdminRole()
+          || (
+            isActiveReviewer()
+            && reviewerId == request.auth.uid
+            && incoming().role == existing().role
+            && incoming().languages == existing().languages
+            && incoming().texts == existing().texts
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'approvedCount', 'editedCount', 'rejectedCount', 'lastActiveAt', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdminRole() && isValidId(reviewerId);
+    }
+
+    match /users/{userId} {
+      // PII-protected: only profile owner, admin, or owner can read; only admin/owner can list
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdminRole());
+      allow list: if isAdminRole();
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == userId
+        && incoming().role == 'reader'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          (isAdminRole() && incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName', 'email', 'photoURL', 'role',
+            'occupation', 'interestedInVolunteering', 'institutionName',
+            'phoneNumber', 'profileCompleted', 'updatedAt'
+          ])) ||
+          (isOwner(userId) && incoming().role == existing().role && incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName', 'email', 'photoURL',
+            'occupation', 'interestedInVolunteering', 'institutionName',
+            'phoneNumber', 'profileCompleted', 'updatedAt'
+          ]))
+        );
+
+      allow delete: if isAdminRole() && isValidId(userId);
+
+      // Personal per-user reading & activity history subcollection
+      match /history/{historyId} {
+        allow get: if isValidId(userId) && isValidId(historyId) && (isOwner(userId) || isAdminRole());
+        allow list: if isOwner(userId) || isAdminRole();
+
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(historyId)
+          && isOwner(userId)
+          && isValidReadingHistoryItem(incoming())
+          && incoming().id == historyId
+          && incoming().userId == userId
+          && incoming().visitedAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(historyId)
+          && isValidReadingHistoryItem(incoming())
+          && incoming().id == existing().id
+          && incoming().userId == existing().userId
+          && incoming().visitedAt == existing().visitedAt
+          && incoming().updatedAt == request.time
+          && (
+            (isAdminRole() && incoming().diff(existing()).affectedKeys().hasOnly(['chapterId', 'chapterTitle', 'verseId', 'verseNumber', 'actionType', 'updatedAt'])) ||
+            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly(['chapterId', 'chapterTitle', 'verseId', 'verseNumber', 'actionType', 'updatedAt']))
+          );
+
+        allow delete: if isValidId(userId) && isValidId(historyId) && (isOwner(userId) || isAdminRole());
+      }
+    }
+
+    match /admins/{userId} {
+      // Legacy admins collection preserved for backwards compatibility; owner-managed
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdminRole());
+      allow list: if isAdminRole();
+      allow create: if isOwnerRole()
+        && isValidId(userId)
+        && isValidAdminRole(incoming())
+        && incoming().uid == userId
+        && incoming().grantedByUid == request.auth.uid
+        && incoming().createdAt == request.time;
+      allow update: if isOwnerRole()
+        && isValidId(userId)
+        && isValidAdminRole(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly(['role', 'grantedByUid']);
+      allow delete: if isOwnerRole() && isValidId(userId);
+    }
+
+    match /proofreadSubmissions/{submissionId} {
+      // PII-protected (contains submitterEmail): submitter sees own, admin/owner sees all,
+      // scoped active reviewer sees items in their assigned text & language
+      allow get: if isValidId(submissionId) && isVerifiedUser() && (
+        existing().submitterUid == request.auth.uid
+        || isAdminRole()
+        || isInReviewerScope(existing().textId, legacyFieldLanguage(existing().field))
       );
 
-      allow list: if isAdmin()
+      allow list: if isVerifiedUser() && (
+        resource.data.submitterUid == request.auth.uid
+        || isAdminRole()
+        || isInReviewerScope(resource.data.textId, legacyFieldLanguage(resource.data.field))
+      );
+
+      allow create: if isVerifiedUser()
+        && isValidId(submissionId)
+        && isValidProofreadSubmission(incoming())
+        && incoming().id == submissionId
+        && incoming().submitterUid == request.auth.uid
+        && incoming().status == 'pending'
+        && !('reviewerUid' in incoming())
+        && !('reviewerNote' in incoming())
+        && !('approvedCorrectionId' in incoming())
+        && !('approvals' in incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+
+      allow update: if isVerifiedUser()
+        && isValidId(submissionId)
+        && isValidProofreadSubmission(incoming())
+        && incoming().id == existing().id
+        && incoming().submitterUid == existing().submitterUid
+        && incoming().submitterName == existing().submitterName
+        && incoming().submitterEmail == existing().submitterEmail
+        && incoming().textId == existing().textId
+        && incoming().verseId == existing().verseId
+        && incoming().field == existing().field
+        && incoming().originalText == existing().originalText
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Owner / Admin / In-scope Reviewer moderates
+          (
+            canModerateItem(existing().textId, legacyFieldLanguage(existing().field))
+            && incoming().reviewerUid == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'proposedText', 'status', 'reviewerUid', 'reviewerNote', 'approvedCorrectionId', 'approvals', 'updatedAt'
+            ])
+            && (
+              incoming().status == 'rejected'
+              || (
+                incoming().status == 'pending'
+                && (
+                  !isTwoPersonCheckEnabled()
+                  || (
+                    ('approvals' in incoming())
+                    && incoming().approvals is list
+                    && request.auth.uid in incoming().approvals
+                    && (
+                      (!('approvals' in existing()) && incoming().approvals.size() == 1)
+                      || (('approvals' in existing()) && !(request.auth.uid in existing().approvals) && incoming().approvals.size() == existing().approvals.size() + 1)
+                    )
+                  )
+                )
+              )
+              || (
+                incoming().status == 'approved'
+                && ('approvedCorrectionId' in incoming())
+                && existsAfter(/databases/$(database)/documents/approvedCorrections/$(incoming().approvedCorrectionId))
+                && (
+                  !isTwoPersonCheckEnabled()
+                  || (
+                    ('approvals' in existing())
+                    && existing().approvals is list
+                    && existing().approvals.size() >= 1
+                    && !(request.auth.uid in existing().approvals)
+                    && ('approvals' in incoming())
+                    && incoming().approvals is list
+                    && incoming().approvals.size() >= existing().approvals.size() + 1
+                    && request.auth.uid in incoming().approvals
+                  )
+                )
+              )
+            )
+          ) ||
+          // Action 2: Submitter edits own still-pending draft (locked once approved/rejected)
+          (
+            existing().submitterUid == request.auth.uid
+            && existing().status == 'pending'
+            && incoming().status == 'pending'
+            && (!('approvals' in existing()) || incoming().approvals == existing().approvals)
+            && incoming().diff(existing()).affectedKeys().hasOnly(['proposedText', 'reason', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(submissionId) && isVerifiedUser() && (
+        isAdminRole()
+        || (existing().submitterUid == request.auth.uid && existing().status == 'pending')
+      );
+    }
+
+    match /approvedCorrections/{correctionId} {
+      // Zero-PII public corrections rendered live on sacred texts
+      allow get: if isValidId(correctionId);
+      allow list: if true;
+
+      allow create: if isValidId(correctionId)
+        && isValidApprovedCorrection(incoming())
+        && incoming().id == correctionId
+        && incoming().approvedByUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && canModerateItem(incoming().textId, legacyFieldLanguage(incoming().field))
+        && exists(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId))
+        && (
+          !isTwoPersonCheckEnabled()
+          || (
+            existsAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId))
+            && getAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId)).data.status == 'approved'
+          )
+        );
+
+      allow update: if isValidId(correctionId)
+        && isValidApprovedCorrection(incoming())
+        && incoming().id == existing().id
+        && incoming().textId == existing().textId
+        && incoming().verseId == existing().verseId
+        && incoming().field == existing().field
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().approvedByUid == request.auth.uid
+        && canModerateItem(existing().textId, legacyFieldLanguage(existing().field))
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'originalText', 'correctedText', 'submissionId', 'approvedByUid', 'updatedAt'
+        ])
+        && (
+          !isTwoPersonCheckEnabled()
+          || (
+            existsAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId))
+            && getAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().submissionId)).data.status == 'approved'
+          )
+        );
+
+      // Reviewers cannot delete anything
+      allow delete: if isAdminRole() && isValidId(correctionId);
+    }
+
+    match /appSettings/{settingId} {
+      // Moderation settings are readable by all staff; drive sync settings by admin/owner
+      allow get: if isValidId(settingId) && (
+        isAdminRole() || (settingId == 'moderation' && isStaff())
+      );
+      allow list: if false;
+
+      allow create: if isAdminRole()
+        && isValidId(settingId)
+        && (
+          (
+            settingId == 'moderation'
+            && isValidModerationSettings(incoming())
+            && incoming().id == 'moderation'
+            && incoming().updatedByUid == request.auth.uid
+            && incoming().updatedAt == request.time
+          ) || (
+            settingId != 'moderation'
+            && isValidDriveSyncState(incoming())
+            && incoming().id == settingId
+            && incoming().lastSyncedByUid == request.auth.uid
+            && incoming().updatedAt == request.time
+          )
+        );
+
+      allow update: if isAdminRole()
+        && isValidId(settingId)
+        && (
+          (
+            settingId == 'moderation'
+            && isValidModerationSettings(incoming())
+            && incoming().id == existing().id
+            && incoming().updatedByUid == request.auth.uid
+            && incoming().updatedAt == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly(['twoPersonCheck', 'updatedByUid', 'updatedAt'])
+          ) || (
+            settingId != 'moderation'
+            && isValidDriveSyncState(incoming())
+            && incoming().id == existing().id
+            && incoming().lastSyncedByUid == request.auth.uid
+            && incoming().updatedAt == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'spreadsheetFileId', 'spreadsheetUrl', 'fileName', 'syncedCount', 'lastSyncedByUid', 'catalogSignature', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdminRole() && isValidId(settingId) && settingId != 'moderation';
+    }
+
+    // =========================================================================
+    // Common Core Collections: /corrections, /reviews & /auditLog
+    // =========================================================================
+
+    match /corrections/{correctionId} {
+      // Approved corrections are public; pending/rejected are visible to submitter, admin/owner,
+      // or active reviewer whose scope matches both textId and language
+      allow get: if isValidId(correctionId) && (
+        existing().status == 'approved'
+        || isAdminRole()
+        || (isVerifiedUser() && existing().userId == request.auth.uid)
+        || isInReviewerScope(existing().textId, existing().language)
+      );
+
+      allow list: if isAdminRole()
         || resource.data.status == 'approved'
-        || (isVerifiedUser() && resource.data.userId == request.auth.uid);
+        || (isVerifiedUser() && resource.data.userId == request.auth.uid)
+        || isInReviewerScope(resource.data.textId, resource.data.language);
 
       allow create: if isVerifiedUser()
         && isValidId(correctionId)
@@ -494,16 +805,28 @@ service cloud.firestore {
             && incoming().createdAt == request.time
             && (
               (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
-              || (isAdmin() && incoming().status == 'approved' && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+              || (
+                canModerateItem(incoming().textId, incoming().language)
+                && incoming().status == 'approved'
+                && incoming().reviewedBy == request.auth.uid
+                && incoming().reviewedAt == request.time
+                && !isTwoPersonCheckEnabled()
+              )
             )
           )
           || (
-            isAdmin()
+            canModerateItem(incoming().textId, incoming().language)
             && exists(/databases/$(database)/documents/proofreadSubmissions/$(correctionId))
             && incoming().userId == get(/databases/$(database)/documents/proofreadSubmissions/$(correctionId)).data.submitterUid
             && (
               (incoming().status == 'pending' && incoming().reviewedBy == null && incoming().reviewedAt == null)
-              || ((incoming().status == 'approved' || incoming().status == 'rejected') && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+              || (incoming().status == 'rejected' && incoming().reviewedBy == request.auth.uid && incoming().reviewedAt == request.time)
+              || (
+                incoming().status == 'approved'
+                && incoming().reviewedBy == request.auth.uid
+                && incoming().reviewedAt == request.time
+                && !isTwoPersonCheckEnabled()
+              )
             )
           )
         );
@@ -521,45 +844,98 @@ service cloud.firestore {
         && incoming().createdAt == existing().createdAt
         && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
         && (
+          // Action 1: Owner / Admin / In-scope Reviewer moderates (including Two-person check workflow)
           (
-            isAdmin()
+            canModerateItem(existing().textId, existing().language)
             && incoming().reviewedBy == request.auth.uid
             && incoming().reviewedAt == request.time
             && incoming().diff(existing()).affectedKeys().hasOnly([
-              'newValue', 'status', 'reviewedBy', 'reviewedAt', 'reviewerNote', 'reviewId', 'updatedAt'
+              'newValue', 'status', 'reviewedBy', 'reviewedAt', 'reviewerNote',
+              'reviewId', 'approvals', 'editedByReviewer', 'updatedAt'
             ])
+            && (
+              incoming().status == 'rejected'
+              || (
+                incoming().status == 'pending'
+                && (
+                  !isTwoPersonCheckEnabled()
+                  || (
+                    ('approvals' in incoming())
+                    && incoming().approvals is list
+                    && request.auth.uid in incoming().approvals
+                    && (
+                      (!('approvals' in existing()) && incoming().approvals.size() == 1)
+                      || (('approvals' in existing()) && !(request.auth.uid in existing().approvals) && incoming().approvals.size() == existing().approvals.size() + 1)
+                    )
+                  )
+                )
+              )
+              || (
+                incoming().status == 'approved'
+                && (
+                  !isTwoPersonCheckEnabled()
+                  || (
+                    ('approvals' in existing())
+                    && existing().approvals is list
+                    && existing().approvals.size() >= 1
+                    && !(request.auth.uid in existing().approvals)
+                    && ('approvals' in incoming())
+                    && incoming().approvals is list
+                    && incoming().approvals.size() >= existing().approvals.size() + 1
+                    && request.auth.uid in incoming().approvals
+                  )
+                )
+              )
+            )
           )
+          // Action 2: Submitter edits own still-pending suggestion
           || (
             existing().userId == request.auth.uid
             && existing().status == 'pending'
             && incoming().status == 'pending'
             && incoming().reviewedBy == null
             && incoming().reviewedAt == null
+            && (!('approvals' in existing()) || incoming().approvals == existing().approvals)
             && incoming().diff(existing()).affectedKeys().hasOnly(['newValue', 'reason', 'updatedAt'])
           )
         );
 
+      // Reviewers cannot delete anything
       allow delete: if isValidId(correctionId) && isVerifiedUser() && (
-        isAdmin()
+        isAdminRole()
         || (existing().userId == request.auth.uid && existing().status == 'pending')
       );
     }
 
     match /reviews/{reviewId} {
-      // Zero-PII curator-approved scholar reviews publicly displayed as "Human-Reviewed"
+      // Zero-PII approved scholar reviews publicly displayed as "Human-Reviewed"
       allow get: if isValidId(reviewId);
       allow list: if true;
 
-      allow create: if isAdmin()
-        && isValidId(reviewId)
+      allow create: if isValidId(reviewId)
         && isValidReview(incoming())
         && (!('id' in incoming()) || incoming().id == reviewId)
         && incoming().approvedBy == request.auth.uid
         && incoming().approvedAt == request.time
-        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time);
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && canModerateItem(incoming().textId, incoming().language)
+        && (
+          !isTwoPersonCheckEnabled()
+          || (
+            ('correctionId' in incoming())
+            && (
+              (
+                existsAfter(/databases/$(database)/documents/corrections/$(incoming().correctionId))
+                && getAfter(/databases/$(database)/documents/corrections/$(incoming().correctionId)).data.status == 'approved'
+              ) || (
+                existsAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().correctionId))
+                && getAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().correctionId)).data.status == 'approved'
+              )
+            )
+          )
+        );
 
-      allow update: if isAdmin()
-        && isValidId(reviewId)
+      allow update: if isValidId(reviewId)
         && isValidReview(incoming())
         && incoming().textId == existing().textId
         && incoming().verseId == existing().verseId
@@ -568,11 +944,58 @@ service cloud.firestore {
         && incoming().approvedBy == request.auth.uid
         && incoming().approvedAt == request.time
         && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && canModerateItem(existing().textId, existing().language)
         && incoming().diff(existing()).affectedKeys().hasOnly([
-          'text', 'reviewerId', 'approvedBy', 'approvedAt', 'scriptVariant', 'correctionId', 'updatedAt'
-        ]);
+          'text', 'reviewerId', 'reviewerName', 'approvedBy', 'approvedAt', 'scriptVariant', 'correctionId', 'updatedAt'
+        ])
+        && (
+          !isTwoPersonCheckEnabled()
+          || (
+            ('correctionId' in incoming())
+            && (
+              (
+                existsAfter(/databases/$(database)/documents/corrections/$(incoming().correctionId))
+                && getAfter(/databases/$(database)/documents/corrections/$(incoming().correctionId)).data.status == 'approved'
+              ) || (
+                existsAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().correctionId))
+                && getAfter(/databases/$(database)/documents/proofreadSubmissions/$(incoming().correctionId)).data.status == 'approved'
+              )
+            )
+          )
+        );
 
-      allow delete: if isAdmin() && isValidId(reviewId);
+      // Reviewers cannot delete anything
+      allow delete: if isAdminRole() && isValidId(reviewId);
+    }
+
+    match /auditLog/{logId} {
+      // Immutable append-only audit trail readable by owner, admin, and active reviewers
+      allow get: if isValidId(logId) && isStaff();
+      allow list: if isStaff();
+
+      allow create: if isStaff()
+        && isValidId(logId)
+        && isValidAuditLogEntry(incoming())
+        && incoming().id == logId
+        && incoming().byUid == request.auth.uid
+        && incoming().at == request.time
+        && (
+          isOwnerRole()
+          || (isAdminRole() && incoming().byRole == 'admin')
+          || (
+            isActiveReviewer()
+            && incoming().byRole == 'reviewer'
+            && (
+              incoming().action == 'approve'
+              || incoming().action == 'first_approve'
+              || incoming().action == 'edit_and_approve'
+              || incoming().action == 'reject'
+            )
+          )
+        );
+
+      // Strictly immutable: nobody can update or delete audit logs
+      allow update, delete: if false;
     }
   }
 }

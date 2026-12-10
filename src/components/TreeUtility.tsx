@@ -20,7 +20,7 @@ import {
   History,
   Scale
 } from "lucide-react";
-import { GlossaryHover } from "./GlossaryHover";
+import { GlossaryHover, GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import TextReaderView from "./TextReaderView";
 import { VedantaTimeline } from "./VedantaTimeline";
 import ParamparaFlowChart from "./ParamparaFlowChart";
@@ -770,25 +770,36 @@ export default function TreeUtility({
             <div className="text-xs font-mono font-bold text-[#8c6011] uppercase tracking-wider flex items-center gap-1.5">
               <GitFork className="w-3.5 h-3.5" /> Jīva-Brahman Relation
             </div>
-            <p className="text-xs text-[#4a3928] leading-relaxed">{activeTradition.jivaBrahmanRelation}</p>
+            <p className="text-xs text-[#4a3928] leading-relaxed">
+              <GlossaryAutoText text={activeTradition.jivaBrahmanRelation} />
+            </p>
           </div>
 
           <div className="p-4 rounded-xl bg-white/90 border border-[#bf953f]/20 shadow-sm space-y-2">
             <div className="text-xs font-mono font-bold text-[#8c6011] uppercase tracking-wider flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5" /> Means to Mokṣa / Liberation
             </div>
-            <p className="text-xs text-[#4a3928] leading-relaxed">{activeTradition.mokshaMeans}</p>
+            <p className="text-xs text-[#4a3928] leading-relaxed">
+              <GlossaryAutoText text={activeTradition.mokshaMeans} />
+            </p>
           </div>
         </div>
 
         {/* Core Doctrine Axiom Quote */}
         <div className="p-4 rounded-xl bg-gradient-to-r from-[#FAF1E2] via-[#FFFDF8] to-[#FAF1E2] border border-[#bf953f]/40 flex items-start gap-3 shadow-inner">
           <Sparkles className="w-5 h-5 text-[#8c6011] shrink-0 mt-0.5" />
-          <div>
-            <span className="text-[10px] font-mono uppercase tracking-wider text-[#8c6011] font-bold">Central Vedantic Axiom:</span>
-            <div className="font-serif italic text-sm text-[#2D2319] mt-0.5 leading-relaxed font-semibold">
-              "{activeTradition.coreDoctrine}"
+          <div className="flex-1 space-y-2">
+            <div>
+              <span className="text-[10px] font-mono uppercase tracking-wider text-[#8c6011] font-bold">Central Vedantic Axiom:</span>
+              <div className="font-serif italic text-sm text-[#2D2319] mt-0.5 leading-relaxed font-semibold">
+                "<GlossaryAutoText text={activeTradition.coreDoctrine} />"
+              </div>
             </div>
+            <VerseGlossaryStrip
+              text={`${activeTradition.primaryPhilosophy} ${activeTradition.realityModel} ${activeTradition.jivaBrahmanRelation} ${activeTradition.mokshaMeans} ${activeTradition.coreDoctrine}`}
+              label="Tradition Glossary"
+              maxTerms={10}
+            />
           </div>
         </div>
 
@@ -811,7 +822,9 @@ export default function TreeUtility({
                   <div className="text-[11px] text-[#6e5842]">
                     <strong className="text-[#4a3928]">Proponent:</strong> {sub.proponent}
                   </div>
-                  <p className="text-xs text-[#4a3928] leading-snug">{sub.coreEpistemology}</p>
+                  <p className="text-xs text-[#4a3928] leading-snug">
+                    <GlossaryAutoText text={sub.coreEpistemology} />
+                  </p>
                   <div className="pt-2 border-t border-[#bf953f]/20">
                     <span className="text-[10px] text-[#8c6011] font-mono font-bold">Key Treatises: </span>
                     <span className="text-[10px] text-[#6e5842] italic">{sub.keyWorks.join(", ")}</span>

@@ -223,6 +223,29 @@ export function saveScholarRecord(
   return stored;
 }
 
+export function getAllCachedRecords(): StoredAnalysisRecord[] {
+  hydrateFromStorage();
+  return Array.from(memCache.values());
+}
+
+export function markCachedRecordReviewed(
+  key: string,
+  content?: string,
+  reviewedByName?: string
+): void {
+  hydrateFromStorage();
+  const existing = memCache.get(key);
+  if (!existing) return;
+  memCache.set(key, {
+    ...existing,
+    content: content !== undefined ? content : existing.content,
+    reviewStatus: "human_reviewed",
+    reviewedBy: reviewedByName || existing.reviewedBy,
+    updatedAt: new Date().toISOString(),
+  });
+  persistToStorage();
+}
+
 /**
  * Translate a verse/passage into any of the 23 supported languages (English + 22 Scheduled Languages).
  * Checks cache first and deduplicates concurrent requests.

@@ -3,6 +3,7 @@ import { TabType } from "../types";
 import LogoEmblem from "./LogoEmblem";
 import { ALL_FACILITIES } from "./ToolsFacilitiesMenu";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { useAuthProofread } from "../context/AuthProofreadContext";
 import {
   X,
   BookMarked,
@@ -14,6 +15,8 @@ import {
   BookOpen,
   ExternalLink,
   Library,
+  BookOpenCheck,
+  Award,
 } from "lucide-react";
 import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
 
@@ -37,6 +40,7 @@ export default function SideNavDrawer({
   currentTabName,
 }: SideNavDrawerProps) {
   const { transliterate, activeLipi } = useBharatiyaLipi();
+  const { isStaff, waitingQueueCount } = useAuthProofread();
   if (!isOpen) return null;
 
   return (
@@ -184,6 +188,76 @@ export default function SideNavDrawer({
               </button>
             );
           })}
+
+          {/* Staff-only Review Dashboard (/admin) */}
+          {isStaff && (
+            <button
+              type="button"
+              onClick={() => {
+                onSelectTab("admin");
+                onClose();
+              }}
+              className={`w-full text-left p-3.5 rounded-2xl border transition-all duration-200 flex items-start gap-3.5 cursor-pointer relative group ${
+                activeTab === "admin"
+                  ? "bg-emerald-50 border-2 border-emerald-600 text-emerald-950 shadow-md font-bold"
+                  : "bg-emerald-50/70 hover:bg-emerald-50 border-emerald-300 text-emerald-950 shadow-xs"
+              }`}
+            >
+              <div className="p-2.5 rounded-xl shrink-0 mt-0.5 bg-emerald-700 text-white">
+                <ShieldCheck className="w-5 h-5" />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center justify-between gap-1">
+                  <h4 className="font-serif font-black text-sm leading-tight truncate">
+                    Review Dashboard (/admin)
+                  </h4>
+                  <span className="text-[9px] font-mono font-bold px-2 py-0.5 rounded-md bg-emerald-700 text-white tabular-nums shrink-0">
+                    {waitingQueueCount} waiting
+                  </span>
+                </div>
+                <p className="text-xs leading-relaxed mt-1.5 text-emerald-900/80">
+                  Review queue, two-person approval toggle, audit log, and volunteer management.
+                </p>
+              </div>
+              <div className="shrink-0 self-center">
+                <ChevronRight className="w-4 h-4 text-emerald-700" />
+              </div>
+            </button>
+          )}
+
+          {/* Editorial & Acknowledgements Links (Public) */}
+          <div className="grid grid-cols-2 gap-2 pt-1">
+            <button
+              type="button"
+              onClick={() => {
+                onSelectTab("reviewer_guide");
+                onClose();
+              }}
+              className={`p-2.5 rounded-xl border text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer ${
+                activeTab === "reviewer_guide"
+                  ? "bg-[#FFF8E7] border-[#C59B27] text-[#7A3E00]"
+                  : "bg-[#FFFDF9] hover:bg-[#FAF1E2] border-[#bf953f]/35 text-[#7A3E00]"
+              }`}
+            >
+              <BookOpenCheck className="w-3.5 h-3.5 text-[#8c6011]" />
+              <span>Reviewer Guide</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                onSelectTab("reviewers");
+                onClose();
+              }}
+              className={`p-2.5 rounded-xl border text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer ${
+                activeTab === "reviewers"
+                  ? "bg-[#FFF8E7] border-[#C59B27] text-[#7A3E00]"
+                  : "bg-[#FFFDF9] hover:bg-[#FAF1E2] border-[#bf953f]/35 text-[#7A3E00]"
+              }`}
+            >
+              <Award className="w-3.5 h-3.5 text-[#8c6011]" />
+              <span>Reviewers</span>
+            </button>
+          </div>
 
           {/* Other Repositories Section */}
           <div className="pt-3 mt-2 border-t border-[#bf953f]/25 space-y-2">

@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, useRef } from "react";
 import { GranthaChapter, GranthaVerse, TabType, TextEntry } from "../types";
-import { GlossaryHover } from "./GlossaryHover";
+import { GlossaryHover, GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { StudyNoteAnnotation, HIGHLIGHT_COLOR_CONFIG } from "../types/studyNotes";
@@ -2174,7 +2174,7 @@ export default function TextReaderView({
                                   Reference: English Translation (Default Edition)
                                 </summary>
                                 <p className="mt-1.5 font-serif text-sm text-[#2D2319] leading-relaxed">
-                                  {effectiveEnglish}
+                                  <GlossaryAutoText text={effectiveEnglish} />
                                 </p>
                               </details>
                             )}
@@ -2201,6 +2201,13 @@ export default function TextReaderView({
                           forceExpanded={showWordByWordLayer}
                         />
                       )}
+
+                      {/* Site-Wide Glossary Cross-References for Terms in this Verse */}
+                      <VerseGlossaryStrip
+                        text={`${effectiveMulaSanskrit || ""} ${effectiveMulaIast || ""} ${effectiveEnglish || ""} ${effectiveBhashya || ""} ${effectiveNotes || ""}`}
+                        label="Glossary & Cross-References"
+                        maxTerms={10}
+                      />
 
                       {/* Classical Bhāṣya Commentaries & Ṭīkās (Multi-Selection Dropdown & Display together below verse) */}
                       <BhashyaTikaSelector

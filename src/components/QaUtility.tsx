@@ -5,7 +5,7 @@ import ReactMarkdown from "react-markdown";
 import { MessageSquare, Send, Trash2, GraduationCap } from "lucide-react";
 import { CitationButton } from "./CitationButton";
 import { AiProvenanceBadge } from "./AiProvenanceBadge";
-import { GlossaryHover } from "./GlossaryHover";
+import { GlossaryHover, VerseGlossaryStrip } from "./GlossaryHover";
 import { sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
 
 const CHAT_SUGGESTIONS = [
@@ -205,7 +205,15 @@ Please enter your query below in Devanāgarī, IAST, or English.`,
                   {isUser ? (
                     <div className="font-serif text-base whitespace-pre-wrap text-[#120e0b]">{msg.content}</div>
                   ) : (
-                    <ReactMarkdown>{msg.content}</ReactMarkdown>
+                    <>
+                      <ReactMarkdown>{msg.content}</ReactMarkdown>
+                      <VerseGlossaryStrip
+                        text={msg.content}
+                        label="Cross-Referenced Terms"
+                        maxTerms={8}
+                        className="mt-3"
+                      />
+                    </>
                   )}
                 </div>
               </div>

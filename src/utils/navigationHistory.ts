@@ -163,6 +163,18 @@ export function getFriendlyPageTitle(state: AppNavState): string {
     return "About vedāntatattvaṁ";
   }
 
+  if (state.tab === "admin") {
+    return "Review Dashboard & Queue";
+  }
+
+  if (state.tab === "reviewer_guide") {
+    return "Reviewer Guide";
+  }
+
+  if (state.tab === "reviewers") {
+    return "Reviewers & Acknowledgements";
+  }
+
   return "vedāntatattvaṁ";
 }
 
@@ -231,6 +243,15 @@ export function stateToUrl(state: AppNavState): string {
   ) {
     return buildTextPath(state.textId, state.chapterId, state.verseId);
   }
+  if (state.tab === "admin") {
+    return "/admin";
+  }
+  if (state.tab === "reviewer_guide") {
+    return "/reviewer-guide";
+  }
+  if (state.tab === "reviewers") {
+    return "/reviewers";
+  }
   if (state.tab === "home") {
     return "/";
   }
@@ -265,6 +286,9 @@ export function parseHash(hashStr: string = window.location.hash): AppNavState {
     "sastrartha",
     "proofread",
     "about_us",
+    "admin",
+    "reviewer_guide",
+    "reviewers",
   ];
 
   if (pathSegments.length > 0 && validTabs.includes(pathSegments[0] as TabType)) {
@@ -339,7 +363,19 @@ export function parseCurrentLocation(): AppNavState {
   const search = window.location.search || "";
   const hash = window.location.hash || "";
 
-  // 1. Real verse/text path: /text/{textId}/{sectionNumber?}/{verseNumber?}
+  // 1a. Real moderation & public reviewer routes: /admin, /reviewer-guide, /reviewers
+  const cleanPath = pathname.replace(/\/+$/, "") || "/";
+  if (cleanPath === "/admin") {
+    return { tab: "admin" };
+  }
+  if (cleanPath === "/reviewer-guide") {
+    return { tab: "reviewer_guide" };
+  }
+  if (cleanPath === "/reviewers") {
+    return { tab: "reviewers" };
+  }
+
+  // 1b. Real verse/text path: /text/{textId}/{sectionNumber?}/{verseNumber?}
   if (/^\/text\//i.test(pathname)) {
     const resolved = resolveTextPathToState(pathname);
     if (resolved) {

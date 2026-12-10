@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { TabType } from "../types";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { useAuthProofread } from "../context/AuthProofreadContext";
 import {
   GitFork,
   BookOpen,
@@ -19,7 +20,10 @@ import {
   Library,
   Type,
   Info,
-  History
+  History,
+  ShieldCheck,
+  BookOpenCheck,
+  Award,
 } from "lucide-react";
 
 export interface FacilityItem {
@@ -160,6 +164,7 @@ export default function ToolsFacilitiesMenu({
   const [isOpen, setIsOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const { transliterate, activeLipi } = useBharatiyaLipi();
+  const { isStaff, waitingQueueCount } = useAuthProofread();
 
   // Close dropdown on click outside
   useEffect(() => {
@@ -296,37 +301,86 @@ export default function ToolsFacilitiesMenu({
                 </button>
               );
             })}
+            {/* Staff-only Review Dashboard (/admin) */}
+            {isStaff && (
+              <button
+                type="button"
+                onClick={() => handleSelect("admin")}
+                className={`w-full text-left p-2.5 rounded-xl border transition-all duration-150 flex items-start gap-3 cursor-pointer group ${
+                  activeTab === "admin"
+                    ? "bg-emerald-50 border-2 border-emerald-600 text-emerald-950 shadow-md font-bold"
+                    : "bg-emerald-50/60 hover:bg-emerald-50 border-emerald-300 text-emerald-950"
+                }`}
+              >
+                <div className="p-2 rounded-lg shrink-0 mt-0.5 bg-emerald-700 text-white">
+                  <ShieldCheck className="w-4 h-4" />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center justify-between gap-1">
+                    <div className="font-serif font-bold text-xs sm:text-sm truncate">
+                      Review Dashboard (/admin)
+                    </div>
+                    <span className="text-[9px] font-mono px-1.5 py-0.2 rounded bg-emerald-700 text-white tabular-nums">
+                      {waitingQueueCount} waiting
+                    </span>
+                  </div>
+                  <p className="text-[11px] leading-snug mt-1 text-emerald-900/80">
+                    Moderation queue, two-person check, volunteer permissions &amp; statistics
+                  </p>
+                </div>
+              </button>
+            )}
           </div>
 
           {/* Quick Utility Actions Footer */}
-          <div className="pt-2 border-t border-[#bf953f]/25 grid grid-cols-2 gap-2">
-            {onOpenGlossary && (
-              <button
-                type="button"
-                onClick={() => {
-                  setIsOpen(false);
-                  onOpenGlossary();
-                }}
-                className="p-2 rounded-xl bg-[#FAF1E2] hover:bg-[#FAF5ED] border border-[#bf953f]/30 text-[#8c6011] text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer"
-              >
-                <BookMarked className="w-3.5 h-3.5" />
-                <span>Vedānta Glossary</span>
-              </button>
-            )}
+          <div className="pt-2 border-t border-[#bf953f]/25 space-y-2">
+            <div className="grid grid-cols-2 gap-2">
+              {onOpenGlossary && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsOpen(false);
+                    onOpenGlossary();
+                  }}
+                  className="p-2 rounded-xl bg-[#FAF1E2] hover:bg-[#FAF5ED] border border-[#bf953f]/30 text-[#8c6011] text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer"
+                >
+                  <BookMarked className="w-3.5 h-3.5" />
+                  <span>Vedānta Glossary</span>
+                </button>
+              )}
 
-            {onOpenDrawer && (
+              {onOpenDrawer && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsOpen(false);
+                    onOpenDrawer();
+                  }}
+                  className="p-2 rounded-xl bg-[#FAF1E2] hover:bg-[#FAF5ED] border border-[#bf953f]/30 text-[#8c6011] text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer"
+                >
+                  <Layers className="w-3.5 h-3.5" />
+                  <span>Full Drawer View</span>
+                </button>
+              )}
+            </div>
+            <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onClick={() => {
-                  setIsOpen(false);
-                  onOpenDrawer();
-                }}
-                className="p-2 rounded-xl bg-[#FAF1E2] hover:bg-[#FAF5ED] border border-[#bf953f]/30 text-[#8c6011] text-xs font-serif font-bold flex items-center justify-center gap-1.5 transition cursor-pointer"
+                onClick={() => handleSelect("reviewer_guide")}
+                className="p-2 rounded-xl bg-[#FFFDF9] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-[#7A3E00] text-[11px] font-serif font-semibold flex items-center justify-center gap-1.5 transition cursor-pointer"
               >
-                <Layers className="w-3.5 h-3.5" />
-                <span>Full Drawer View</span>
+                <BookOpenCheck className="w-3.5 h-3.5 text-[#8c6011]" />
+                <span>Reviewer Guide</span>
               </button>
-            )}
+              <button
+                type="button"
+                onClick={() => handleSelect("reviewers")}
+                className="p-2 rounded-xl bg-[#FFFDF9] hover:bg-[#FAF1E2] border border-[#bf953f]/30 text-[#7A3E00] text-[11px] font-serif font-semibold flex items-center justify-center gap-1.5 transition cursor-pointer"
+              >
+                <Award className="w-3.5 h-3.5 text-[#8c6011]" />
+                <span>Reviewers</span>
+              </button>
+            </div>
           </div>
         </div>
       )}
