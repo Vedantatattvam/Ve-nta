@@ -23,6 +23,7 @@ import {
 } from "../paramparaData";
 import { ParamparaId } from "../types";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 
 interface VedantaTimelineProps {
   onSelectTradition?: (traditionId: ParamparaId) => void;
@@ -231,7 +232,7 @@ export const VedantaTimeline: React.FC<VedantaTimelineProps> = ({
               </div>
 
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                {epoch.description}
+                <GlossaryAutoText text={epoch.description} />
               </p>
 
               {/* Milestones Vertical Rail */}
@@ -298,11 +299,11 @@ export const VedantaTimeline: React.FC<VedantaTimelineProps> = ({
                           <div className="space-y-1.5 pt-1 text-xs sm:text-sm text-stone-700 leading-relaxed">
                             <p>
                               <span className="font-semibold text-stone-900">Historical Event / Thesis: </span>
-                              {milestone.coreEventOrDebate}
+                              <GlossaryAutoText text={milestone.coreEventOrDebate} />
                             </p>
                             <p className="text-stone-600 bg-amber-50/50 p-2.5 rounded-lg border border-amber-200/50">
                               <span className="font-semibold text-amber-950">Dialectical Milestone: </span>
-                              {milestone.dialecticalSignificance}
+                              <GlossaryAutoText text={milestone.dialecticalSignificance} />
                             </p>
                           </div>
                         </div>
@@ -348,7 +349,7 @@ export const VedantaTimeline: React.FC<VedantaTimelineProps> = ({
                                 Core Philosophical Stance (Siddhānta)
                               </div>
                               <p className="text-stone-600 leading-relaxed">
-                                {milestone.dialecticalSignificance}
+                                <GlossaryAutoText text={milestone.dialecticalSignificance} />
                               </p>
                             </div>
 
@@ -364,6 +365,12 @@ export const VedantaTimeline: React.FC<VedantaTimelineProps> = ({
                               </ul>
                             </div>
                           </div>
+
+                          <VerseGlossaryStrip
+                            text={`${milestone.title} ${milestone.primaryFigures.join(" ")} ${milestone.keyTexts.join(" ")} ${milestone.coreEventOrDebate} ${milestone.dialecticalSignificance}`}
+                            label="Milestone Glossary & Cross-References"
+                            maxTerms={8}
+                          />
 
                           <div className="flex items-center justify-end gap-3 pt-2">
                             {milestone.sampradayaId !== "vedic_root" && (

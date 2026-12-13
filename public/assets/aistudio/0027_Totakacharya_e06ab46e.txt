@@ -1,0 +1,53 @@
+============================================================
+Totakacharya, Toṭakāchārya: 1 definition | https://www.wisdomlib.org/definition/totakacharya#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(T)
+next»
+]
+— 
+
+Totakacharya in
+Vedanta glossary
+
+According to tradition, Toṭakāchārya, whose original name was Giri was the aṃśa of Agni, while Hastāmalaka and Padmapāda were the incarnations of Vāyu and Śrī Nārāyaṇa.
+
+Unfortunately not much is known about the life of these great disciples, except what tradition has cared to preserve. But in the case of Śrī Toṭaka even tradition seems to be silent; for, what we know about this Āchārya is very little, though he exemplified in his life the spirit of service and dedication to his Guru, even at the expense of knowledge.
+
+It is clear that the composition of this work in Toṭaka metre earned for him the name of Toṭakāchārya.
+
+Source
+:
+archive.org: Preceptors of Advaita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+totakacharya
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

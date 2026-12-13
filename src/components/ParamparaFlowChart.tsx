@@ -19,6 +19,7 @@ import { PARAMPARA_TRADITIONS, VEDIC_ROOT_INFO } from "../paramparaData";
 import { PRESEEDED_GRANTHAS } from "../data";
 import { GuruNode, ParamparaId, ParamparaTradition, TabType } from "../types";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import {
   GitFork,
   BookOpen,
@@ -606,7 +607,7 @@ export default function ParamparaFlowChart({
                 {selectedNode.primaryDoctrines.map((doc, idx) => (
                   <li key={idx} className="flex items-start gap-2">
                     <span className="text-[#8c6011] font-bold mt-0.5">•</span>
-                    <span>{doc}</span>
+                    <span><GlossaryAutoText text={doc} /></span>
                   </li>
                 ))}
               </ul>
@@ -632,7 +633,7 @@ export default function ParamparaFlowChart({
                       className="px-2.5 py-1 rounded-lg bg-[#FAF5ED] border border-[#bf953f]/30 text-xs font-serif text-[#4a3928] flex items-center gap-1.5"
                     >
                       <Scroll className="w-3 h-3 text-[#8c6011]" />
-                      <span>{work}</span>
+                      <span><GlossaryAutoText text={work} /></span>
                       {matchingGrantha && onOpenGrantha && (
                         <button
                           type="button"
@@ -667,9 +668,15 @@ export default function ParamparaFlowChart({
           {selectedNode.guruNode.historicalContext && (
             <div className="text-xs text-[#5c4731] font-serif leading-relaxed italic border-t border-[#bf953f]/20 pt-2">
               <strong>Historical Exegesis: </strong>
-              {selectedNode.guruNode.historicalContext}
+              <GlossaryAutoText text={selectedNode.guruNode.historicalContext} />
             </div>
           )}
+
+          <VerseGlossaryStrip
+            text={`${selectedNode.name} ${selectedNode.title} ${selectedNode.primaryDoctrines.join(" ")} ${selectedNode.keyWorks.join(" ")} ${selectedNode.guruNode.historicalContext || ""}`}
+            label="Preceptor Glossary & Cross-References"
+            maxTerms={10}
+          />
         </div>
       ) : (
         <div className="p-4 rounded-xl bg-[#FFFDF8] border border-[#bf953f]/30 text-center text-xs font-serif text-[#6e5842] flex items-center justify-center gap-2 shadow-2xs">

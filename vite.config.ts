@@ -130,6 +130,7 @@ export default defineConfig(() => {
     build: {
       sourcemap: false,
       minify: 'esbuild',
+      reportCompressedSize: false,
       chunkSizeWarningLimit: 3500,
       rollupOptions: {
         output: {
@@ -146,15 +147,6 @@ export default defineConfig(() => {
               }
               if (id.includes('/lucide-react/')) {
                 return 'vendor-icons';
-              }
-              if (
-                id.includes('/react-markdown/') ||
-                id.includes('/remark') ||
-                id.includes('/rehype') ||
-                id.includes('/unified/') ||
-                id.includes('/micromark')
-              ) {
-                return 'vendor-markdown';
               }
               return 'vendor-core';
             }
@@ -177,7 +169,7 @@ export default defineConfig(() => {
             if (id.includes('/src/chandogya')) {
               return 'data-chandogya';
             }
-            if (id.includes('/src/taittiriya')) {
+            if (id.includes('/src/taittiriya') && !id.includes('UsageAnalytics')) {
               return 'data-taittiriya';
             }
             if (
@@ -199,7 +191,7 @@ export default defineConfig(() => {
             ) {
               return 'data-upanishads';
             }
-            if (/\/src\/[a-zA-Z0-9]+Data\.ts$/.test(id)) {
+            if (/\/src\/[a-zA-Z0-9]+Data\.ts$/.test(id) && !id.includes('UsageAnalytics')) {
               return 'data-prakarana';
             }
           },

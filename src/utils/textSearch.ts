@@ -96,6 +96,9 @@ export function searchAllVedanticTexts(
   // 0. Search in Vedānta Glossary (when "all" or "glossary")
   if (filterType === "all" || isGlossaryOnly) {
     const gNormQ = normalizeGlossaryKey(query);
+    const exactGlossaryHits: SearchResultItem[] = [];
+    const partialGlossaryHits: SearchResultItem[] = [];
+
     for (const gt of getAllGlossaryEntries()) {
       const termLower = gt.term.toLowerCase();
       const termNorm = normalizeGlossaryKey(gt.term);
@@ -119,7 +122,7 @@ export function searchAllVedanticTexts(
           gt.explanation.toLowerCase().includes(rawQ));
 
       if (exactTitleMatch || headwordMatch || bodyMatch) {
-        results.push({
+        const hit: SearchResultItem = {
           id: `glossary_${gt.key || termNorm}`,
           type: "glossary",
           glossaryKey: gt.key || termNorm,
@@ -131,12 +134,20 @@ export function searchAllVedanticTexts(
           englishSnippet: gt.definition + " — " + gt.explanation.slice(0, 140),
           authorOrSchool: `Vedānta Glossary • ${gt.category}`,
           schoolTag: gt.category,
-        });
+        };
+        if (exactTitleMatch) {
+          exactGlossaryHits.push(hit);
+        } else {
+          partialGlossaryHits.push(hit);
+        }
       }
     }
+
+    const orderedGlossaryHits = [...exactGlossaryHits, ...partialGlossaryHits];
     if (isGlossaryOnly) {
-      return results.slice(0, maxResults);
+      return orderedGlossaryHits.slice(0, maxResults);
     }
+    results.push(...orderedGlossaryHits.slice(0, 12));
   }
 
   // 1. Search in Granthas (Texts, Chapters, and Verses)

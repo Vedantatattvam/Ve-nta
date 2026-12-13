@@ -1,0 +1,65 @@
+============================================================
+Vachaspatimishra, Vāchaspatimiśra: 1 definition | https://www.wisdomlib.org/definition/vachaspatimishra#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(V)
+next»
+]
+— 
+
+Vachaspatimishra in
+Vedanta glossary
+
+In the history of Advaita literature, Vāchaspatimiśra stands out as a prominent figure. He is well-known as the author of the commentary—
+Bhāmatī
+on Śrī Śaṅkara's bhāshya on the
+Brahma-sūtra
+.
+
+Vāchaspatimiśra holds that performance of rituals and other duties relating to one’s stage and order of life generate in the mind of the aspirant the desire to know Brahman. While commenting on the section known as
+Sarvāpekshādhikaraṇa
+(iii, iv, vi) Vāchaspatimiśra states that knowledge of Brahman for its rise requires the performance of rituals which generates in the mind of the aspirant the desire to know Brahman; and the Upanishadic text ‘
+vividishanti yajñena
+’ states so.
+
+On the strength of a reference in the
+Nyāyasūchīnibandha
+, Prof. Das Gupta has come to the conclusion that Vāchaspatimiśra must have flourished in the first half of the ninth century A.D. (See Das Gupta,
+History of Indian Philosophy
+, II, 107.)
+
+Source
+:
+archive.org: Preceptors of Advaita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+vachaspatimishra
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

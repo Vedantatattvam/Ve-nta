@@ -44,6 +44,19 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "brihadaranyakopanishad",
       "brahmasutrabhashya",
       "chandogyopanishad",
+      "prakarana",
+      "shankara",
+      "shastra",
+      "shruti",
+      "sutagita",
+      "taittiriya",
+      "upanishad",
+      "yadarthagita",
+      "yadavagita",
+      "yama",
+      "yamagita",
+      "yugalagita",
+      "yuktimallika",
     ],
   },
   avidya: {
@@ -55,7 +68,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     definition: "Primordial ignorance or cosmic nescience.",
     explanation:
       "In Advaita Vedānta, Avidyā is the root cause of cosmic illusion (Māyā) that veils the non-dual identity of Ātman and Brahman, leading to the perception of multiplicity.",
-    relatedTerms: ["maya", "brahman", "atman", "adhyaropa", "ajnana", "advaita", "drishtisrishtivada"],
+    relatedTerms: ["maya", "brahman", "atman", "adhyaropa", "ajnana", "advaita", "drishtisrishtivada", "jnana", "karanasharira", "klesha", "lokasamvriti", "manodrishya", "manaspandita", "mrisha", "nididhyasana", "nihsamkalpa", "nirashraya", "niravarana", "nishcayavahni", "samsara", "svapna", "sushupti", "vidya", "vivarta", "vivartavada"],
   },
   maya: {
     key: "maya",
@@ -67,7 +80,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The inherent power (Śakti) of Brahman or Ishvara that projects the material universe. In Advaita, it is anirvacanīya (indescribable as either strictly real or unreal).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["avidya", "brahman", "anirvacya", "jagat", "advaita"],
+    relatedTerms: ["avidya", "brahman", "anirvacya", "jagat", "advaita", "lokasamvriti", "mayamatra", "mala", "manodrishya", "manaspandita", "moha", "namamatra", "nirashraya", "nishprapanca", "nrisimhashrama", "srishti", "svapna", "svapnavat", "vikalpana", "vikshepa", "vivarta", "vivartakarana", "vivartavada"],
   },
   brahman: {
     key: "brahman",
@@ -90,6 +103,71 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "bhedabheda",
       "cit",
       "caitanya",
+      "gnosis",
+      "guna",
+      "hamsa",
+      "hridayakasha",
+      "ishvara",
+      "jyotis",
+      "kaivalya",
+      "kramamukti",
+      "kutastha",
+      "laya",
+      "light",
+      "loka",
+      "mahavakya",
+      "mahiman",
+      "manifest",
+      "mukti",
+      "neti-neti",
+      "nididhyasana",
+      "nirakara",
+      "niranjana",
+      "nirantara",
+      "nirapeksha",
+      "nirguna-brahman",
+      "nirvikara",
+      "nirvishesha",
+      "nitya",
+      "omniscience",
+      "parabrahman",
+      "parabrahmasvarupa",
+      "paramadvaita",
+      "paramananda",
+      "paramartha",
+      "paramatman",
+      "parameshvara",
+      "parashiva",
+      "parinamavada",
+      "pralaya",
+      "prota",
+      "purusha",
+      "raga",
+      "rupaka",
+      "satya",
+      "shabalabrahma",
+      "shankara",
+      "shuddhacaitanya",
+      "svaprakasha",
+      "svarupa",
+      "svatantrya",
+      "taraka",
+      "tattvabodha",
+      "tattvavada",
+      "tejas",
+      "turiya",
+      "unborn",
+      "upanishad",
+      "uttarayana",
+      "vastu",
+      "vibhu",
+      "vidhi",
+      "vivarta",
+      "vivartakarana",
+      "vivartavada",
+      "vyahriti",
+      "yuktimallika",
+      "yunjana",
     ],
   },
   atman: {
@@ -114,6 +192,43 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "caitanya",
       "drashtri",
       "deha",
+      "gargya",
+      "gnosis",
+      "hridayakasha",
+      "hridayagranthi",
+      "indriya",
+      "kevala",
+      "kosha",
+      "kshetra",
+      "kutastha",
+      "mahavakya",
+      "mahodadhi",
+      "manas",
+      "mrityu",
+      "muktapraya",
+      "muktatman",
+      "nihsanga",
+      "nijarupa",
+      "nirahankara",
+      "nirakara",
+      "niramaya",
+      "nirbhara",
+      "nirindriya",
+      "nishkriya",
+      "nitya",
+      "sharira",
+      "soul",
+      "sthulasharira",
+      "sukshmasharira",
+      "sushupti",
+      "svaprakasha",
+      "svarupa",
+      "vastu",
+      "vibhu",
+      "vishuddhabodha",
+      "vishvasakshin",
+      "vyapta",
+      "vyoman",
     ],
   },
   jiva: {
@@ -126,7 +241,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The conscious agent experiencing samsāra. Advaita views the Jīva as non-different from Brahman, Viśiṣṭādvaita views it as a qualitative mode/body of Brahman, and Dvaita views it as eternally distinct.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["atman", "brahman", "upadhi", "bheda", "abheda", "moksa", "cetana", "citta", "deha", "duhkha"],
+    relatedTerms: ["atman", "brahman", "upadhi", "bheda", "abheda", "moksa", "cetana", "citta", "deha", "duhkha", "jivanmukta", "jivanmukti", "karanasharira", "karma", "kartri", "klesha", "kosha", "mala", "manas", "manodrishya", "manomayakosha", "mukta", "mumukshu", "nara", "nirmama", "nirupadhi", "nistarsha", "nityasuri", "samsara", "sharira", "soul", "sthulasharira", "sukshmasharira", "sushupti", "svapna", "taijasa", "tattvavada", "turiya", "vijnanamayakosha", "vyashti", "waking-mind"],
   },
   jagat: {
     key: "jagat",
@@ -137,7 +252,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The physical and subtle material world. Deemed an impermanent appearance (mithyā) in Advaita, but a real transformation/creation in Viśiṣṭādvaita and Dvaita.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["maya", "brahman", "jiva", "arambha-vada", "advaita", "drishya", "dravya"],
+    relatedTerms: ["maya", "brahman", "jiva", "arambha-vada", "advaita", "drishya", "dravya", "indrajala", "indrajalopama", "kalpana", "kalpita", "karya", "loka", "laukika", "lokasamvriti", "mahambhodhi", "mahodadhi", "manodrishya", "mayamatra", "mrisha", "namamatra", "nanashcarya", "nishprapanca", "nrisimhashrama", "samsara", "sarga", "srishti", "sthula", "svapna"],
   },
   moksa: {
     key: "moksa",
@@ -159,6 +274,65 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "bandha",
       "bandhamoksha",
       "bhakti-yoga",
+      "hridayagranthi",
+      "hina",
+      "jivanmukta",
+      "jivanmukti",
+      "jnana",
+      "kaivalya",
+      "kramamukti",
+      "karmakrit",
+      "karmanaishkarmya",
+      "kritakritya",
+      "kritartha",
+      "laya",
+      "lolupa",
+      "madhusudana",
+      "manasa",
+      "mokshakama",
+      "mokshavihina",
+      "mukta",
+      "muktabandhana",
+      "muktatman",
+      "muktata",
+      "mukti",
+      "mumukshu",
+      "nairashya",
+      "naishkarmya",
+      "niralamba",
+      "nirasa",
+      "nirmukta",
+      "nirvriti",
+      "nishkama",
+      "nishkamakarma",
+      "nityanitya",
+      "nivritti",
+      "sadhana",
+      "samadhi",
+      "samsara",
+      "sannyasin",
+      "siddhi",
+      "svarajya",
+      "swami-vivekananda",
+      "tattvabodha",
+      "tattvavijnana",
+      "trishna",
+      "turiya",
+      "tyaga",
+      "upadesha",
+      "upashama",
+      "vairagya",
+      "vasanakshaya",
+      "videha",
+      "videhakaivalya",
+      "vimoka",
+      "viveka",
+      "yathasthiti",
+      "yathasukha",
+      "yoga",
+      "yogabhyasa",
+      "yogadrishti",
+      "yunjana",
     ],
   },
   bhasya: {
@@ -179,6 +353,20 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
       "brahmasutrabhashya",
       "bhamati",
       "citsukha",
+      "karika",
+      "lakshana",
+      "madhusudana",
+      "mandukyakarika",
+      "ninda",
+      "nrisimhashrama",
+      "shankara",
+      "shastra",
+      "shruti",
+      "sutagita",
+      "vacaspati-mishra",
+      "vachaspatimishra",
+      "vidyaranya",
+      "vivaksha",
     ],
   },
   purvapaksa: {
@@ -191,7 +379,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "In Vedantic dialectics, an opponent's thesis is presented thoroughly and fairly before being systematically dismantled.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["siddhanta", "bhasya", "anumanaprayoga"],
+    relatedTerms: ["siddhanta", "bhasya", "anumanaprayoga", "prasanga", "prativadin", "vada", "vadin", "vimata", "vipratipatti", "vivadapada"],
   },
   siddhanta: {
     key: "siddhanta",
@@ -203,7 +391,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The final, logically validated thesis established by an Ācārya after refuting all counter-arguments.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["purvapaksa", "bhasya", "advaita-vedanta"],
+    relatedTerms: ["purvapaksa", "bhasya", "advaita-vedanta", "prativadin"],
   },
   sampradaya: {
     key: "sampradaya",
@@ -215,7 +403,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "A continuous master-disciple lineage (guru-paramparā) preserving specific commentary traditions and hermeneutical methods.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["prasthanatrayi", "advaita-vedanta", "acintya", "bhamati", "bhakti-yoga"],
+    relatedTerms: ["prasthanatrayi", "advaita-vedanta", "acintya", "bhamati", "bhakti-yoga", "guru", "govindapada", "gaudapadakarika", "jnanaghana", "jnanottama", "madhusudana", "maharshi", "mukapancashati", "narada", "naradagita", "nityabodhaghana", "nrisimhashrama", "pancapadika", "parampara", "prakashananda-sarasvati", "prakashatman", "sadashivendra-sarasvati", "sarvajnatman", "shaivism", "shamkarananda", "shankara", "shishya", "shukacarya", "swami-vivekananda", "tattvavada", "totakacharya", "vacaspati-mishra", "vachaspatimishra", "vadiraja", "vaishnavism", "vidyaranya", "vidyashamkaratirtha", "vyasaputra", "yuktimallika"],
   },
   sandhi: {
     key: "sandhi",
@@ -239,7 +427,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Superimposed conditions (like a red flower reflecting in a clear crystal) that make an undivided entity appear divided or conditioned.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["avacchedaka", "adhyaropa", "jiva", "brahman"],
+    relatedTerms: ["avacchedaka", "adhyaropa", "jiva", "brahman", "kalpita", "karanasharira", "kosha", "lepa", "nirupadhi", "nirvishesha", "sharira", "sthulasharira", "sukshmasharira"],
   },
   vyakarana: {
     key: "vyakarana",
@@ -263,7 +451,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Refers to Ishvara or Brahman manifesting with auspicious attributes (kalyāṇa-guṇa), form, and personality.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["nirguna", "brahman", "acintya"],
+    relatedTerms: ["nirguna", "brahman", "acintya", "form", "guna", "ishvara", "kramamukti", "nirguna-brahman", "nirvishesha", "nityasuri", "omniscience", "sarvajna", "savishesha", "shabalabrahma", "shiva", "yuktimallika"],
   },
   nirguna: {
     key: "nirguna",
@@ -275,7 +463,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Brahman beyond all human concepts, categories, and triple modes of material nature (guṇas).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["saguna", "brahman", "advaita", "anirvacya"],
+    relatedTerms: ["saguna", "brahman", "advaita", "anirvacya", "fearless", "formless", "arupaka", "guna", "gnosis", "kevala", "kutastha", "manifest", "neti-neti", "nirakara", "niranjana", "nirapeksha", "nirbhaya", "nirguna-brahman", "nirvikara", "nirvikalpa", "nirvishesha", "nishkriya", "omniscience", "savishesha", "shuddha", "shuddhacaitanya", "shuddhacit", "svaprakasha", "yuktimallika"],
   },
   abheda: {
     key: "abheda",
@@ -286,7 +474,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The philosophical position that ultimate reality is single, without internal or external divisions.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["bheda", "advaita", "advaya", "brahman", "bhedabheda", "bhedabhedavada", "dvaita", "eka", "ekarupa"],
+    relatedTerms: ["bheda", "advaita", "advaya", "brahman", "bhedabheda", "bhedabhedavada", "dvaita", "eka", "ekarupa", "paramadvaita", "phena"],
   },
   bheda: {
     key: "bheda",
@@ -297,7 +485,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "The doctrine (prominent in Dvaita) that differences between God, souls, and matter are absolute and eternal.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["abheda", "acintya", "jiva", "brahman", "bhedabheda", "bhedabhedavada", "bhartriprapanca", "dvaita"],
+    relatedTerms: ["abheda", "acintya", "jiva", "brahman", "bhedabheda", "bhedabhedavada", "bhartriprapanca", "dvaita", "nrisimhashrama", "yuktimallika"],
   },
   anusvara: {
     key: "anusvara",
@@ -343,7 +531,7 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Epistemological sources of valid knowledge accepted in Vedānta, primarily Pratyakṣa (perception), Anumāna (inference), and Śabda (verbal/scriptural testimony).",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["anumanaprayoga", "vyapti", "apramaniki", "agamashastra", "darshana", "drishti"],
+    relatedTerms: ["anumanaprayoga", "apramaniki", "agamashastra", "darshana", "drishti", "gnosis", "hetu", "hetvabhasa", "jnana", "jnata", "jneya", "kalpanagaurava", "kalpanalaghava", "karana", "karya", "kshanika", "lakshana", "madhyastha", "manasagocara", "mutual-object", "nirakarana", "niyamaka", "pratyaksha", "shruti", "tarka", "vada", "vaidharmya", "vedamula", "vyaghata", "vyapti", "vyatireka", "yathartha"],
   },
   mahavakya: {
     key: "mahavakya",
@@ -355,14 +543,14 @@ const CURATED_GLOSSARY_ENTRIES: Record<string, GlossaryTerm> = {
     explanation:
       "Profound aphorisms such as 'Tat Tvam Asi' (That Thou Art) or 'Aham Brahmāsmi' (I am Brahman) declaring supreme spiritual truth.",
     sources: ["Vedāntatattvaṁ Curated Kośa"],
-    relatedTerms: ["brahman", "atman", "advaita", "prasthanatrayi", "chandogyopanishad", "cit"],
+    relatedTerms: ["brahman", "atman", "advaita", "prasthanatrayi", "chandogyopanishad", "brihadaranyakopanishad", "cit", "mandukya", "nididhyasana", "shankara", "shruti", "upanishad"],
   },
 };
 
 function mergeGlossaryDictionaries(): Record<string, GlossaryTerm> {
   const merged: Record<string, GlossaryTerm> = {};
 
-  // Start with all 470 generated entries
+  // Start with all 1,611 generated entries
   for (const [key, gen] of Object.entries(GENERATED_GLOSSARY_ENTRIES)) {
     merged[key] = { ...gen, key };
   }
@@ -416,19 +604,41 @@ export function normalizeGlossaryKey(rawWord: string): string {
 }
 
 // Precompute fast reverse-lookup table for O(1) resolution across IAST, ASCII, altSpellings, and Devanāgarī
+// Pass 1: Primary keys and headwords always take precedence over another entry's altSpellings or shared Devanāgarī.
 const FAST_TERM_LOOKUP: Map<string, GlossaryTerm> = (() => {
   const map = new Map<string, GlossaryTerm>();
-  for (const [key, entry] of Object.entries(GLOSSARY_DICTIONARY)) {
+  const entries = Object.entries(GLOSSARY_DICTIONARY);
+
+  for (const [key, entry] of entries) {
     map.set(key.toLowerCase(), entry);
-    map.set(normalizeGlossaryKey(key), entry);
-    map.set(entry.term.toLowerCase(), entry);
-    map.set(normalizeGlossaryKey(entry.term), entry);
+    const normKey = normalizeGlossaryKey(key);
+    if (normKey && !map.has(normKey)) {
+      map.set(normKey, entry);
+    }
+    const termLower = entry.term.toLowerCase();
+    if (!map.has(termLower)) {
+      map.set(termLower, entry);
+    }
+    const normTerm = normalizeGlossaryKey(entry.term);
+    if (normTerm && !map.has(normTerm)) {
+      map.set(normTerm, entry);
+    }
+  }
+
+  // Pass 2: Register Devanāgarī and altSpellings without overwriting primary entries
+  for (const [, entry] of entries) {
     if (entry.devanagari) {
-      map.set(entry.devanagari.trim(), entry);
+      const deva = entry.devanagari.trim();
+      if (deva && !map.has(deva)) {
+        map.set(deva, entry);
+      }
     }
     if (entry.altSpellings) {
       for (const alt of entry.altSpellings) {
-        map.set(alt.toLowerCase(), entry);
+        const altLower = alt.toLowerCase();
+        if (altLower && !map.has(altLower)) {
+          map.set(altLower, entry);
+        }
         const normAlt = normalizeGlossaryKey(alt);
         if (normAlt && !map.has(normAlt)) {
           map.set(normAlt, entry);

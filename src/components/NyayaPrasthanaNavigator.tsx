@@ -7,6 +7,7 @@ import {
 } from "../utils/nyayaPrasthanaLoader";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import {
   BookOpen,
   ChevronLeft,
@@ -510,7 +511,7 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                 Canonical English Translation
               </h5>
               <p className="text-sm sm:text-base text-[#2D2319] font-cardo leading-relaxed bg-[#FAF5ED] p-3.5 rounded-xl border border-[#bf953f]/20">
-                "{activeSutra.englishTranslation}"
+                "<GlossaryAutoText text={activeSutra.englishTranslation} />"
               </p>
             </div>
 
@@ -524,6 +525,12 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
               contextTitle="Brahma-Sūtra (Nyāya Prasthāna)"
               verseNumber={activeSutra.sutraNumber}
               renderScript={(s) => transliterate(s)}
+            />
+
+            <VerseGlossaryStrip
+              text={`${activeSutra.mulaSanskrit} ${activeSutra.mulaIast} ${activeSutra.englishTranslation} ${activeSutra.adhikarana.purvapaksa} ${activeSutra.adhikarana.siddhanta}`}
+              label="Sūtra Glossary & Cross-References"
+              maxTerms={10}
             />
 
             {/* Multi-Bhāṣya and Associated Ṭīkā Commentary Section (Rendered directly below the verse) */}
@@ -567,7 +574,7 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                     1. Viṣaya (विषयः — Scriptural Passage)
                   </div>
                   <p className="text-xs text-[#2D2319] mt-1 font-serif leading-relaxed">
-                    {activeSutra.adhikarana.visayaVakya}
+                    <GlossaryAutoText text={activeSutra.adhikarana.visayaVakya} />
                   </p>
                 </div>
 
@@ -577,7 +584,7 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                     2. Saṁśaya (संशयः — The Doubt / Conflict)
                   </div>
                   <p className="text-xs text-[#2D2319] mt-1 leading-relaxed">
-                    {activeSutra.adhikarana.samsaya}
+                    <GlossaryAutoText text={activeSutra.adhikarana.samsaya} />
                   </p>
                 </div>
 
@@ -587,7 +594,7 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                     3. Pūrvapakṣa (पूर्वपक्षः — Opponent Thesis)
                   </div>
                   <p className="text-xs text-red-950 mt-1 leading-relaxed">
-                    {activeSutra.adhikarana.purvapaksa}
+                    <GlossaryAutoText text={activeSutra.adhikarana.purvapaksa} />
                   </p>
                 </div>
 
@@ -597,14 +604,15 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                     4. Siddhānta (सिद्धान्तः — Vedāntic Judgment)
                   </div>
                   <p className="text-xs text-emerald-950 mt-1 leading-relaxed">
-                    {activeSutra.adhikarana.siddhanta}
+                    <GlossaryAutoText text={activeSutra.adhikarana.siddhanta} />
                   </p>
                 </div>
               </div>
 
               {/* Saṅgati */}
               <div className="p-3 bg-[#FAF5ED] rounded-xl border border-[#bf953f]/30 text-xs text-[#5c4731]">
-                <strong className="text-[#8c6011] font-mono">5. Saṅgati (सङ्गतिः — Coherent Sequence):</strong> {activeSutra.adhikarana.sangati}
+                <strong className="text-[#8c6011] font-mono">5. Saṅgati (सङ्गतिः — Coherent Sequence):</strong>{" "}
+                <GlossaryAutoText text={activeSutra.adhikarana.sangati} />
               </div>
             </div>
 
@@ -687,7 +695,8 @@ ${sutra.crossReferences.map((cr) => `• [${cr.targetPrasthana}] ${cr.sourceRef}
                     )}
 
                     <p className="text-xs text-[#5c4731] leading-relaxed">
-                      <strong className="text-[#8c6011]">Hermeneutical Role:</strong> {ref.hermeneuticalRole}
+                      <strong className="text-[#8c6011]">Hermeneutical Role:</strong>{" "}
+                      <GlossaryAutoText text={ref.hermeneuticalRole} />
                     </p>
                   </div>
                 ))}

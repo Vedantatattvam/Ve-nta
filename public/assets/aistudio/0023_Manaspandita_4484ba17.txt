@@ -1,0 +1,57 @@
+============================================================
+Manaspandita, Manas-spandita: 1 definition | https://www.wisdomlib.org/definition/manaspandita#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(M)
+next»
+]
+— 
+
+Manaspandita in
+Vedanta glossary
+
+Manaspandita (मनस्पन्दित) refers to a “vibration of the mind”, according to Gauḍapāda—one of the early and most reputed philosophers of the Vedānta school in the Indian system of thought.—According to Gauḍapāda’s thesis, the ultimate ontological reality is the pure consciousness, which is bereft of attributes and intentionality. The world of duality is nothing but a vibration of the mind (
+manaspandita
+or
+manodṛśya
+). The pluralistic world is imagined by the mind (
+saṃkalpa
+) and this false projection is sponsored by the illusory factor called Māyā. The origination of the individual soul, which experiences the world of duality, is figurative. The finitude of the individuality of the soul is caused due to nescience (
+avidyā
+), while in reality its nature is identical with the ultimate soul—pure consciousness. The knowledge of non-difference between the individual and the supreme soul alone leads to liberation.
+
+Source
+:
+Internet Encyclopedia of Philosophy: Gaudapada (c. 500 C.E.)
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+manaspandita
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

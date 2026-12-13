@@ -29,7 +29,7 @@ import {
   Layers,
   PieChart as PieChartIcon,
 } from "lucide-react";
-import { GlossaryHover } from "./GlossaryHover";
+import { GlossaryHover, GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import { MEANING_NOT_AVAILABLE_MESSAGE, sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
 import TextReaderView from "./TextReaderView";
 import GranthaCompareView from "./GranthaCompareView";
@@ -1707,7 +1707,7 @@ export default function MappingUtility({
                       <strong className="text-[#8c6011] block mb-1 font-mono uppercase tracking-wider text-[11px]">
                         Hermeneutical Exposition & Significance:
                       </strong>
-                      {activeCommentaryOption.description}
+                      <GlossaryAutoText text={activeCommentaryOption.description} />
                     </div>
 
                     <div className="p-3 bg-white/70 rounded-xl border border-[#bf953f]/20 space-y-1.5">
@@ -1715,11 +1715,11 @@ export default function MappingUtility({
                         Core Doctrine (सिद्धान्तः):
                       </strong>
                       <p className="text-xs font-bold text-[#2D2319]">
-                        {activeCommentaryOption.coreDoctrine}
+                        <GlossaryAutoText text={activeCommentaryOption.coreDoctrine} />
                       </p>
                       <ul className="text-[11px] text-[#5c4731] space-y-1 list-disc list-inside">
                         {activeCommentaryOption.keyDoctrines.slice(0, 3).map((doc, idx) => (
-                          <li key={idx}>{doc}</li>
+                          <li key={idx}><GlossaryAutoText text={doc} /></li>
                         ))}
                       </ul>
                     </div>
@@ -1836,7 +1836,7 @@ export default function MappingUtility({
                               <strong className="text-[#8c6011] block mb-0.5 font-mono uppercase tracking-wider text-[10px]">
                                 Hermeneutical Insight & English Analysis:
                               </strong>
-                              {sample.englishExplanation}
+                              <GlossaryAutoText text={sample.englishExplanation} />
                             </div>
                           </div>
                         );
@@ -1861,12 +1861,18 @@ export default function MappingUtility({
                               <span className="text-[10px] font-mono text-[#8c6011]">{tika.century}</span>
                             </div>
                             <div className="text-[11px] text-[#8c6011]">Author: {tika.author} ({tika.tradition})</div>
-                            <p className="text-[11px] text-[#5c4731] leading-normal">{tika.description}</p>
+                            <p className="text-[11px] text-[#5c4731] leading-normal"><GlossaryAutoText text={tika.description} /></p>
                           </div>
                         ))}
                       </div>
                     </div>
                   )}
+
+                  <VerseGlossaryStrip
+                    text={`${activeCommentaryOption.name} ${activeCommentaryOption.description} ${activeCommentaryOption.coreDoctrine} ${activeCommentaryOption.keyDoctrines.join(" ")} ${(activeCommentaryOption.tikas || []).map((t) => `${t.name} ${t.description}`).join(" ")}`}
+                    label="Commentary Glossary & Cross-References"
+                    maxTerms={10}
+                  />
                 </div>
               )}
 

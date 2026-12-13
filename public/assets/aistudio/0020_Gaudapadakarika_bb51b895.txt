@@ -1,0 +1,49 @@
+============================================================
+Gaudapadakarika, Gauḍapādakārikā, Gaudapada-karika: 1 definition | https://www.wisdomlib.org/definition/gaudapadakarika#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(G)
+next»
+]
+— 
+
+Gaudapadakarika in
+Vedanta glossary
+
+Gauḍapādakārikā (गौडपादकारिका) (or Āgamaśāstra) is the name of a philosophical work attributed to Gauḍapāda.—After he was blessed with the intuitive wisdom of the Absolute, must have taught those who gathered round him the truth he had discovered and embodied it in a work which came to be called the Āgamaśāstra or Gauḍapāda-kārikā. It is an exposition of a short but important Upaniṣad called the Māṇḍūkya, which is counted as one of the principal Upaniṣads by all the schools of Vedānta. Besides the Māṇḍūkyakārikā, other works are also attributed to Gauḍapāda.
+
+Source
+:
+archive.org: Preceptors of Advaita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+gaudapadakarika
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

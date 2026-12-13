@@ -359,7 +359,11 @@ export default function TreeUtility({
                   </td>
                   {[compareTraditionA, compareTraditionB, compareTraditionC].map((tid, idx) => {
                     const trad = PARAMPARA_TRADITIONS.find((t) => t.id === tid);
-                    return <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#2D2319] font-medium">{trad?.primaryPhilosophy}</td>;
+                    return (
+                      <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#2D2319] font-medium">
+                        {trad?.primaryPhilosophy ? <GlossaryAutoText text={trad.primaryPhilosophy} /> : null}
+                      </td>
+                    );
                   })}
                 </tr>
                 <tr>
@@ -377,7 +381,11 @@ export default function TreeUtility({
                   </td>
                   {[compareTraditionA, compareTraditionB, compareTraditionC].map((tid, idx) => {
                     const trad = PARAMPARA_TRADITIONS.find((t) => t.id === tid);
-                    return <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">{trad?.realityModel}</td>;
+                    return (
+                      <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">
+                        {trad?.realityModel ? <GlossaryAutoText text={trad.realityModel} /> : null}
+                      </td>
+                    );
                   })}
                 </tr>
                 <tr>
@@ -386,7 +394,11 @@ export default function TreeUtility({
                   </td>
                   {[compareTraditionA, compareTraditionB, compareTraditionC].map((tid, idx) => {
                     const trad = PARAMPARA_TRADITIONS.find((t) => t.id === tid);
-                    return <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">{trad?.jivaBrahmanRelation}</td>;
+                    return (
+                      <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">
+                        {trad?.jivaBrahmanRelation ? <GlossaryAutoText text={trad.jivaBrahmanRelation} /> : null}
+                      </td>
+                    );
                   })}
                 </tr>
                 <tr>
@@ -395,7 +407,11 @@ export default function TreeUtility({
                   </td>
                   {[compareTraditionA, compareTraditionB, compareTraditionC].map((tid, idx) => {
                     const trad = PARAMPARA_TRADITIONS.find((t) => t.id === tid);
-                    return <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">{trad?.mokshaMeans}</td>;
+                    return (
+                      <td key={idx} className="p-3 border-r border-[#bf953f]/20 text-[#4a3928] leading-relaxed">
+                        {trad?.mokshaMeans ? <GlossaryAutoText text={trad.mokshaMeans} /> : null}
+                      </td>
+                    );
                   })}
                 </tr>
                 <tr>
@@ -446,7 +462,7 @@ export default function TreeUtility({
                       <span>{transliterate(VEDIC_ROOT_INFO.devanagariName, activeLipi)}</span>
                       <span className="text-xs text-[#8c6011] font-sans font-normal">({VEDIC_ROOT_INFO.name})</span>
                     </h3>
-                    <p className="text-xs text-[#6e5842]">{VEDIC_ROOT_INFO.description}</p>
+                    <p className="text-xs text-[#6e5842]"><GlossaryAutoText text={VEDIC_ROOT_INFO.description} /></p>
                   </div>
                 </div>
                 <span className="px-2.5 py-1 text-[11px] font-mono font-bold bg-[#bf953f]/20 text-[#8c6011] rounded-full border border-[#bf953f]/30">
@@ -467,7 +483,7 @@ export default function TreeUtility({
                     </div>
                     <div className="text-[11px] font-semibold text-[#2D2319]">{prasthana.name}</div>
                     <div className="text-[11px] text-[#6e5842]"><strong className="text-[#4a3928]">Authority:</strong> {prasthana.authority}</div>
-                    <p className="text-[11px] text-[#4a3928] leading-snug">{prasthana.significance}</p>
+                    <p className="text-[11px] text-[#4a3928] leading-snug"><GlossaryAutoText text={prasthana.significance} /></p>
                     <div className="pt-1.5 border-t border-[#bf953f]/20 flex flex-wrap gap-1">
                       {prasthana.coreTexts.map((text, tidx) => {
                         const isIso = text === "Īśa" || text === "Īśāvāsyopaniṣad";

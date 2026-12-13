@@ -1510,7 +1510,7 @@ const DVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
     { id: "dva-bhedojjivana", sanskritTitle: "भेदोज्जीवनम्", iastTitle: "Bhedojjīvanam", author: "Śrī Vyāsatīrtha", nodeKind: "prakarana" },
     { id: "dva-pramanapaddhati", sanskritTitle: "प्रमाणपद्धतिः", iastTitle: "Pramāṇapaddhatiḥ", author: "Śrī Jayatīrtha", nodeKind: "prakarana" },
     { id: "dva-vadavali", sanskritTitle: "वादावली", iastTitle: "Vādāvalī", author: "Śrī Jayatīrtha", nodeKind: "prakarana" },
-    { id: "dva-yuktimallika", sanskritTitle: "युक्तमल्लिका", iastTitle: "Yuktimallikā", author: "Śrī Vādirāja Tīrtha", nodeKind: "prakarana" },
+    { id: "dva-yuktimallika", sanskritTitle: "युक्तिमल्लिका", iastTitle: "Yuktimallikā", author: "Śrī Vādirāja Tīrtha", nodeKind: "prakarana" },
   ],
 });
 

@@ -1,0 +1,55 @@
+============================================================
+Trivargakatha, Trivargakathā, Trivarga-katha: 1 definition | https://www.wisdomlib.org/definition/trivargakatha#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(T)
+next»
+]
+— 
+
+Trivargakatha in
+Vedanta glossary
+
+Trivargakathā (त्रिवर्गकथा) refers to “talks regarding the three goals of life” (which a true Yogī is not concerned with), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart. [...] For me remaining in myself, there is no need for talk of the three goals of life (
+trivargakathā
+), of yoga or of knowledge [
+alaṃ trivargakathayā yogasya kathayā'pyalam
+]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+trivargakatha
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

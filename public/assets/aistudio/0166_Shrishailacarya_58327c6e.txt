@@ -1,0 +1,51 @@
+============================================================
+Shrishailacarya, Shri-shailacarya, Śrīśailācārya: 1 definition | https://www.wisdomlib.org/definition/shrishailacarya#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(S)
+next»
+]
+— 
+
+Shrishailacarya in
+Vedanta glossary
+
+Śrīśailācārya (श्रीशैलाचार्य) or Śailācārya (18th century) is the author of the Siddhānta Saṅgraha: a Sanskrit book dealing with Viśiṣṭādvaita and closely following the philosophical model of Vedānta Deśika.—Śrīśailācārya was identified as the author of Siddhānta Saṅgraha from the colophon of the work. It states that he belonged to Tiruvaraṅgam Āṇḍān Śrī Śailā family. He was the son and the pupil of Śrī Raṅgarāja Mahādeśika, by whose grace he has performed many sacrifices such as Vājapeya. He was also known as Śrī Śailā Deśika. This may be due to his mastery over the subject or due to the reverence paid to Śrī Vedānta Deśika or because of his father’s name.
+
+Source
+:
+Shodhganga: Siddhanta Sangraha of Srisailasarya
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+shrishailacarya
+or
+srisailacarya
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

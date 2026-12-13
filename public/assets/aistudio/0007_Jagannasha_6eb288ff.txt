@@ -1,0 +1,57 @@
+============================================================
+Jagannasha, Jagannāśa, Jagat-nasha: 2 definitions | https://www.wisdomlib.org/definition/jagannasha#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(J)
+next»
+]
+— 
+
+Jagannasha in
+Vedanta glossary
+
+Jagannāśa (जगन्नाश) refers to the “destruction of the world” (beyond which the self—Ātman is said to remain), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] How wonderful I am! Glory be to me, for whom there is no destruction, remaining even beyond the destruction of the world (
+jagannāśa
+) from Brahma down to the last clump of grass [
+brahmādi stambaparyantaṃ jagannāśe'pi tiṣṭhataḥ
+]. How wonderful I am! Glory be to me, solitary even though with a body, neither going or coming anywhere, I who abide forever, filling all that is. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+jagannasha
+or
+jagannasa
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

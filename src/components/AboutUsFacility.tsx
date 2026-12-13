@@ -5,6 +5,7 @@ import buddhodevPortrait from "../assets/buddhodev-ghosh.png";
 import saibalPortrait from "../assets/saibal-acharya.png";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 import { SISTER_REPOSITORIES } from "../utils/sisterRepositories";
+import { GlossaryAutoText } from "./GlossaryHover";
 import {
   Compass,
   BookOpen,
@@ -132,11 +133,11 @@ export default function AboutUsFacility({ onNavigateToTab }: AboutUsFacilityProp
         {/* Mission Content */}
         <div className="space-y-4 text-sm sm:text-base text-[#382b1f] leading-relaxed font-cardo">
           <p className="bg-[#FAF5ED] p-4 sm:p-5 rounded-2xl border-l-4 border-[#8c6011] text-[#2D2319] shadow-xs">
-            At <strong className="font-serif text-[#8c6011] font-black">VedantaTattvam.com</strong>, our mission is to preserve, digitize, and disseminate the profound knowledge embedded in the Vedantic tradition, irrespective of its school of thought—be it <em>Advaita</em>, <em>Vishishtadvaita</em>, <em>Dvaita</em>, <em>Shuddhadvaita</em>, <em>Achintya Bheda Abheda</em>, <em>Śāktaviśiṣṭādvaita</em>, or others.
+            At <strong className="font-serif text-[#8c6011] font-black">VedantaTattvam.com</strong>, our mission is to preserve, digitize, and disseminate the profound knowledge embedded in the Vedantic tradition, irrespective of its school of thought—be it <GlossaryAutoText text="Advaita, Vishishtadvaita, Dvaita, Shuddhadvaita, Achintya Bheda Abheda, Śāktaviśiṣṭādvaita" />, or others.
           </p>
 
           <p>
-            We are committed to creating a comprehensive, accessible, and authentic digital archive of Vedantic scriptures, commentaries, and related works. By doing so, we aim to bridge the gap between timeless spiritual wisdom and the modern digital world, empowering scholars, practitioners, and seekers worldwide with reliable and curated content.
+            <GlossaryAutoText text="We are committed to creating a comprehensive, accessible, and authentic digital archive of Vedantic scriptures, commentaries, and related works. By doing so, we aim to bridge the gap between timeless spiritual wisdom and the modern digital world, empowering scholars, practitioners, and seekers worldwide with reliable and curated content." />
           </p>
 
           <p className="italic text-[#5c4731] border-t border-[#bf953f]/20 pt-3">
@@ -152,7 +153,7 @@ export default function AboutUsFacility({ onNavigateToTab }: AboutUsFacilityProp
               <span>Universal & Inclusive</span>
             </div>
             <p className="text-xs text-[#5c4731] leading-relaxed">
-              Equitably representing classical traditions alongside regional developments, from Śaṅkara to Bengal's Śāktaviśiṣṭādvaita.
+              <GlossaryAutoText text="Equitably representing classical traditions alongside regional developments, from Śaṅkara to Bengal's Śāktaviśiṣṭādvaita." />
             </p>
           </div>
 

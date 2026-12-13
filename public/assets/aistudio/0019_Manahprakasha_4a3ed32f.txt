@@ -1,0 +1,55 @@
+============================================================
+Manahprakasha, Manah-prakasha, Manaḥprakāśa: 1 definition | https://www.wisdomlib.org/definition/manahprakasha#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(M)
+next»
+]
+— 
+
+Manahprakasha in
+Vedanta glossary
+
+Manaḥprakāśa (मनःप्रकाश) refers to the “mental display” (of delusion, dream and ignorance), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] One established in the Absolute state with an empty mind does not know the alternatives of inner stillness and lack of stillness, and of good and evil. Free of ‘me’ and ‘mine’ and of a sense of responsibility, aware that ‘Nothing exists’, with all desires extinguished within, a man does not act even in acting. He whose thinking mind is dissolved achieves the indescribable state and is free from the mental display (
+manaḥprakāśa
+) of delusion, dream and ignorance. [
+manaḥprakāśasaṃmohasvapnajāḍyavivarjitaḥ
+] [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+manahprakasha
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

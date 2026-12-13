@@ -1,0 +1,51 @@
+============================================================
+Satya-Brahman: 1 definition | https://www.wisdomlib.org/definition/satya-brahman#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(S)
+next»
+]
+— 
+
+Satya-Brahman in
+Vedanta glossary
+
+This entire universe, differentiated into name and form, was just this water in the beginning, and there was no other manifested object. Then that water produced Satya; therefore the Satya-Brahman is the first-born.
+
+The name of the Satya-Brahman also is Satya. This consists of three syllables. What are they? ‘Sa’ is one syllable, ‘Tī’ is another syllable. The ī has been added to t for facility of indication. ‘Ya’ is the third syllable. Of these, the first and last syllables, ‘Sa’ and ‘Ya,’ are truth, being free from the form of death. In the middle is untruth. Untruth is death, for the words ‘Mṛtyu’ (death) and ‘Anṛta’ (untruth) have both a t in them. This untruth, the letter t, which is a form of death, is enclosed or encompassed on either side by truth, by the two syllables ‘Sa’ and ‘Ya,’ which are forms of truth.
+
+Source
+:
+archive.org: Brihadaranyaka Upanishad
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+satya-brahman
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

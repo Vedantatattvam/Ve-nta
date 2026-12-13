@@ -1,0 +1,61 @@
+============================================================
+Nishiddhakarma, Niṣiddhakarma, Nishiddha-karma: 1 definition | https://www.wisdomlib.org/definition/nishiddhakarma#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(N)
+next»
+]
+— 
+
+Nishiddhakarma in
+Vedanta glossary
+
+Niṣiddhakarma (निषिद्धकर्म) refers to “rituals that are forbidden in the Vedas”.—Each chapter of the Bhagavadgītā describes various aspects of the means to liberation (
+mukti
+/
+mokṣa
+), which is considered the highest good in Vedānta. Śaṃkara also holds the purpose of the Bhagavadgītā to be the attainment of liberation, quickly declaring knowledge of the self, preceded by renunciation of all actions to be its means. The performance of disinterested actions, i.e. actions performed after renouncing its fruits (
+niṣkāmakarma
+), is combined with the forsaking of both those Vedic rituals that are performed solely out of desire for some personal gain (
+kāmyakarma
+) and those that are forbidden in the Vedas (
+niṣiddhakarma
+).
+
+Source
+:
+SOAS: Philosophy of Advaita Vedānta according to Madhusūdana Sarasvatī's Gūḍhārthadīpikā
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+nishiddhakarma
+or
+nisiddhakarma
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

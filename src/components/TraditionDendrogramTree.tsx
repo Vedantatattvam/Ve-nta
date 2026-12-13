@@ -7,6 +7,7 @@ import {
   TraditionTreeNode,
 } from "../traditionTreeData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 import {
   Search,
   BookOpen,
@@ -854,9 +855,17 @@ export default function TraditionDendrogramTree({
               )}
               {activeInspectorNode.node.readerNote && (
                 <span className="text-[#5c4731] italic">
-                  — {activeInspectorNode.node.readerNote}
+                  — <GlossaryAutoText text={activeInspectorNode.node.readerNote} />
                 </span>
               )}
+              <div className="w-full">
+                <VerseGlossaryStrip
+                  text={`${activeInspectorNode.node.sanskritTitle} ${activeInspectorNode.node.iastTitle} ${activeInspectorNode.node.englishSubtitle || ""} ${activeInspectorNode.node.author || ""} ${activeInspectorNode.node.readerNote || ""}`}
+                  label="Tree Node Glossary"
+                  maxTerms={6}
+                  className="pt-1.5 mt-1"
+                />
+              </div>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">

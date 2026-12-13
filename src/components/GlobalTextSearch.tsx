@@ -88,7 +88,7 @@ const SEARCH_FILTER_OPTIONS: {
     id: "glossary",
     label: "Glossary & Terms",
     shortLabel: "Glossary",
-    desc: "280+ Vedāntic concepts, Sanskrit terms & site-wide cross-references",
+    desc: "1,000+ Vedāntic concepts, Sanskrit terms & site-wide cross-references",
   },
 ];
 

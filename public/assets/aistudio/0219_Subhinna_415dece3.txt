@@ -1,0 +1,55 @@
+============================================================
+Subhinna, Su-bhinna: 1 definition | https://www.wisdomlib.org/definition/subhinna#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(S)
+next»
+]
+— 
+
+Subhinna in
+Vedanta glossary
+
+Subhinna (सुभिन्न) refers to “cutting off” (the knots of one’s heart), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] The wise man excels in being without the sense of ‘me’. Earth, a stone or gold are the same to him. The knots of his heart have been rent asunder (
+subhinna
+), and he is freed from greed and blindness. [
+subhinnahṛdayagranthirvinirdhūtarajastamāḥ
+] Who can compare with that contented, liberated soul who pays no regard to anything and has no desire left in his heart? Who but the upright man without desire knows without knowing, sees without seeing and speaks without speaking? [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+subhinna
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

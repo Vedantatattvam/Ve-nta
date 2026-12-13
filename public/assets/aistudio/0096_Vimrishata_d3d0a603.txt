@@ -1,0 +1,57 @@
+============================================================
+Vimrishata, Vimṛśata: 4 definitions | https://www.wisdomlib.org/definition/vimrishata#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(V)
+next»
+]
+— 
+
+Vimrishata in
+Vedanta glossary
+
+Vimṛśata (विमृशत) refers to “continually reflecting” (upon the unreality of the universe), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Janaka says to Aṣṭavakra]: “[...] So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent. [...] I am pure awareness though through ignorance I have imagined myself to have additional attributes. By continually reflecting (
+vimṛśata
+) like this, my dwelling place is in the Unimagined [
+evaṃ vimṛśato nityaṃ nirvikalpe sthitirmama
+]. For me there is neither bondage nor liberation. The illusion has lost its basis and ceased. Truly all this exists in me, though ultimately it does not even exist in me. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+vimrishata
+or
+vimrsata
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

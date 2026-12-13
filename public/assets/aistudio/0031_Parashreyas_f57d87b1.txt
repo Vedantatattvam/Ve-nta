@@ -1,0 +1,67 @@
+============================================================
+Parashreyas, Para-shreyas, Paraśreyas: 1 definition | https://www.wisdomlib.org/definition/parashreyas#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(P)
+next»
+]
+— 
+
+Parashreyas in
+Vedanta glossary
+
+Śuṣkatarka (शुष्कतर्क) [=
+paraṃ śreyas
+] (Cf.
+Śaṅkara
+) refers to the “highest good” (i.e., liberation).—[...] Independent human reasoning (
+śuṣkatarka
+) or experience (
+anubhava
+) alone are not conducive to liberation. Therefore, those religious traditions that claim to be based on the inspiration of omniscient founders and/or on extra-Vedic revelations cannot be soteriologically-valid means of liberation. It is essentially on the basis of this argument that Śaṅkara refutes the authority of Buddhist, Jaina, Sāṃkhya, Yoga, Pāśupata and Pāñcarātra traditions in the second
+adhyāya
+of his Brahmasūtrabhāṣya. For instance, ad Brahmasūtrabhāṣya 2.2.45, Śaṅkara says that Śāṇḍilya studied Pāñcarātra because he did not find the highest good (
+paraṃ śreyas
+, i.e. liberation) in Vedic teachings. Śaṅkara interprets Śāṇḍilya’s attitude as an offense (
+nindā
+) to the Veda, and thus rejects the entire Pāñcarātra tradition on the basis that it stands against the Veda (
+vedapratiṣedha
+).
+
+Source
+:
+academia.edu: Religious Inclusivism in the Writings of an Early Modern Sanskrit Intellectual (vedanta)
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+parashreyas
+or
+parasreyas
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

@@ -1,0 +1,55 @@
+============================================================
+Rajjusarpavat, Rajjusarpavān, Rajjusarpavan: 1 definition | https://www.wisdomlib.org/definition/rajjusarpavat#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(R)
+next»
+]
+— 
+
+Rajjusarpavat in
+Vedanta glossary
+
+Rajjusarpavat (रज्जुसर्पवत्) refers to the “resemblance of a snake in a rope”, according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this. [...] That in which all this appears—imagined like the snake in a rope (
+rajjusarpavat
+) [
+yatra viśvamidaṃ bhāti kalpitaṃ rajjusarpavat
+], that joy, supreme joy and awareness is what you are, so be happy. If one thinks of oneself as free, one is free, and if one thinks of oneself as bound, one is bound. Here this saying is true, ‘Thinking makes it so’. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+rajjusarpavat
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

@@ -5,9 +5,10 @@ import {
   normalizeGlossaryKey,
 } from "../glossary";
 import { PRESEEDED_GRANTHAS } from "../data";
-import { PARAMPARA_TRADITIONS } from "../paramparaData";
+import { PARAMPARA_TRADITIONS, VEDANTA_HISTORICAL_TIMELINE } from "../paramparaData";
 import { EARLY_VEDANTA_RESEARCH } from "../earlyVedantaData";
 import { BENGAL_VEDANTA_RESEARCH } from "../bengalVedantaData";
+import { VEDANTA_TRADITION_TREE, TraditionTreeNode } from "../traditionTreeData";
 
 export interface VerseCrossRef {
   textId: string;
@@ -46,11 +47,33 @@ export interface ScholarCrossRef {
   matchedIn: string;
 }
 
+export interface TimelineCrossRef {
+  milestoneId: string;
+  epochName: string;
+  yearOrCentury: string;
+  title: string;
+  sampradayaId: string;
+  matchedIn: string;
+}
+
+export interface TreeNodeCrossRef {
+  nodeId: string;
+  sanskritTitle: string;
+  iastTitle: string;
+  author?: string;
+  century?: string;
+  branchName: string;
+  paramparaId: string;
+  granthaId?: string;
+}
+
 export interface GlossaryCrossReferences {
   verses: VerseCrossRef[];
   granthas: GranthaCrossRef[];
   traditions: TraditionCrossRef[];
   scholars: ScholarCrossRef[];
+  timeline: TimelineCrossRef[];
+  treeNodes: TreeNodeCrossRef[];
   totalCount: number;
 }
 
@@ -62,9 +85,58 @@ const STRICT_DIACRITIC_ONLY_KEYS = new Set([
   "asat",
   "arti",
   "asha",
+  "cara",
   "catu",
   "dina",
   "dura",
+  "gir",
+  "katha",
+  "mana",
+  "mata",
+  "nari",
+  "nasa",
+  "pata",
+  "prod",
+  "sara",
+  "sima",
+  "vada",
+  "vata",
+  "vici",
+]);
+
+// Pure-English Wisdomlib headwords whose English word collides with ordinary prose in translations;
+// skip matching the bare English headword while still indexing their Sanskrit altSpellings & Devanāgarī.
+const ENGLISH_HEADWORD_SKIP_KEYS = new Set([
+  "deep-sleep",
+  "expression",
+  "fearless",
+  "figurative",
+  "five-stains",
+  "form",
+  "greatness",
+  "immovable",
+  "intelligent",
+  "light",
+  "manifest",
+  "motionless",
+  "moving",
+  "named",
+  "omniscience",
+  "reflection",
+  "restrained",
+  "sleeping",
+  "soul",
+  "thinking",
+  "truth",
+  "unborn",
+  "unnamed",
+]);
+
+const ENGLISH_ALT_SKIP_TOKENS = new Set([
+  "deep sleep",
+  "five stains",
+  "omniscient",
+  "thought",
 ]);
 
 function escapeRegex(s: string): string {
@@ -77,7 +149,9 @@ function buildSearchPatternsForEntry(entry: GlossaryTerm): {
 } {
   const key = entry.key || normalizeGlossaryKey(entry.term);
   const candidates = new Set<string>();
-  candidates.add(entry.term);
+  if (!ENGLISH_HEADWORD_SKIP_KEYS.has(key)) {
+    candidates.add(entry.term);
+  }
   if (entry.altSpellings) {
     entry.altSpellings.forEach((s) => {
       if (s && s.trim().length >= 3) candidates.add(s.trim());
@@ -91,6 +165,8 @@ function buildSearchPatternsForEntry(entry: GlossaryTerm): {
     // Skip unaccented tiny ambiguous words like "asha", "aja", "ahi", "anu"
     const hasDiacritic = /[āīūṛṝḷṅñṭḍṇśṣḥṁṃ]/i.test(clean);
     if (STRICT_DIACRITIC_ONLY_KEYS.has(key) && !hasDiacritic) continue;
+    if (ENGLISH_HEADWORD_SKIP_KEYS.has(key) && clean.toLowerCase() === entry.term.toLowerCase()) continue;
+    if (ENGLISH_ALT_SKIP_TOKENS.has(clean.toLowerCase())) continue;
     latinTokens.push(clean);
     // Also add plain ASCII form for longer (>= 5 char) terms so English prose variants match
     const ascii = clean.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -149,7 +225,7 @@ const CROSS_REF_CACHE = new Map<string, GlossaryCrossReferences>();
 export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossReferences {
   const entry = GLOSSARY_DICTIONARY[termOrKey] || lookupTerm(termOrKey);
   if (!entry) {
-    return { verses: [], granthas: [], traditions: [], scholars: [], totalCount: 0 };
+    return { verses: [], granthas: [], traditions: [], scholars: [], timeline: [], treeNodes: [], totalCount: 0 };
   }
 
   const cacheKey = entry.key || normalizeGlossaryKey(entry.term);
@@ -162,6 +238,8 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
   const verses: VerseCrossRef[] = [];
   const traditions: TraditionCrossRef[] = [];
   const scholars: ScholarCrossRef[] = [];
+  const timeline: TimelineCrossRef[] = [];
+  const treeNodes: TreeNodeCrossRef[] = [];
 
   // 1 & 2. Granthas and Verses
   for (const g of PRESEEDED_GRANTHAS) {
@@ -286,12 +364,78 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
     }
   }
 
-  const totalCount = granthas.length + verses.length + traditions.length + scholars.length;
+  // 5. Historical Timeline Milestones
+  for (const epoch of VEDANTA_HISTORICAL_TIMELINE) {
+    for (const ms of epoch.milestones) {
+      if (timeline.length >= 16) break;
+      const msText = `${ms.title} ${ms.sanskritTitle} ${ms.primaryFigures.join(" ")} ${ms.keyTexts.join(" ")} ${ms.coreEventOrDebate} ${ms.dialecticalSignificance}`;
+      if (matchesEntry(msText, latinRe, devaRe)) {
+        timeline.push({
+          milestoneId: ms.id,
+          epochName: epoch.name,
+          yearOrCentury: ms.yearOrCentury,
+          title: ms.title,
+          sampradayaId: ms.sampradayaId,
+          matchedIn: ms.coreEventOrDebate.slice(0, 120),
+        });
+      }
+    }
+    if (timeline.length >= 16) break;
+  }
+
+  // 6. Vedānta Tradition Knowledge Tree (Prasthānatrayī, Bhāṣyas, Ṭīkās & Prakaraṇas)
+  const seenTreeKeys = new Set<string>();
+  const walkTree = (
+    node: TraditionTreeNode,
+    inheritedParampara: string,
+    branchName: string,
+    depth: number
+  ) => {
+    if (treeNodes.length >= 16) return;
+    const currentParampara = node.paramparaId || inheritedParampara;
+    const currentBranch = depth === 1 ? node.iastTitle : branchName;
+    if (depth >= 1) {
+      const nodeText = `${node.sanskritTitle} ${node.iastTitle} ${node.englishSubtitle || ""} ${node.author || ""} ${node.readerNote || ""}`;
+      if (matchesEntry(nodeText, latinRe, devaRe)) {
+        const dedupeKey = `${currentParampara}::${node.iastTitle.toLowerCase()}`;
+        if (!seenTreeKeys.has(dedupeKey)) {
+          seenTreeKeys.add(dedupeKey);
+          treeNodes.push({
+            nodeId: node.id,
+            sanskritTitle: node.sanskritTitle,
+            iastTitle: node.iastTitle,
+            author: node.author,
+            century: node.century,
+            branchName: currentBranch,
+            paramparaId: currentParampara,
+            granthaId: node.granthaId,
+          });
+        }
+      }
+    }
+    if (node.children) {
+      for (const child of node.children) {
+        walkTree(child, currentParampara, currentBranch, depth + 1);
+        if (treeNodes.length >= 16) break;
+      }
+    }
+  };
+  walkTree(VEDANTA_TRADITION_TREE, "all", VEDANTA_TRADITION_TREE.iastTitle, 0);
+
+  const totalCount =
+    granthas.length +
+    verses.length +
+    traditions.length +
+    scholars.length +
+    timeline.length +
+    treeNodes.length;
   const result: GlossaryCrossReferences = {
     verses,
     granthas,
     traditions,
     scholars,
+    timeline,
+    treeNodes,
     totalCount,
   };
   CROSS_REF_CACHE.set(cacheKey, result);
@@ -304,21 +448,25 @@ const AUTO_MATCH_COMPILED: { regex: RegExp | null; tokenToKey: Map<string, strin
   const displays: string[] = [];
 
   for (const [key, gt] of Object.entries(GLOSSARY_DICTIONARY)) {
-    const addCandidate = (raw: string, allowUnaccentedShort = false) => {
+    const addCandidate = (raw: string) => {
       const clean = raw.trim();
       if (!clean || clean.length < 3) return;
       const hasDiacritic = /[āīūṛṝḷṅñṭḍṇśṣḥṁṃ]/i.test(clean);
-      if (!allowUnaccentedShort && STRICT_DIACRITIC_ONLY_KEYS.has(key) && !hasDiacritic) return;
+      if (STRICT_DIACRITIC_ONLY_KEYS.has(key) && !hasDiacritic) return;
       const lower = clean.toLowerCase();
+      if (ENGLISH_HEADWORD_SKIP_KEYS.has(key) && lower === gt.term.toLowerCase()) return;
+      if (ENGLISH_ALT_SKIP_TOKENS.has(lower)) return;
       if (!tokenToKey.has(lower)) {
         tokenToKey.set(lower, key);
         displays.push(clean);
       }
     };
 
-    addCandidate(gt.term, true);
+    if (!ENGLISH_HEADWORD_SKIP_KEYS.has(key)) {
+      addCandidate(gt.term);
+    }
     if (gt.altSpellings) {
-      gt.altSpellings.forEach((alt) => addCandidate(alt, false));
+      gt.altSpellings.forEach((alt) => addCandidate(alt));
     }
     if (gt.devanagari && gt.devanagari.trim().length >= 3 && /[\u0900-\u097F]/.test(gt.devanagari)) {
       const d = gt.devanagari.trim();

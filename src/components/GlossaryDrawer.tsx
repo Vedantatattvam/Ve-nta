@@ -23,6 +23,7 @@ import {
   Link2,
   Scale,
   BookMarked,
+  History,
 } from "lucide-react";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
 
@@ -598,6 +599,78 @@ export function GlossaryDrawer({
                                   <div className="text-[11px] text-[#5c4731] line-clamp-2 font-serif">
                                     {sc.matchedIn}
                                   </div>
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                        {/* Historical Timeline Milestones */}
+                        {focusedCrossRefs.timeline.length > 0 && (
+                          <div className="space-y-1.5">
+                            <h5 className="text-[11px] font-mono font-bold text-[#8c6011] uppercase flex items-center gap-1">
+                              <History className="w-3.5 h-3.5" />
+                              <span>Historical Epochs &amp; Milestones ({focusedCrossRefs.timeline.length})</span>
+                            </h5>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                              {focusedCrossRefs.timeline.map((tl) => (
+                                <button
+                                  key={tl.milestoneId}
+                                  type="button"
+                                  onClick={() =>
+                                    navigateAndClose("tree", { paramparaId: tl.sampradayaId })
+                                  }
+                                  className="text-left p-2.5 rounded-xl bg-[#FAF5ED] hover:bg-[#F4E6CE] border border-[#bf953f]/30 transition cursor-pointer space-y-1"
+                                >
+                                  <div className="flex items-center justify-between gap-2">
+                                    <span className="font-serif font-bold text-xs text-[#2D2319] truncate">
+                                      {tl.title}
+                                    </span>
+                                    <ArrowRight className="w-3.5 h-3.5 text-[#8c6011] shrink-0" />
+                                  </div>
+                                  <div className="text-[10px] font-mono text-[#8c6011] truncate">
+                                    {tl.yearOrCentury} • {tl.epochName}
+                                  </div>
+                                  <div className="text-[11px] text-[#5c4731] line-clamp-2 font-serif">
+                                    {tl.matchedIn}
+                                  </div>
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                        {/* Knowledge Tree & Canonical Works */}
+                        {focusedCrossRefs.treeNodes.length > 0 && (
+                          <div className="space-y-1.5">
+                            <h5 className="text-[11px] font-mono font-bold text-[#8c6011] uppercase flex items-center gap-1">
+                              <GitFork className="w-3.5 h-3.5" />
+                              <span>Knowledge Tree Works &amp; Commentaries ({focusedCrossRefs.treeNodes.length})</span>
+                            </h5>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                              {focusedCrossRefs.treeNodes.map((tn) => (
+                                <button
+                                  key={tn.nodeId}
+                                  type="button"
+                                  onClick={() =>
+                                    tn.granthaId
+                                      ? navigateAndClose("mapping", { textId: tn.granthaId })
+                                      : navigateAndClose("tree", { paramparaId: tn.paramparaId })
+                                  }
+                                  className="text-left p-2.5 rounded-xl bg-[#FAF5ED] hover:bg-[#F4E6CE] border border-[#bf953f]/30 transition cursor-pointer flex items-center justify-between gap-2"
+                                >
+                                  <div className="min-w-0">
+                                    <div className="font-serif font-bold text-xs text-[#2D2319] truncate">
+                                      {transliterate(tn.sanskritTitle, activeLipi)}
+                                    </div>
+                                    <div className="text-[10px] font-mono text-[#6e5842] truncate">
+                                      {tn.iastTitle}
+                                      {tn.author ? ` • ${tn.author}` : ""}
+                                    </div>
+                                    <div className="text-[10px] font-mono text-[#8c6011] truncate">
+                                      {tn.branchName}
+                                    </div>
+                                  </div>
+                                  <ArrowRight className="w-3.5 h-3.5 text-[#8c6011] shrink-0" />
                                 </button>
                               ))}
                             </div>

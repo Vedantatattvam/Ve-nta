@@ -26,6 +26,7 @@ import {
 import { getVerseMetadata } from "../lib/versePermalink";
 import BharatiyaLipiSwitcher from "./BharatiyaLipiSwitcher";
 import { VerseWordByWordBlock } from "./VerseWordByWordBlock";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 
 interface GranthaCompareViewProps {
   onBackToCatalog?: () => void;
@@ -620,7 +621,7 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                     {leftChapter?.chapterTitle}
                   </h4>
                   <p className="text-xs text-[#5c4731] font-serif leading-relaxed italic">
-                    {leftChapter?.summary}
+                    {leftChapter?.summary ? <GlossaryAutoText text={leftChapter.summary} /> : null}
                   </p>
                 </div>
 
@@ -657,7 +658,8 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
 
                     {/* Translation */}
                     <div className="text-xs font-serif text-[#2D2319] leading-relaxed pt-1 border-t border-[#bf953f]/15">
-                      <strong className="text-[#8c6011]">Exegesis:</strong> {v.englishTranslation}
+                      <strong className="text-[#8c6011]">Exegesis:</strong>{" "}
+                      <GlossaryAutoText text={v.englishTranslation} />
                     </div>
                   </div>
                 ))}
@@ -753,7 +755,7 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                       Scholarly English Translation & Meaning:
                     </span>
                     <p className="text-xs font-serif text-[#2D2319] leading-relaxed">
-                      {leftVerse.englishTranslation}
+                      <GlossaryAutoText text={leftVerse.englishTranslation} />
                     </p>
                   </div>
 
@@ -764,10 +766,16 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                         Doctrinal Exegesis:
                       </span>
                       <p className="text-xs text-[#5c4731] font-serif leading-relaxed">
-                        {leftVerse.commentaryNotes}
+                        <GlossaryAutoText text={leftVerse.commentaryNotes} />
                       </p>
                     </div>
                   )}
+
+                  <VerseGlossaryStrip
+                    text={`${leftVerse.mulaSanskrit} ${leftVerse.mulaIast} ${leftVerse.englishTranslation} ${leftVerse.commentaryNotes || ""}`}
+                    label="Glossary & Cross-References"
+                    maxTerms={8}
+                  />
                 </div>
               )
             )}
@@ -893,7 +901,7 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                     {rightChapter?.chapterTitle}
                   </h4>
                   <p className="text-xs text-[#5c4731] font-serif leading-relaxed italic">
-                    {rightChapter?.summary}
+                    {rightChapter?.summary ? <GlossaryAutoText text={rightChapter.summary} /> : null}
                   </p>
                 </div>
 
@@ -930,7 +938,8 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
 
                     {/* Translation */}
                     <div className="text-xs font-serif text-[#2D2319] leading-relaxed pt-1 border-t border-[#bf953f]/15">
-                      <strong className="text-[#8c6011]">Exegesis:</strong> {v.englishTranslation}
+                      <strong className="text-[#8c6011]">Exegesis:</strong>{" "}
+                      <GlossaryAutoText text={v.englishTranslation} />
                     </div>
                   </div>
                 ))}
@@ -1026,7 +1035,7 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                       Scholarly English Translation & Meaning:
                     </span>
                     <p className="text-xs font-serif text-[#2D2319] leading-relaxed">
-                      {rightVerse.englishTranslation}
+                      <GlossaryAutoText text={rightVerse.englishTranslation} />
                     </p>
                   </div>
 
@@ -1037,10 +1046,16 @@ Platform: vedāntatattvaṁ Digital Indological Research Repository (${CANONICAL
                         Doctrinal Exegesis:
                       </span>
                       <p className="text-xs text-[#5c4731] font-serif leading-relaxed">
-                        {rightVerse.commentaryNotes}
+                        <GlossaryAutoText text={rightVerse.commentaryNotes} />
                       </p>
                     </div>
                   )}
+
+                  <VerseGlossaryStrip
+                    text={`${rightVerse.mulaSanskrit} ${rightVerse.mulaIast} ${rightVerse.englishTranslation} ${rightVerse.commentaryNotes || ""}`}
+                    label="Glossary & Cross-References"
+                    maxTerms={8}
+                  />
                 </div>
               )
             )}

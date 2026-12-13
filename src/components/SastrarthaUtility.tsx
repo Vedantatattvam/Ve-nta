@@ -27,6 +27,7 @@ import Markdown from "react-markdown";
 import { jsPDF } from "jspdf";
 import { ParamparaId } from "../types";
 import { sanitizeClientErrorMessage } from "../services/multilingualLibraryService";
+import { GlossaryAutoText, VerseGlossaryStrip } from "./GlossaryHover";
 
 interface SastrarthaMessage {
   id: string;
@@ -490,6 +491,14 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
                         </div>
                       </div>
 
+                      {msg.role === "assistant" && (
+                        <VerseGlossaryStrip
+                          text={msg.content}
+                          label="Glossary Concepts Cited"
+                          maxTerms={8}
+                        />
+                      )}
+
                       <div
                         className={`flex flex-wrap items-center justify-between gap-2 text-[10px] pt-1.5 ${
                           msg.role === "user" ? "text-stone-300 justify-end" : "text-stone-500 border-t border-amber-200/40"
@@ -595,7 +604,7 @@ export const SastrarthaUtility: React.FC<SastrarthaUtilityProps> = ({
                   {preset.title}
                 </h4>
                 <p className="text-xs text-[#5c4731] line-clamp-3 leading-relaxed font-serif">
-                  {preset.query}
+                  <GlossaryAutoText text={preset.query} />
                 </p>
               </div>
 

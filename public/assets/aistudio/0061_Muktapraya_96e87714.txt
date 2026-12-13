@@ -1,0 +1,59 @@
+============================================================
+Muktapraya, Muktaprāya, Mukta-praya: 1 definition | https://www.wisdomlib.org/definition/muktapraya#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(M)
+next»
+]
+— 
+
+Muktapraya in
+Vedanta glossary
+
+Muktaprāya (मुक्तप्राय) refers to the “being totally free” and is used to describe Ātman (one’s own self), according to the
+Aṣṭāvakragītā (5th century BC)
+, an ancient text on spirituality dealing with Advaita-Vedānta topics.—Accordingly, [as Aṣṭavakra says to Janaka]: “[...] For liberation know yourself as consisting of consciousness, the witness of these [five elements]. [...] You are unattached and formless, the witness of everything—so be happy. Righteousness and unrighteousness, pleasure and pain are purely of the mind and are no concern of yours. You are neither the doer nor the reaper of the consequences, so you are always free. You are the one witness of everything, and are always totally free (
+muktaprāya
+) [
+eko draṣṭā'si sarvasya muktaprāyo'si sarvadā
+]. The cause of your bondage is that you see the witness (
+draṣṭṛ
+) as something other than this [
+ayameva hi te bandho draṣṭāraṃ paśyasītaram
+]. [...]”.
+
+Source
+:
+Wikisource: Ashtavakra Gita
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+muktapraya
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});

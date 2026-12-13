@@ -1,0 +1,51 @@
+============================================================
+Snayvasthi, Snayu-asthi, Snāyvasthi: 2 definitions | https://www.wisdomlib.org/definition/snayvasthi#vedanta
+============================================================
+Vedanta (school of philosophy)
+
+[
+«previous
+(S)
+next»
+]
+— 
+
+Snayvasthi in
+Vedanta glossary
+
+Snāyvasthi (स्नाय्वस्थि) refers to “nerves and bones”, according to the Pañcadaśī verse 7.140-141.—Accordingly: “What is there attractive in the cage‐like body, ever restless like a machine, of a woman who is but a doll made of flesh and consisting of nerves, bones and joints [i.e.,
+snāyvasthi-granthi
+]? Such are the defects of worldly pleasures, elaborately pointed out by the scriptures. No wise man, aware of these defects, will allow himself to be drowned in afflictions caused by them. [...]”.
+
+Source
+:
+Prem Pahlajrai: Pañcadaśī Chapter 7: Tṛptidīpa Prakaraṇam
+
+context information
+Vedanta (वेदान्त, vedānta) refers to a school of orthodox Hindu philosophy (astika), drawing its subject-matter from the Upanishads. There are a number of sub-schools of Vedanta, however all of them expound on the basic teaching of the ultimate reality (brahman) and liberation (moksha) of the individual soul (atman).
+Discover the meaning of
+snayvasthi
+in the context of Vedanta from
+Motilal Banarsidass
+
+// references:
+$(".pageContent.item sup a").click(function(){
+var _nr = $(this).prop("name").replace(/text([0-9]+)_([0-9]+)/gi, "$1");
+if(!$(".pageContent.item sup a").data("open")){
+$(".pageContent.item sup a").data("open", 1);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+else{
+$(".pageContent.item sup a").data("open", 0);
+var list = $(this).closest(".pageContent").find("ul").eq(_nr - 1).toggle({duration: 'fast', queue: false});
+}
+return false;
+});
+
+// 2022-08-10: click image
+$('.item section.suffix.context').click(function(e){
+if(!$(e.target).is("a") && !$(e.target).closest("a").length){
+var url = $(this).closest('section').find('footer a').attr('href');
+window.open(url, '_blank');
+}
+});
