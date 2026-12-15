@@ -2535,7 +2535,7 @@ export default function TextReaderView({
               </div>
 
               <p className="text-xs text-[#5c4731] leading-relaxed pt-1">
-                {grantha.description}
+                <GlossaryAutoText text={grantha.description} />
               </p>
 
               {/* Refutations and Support pills */}
@@ -2544,15 +2544,25 @@ export default function TextReaderView({
                   <strong className="font-mono text-red-900 block text-[10px] uppercase">
                     Refutes (Pūrvapakṣa):
                   </strong>
-                  <span className="text-red-950 font-serif leading-snug">{grantha.refutationsDet}</span>
+                  <span className="text-red-950 font-serif leading-snug">
+                    <GlossaryAutoText text={grantha.refutationsDet} />
+                  </span>
                 </div>
                 <div className="bg-emerald-50/90 border border-emerald-200/80 p-2.5 rounded-lg">
                   <strong className="font-mono text-emerald-900 block text-[10px] uppercase">
                     Upholds (Siddhānta):
                   </strong>
-                  <span className="text-emerald-950 font-serif leading-snug">{grantha.supportsDet}</span>
+                  <span className="text-emerald-950 font-serif leading-snug">
+                    <GlossaryAutoText text={grantha.supportsDet} />
+                  </span>
                 </div>
               </div>
+
+              <VerseGlossaryStrip
+                text={`${grantha.description} ${grantha.refutationsDet || ""} ${grantha.supportsDet || ""}`}
+                label="Treatise Terms"
+                maxTerms={8}
+              />
             </div>
 
             {/* 3. Chapters and Verses Index */}

@@ -6,6 +6,7 @@ import {
   TraditionTreeNode,
 } from "../traditionTreeData";
 import { useBharatiyaLipi } from "../context/BharatiyaLipiContext";
+import { VerseGlossaryStrip } from "./GlossaryHover";
 import {
   Search,
   ZoomIn,
@@ -697,40 +698,48 @@ export default function SimpleGranthaTree({
         {/* Quiet Single-Line Reference Strip (shown when a node is selected or hovered) */}
         <div className="px-4 py-2.5 border-t border-[#EFE9DE] bg-[#FAF8F4] flex flex-wrap items-center justify-between gap-2 text-xs text-[#5C4731]">
           {inspectedNode ? (
-            <>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="font-serif font-bold text-[#1F140A]" style={getTypographyStyle()}>
-                  {transliterate(inspectedNode.sanskritTitle, activeLipi)}
-                </span>
-                <span aria-hidden="true">·</span>
-                <span className="italic">{inspectedNode.iastTitle}</span>
-                {inspectedNode.author && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{inspectedNode.author}</span>
-                  </>
-                )}
-                {inspectedNode.century && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{inspectedNode.century}</span>
-                  </>
-                )}
+            <div className="w-full space-y-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-serif font-bold text-[#1F140A]" style={getTypographyStyle()}>
+                    {transliterate(inspectedNode.sanskritTitle, activeLipi)}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span className="italic">{inspectedNode.iastTitle}</span>
+                  {inspectedNode.author && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <span>{inspectedNode.author}</span>
+                    </>
+                  )}
+                  {inspectedNode.century && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <span>{inspectedNode.century}</span>
+                    </>
+                  )}
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="text-[11px] text-[#735013]">
+                    Indexed in canonical syllabus (full text forthcoming)
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setInspectedNode(null)}
+                    className="text-[#8C6011] hover:text-[#1F140A] cursor-pointer"
+                    aria-label="Dismiss selection"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                </div>
               </div>
-              <div className="flex items-center gap-3">
-                <span className="text-[11px] text-[#735013]">
-                  Indexed in canonical syllabus (full text forthcoming)
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setInspectedNode(null)}
-                  className="text-[#8C6011] hover:text-[#1F140A] cursor-pointer"
-                  aria-label="Dismiss selection"
-                >
-                  <X className="w-3.5 h-3.5" />
-                </button>
-              </div>
-            </>
+              <VerseGlossaryStrip
+                text={`${inspectedNode.sanskritTitle} ${inspectedNode.iastTitle} ${inspectedNode.englishSubtitle || ""} ${inspectedNode.author || ""} ${inspectedNode.readerNote || ""}`}
+                label="Tree Node Glossary"
+                maxTerms={6}
+                className="pt-1.5"
+              />
+            </div>
           ) : (
             <>
               <div className="flex items-center gap-2">

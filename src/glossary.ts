@@ -663,6 +663,14 @@ export function lookupTerm(rawWord: string): GlossaryTerm | null {
     FAST_TERM_LOOKUP.get(normalizeGlossaryKey(trimmed));
 
   if (direct) return direct;
+
+  // Fallback for Sanskrit Devanāgarī words carrying trailing visarga (ः) or anusvāra (ं)
+  if (/[\u0900-\u097F]/.test(trimmed) && trimmed.length >= 3 && /[ःं]$/.test(trimmed)) {
+    const stem = trimmed.slice(0, -1);
+    const stemHit = FAST_TERM_LOOKUP.get(stem);
+    if (stemHit) return stemHit;
+  }
+
   return null;
 }
 

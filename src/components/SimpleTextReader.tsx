@@ -1482,6 +1482,11 @@ export default function SimpleTextReader({
                                                     {transliterate(tika.mulaExtract, activeLipi)}
                                                   </p>
                                                 )}
+                                                {tika.englishExplanation && (
+                                                  <p className="text-xs font-serif text-[#5C4731] leading-relaxed whitespace-pre-line">
+                                                    <GlossaryAutoText text={tika.englishExplanation} />
+                                                  </p>
+                                                )}
                                               </div>
                                             ))}
                                           </div>

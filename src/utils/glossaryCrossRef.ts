@@ -108,11 +108,14 @@ const STRICT_DIACRITIC_ONLY_KEYS = new Set([
 // skip matching the bare English headword while still indexing their Sanskrit altSpellings & Devanāgarī.
 const ENGLISH_HEADWORD_SKIP_KEYS = new Set([
   "deep-sleep",
+  "dream",
+  "duality",
   "expression",
   "fearless",
   "figurative",
   "five-stains",
   "form",
+  "formless",
   "greatness",
   "immovable",
   "intelligent",
@@ -134,6 +137,7 @@ const ENGLISH_HEADWORD_SKIP_KEYS = new Set([
 
 const ENGLISH_ALT_SKIP_TOKENS = new Set([
   "deep sleep",
+  "dreaming",
   "five stains",
   "omniscient",
   "thought",
@@ -191,9 +195,13 @@ function buildSearchPatternsForEntry(entry: GlossaryTerm): {
       }
       const devaPatterns = Array.from(variants).map((v) => {
         const escaped = escapeRegex(v);
-        // Allow short inflectional suffixes on longer (>= 5 char) stems (e.g. चित्तवृत्तिः, चिदाकाशस्य),
-        // while keeping strict word boundaries on short stems (e.g. चित्, चर, अणु) to prevent false matches like किञ्चित्
-        return v.length >= 5 ? `${escaped}[\\p{L}\\p{M}]{0,3}` : escaped;
+        // Allow short inflectional suffixes on >= 4 char stems (e.g. उपशमः, चित्तवृत्तिः, चिदाकाशस्य),
+        // optional visarga/anusvāra on 3-char stems (e.g. योगः, अणुः),
+        // and strict word boundaries on 2-char stems (e.g. चित्, चर) to prevent false matches like किञ्चित्.
+        if (v.length >= 5) return `${escaped}[\\p{L}\\p{M}]{0,3}`;
+        if (v.length >= 4) return `${escaped}[\\p{L}\\p{M}]{0,2}`;
+        if (v.length >= 3) return `${escaped}[ःं]?`;
+        return escaped;
       });
       devaRe = new RegExp(`(?<![\\p{L}\\p{M}])(?:${devaPatterns.join("|")})(?![\\p{L}\\p{M}])`, "u");
     }
@@ -445,7 +453,8 @@ export function getCrossReferencesForTerm(termOrKey: string): GlossaryCrossRefer
 // Single precompiled Unicode word automaton for fast extraction of glossary terms inside any passage
 const AUTO_MATCH_COMPILED: { regex: RegExp | null; tokenToKey: Map<string, string> } = (() => {
   const tokenToKey = new Map<string, string>();
-  const displays: string[] = [];
+  const latinDisplays: string[] = [];
+  const devaDisplays: string[] = [];
 
   for (const [key, gt] of Object.entries(GLOSSARY_DICTIONARY)) {
     const addCandidate = (raw: string) => {
@@ -458,7 +467,7 @@ const AUTO_MATCH_COMPILED: { regex: RegExp | null; tokenToKey: Map<string, strin
       if (ENGLISH_ALT_SKIP_TOKENS.has(lower)) return;
       if (!tokenToKey.has(lower)) {
         tokenToKey.set(lower, key);
-        displays.push(clean);
+        latinDisplays.push(clean);
       }
     };
 
@@ -472,17 +481,26 @@ const AUTO_MATCH_COMPILED: { regex: RegExp | null; tokenToKey: Map<string, strin
       const d = gt.devanagari.trim();
       if (!tokenToKey.has(d)) {
         tokenToKey.set(d, key);
-        displays.push(d);
+        devaDisplays.push(d);
       }
     }
   }
 
-  displays.sort((a, b) => b.length - a.length);
-  if (displays.length === 0) {
+  latinDisplays.sort((a, b) => b.length - a.length);
+  devaDisplays.sort((a, b) => b.length - a.length);
+  if (latinDisplays.length === 0 && devaDisplays.length === 0) {
     return { regex: null, tokenToKey };
   }
 
-  const patternStr = `(?<![\\p{L}\\p{M}])(${displays.map(escapeRegex).join("|")})(?![\\p{L}\\p{M}])`;
+  const branches: string[] = [];
+  if (latinDisplays.length > 0) {
+    branches.push(`(?:${latinDisplays.map(escapeRegex).join("|")})`);
+  }
+  if (devaDisplays.length > 0) {
+    branches.push(`(?:${devaDisplays.map(escapeRegex).join("|")})[ःं]?`);
+  }
+
+  const patternStr = `(?<![\\p{L}\\p{M}])(${branches.join("|")})(?![\\p{L}\\p{M}])`;
   return {
     regex: new RegExp(patternStr, "giu"),
     tokenToKey,

@@ -2205,7 +2205,7 @@ export default function MappingUtility({
                       <p className={`text-[#2D2319] font-cardo ${
                         isFocused ? "text-lg leading-loose" : "text-base leading-relaxed"
                       }`}>
-                        {selectedPreset.description}
+                        <GlossaryAutoText text={selectedPreset.description} />
                       </p>
                     </div>
 
@@ -2217,7 +2217,7 @@ export default function MappingUtility({
                         <p className={`text-red-950 font-medium ${
                           isFocused ? "text-base sm:text-lg leading-[2.0]" : "text-xs leading-relaxed"
                         }`}>
-                          {selectedPreset.refutationsDet}
+                          <GlossaryAutoText text={selectedPreset.refutationsDet} />
                         </p>
                       </div>
 
@@ -2228,7 +2228,7 @@ export default function MappingUtility({
                         <p className={`text-emerald-950 font-medium ${
                           isFocused ? "text-base sm:text-lg leading-[2.0]" : "text-xs leading-relaxed"
                         }`}>
-                          {selectedPreset.supportsDet}
+                          <GlossaryAutoText text={selectedPreset.supportsDet} />
                         </p>
                       </div>
                     </div>
@@ -2243,10 +2243,18 @@ export default function MappingUtility({
                           isFocused ? "text-base sm:text-lg leading-[2.0]" : "text-xs"
                         }`}>
                           This text rests upon or directly references standard commentaries of:{" "}
-                          <strong className="text-[#8c6011] font-bold">{selectedPreset.foundationalText}</strong>.
+                          <strong className="text-[#8c6011] font-bold">
+                            <GlossaryAutoText text={selectedPreset.foundationalText || ""} />
+                          </strong>.
                         </p>
                       </div>
                     </div>
+
+                    <VerseGlossaryStrip
+                      text={`${selectedPreset.description} ${selectedPreset.refutationsDet || ""} ${selectedPreset.supportsDet || ""} ${selectedPreset.foundationalText || ""}`}
+                      label="Treatise Glossary & Cross-References"
+                      maxTerms={10}
+                    />
                   </div>
 
                   {(showTaittiriyaAnalytics ||
