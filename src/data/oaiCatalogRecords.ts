@@ -942,6 +942,51 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "type": "Text"
   },
   {
+    "id": "ganesapancaratnam",
+    "oaiIdentifier": "oai:vedantatattvam.com:ganesapancaratnam",
+    "datestamp": "2026-12-16T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Śrī Gaṇeśa Pañcaratnam",
+    "originalScriptTitle": "श्रीगणेशपञ्चरत्नम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Gaṇeśa Pañcaratnam ('Five Jewels on Śrī Gaṇeśa', also named Mahāgaṇeśapañcaratnam in its phalaśruti) is a celebrated six-stanza hymn by Śrīmad Ādi Śaṅkarācārya composed in the brisk, rhythmic Pañcacāmara metre. Across five jewel-stanzas and a concluding phalaśruti, it reveres Vināyaka as the bestower of liberation (vimukti-sādhaka), identifies Him as Parātpara Maheśvara and the imperishable Reality (akṣara) celebrated in eternal Vedic revelation (cirantanokti-bhājana), and culminates in inward contemplation of Ekadanta shining ceaselessly within the heart of yogīs. [1 chapter, 6 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Gaṇeśa (Hindu deity)",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Pañcaratnam",
+      "advaita",
+      "6 Classical Metrical Ślokas",
+      "Sanskrit",
+      "Pañcacāmara",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/ganesapancaratnam/1/1",
+      "VT-ADV-8856",
+      "ark:/82340/vt.adv.ganesapancaratnam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
     "id": "advaitanubhuti",
     "oaiIdentifier": "oai:vedantatattvam.com:advaitanubhuti",
     "datestamp": "2026-12-08T00:00:00Z",

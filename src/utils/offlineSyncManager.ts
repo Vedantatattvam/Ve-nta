@@ -32,6 +32,7 @@ const STATIC_CORPUS_FILES = [
   "dasaslokistuti.txt",
   "dhanyastakam.txt",
   "drgdrsyaviveka.txt",
+  "ganesapancaratnam.txt",
   "isopanisad.txt",
   "jivanmuktanandalahari.txt",
   "jivanmuktiviveka.txt",

@@ -94,6 +94,7 @@ const SHORT_WORK_TITLES: Record<string, string> = {
   advaitamakaranda: "Advaitamakarandaḥ",
   advaitarasamanjari: "Advaitarasamañjarī",
   advaitapancaratnam: "Advaita Pañcaratnam",
+  ganesapancaratnam: "Śrī Gaṇeśa Pañcaratnam",
   advaitanubhuti: "Advaitānubhūtiḥ",
   anatmasrivigarhana: "Anātmaśrīvigarhaṇam",
   aparokshanubhuti: "Aparokṣānubhūtiḥ",

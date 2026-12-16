@@ -819,7 +819,16 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "branch",
       defaultExpanded: false,
       children: [
-        { id: "adv-ganesa-panjara", sanskritTitle: "श्रीगणेशपञ्जरत्नम्", iastTitle: "Śrī Gaṇeśa Pañcaratnam", nodeKind: "stotra" },
+        {
+          id: "adv-ganesa-panjara",
+          sanskritTitle: "श्रीगणेशपञ्चरत्नम्",
+          iastTitle: "Śrī Gaṇeśa Pañcaratnam",
+          author: "Ādi Śaṅkarācārya",
+          century: "8th Century CE",
+          paramparaId: "advaita",
+          nodeKind: "stotra",
+          granthaId: "ganesapancaratnam",
+        },
         { id: "adv-sivapancaksara", sanskritTitle: "शिवपञ्चाक्षरस्तोत्रम्", iastTitle: "Śiva Pañcākṣara Stotram", nodeKind: "stotra" },
         { id: "adv-laksminrsimha", sanskritTitle: "श्रीलक्ष्मीनृसिंहपञ्चरत्नम्", iastTitle: "Śrī Lakṣmī-Nṛsiṁha Pañcaratnam", nodeKind: "stotra" },
         {

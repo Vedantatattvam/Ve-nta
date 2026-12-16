@@ -335,6 +335,7 @@ export default function SimpleTextReader({
     ];
     const sankaraKritiStotraIds = [
       "advaitapancaratnam",
+      "ganesapancaratnam",
       "kaupinapancakam",
       "jivanmuktanandalahari",
       "dasaslokistuti",

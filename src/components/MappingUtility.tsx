@@ -703,6 +703,7 @@ export default function MappingUtility({
     () =>
       new Set([
         "advaitapancaratnam",
+        "ganesapancaratnam",
         "kaupinapancakam",
         "jivanmuktanandalahari",
         "dasaslokistuti",
