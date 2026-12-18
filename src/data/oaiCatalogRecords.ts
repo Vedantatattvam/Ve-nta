@@ -1078,6 +1078,552 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "type": "Text"
   },
   {
+    "id": "devibhujangastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:devibhujangastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Devībhujaṅgastotram",
+    "originalScriptTitle": "देवीभुजङ्गस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Devībhujaṅgastotram is a twenty-eight-stanza hymn in Bhujaṅgaprayāta metre attributed to Śrīmad Ādi Śaṅkarācārya celebrating Tripurasundarī-Śaṅkarādvaita as pure non-dual Consciousness transcending the five kośas and the tripuṭī of knower, knowing, and known. [1 chapter, 28 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Devī / Tripurasundarī (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Bhujaṅgaprayāta",
+      "advaita",
+      "28 Classical Metrical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/devibhujangastotram/1/1",
+      "VT-ADV-8859",
+      "ark:/82340/vt.adv.devibhujangastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "devicatussastyupacarapujastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:devicatussastyupacarapujastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Devīcatuḥṣaṣṭyupacārapūjāstotram",
+    "originalScriptTitle": "देवीचतुःषष्ट्युपचारपूजास्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Devīcatuḥṣaṣṭyupacārapūjāstotram is the renowned seventy-two-stanza mental liturgy (mānasa-pūjā) offering sixty-four loving services to the Divine Mother from dawn awakening through nocturnal repose, serene dhyāna, forgiveness prayer, and phalaśruti. [1 chapter, 72 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Mānasa-Pūjā / Devī Worship",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Mānasa-Pūjā",
+      "advaita",
+      "72 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/devicatussastyupacarapujastotram/1/1",
+      "VT-ADV-8860",
+      "ark:/82340/vt.adv.devicatussastyupacarapujastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "gauridasakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:gauridasakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Gaurīdaśakam",
+    "originalScriptTitle": "गौरीदशकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Gaurīdaśakam is an eleven-verse hymn (ten stanzas plus phalaśruti) attributed to Śrīmad Ādi Śaṅkarācārya praising Mother Gaurī as Satya-Jñānānandamayī, Śabdabrahman, and the radiant inner guide ascending from Mūlādhāra to Brahmarandhra. [1 chapter, 11 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Gaurī / Pārvatī (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Daśakam",
+      "advaita",
+      "11 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/gauridasakam/1/1",
+      "VT-ADV-8861",
+      "ark:/82340/vt.adv.gauridasakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "kalyanavrstistava",
+    "oaiIdentifier": "oai:vedantatattvam.com:kalyanavrstistava",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Kalyāṇavṛṣṭistavaḥ",
+    "originalScriptTitle": "कल्याणवृष्टिस्तवः",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Kalyāṇavṛṣṭistavaḥ is a sixteen-stanza hymn attributed to Śrīmad Ādi Śaṅkarācārya invoking showers of auspicious grace from Mother Lalitā-Tripurasundarī, celebrating Her compassionate glances and union of Śrīvidyā with Advaitic realization. [1 chapter, 16 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Tripurasundarī / Lalitā (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Stava",
+      "advaita",
+      "16 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/kalyanavrstistava/1/1",
+      "VT-ADV-8862",
+      "ark:/82340/vt.adv.kalyanavrstistava"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "lalitavadanaravindam",
+    "oaiIdentifier": "oai:vedantatattvam.com:lalitavadanaravindam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Lalitāvadanāravindam",
+    "originalScriptTitle": "ललितावदनारविन्दम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Lalitāvadanāravindam is a serene six-verse hymn attributed to Śrīmad Ādi Śaṅkarācārya meditating tenderly upon the luminous lotus face of Mother Lalitā Tripurasundarī. [1 chapter, 6 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Lalitā Tripurasundarī (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra",
+      "advaita",
+      "6 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/lalitavadanaravindam/1/1",
+      "VT-ADV-8863",
+      "ark:/82340/vt.adv.lalitavadanaravindam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "mantramatrkapuspamalastava",
+    "oaiIdentifier": "oai:vedantatattvam.com:mantramatrkapuspamalastava",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Mantramātṛkāpuṣpamālāstavaḥ",
+    "originalScriptTitle": "मन्त्रमातृकापुष्पमालास्तवः",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Mantramātṛkāpuṣpamālāstavaḥ is a seventeen-stanza floral garland of praise attributed to Śrīmad Ādi Śaṅkarācārya weaving the sacred Mātṛkā letters and Śrīvidyā mantra contemplation into devotional Advaita verse. [1 chapter, 17 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Mātṛkā / Śrīvidyā (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Stava",
+      "advaita",
+      "17 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/mantramatrkapuspamalastava/1/1",
+      "VT-ADV-8864",
+      "ark:/82340/vt.adv.mantramatrkapuspamalastava"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "navaratnamalika",
+    "oaiIdentifier": "oai:vedantatattvam.com:navaratnamalika",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Navaratnamālikā",
+    "originalScriptTitle": "नवरत्नमालिका",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Navaratnamālikā is a luminous nine-gem garland of meditative stanzas (with closing Rathoddhatā phalaśruti explicitly signed 'śaṅkareṇa racitām') uniting Śākta, Śaiva, and Vaiṣṇava iconography in contemplation of Paradevatā as Praṇava-rūpiṇī and synthesis of Veda and Āgama. [1 chapter, 10 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Paradevatā / Tripurasundarī / Kālikā (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Navaratnamālikā",
+      "advaita",
+      "10 Classical Metrical Ślokas",
+      "Sanskrit",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/navaratnamalika/1/1",
+      "VT-ADV-8865",
+      "ark:/82340/vt.adv.navaratnamalika"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "saundaryalahari",
+    "oaiIdentifier": "oai:vedantatattvam.com:saundaryalahari",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Saundaryalaharī",
+    "originalScriptTitle": "सौन्दर्यलहरी",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Saundaryalaharī ('Wave of Beauty', comprising Ānandalaharī vv. 1–41 and Saundaryalaharī vv. 42–100) is the crown jewel of Śākta-Advaita devotional poetry in Śikhariṇī metre attributed to Śrīmad Ādi Śaṅkarācārya. Part I unveils Śiva-Śakti non-duality (v. 1), Maṇidvīpa (v. 8), Kuṇḍalinī ascent (vv. 9–10), Śrīcakra geometry (v. 11), Pañcadaśī mantra (v. 32), universal self-surrender (v. 27), and the six cakra meditations (vv. 36–41). Part II unfolds a radiant crown-to-foot (keśādi-pādānta) meditation culminating in Turīyā Parabrahman (v. 97), Jīvanmukti bliss (v. 99), and the closing offering of Her own words (v. 100). [2 chapters, 100 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Tripurasundarī / Lalitā (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Laharī",
+      "advaita",
+      "100 Classical Śikhariṇī Ślokas",
+      "Sanskrit",
+      "Śikhariṇī",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/saundaryalahari/1/1",
+      "VT-ADV-8866",
+      "ark:/82340/vt.adv.saundaryalahari"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "tripurasundaryastakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:tripurasundaryastakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Tripurasundaryaṣṭakam",
+    "originalScriptTitle": "त्रिपुरसुन्दर्यष्टकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Tripurasundaryaṣṭakam is a jewel-like eight-verse hymn in Pṛthvī metre attributed to Śrīmad Ādi Śaṅkarācārya, praising Mother Tripurasundarī in Her musical Śyāmalā/Mātaṅgī and crimson Lalitā aspects—from the kadamba grove and golden vīṇā (vv. 1–3) through the six lotus-cakras and Śrīcakra (v. 4), the beloved Lalitā japa-dhyāna (v. 7), and Her royal service by Śacī, Sarasvatī, and Lakṣmī (v. 8). [1 chapter, 8 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Tripurasundarī / Śyāmalā / Mātaṅgī (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Aṣṭakam",
+      "advaita",
+      "8 Classical Pṛthvī Ślokas",
+      "Sanskrit",
+      "Pṛthvī",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/tripurasundaryastakam/1/1",
+      "VT-ADV-8867",
+      "ark:/82340/vt.adv.tripurasundaryastakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "tripurasundarimanasapujastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:tripurasundarimanasapujastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Tripurasundarīmānasapūjāstotram",
+    "originalScriptTitle": "त्रिपुरसुन्दरीमानसपूजास्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Tripurasundarīmānasapūjāstotram (127 verses) is an extraordinary masterwork of contemplative Advaita-Śrīvidyā worship attributed to Śrīmad Ādi Śaṅkarācārya. Guided across four chapters, the seeker crosses the Ocean of Nectar into Maṇidvīpa (vv. 1–27), offers bath, silk garments, and crown-to-toe royal adornments (vv. 28–62), processes to the Sabhāmaṇḍapa to honor the Oghatraya, Bindu Lion-Throne, and all nine Śrīcakra āvaraṇas (vv. 63–98), and culminates in floral offerings, Kāmakalā meditation, the grand sattvic banquet, Annapūrṇā, unstruck nāda and unmanī stillness, aṣṭāṅga surrender, and reliance on Her grace (vv. 99–127). [4 chapters, 127 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Tripurasundarī / Śrīvidyā Mānasapūjā (Hindu Devī)",
+      "Śrīcakra Navāvaraṇa & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Mānasapūjā",
+      "advaita",
+      "127 Classical Ślokas",
+      "Sanskrit",
+      "Mālinī, Śārdūlavikrīḍita, Śikhariṇī, Pṛthvī, Rathoddhatā, Anuṣṭubh",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/tripurasundarimanasapujastotram/1/1",
+      "VT-ADV-8868",
+      "ark:/82340/vt.adv.tripurasundarimanasapujastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "tripurasundarivedapadastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:tripurasundarivedapadastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Tripurasundarīvedapādastotram",
+    "originalScriptTitle": "त्रिपुरसुन्दरीवेदपादस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Tripurasundarīvedapādastotram (110 verses) is a celebrated Śruti-woven devotional-philosophical hymn traditionally attributed to Śrīmad Ādi Śaṅkarācārya (v. 109). Nearly every stanza culminates in a verbatim pāda from the Ṛgveda, Yajurveda (Śrī Rudram, Durgāsūkta, Śrīsūkta), or Principal Upaniṣads (Īśa, Kena, Kaṭha, Muṇḍaka, Taittirīya, Śvetāśvatara, Kaivalya). Across three chapters, it invokes Gaṇapati, Ṣaṇmukha, and Sarasvatī, envisions Maṇidvīpa, Kāmeśvara, and Mahātripurasundarī (vv. 1–37), unfolds Śrīcakra worship, Kuṇḍalinī ascent, and Oṁ/Kādi contemplation (vv. 38–74), and culminates in Advaita realization ('neha nānāsti kiñcana', v. 79), HRĪṀ and Pañcadaśī glory, phalaśruti, and 'yatraiva yatraiva mano madīyam' (v. 110). [3 chapters, 110 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Tripurasundarī / Veda-Śrīvidyā Samanvaya",
+      "Vedapāda Stotra (Śruti Quotations)",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Vedapāda",
+      "advaita",
+      "110 Classical Ślokas",
+      "Sanskrit",
+      "Anuṣṭubh, Upajāti, Āryā with Vedic Fourth Pādas",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/tripurasundarivedapadastotram/1/1",
+      "VT-ADV-8869",
+      "ark:/82340/vt.adv.tripurasundarivedapadastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "anandalahari",
+    "oaiIdentifier": "oai:vedantatattvam.com:anandalahari",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Ānandalaharī",
+    "originalScriptTitle": "आनन्दलहरी",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Standalone 20-verse Śrī Ānandalaharī ('Wave of Bliss', opening 'Bhavāni stotuṁ tvāṁ prabhavati...') in Śikhariṇī metre traditionally attributed to Śrīmad Ādi Śaṅkarācārya, distinct from the 41-verse Part I of Saundaryalaharī. Celebrates Bhavānī's ineffable beauty (vv. 1–2), Gaurī, Mātaṅgī, and Aparṇā (vv. 3–7), the four puruṣārthas (v. 8), unconditioned grace and sole surrender (vv. 9–13), witty praise of how Her grace enriches Śiva (vv. 14–19), and the cooling spring-lake meditation banishing all fever (v. 20). [1 chapter, 20 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Bhavānī / Gaurī / Mātaṅgī / Aparṇā (Hindu Devī)",
+      "Bhakti & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Laharī",
+      "advaita",
+      "20 Classical Śikhariṇī Ślokas",
+      "Sanskrit",
+      "Śikhariṇī",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/anandalahari/1/1",
+      "VT-ADV-8870",
+      "ark:/82340/vt.adv.anandalahari"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
     "id": "advaitanubhuti",
     "oaiIdentifier": "oai:vedantatattvam.com:advaitanubhuti",
     "datestamp": "2026-12-08T00:00:00Z",

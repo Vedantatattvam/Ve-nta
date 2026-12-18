@@ -346,6 +346,18 @@ export default function SimpleTextReader({
       "subrahmanyabhujangam",
       "ganesabhujangam",
       "bhavanibhujangam",
+      "devibhujangastotram",
+      "devicatussastyupacarapujastotram",
+      "gauridasakam",
+      "kalyanavrstistava",
+      "lalitavadanaravindam",
+      "mantramatrkapuspamalastava",
+      "navaratnamalika",
+      "saundaryalahari",
+      "tripurasundaryastakam",
+      "tripurasundarimanasapujastotram",
+      "tripurasundarivedapadastotram",
+      "anandalahari",
       "daksinamurti-upasakanam",
     ];
     const postSankaraPrakaranaIds = [

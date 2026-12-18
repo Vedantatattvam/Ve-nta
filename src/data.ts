@@ -34,6 +34,18 @@ import { NIRVANAMANJARI_GRANTHA } from "./nirvanamanjariData";
 import { SUBRAHMANYABHUJANGAM_GRANTHA } from "./subrahmanyabhujangamData";
 import { GANESABHUJANGAM_GRANTHA } from "./ganesabhujangamData";
 import { BHAVANIBHUJANGAM_GRANTHA } from "./bhavanibhujangamData";
+import { DEVIBHUJANGASTOTRAM_GRANTHA } from "./devibhujangastotramData";
+import { DEVICATUSSASTYUPACARAPUJASTOTRAM_GRANTHA } from "./devicatussastyupacarapujastotramData";
+import { GAURIDASAKAM_GRANTHA } from "./gauridasakamData";
+import { KALYANAVRSTISTAVA_GRANTHA } from "./kalyanavrstistavaData";
+import { LALITAVADANARAVINDAM_GRANTHA } from "./lalitavadanaravindamData";
+import { MANTRAMATRKAPUSPAMALASTAVA_GRANTHA } from "./mantramatrkapuspamalastavaData";
+import { NAVARATNAMALIKA_GRANTHA } from "./navaratnamalikaData";
+import { SAUNDARYALAHARI_GRANTHA } from "./saundaryalahariData";
+import { TRIPURASUNDARYASTAKAM_GRANTHA } from "./tripurasundaryastakamData";
+import { TRIPURASUNDARIMANASAPUJASTOTRAM_GRANTHA } from "./tripurasundarimanasapujastotramData";
+import { TRIPURASUNDARIVEDAPADASTOTRAM_GRANTHA } from "./tripurasundarivedapadastotramData";
+import { ANANDALAHARI_GRANTHA } from "./anandalahariData";
 import { DAKSINAMURTI_UPASAKANAM_GRANTHA } from "./daksinamurtistotramData";
 import { TATTVABODHA_GRANTHA } from "./tattvabodhaData";
 import { TATTVOPADESA_GRANTHA } from "./tattvopadesaData";
@@ -176,6 +188,18 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   SUBRAHMANYABHUJANGAM_GRANTHA,
   GANESABHUJANGAM_GRANTHA,
   BHAVANIBHUJANGAM_GRANTHA,
+  DEVIBHUJANGASTOTRAM_GRANTHA,
+  DEVICATUSSASTYUPACARAPUJASTOTRAM_GRANTHA,
+  GAURIDASAKAM_GRANTHA,
+  KALYANAVRSTISTAVA_GRANTHA,
+  LALITAVADANARAVINDAM_GRANTHA,
+  MANTRAMATRKAPUSPAMALASTAVA_GRANTHA,
+  NAVARATNAMALIKA_GRANTHA,
+  SAUNDARYALAHARI_GRANTHA,
+  TRIPURASUNDARYASTAKAM_GRANTHA,
+  TRIPURASUNDARIMANASAPUJASTOTRAM_GRANTHA,
+  TRIPURASUNDARIVEDAPADASTOTRAM_GRANTHA,
+  ANANDALAHARI_GRANTHA,
   DAKSINAMURTI_UPASAKANAM_GRANTHA,
   NIRVANASATKAM_GRANTHA,
   NAISKARMYASIDDHI_GRANTHA,

@@ -1,0 +1,771 @@
+# Tripurasundarīvedapādastotram
+# Title: Tripurasundarīvedapādastotram (त्रिपुरसुन्दरीवेदपादस्तोत्रम् — श्रीमच्छङ्करभगवत्पूज्यपादविरचितम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:tripurasundarivedapadastotram)
+
+=== CHAPTER 1: Part I: Invocations, Maṇidvīpa & Cosmic Mother (Verses 1–37) ===
+## प्रथमो भागः — मङ्गलाचरण-मणिद्वीप-जगज्जननी-स्तुतिः (श्लोकाः १–३७)
+
+[1.1] वेदपादस्तवं वक्ष्ये — Invocation to Gaṇapati (Vedic Danti-Gāyatrī)
+वेदपादस्तवं वक्ष्ये देव्याः प्रियचिकीर्षया।
+यथामति मतिं देवस्तन्नो दन्तिः प्रचोदयात्।।1।।
+@en: Desiring to please the Goddess, I shall compose this Vedapāda hymn according to my understanding. May Lord Gaṇapati, the tusked deity, inspire our intellect!
+[app.: Opens the Vedapāda genre where the fourth pāda quotes a Vedic mantra verbatim—here 'tan no dantiḥ pracodayāt' from Taittirīya Āraṇyaka (10.1.5).]
+
+[1.2] अकिंचित्करकर्मभ्यः — Invocation to Subrahmaṇya (Ṣaṇmukha-Gāyatrī)
+अकिंचित्करकर्मभ्यः प्रत्याहृत्य कृपावशात्।
+सुब्रह्मण्यः स्तुतावस्यां तन्नः षण्मुखः प्रचोदयात्।।2।।
+@en: Withdrawing us by grace from futile worldly actions, may Lord Subrahmaṇya—the six-faced Ṣaṇmukha—inspire us in composing this hymn!
+[app.: Fourth pāda echoes the Skanda/Ṣaṇmukha Gāyatrī ('tan naḥ ṣaṇmukhaḥ pracodayāt') from Mahānārāyaṇa Upaniṣad tradition.]
+
+[1.3] अकारादिक्षकारान्त — Invocation to Sarasvatī (Ṛgvedic Pāda)
+अकारादिक्षकारान्तवर्णावयवशालिनी।
+वीणापुस्तकहस्ताव्यात्प्रणो देवी सरस्वती।।3।।
+@en: Embodying the alphabet from 'A' to 'Kṣa' as Her very limbs, holding vīṇā and scripture in Her hands, may Goddess Sarasvatī protect us!
+[app.: Fourth pāda quotes Ṛgveda 6.61.4 ('pra ṇo devī sarasvatī vājebhir vājinīvatī'). Preserves printed 'प्रणो' verbatim.]
+
+[1.4] या वर्णपदवाक्यार्थ — Prayer for Inspired Speech & Intellect
+या वर्णपदवाक्यार्थगद्यपद्यस्वरूपिणी।
+वाचि नर्तयतु क्षिप्रं मेधां देवी सरस्वती।।4।।
+@en: May Goddess Sarasvatī—the essence of letters, words, sentences, prose, and poetry—swiftly make radiant intelligence dance upon my tongue!
+[app.: Celebrates Sarasvatī as the inner unity of language (varṇa, pada, vākyārtha) and poetic brilliance (medhā).]
+
+[1.5] उपास्यमाना विप्रेन्द्रैः — Prayer to Sandhyāvidyā Sarasvatī
+उपास्यमाना विप्रेन्द्रैः सन्ध्यासु च तिसृष्वपि।
+सद्यः प्रसीद मे मातः सन्ध्याविद्ये सरस्वती।।5।।
+@en: O Mother Sarasvatī, Wisdom of the Three Sandhyās, worshipped at dawn, noon, and dusk by the foremost sages—be swiftly gracious unto me!
+[app.: Links Sarasvatī to the threefold daily Gāyatrī meditation (prātaḥ, mādhyāhna, sāyaṁ sandhyā).]
+
+[1.6] मन्दा निन्दालोलुपाहं — Humility Reassured by Vedic Grace
+मन्दा निन्दालोलुपाहं स्वभावा-
+देतत्स्तोत्रं पूर्यते किं मयेति।
+मा ते भीतिर्हे मते त्वादृशाना-
+मेषा नेत्री राधसा सूनृतानाम्।।6।।
+@en: 'Dull and fault-prone by nature, can I ever complete this hymn?' Fear not, O my mind! For souls like thee, She is the very leader granting truthful speech and abundant grace!
+[app.: Quotes Ṛgveda 1.113.4 ('eṣā netrī rādhasaḥ sūnṛtānām') addressed to Uṣas—reassuring the hesitant poet. Preserves printed 'राधसा'.]
+
+[1.7] तरङ्गभ्रुकुटीकोटि — Salutation to the Ocean of Nectar
+तरङ्गभ्रुकुटीकोटिभङ्ग्या तर्जयते जराम्।
+सुधामयाय शुभ्राय सिन्धूनां पतये नमः।।7।।
+@en: Salutations to the bright Ocean of Nectar, Lord of Rivers—driving away old age and decay with the frown of its countless surging waves!
+[app.: Weaves Śrī Rudram's 'sindhūnāṁ pataye namaḥ' (Taittirīya Saṁhitā 4.5.7) into the opening vision of the Sudhāsindhu.]
+
+[1.8] तस्य मध्ये मणिद्वीपः — Maṇidvīpa, Abode of Lalitā
+तस्य मध्ये मणिद्वीपः कल्पकारामभूषितः।
+अस्तु मे ललितावासः स्वस्तिदा अभयंकरः।।8।।
+@en: In the midst of that nectar-ocean rises Maṇidvīpa, graced with groves of wish-fulfilling trees. May that abode of Lalitā grant me auspicious peace and fearlessness!
+[app.: Echoes the Vedic benediction 'svastidā abhayaṅkaraḥ' while placing Lalitā's jewel island at the center of contemplation.]
+
+[1.9] कदम्बमञ्जरीनिर्यद् — Salutation to the Kadamba Forest
+कदम्बमञ्जरीनिर्यद्वारुणीपारणोन्मदैः।
+द्विरेफैर्वर्णनीयाय वनानां पतये नमः।।9।।
+@en: Salutations to the Lord of Groves—sung in praise by humming bees intoxicated on nectar dripping from clusters of kadamba blossoms!
+[app.: Quotes 'vanānāṁ pataye namaḥ' directly from Śrī Rudram (TS 4.5.2), honoring the sacred kadamba forest of Maṇidvīpa.]
+
+[1.10] तत्र वप्रावली लीला — Ramparts & Towering Gopuras of Śrīpura
+तत्र वप्रावली लीला गगनोल्लङ्घिगोपुरम्।
+मातः कौतूहलं दद्यात्सꣳ हार्यं(?) नगरं तव।।10।।
+@en: O Mother, may Thy wondrous royal city—with its playful rings of ramparts and gateways piercing the very sky—fill my heart with rapturous awe!
+[app.: Preserves user printed reading 'सꣳ हार्यं(?)' (likely Vedic-nasal orthographic note for 'संहार्यम्' / 'संहाद्यम्' / 'शर्म्यम्').]
+
+[1.11] पकरन्दझरीमज्जन् — The Lotus Forest Ringed With Glory
+पकरन्दझरीमज्जन्मिलिन्दकुलसंकुलाम्।
+प(?)द्माटवीं वन्दे यशसा संपरीवृताम्।।11।।
+@en: I bow to that sacred lotus-grove surrounded by glory, teeming with swarms of bees plunging into cascading streams of honey!
+[app.: Preserves exact printed text 'पकरन्दझरी' (standard: 'मकरन्दझरी') and 'प(?)द्माटवीं' (standard: 'पद्माटवीं').]
+
+[1.12] तत्रैव चिन्तामणिधोरणार्चिभिः — The Cintāmaṇi Mansion
+तत्रैव चिन्तामणिधोरणार्चिभि-
+र्विनिर्मितं रोपितरत्नश्रृङ्गम्।
+भजे भवानीभवनावतंस-
+मादित्यवर्णं तमसः परस्तात्।।12।।
+@en: There I worship the crown-palace of Bhavānī—wrought from beams of streams of wish-fulfilling gems and topped with jeweled spires—sun-hued, beyond all darkness!
+[app.: Quotes the iconic 'āditya-varṇaṁ tamasaḥ parastāt' (Puruṣasūkta / Śvetāśvatara Up. 3.8). Preserves printed 'रत्नश्रृङ्गम्'.]
+
+[1.13] मुनिभिः स्वात्मलाभाय — The Śrīcakra in the Supreme Space
+मुनिभिः स्वात्मलाभाय यच्चक्रं हृदि सेव्यते।
+तत्र पश्यामि बुद्ध्या तदक्षरे परमे व्योमन्।।13।।
+@en: That Śrīcakra which sages worship within the heart to realize their true Self—that very cakra I behold with awakened intellect in the imperishable Supreme Sky!
+[app.: Quotes Ṛgveda 1.164.39 / Taittirīya Up. / Muṇḍaka ('yad akṣare parame vyoman')—equating the Śrīcakra with cidākāśa.]
+
+[1.14] पञ्चब्रह्ममयो मञ्चः — The Five-Brahma Couch in the Bindu
+पञ्चब्रह्ममयो मञ्चस्तत्र यो बिन्दुमध्यगः।
+तव कामेशि वासोऽयमायुष्मन्तं करोतु माम्।।14।।
+@en: O Kāmeśvarī, may that couch formed of the Five Brahmas resting in the central Bindu—Thy sacred seat—grant me full and blessed longevity!
+[app.: Pañcabrahmamaya mañca: Brahmā, Viṣṇu, Rudra, Īśvara as four legs and Sadāśiva as the seat supporting Lalitā.]
+
+[1.15] नानारत्नगुलुच्छाली — The Jeweled Canopy Overhead
+नानारत्नगुलुच्छालीकान्तिकिम्मीलितोदरम्।
+विमृशामि वितानं तेऽतिश्लक्ष्णमतिलोमशम्।।15।।
+@en: I contemplate Thy royal canopy—its interior shimmering with dappled rays from clusters of diverse gems, exceedingly smooth, soft, and richly fringed!
+[app.: Echoes the Vedic ceremonial formula 'atiślakṣṇam atilomaśam' applied poetically to the Mother's jewelled silk canopy.]
+
+[1.16] पर्यङ्कतल्पोपरि दर्शनीयं — Contemplating Kāmeśvara on the Throne
+पर्यङ्कतल्पोपरि दर्शनीयं
+सबाणचापाङ्कुशपाशपाणिम्।
+अशेषभूषारमणीयमीडे
+त्रिलोचनं नीलकण्ठं प्रशान्तम्।।16।।
+@en: Seated resplendently upon the royal couch, holding arrow, bow, goad, and noose, charming with every ornament—I praise Kāmeśvara, three-eyed, blue-throated, utterly serene!
+[app.: Quotes Kaivalya Upaniṣad 1.7 ('trilocanaṁ nīlakaṇṭhaṁ praśāntam') celebrating Kāmeśvara-Śiva.]
+
+[1.17] जटारुणं चन्द्रकलाललामं — Kāmeśvara Beyond Darkness
+जटारुणं चन्द्रकलाललामं
+उद्वेललावण्यकलाभिरामम्।
+कामेश्वरं कामशरासनाङ्कं
+समस्तसाक्षिं तमसः परस्तात्।।17।।
+@en: With tawny matted locks crowned by the crescent moon, overflowing with lovely grace, marked with the flower-bow—I bow to Kāmeśvara, Witness of all, beyond all darkness!
+[app.: Synthesizes Śaiva iconography (jaṭāruṇa, candrakalā) with Advaita sākṣī-caitanya ('samasta-sākṣiṁ tamasaḥ parastāt').]
+
+[1.18] तत्र कामेशवामाङ्के — Mahālakṣmī / Tripurasundarī on Kāmeśvara's Lap
+तत्र कामेशवामाङ्के खेलन्तीमलिकुन्तलाम्।
+सच्चिदानन्दलहरीं महालक्ष्मीमुपास्महे।।18।।
+@en: There upon Kāmeśvara's left lap, playfully radiant with bee-black tresses, we meditate on that Wave of Existence-Consciousness-Bliss, supreme Mahālakṣmī (Tripurasundarī)!
+[app.: Unites Śrīvidyā (Kāmeśa-vāmāṅkasthā) with the Advaita definition Saccidānanda-laharī.]
+
+[1.19] चारुगोरोचनापङ्क — World-Mother Garlanded With Lotuses
+चारुगोरोचनापङ्कजम्बालितघनस्तनीम्।
+नमामि त्वामहं लोकमातरं पद्ममालिनीम्।।19।।
+@en: I bow to Thee, Mother of the worlds, garlanded with lotuses, Her bosom anointed with fragrant bright gorocanā sandal!
+[app.: Echoes the imagery of the Śrīsūkta khila hymns ('padmamālinīm').]
+
+[1.20] शिवे नमन्निर्जरकुञ्जर — Prayer for Pure Understanding at Her Feet
+शिवे नमन्निर्जरकुञ्जरासुर-
+प्रतोलिकामौलिमरीचिवीचिभिः।
+इदं तव क्षालनजातसौभगं
+चरणं नो लोके सुधितां दधातु।।20।।
+@en: O Śivā! May Thy lotus foot—brightly washed by waves of light radiating from the crowns of bowing gods, elephants, and asuras in long rows—grant us supreme well-being and true wisdom in this world!
+[app.: Vedic benedictive cadence 'no loke sudhitāṁ dadhātu' ('sudhitā' in Vedic Sanskrit denotes auspicious welfare and clarity).]
+
+[1.21] कल्पस्यादौ कारणेशानपि — The One Unborn Triad-Hued Śakti
+कल्पस्यादौ कारणेशानपि त्री-
+न्स्रष्टुं देवि त्रीन्गुणानादधानाम्।
+सेवे नित्यं श्रेयसे भूयसे त्वा-
+मजामेकां लोहितशुक्लकृष्णाम्।।21।।
+@en: O Goddess! Assuming the three guṇas at the dawn of creation to bring forth even the three Cosmic Lords, I ever serve Thee for supreme welfare—Thou the One Unborn, red, white, and black!
+[app.: Direct quotation of Śvetāśvatara Upaniṣad 4.5 ('ajām ekāṁ lohita-śukla-kṛṣṇām'), identifying Prakṛti/Māyā with Parā Śakti.]
+
+[1.22] केशोद्भूतैरद्भुतामोदपूरैः — Brahmā Creates Through Her Grace
+केशोद्भूतैरद्भुतामोदपूरै-
+राशाबृन्दं सान्द्रमापूरयन्तीम्।
+त्वामानम्य त्वत्प्रसादात्स्वयंभू-
+रस्मान्मायी सृजते विश्वमेतत्।।22।।
+@en: Filling all directions densely with wondrous waves of fragrance from Thy tresses—bowing to Thee and empowered by Thy grace, the self-born Lord of Māyā creates this entire universe!
+[app.: Quotes Śvetāśvatara Upaniṣad 4.9 ('asmān māyī sṛjate viśvam etat'). Preserves printed 'आशाबृन्दम्'.]
+
+[1.23] अर्धोन्मीलद्यौवनोद्दामदर्पां — Viṣṇu Sustains Through Her Grace
+अर्धोन्मीलद्यौवनोद्दामदर्पां
+दिव्याकल्पैरर्पयन्तीं मयूखान्।
+देवि ध्यात्वा त्वां पुरा कैटभारि-
+र्विश्वं बिभर्ति भुवनस्य नाभिः।।23।।
+@en: O Goddess, radiating beams from celestial ornaments in blooming youth—having meditated on Thee of old, Viṣṇu, slayer of Kaiṭabha and navel of the universe, sustains all creation!
+[app.: Weaves the Vedic epithet 'viśvaṁ bibharti bhuvanasya nābhiḥ' (Taittirīya Āraṇyaka / Nārāyaṇasūkta tradition).]
+
+[1.24] कल्हारश्रीमञ्जरीपुञ्जरीतिं — Indra Attains Sovereignty Through Her Grace
+कल्हारश्रीमञ्जरीपुञ्जरीतिं
+धिक्कुर्वन्तीमम्ब ते पाटलिम्ना।
+मूर्तिं ध्यात्वा शाश्वतीं भूतिमाय-
+न्निन्द्रो राजा जगतो य ईशे।।24।।
+@en: O Mother, meditating on Thy rosy form whose lustre outshines clusters of blooming kahlāra lotuses, Indra attained enduring sovereignty—he who rules as king over the world!
+[app.: Echoes the Vedic praise of Indra's cosmic kingship ('indro rājā jagato ya īśe', Ṛgveda / AV tradition).]
+
+[1.25] देवतान्तरमन्त्रौघ — Crown-Fruit of All Other Mantras
+देवतान्तरमन्त्रौघजपश्रीफलभूतया।
+जापकस्तव देव्यन्ते विद्यया विन्दतेऽमृतम्।।25।।
+@en: O Goddess, Thou art the glorious fruit of chanting all other deities' mantras! In the end, Thy devotee attains immortality through Thy supreme Vidyā!
+[app.: Quotes Kena Upaniṣad 2.4 ('vidyayā vindate 'mṛtam')—Śrīvidyā as the liberating culmination of all upāsanā.]
+
+[1.26] पुंस्कोकिलकलक्वाण — Prayer to Remove All Evil
+पुंस्कोकिलकलक्वाणकोमलालापशालिनि।
+भद्राणि कुरु मे मातर्दुरितानि परासुव।।26।।
+@en: O Mother, whose voice is softer than the sweet song of the cuckoo, shower blessings upon me and banish all evils far away!
+[app.: Quotes Ṛgveda 5.82.5 ('viśvāni deva savitar duritāni parāsuva').]
+
+[1.27] अन्तेवासिन्नस्ति चेत्ते मुमुक्षा — Counsel to the Seeker of Liberation
+अन्तेवासिन्नस्ति चेत्ते मुमुक्षा
+वक्ष्ये युक्तिं मुक्तसर्वैषणः सन्।
+सद्भ्यः साक्षात्सुन्दरीं ज्ञप्तिरूपां
+श्रद्धाभक्तिध्यानयोगादवेहि।।27।।
+@en: O disciple, if thou truly long for liberation, I tell thee the sure path: casting off all desires, know Sundarī—pure Awareness Herself—directly from the wise through faith, devotion, and meditation!
+[app.: Quotes Kaivalya Upaniṣad 1.2 ('śraddhā-bhakti-dhyāna-yogād avehi').]
+
+[1.28] षोढान्यासादिदेवैश्च — Sovereign Queen Ṣoḍaśī
+षोढान्यासादिदेवैश्च सेविता चक्रमध्यगा।
+कामेशमहिषी भूयः षोडशी शर्म यच्छतु।।28।।
+@en: Served by the deities of the sixfold Ṣoḍhānyāsa and abiding at the center of the Śrīcakra, may Ṣoḍaśī, Queen of Kāmeśvara, bestow ever-deepening bliss!
+[app.: Connects Ṣoḍhānyāsa ritual consecration to the sixteen-syllabled Ṣoḍaśī Mahāvidyā.]
+
+[1.29] शान्तो दान्तो देशिकेन्द्रं — Grace of the Guru & Mantra-Tattva
+शान्तो दान्तो देशिकेन्द्रं प्रणम्य
+तस्यादेशात्तारकं मन्त्रतत्त्वम्।
+जानीते चेदम्ब धन्यः समानं
+नातः परं वेदितव्यं हि किंचित्।।29।।
+@en: O Mother, blessed is the calm, self-controlled seeker who bows to the supreme Guru and by his command grasps the liberating truth of the mantra! Beyond this, there is nothing else to be known!
+[app.: Echoes Śvetāśvatara Upaniṣad 1.12 ('nātaḥ paraṁ veditavyaṁ hi kiñcit') and Bṛhadāraṇyaka's 'śānto dāntaḥ'.]
+
+[1.30] त्वमेव कारणं कार्यं — All Is Established in Thee
+त्वमेव कारणं कार्यं क्रिया ज्ञानं त्वमेव च।
+त्वामम्ब न विना किंचित्त्वयि सर्वं प्रतिष्ठितम्।।30।।
+@en: Thou alone art cause and effect, action and knowledge! O Mother, nothing exists apart from Thee; in Thee alone is everything established!
+[app.: Echoes Mahānārāyaṇa Upaniṣad / Kaivalya Up. ('mayy eva sakalaṁ jātaṁ mayi sarvaṁ pratiṣṭhitam').]
+
+[1.31] परागमद्रीन्द्रसुते — Dust of Her Feet Crowned by the Vedas
+परागमद्रीन्द्रसुते तवाङ्घ्रि-
+सरोजयोरम्ब दधामि मूर्ध्ना।
+अलंकृतं वेदवधूशिरोभि-
+र्यतो जातो भुवनानि विश्वा।।31।।
+@en: O Mother, Daughter of the Mountain King, I bear upon my head the dust of Thy lotus feet—adorned by the very crowns of the Upaniṣads—from which all these worlds were born!
+[app.: Echoes Taittirīya Upaniṣad / Puruṣasūkta cosmology. Preserves printed 'यतो जातो' verbatim (standard: 'यतो जातानि').]
+
+[1.32] दुष्टान्दैत्यान्हन्तुकामां — Taking Refuge in Eight-Armed Durgā
+दुष्टान्दैत्यान्हन्तुकामां महर्षी-
+न्शिष्टानन्यान्पातुकामां कराब्जैः।
+अष्टाभिस्त्वां सायुधैर्भासमानां
+दुर्गां देवी(ꣳ) (?) शरणमहं प्रपद्ये।।32।।
+@en: Eager to slay wicked demons and eager to shield the great sages and noble devotees, shining with eight lotus hands bearing divine weapons—I take refuge in Goddess Durgā!
+[app.: Quotes Durgāsūkta (Taittirīya Āraṇyaka 10.1.7) verbatim. Preserves printed 'देवी(ꣳ) (?)'.]
+
+[1.33] देवि सर्वानवद्याङ्गि — Actions Without Devotion Are Fruitless
+देवि सर्वानवद्याङ्गि त्वामनादृत्य ये क्रियाः।
+कुर्वन्ति निष्फलास्तेषामदुग्धा इव धेनवः।।33।।
+@en: O spotless Goddess! Those who perform rituals disregarding Thee find their deeds as barren as cows that yield no milk!
+[app.: Echoes the Vedic simile of dry cows ('adugdhā iva dhenavaḥ') to stress bhakti as the life of karma.]
+
+[1.34] नाहं मन्ये दैवतं मान्यमन्यत् — Liberated Through Pure Devotion
+नाहं मन्ये दैवतं मान्यमन्य-
+त्त्वत्पादाब्जादम्बिके कुम्भजाद्याः।
+ये ध्यातारो भक्तिसंशुद्धचित्ताः
+परामृतात्परिमुच्यन्ति सर्वे।।34।।
+@en: I esteem no deity higher than Thy lotus feet, O Ambikā! Agastya and all sages who meditate on Thee with hearts purified by devotion are wholly liberated in supreme immortality!
+[app.: Quotes Muṇḍaka Upaniṣad 3.2.6 ('parāmṛtāt parimucyanti sarve'). 'Kumbhajādyāḥ' recalls Sage Agastya, great ācārya of Śrīvidyā.]
+
+[1.35] कुर्वाणोऽपि दुरारम्भांस्तव — Crossing Death by Chanting Her Names
+कुर्वाणोऽपि दुरारम्भांस्तव नामानि शांभवि।
+प्रजपन्नेति मायान्तमति मृत्युं तराम्यहम्।।35।।
+@en: Even if I have begun flawed deeds, O Śāmbhavī, chanting Thy sacred names carries me beyond illusion—I cross completely over death!
+[app.: Echoes the Vedic declaration 'mṛtyuṁ tīrtvā / atyeti mṛtyum' (Śvetāśvatara 3.8). Preserves printed 'मायान्तमति'.]
+
+[1.36] कल्याणि त्वं कुन्दहासप्रकाशैः — Rise Within for Great Fortune
+कल्याणि त्वं कुन्दहासप्रकाशै-
+रन्तर्ध्वान्तं नाशयन्ती क्षणेन।
+हन्तास्माकं ध्यायतां त्वत्पदाब्ज-
+मुच्चतिष्ठ महते सौभगाय।।36।।
+@en: O Auspicious One, destroying our inner darkness in an instant with the radiance of Thy jasmine smile—arise before us who meditate upon Thy lotus feet, for our supreme spiritual fortune!
+[app.: Quotes the Vedic invocation 'uccatiṣṭha mahate saubhagāya' (Ṛgveda 10.18.12 / Maitrāyaṇī tradition).]
+
+[1.37] तितीर्षया भवाम्भोधेः — Hayagrīva & Wise Sages Worship Thee
+तितीर्षया भवाम्भोधेर्हयग्रीवादयः पुरा।
+अप्रमत्ता भवत्पूजां सुविद्वाँसो वितेनिरे।।37।।
+@en: Long ago, desiring to cross the ocean of worldly existence, Lord Hayagrīva and the wisest sages diligently performed Thy sacred worship!
+[app.: Recalls the classical Śrīvidyā lineage (Lalitopākhyāna / Lalitāsahasranāma transmitted by Hayagrīva to Agastya).]
+
+=== CHAPTER 2: Part II: Vidyā, Śrīcakra & Inner Realization (Verses 38–74) ===
+## द्वितीयो भागः — ब्रह्मविद्या-श्रीचक्र-अन्तःसाधना (श्लोकाः ३८–७४)
+
+[2.1] मद्वश्या ये दुराचारा — Universal Grace for All Under My Care
+मद्वश्या ये दुराचारा ये च सन्मार्गगामिनः।
+भवत्याः कृपया सर्वे सुवर्यन्तु यजमानाः।।38।।
+@en: Whether straying in wrongful ways or walking the righteous path, may all worshippers and souls connected with me attain the bright realm of heaven by Thy grace!
+[app.: Reflects the Vedic benediction 'suvar yantu yajamānāḥ' (Taittirīya / Śatapatha ritual close) expanded to universal compassion.]
+
+[2.2] श्रीचक्रस्थां शाश्वतैश्वर्यदात्रीं — Blazing With the Fire of Tapas
+श्रीचक्रस्थां शाश्वतैश्वर्यदात्रीं
+पौण्ड्रं चापं पुष्पबाणान्दधानाम्।
+बन्धूकाभां भावयामि त्रिनेत्रां
+तामग्निवर्णां तपसा ज्वलन्तीम्।।39।।
+@en: Abiding in the Śrīcakra, bestowing eternal sovereignty, holding sugarcane bow and flower-arrows, three-eyed and crimson like the bandhūka bloom—I meditate on Her, fire-hued and blazing with austerity!
+[app.: Quotes Durgāsūkta ('tām agni-varṇāṁ tapasā jvalantīm', Taittirīya Āraṇyaka 10.1.7).]
+
+[2.3] भवानि तव पादाब्ज — Foot-Wash Water as Healing Medicine
+भवानि तव पादाब्जनिर्णेजनपवित्रताः।
+भवामयप्रशान्त्यै त्वामपो याचामि भेषजम्।।40।।
+@en: O Bhavānī! To heal the malady of worldly birth and death, I beg of Thee that sacred water purified by washing Thy lotus feet—the supreme medicine!
+[app.: Quotes Ṛgveda 10.9.5 ('āpo yācāmi bheṣajam', Āpaḥ Sūkta). Preserves printed 'पवित्रताः'.]
+
+[2.4] चिदानन्दसुधाम्भोधेः — A Single Drop of Her Bliss Sustains the Cosmos
+चिदानन्दसुधाम्भोधेस्तवानन्दलवोऽस्ति यः।
+कारणेशैस्त्रिभिः साकं तद्विश्वमुपजीवति।।41।।
+@en: On a single tiny drop from Thy nectar-ocean of Consciousness-Bliss, this entire universe—together with the three Cosmic Lords—subsists and lives!
+[app.: Distills Bṛhadāraṇyaka Upaniṣad 4.3.32 ('etasyai vānandasyānyāni bhūtāni mātrām upajīvanti').]
+
+[2.5] नो वा यागैर्नैव पूर्तादिकृत्यैः — Supreme Peace Through Direct Knowing
+नो वा यागैर्नैव पूर्तादिकृत्यै-
+र्नो वा जप्यैर्नो महद्भिस्तपोभिः।
+नो वा योगैः क्लेशकृद्भिः सुमेधा
+निचाय्येमां शान्तिमत्यन्तमेति।।42।।
+@en: Not by sacrifices, nor charitable works, nor mere chanting, nor severe penances, nor painful yogic austerities—only by directly realizing Her does the wise one attain absolute Peace!
+[app.: Quotes Śvetāśvatara Upaniṣad 4.11 ('nicāyyemāṁ śāntim atyantam eti').]
+
+[2.6] प्रातः पाहि महाविद्ये — Protection at Dawn, Noon & Dusk
+प्रातः पाहि महाविद्ये मध्याह्ने तु मृडप्रिये।
+सायं पाहि जगद्वन्द्ये पुनर्नः पाहि विश्वतः।।43।।
+@en: Protect us at dawn, O Mahāvidyā! At noon, O Beloved of Śiva! Protect us at dusk, O World-Adored One! Protect us again from every side!
+[app.: Echoes the Vedic all-directional protection hymn ('pāhi no viśvataḥ').]
+
+[2.7] बन्धूकाभैर्भानुभिः — Prayer for Long Life, Progeny & Prosperity
+बन्धूकाभैर्भानुभिर्भासयन्ती
+विश्वं शश्वत्तुङ्गपीनस्तनार्धा।
+लावण्याब्धेः सुन्दरि त्वं प्रसादा-
+दायुः प्रजाꣳ रयिमस्मासु धेहि।।44।।
+@en: Ever illumining the cosmos with crimson bandhūka rays, O Sundarī, Ocean of Loveliness—by Thy grace bestow upon us long life, noble progeny, and auspicious wealth!
+[app.: Quotes the classical Yajurvedic benediction 'āyuḥ prajāṁ rayim asmāsu dhehi'. Preserves printed Vedic marker 'प्रजाꣳ'.]
+
+[2.8] कर्णाकर्णय मे तत्त्वं — Citśakti as the Supreme Goal
+कर्णाकर्णय मे तत्त्वं या चिच्छक्तिरितीर्यते।
+त्रिर्वदामि मुमुक्षूणां सा काष्ठा सा परा गतिः।।45।।
+@en: Listen closely to the truth I proclaim thrice: She who is called Citśakti (Consciousness-Power)—She is the ultimate limit, She is the supreme goal of seekers of liberation!
+[app.: Quotes Kaṭha Upaniṣad 1.3.11 ('sā kāṣṭhā sā parā gatiḥ').]
+
+[2.9] वाग्देवीति त्वां वदन्ति — One Non-Dual Reality Known by Many Names
+वाग्देवीति त्वां वदन्त्यम्ब केचि-
+ल्लक्ष्मीर्गौरीत्येवमन्येऽप्युशन्ति।
+शश्वन्मातः प्रत्यगद्वैतरूपां
+शंसन्ति केचिन्निविदो जनाः।।46।।
+@en: Some call Thee Sarasvatī, O Mother; others cherish Thee as Lakṣmī or Gaurī; while knowers of the Vedic hymns ever praise Thee as the innermost non-dual Self!
+[app.: 'Nivido janāḥ' refers to contemplatives versed in the ancient Vedic nivid proclamations.]
+
+[2.10] ललितेति सुधापूर — Sweetness of the Name 'Lalitā'
+ललितेति सुधापूरमाधुरीचोरमम्बिके।
+तव नामास्ति यत्तेन जिह्वा मे मधुमत्तमा।।47।।
+@en: O Ambikā, Thy name 'Lalitā' steals the very sweetness of floods of nectar! By uttering it, my tongue has become supremely sweet!
+[app.: Quotes 'jihvā me madhumattamā' from Atharvaveda / Yajurveda honey-blessing formulas.]
+
+[2.11] ये संपन्नाः साधनैस्तैश्चतुर्भिः — Qualified Recipients of Brahmavidyā
+ये संपन्नाः साधनैस्तैश्चतुर्भिः
+शुश्रूषाभिर्देशिकं प्रीणयन्ति।
+सम्यग्विद्वाञ्शुद्धसत्त्वान्तराणां
+तेषामेवैतां ब्रह्मविद्यां वदेत।।48।।
+@en: Only to those pure-hearted seekers endowed with the fourfold discipline (sādhana-catuṣṭaya) who gladden their Guru with devoted service should the wise teacher impart this Brahmavidyā!
+[app.: Quotes Muṇḍaka Upaniṣad 3.2.10 ('teṣām evaitāṁ brahmavidyāṁ vadeta').]
+
+[2.12] अभिचारादिभिः कृत्यां — Shielding From Hostile Forces
+अभिचारादिभिः कृत्यां यः प्रेरयति मय्युमे।
+तव हुंकारसंत्रस्ता प्रत्यक्कर्तारमृच्छतु।।49।।
+@en: O Umā, should anyone send harmful sorcery against me, may it—terrified by Thy fierce 'Huṁ!'—recoil directly upon its sender!
+[app.: Echoes the Atharvavedic Pratyangirā motif ('pratyak kartāram ṛcchatu').]
+
+[2.13] जगत्पवित्रि मामिकाम् — Removing Chronic Suffering & Granting Glory
+जगत्पवित्रि मामिकामपाहराशु दुर्जराम्।
+प्रसीद मे दयाधुने प्रशस्तिमम्ब नः स्कृधि।।50।।
+@en: O Purifier of the world, O Ocean of Mercy, swiftly remove my stubborn suffering! Be gracious to me, O Mother, and grant us auspicious renown!
+[app.: Echoes Ṛgveda 2.41.16 ('praśastim amba nas kṛdhi', addressed to Sarasvatī—'ambitame nadītame'). Preserves printed 'स्कृधि'.]
+
+[2.14] कदम्बारुणमम्बायाः — Contemplation & Non-Covetousness
+कदम्बारुणमम्बाया रूपं चिन्तय चित्त मे।
+मुञ्च पापीयसीं निष्ठां मा गृधः कस्य स्विद्धनम्।।51।।
+@en: O my mind, contemplate the Mother's form rosy like fresh kadamba! Cast away sinful attachments—covet not anyone's wealth!
+[app.: Direct quotation of Īśāvāsya Upaniṣad 1 ('mā gṛdhaḥ kasya svid dhanam').]
+
+[2.15] भण्डभण्डनलीलायां — Her Crimson-Anointed Goad
+भण्डभण्डनलीलायां रक्तचन्दनपङ्किलः।
+अङ्कुशस्तव तं हन्याद्यश्च नो द्वेषते जनः।।52।।
+@en: May Thy goad—stained with red sandal paste during Thy playful routing of Bhaṇḍāsura—quell whoever harbors hatred against us!
+[app.: Recalls Lalitā's cosmic victory over Bhaṇḍāsura, with the Vedic closing clause 'yaś ca no dveṣate janaḥ'.]
+
+[2.16] रे रे चित्त त्वं वृधा — One-Syllable Refuge: Oṁ
+रे रे चित्त त्वं वृधा शोकसिन्धौ
+मज्जस्यन्तर्वच्म्युपायं विमुक्त्यै।
+देव्याः पादौ पूजयैकाक्षरेण
+तत्ते पदं संग्रहेण ब्रवीम्योम्।।53।।
+@en: O my mind, why sink vainly in the ocean of grief? I tell thee the sure remedy for liberation: worship the Mother's feet with the single syllable—in brief, I declare that word to thee: OM!
+[app.: Quotes Kaṭha Upaniṣad 1.2.15 ('tat te padaṁ saṅgraheṇa bravīmy om ity etat'). Preserves printed 'वृधा' (standard: 'वृथा').]
+
+[2.17] चञ्चद्बालातपज्योत्स्ना — Salutation to Her Sugarcane Bow
+चञ्चद्बालातपज्योत्स्नाकलामण्डलशालिने।
+ऐक्षवाय नमो मातर्बाहुभ्यां तव धन्वने।।54।।
+@en: O Mother, salutations to Thy sugarcane bow and to Thy arms—resplendent with the blended radiance of dawn sunlight and cooling moonlight!
+[app.: Echoes Śrī Rudram's opening salute 'namo bāhubhyāṁ tava dhanvane' (Taittirīya Saṁhitā 4.5.1).]
+
+[2.18] तामेवाद्यां ब्रह्मविद्याम् — Rising Beyond Joy and Sorrow
+तामेवाद्यां ब्रह्मविद्यामुपासे
+मूर्तैर्वेदैः स्तूयमानां भवानीम्।
+हन्त स्वात्मत्वेन यां मुक्तिकामो
+मत्वा धीरो हर्षशोकौ जहाति।।55।।
+@en: I worship that Primal Brahmavidyā, Bhavānī, praised by the embodied Vedas—realizing whom as his very own Self, the steadfast seeker of freedom abandons both elation and grief!
+[app.: Direct quote of Kaṭha Upaniṣad 1.2.12 ('matvā dhīro harṣa-śokau jahāti').]
+
+[2.19] शरणं करवाण्यम्ब — No Other Path for Liberation
+शरणं करवाण्यम्ब चरणं तव सुन्दरि।
+शपे त्वत्पादुकाभ्यां मे नान्यः पन्था अयनाय।।56।।
+@en: Let me make Thy lotus feet my sole refuge, O Sundarī! I swear by Thy sacred sandals: there is no other path for me to attain the supreme goal!
+[app.: Quotes the famed declaration 'nānyaḥ panthā vidyate 'yanāya' (Śvetāśvatara 3.8 / Puruṣasūkta).]
+
+[2.20] रत्नच्छत्रैश्चामरैः — Prayer to the Yoginīs & Aṇimādi Śaktis
+रत्नच्छत्रैश्चामरैर्दर्पणाद्यै-
+श्चक्रेशानीं सर्वदोपाचरन्त्यः।
+योगिन्योऽन्याः शक्तयश्चाणिमाद्या
+यूयं पातः स्वस्तिभिः सदा नः।।57।।
+@en: O Yoginīs, Aṇimādi siddhis, and attendant Śaktis ever serving the Queen of the Śrīcakra with jeweled umbrellas, cāmaras, and mirrors—protect us forever with auspicious blessings!
+[app.: Quotes the beloved Ṛgvedic refrain 'yūyaṁ pāta svastibhiḥ sadā naḥ' (RV 7.1.25 etc.). Preserves printed 'पातः'.]
+
+[2.21] दरिद्रं मां विजानीहि — Removal of Sin & Growth of True Wealth
+दरिद्रं मां विजानीहि सर्वज्ञासि यतः शिवे।
+दूरीकृत्याशु दुरितमथा नो वर्धया रयिम्।।58।।
+@en: O All-Knowing Śivā, behold my poverty! Swiftly banish all misfortune and guilt, and increase our auspicious wealth!
+[app.: Echoes Ṛgvedic hymns for prosperity ('athā no vardhayā rayim').]
+
+[2.22] महेश्वरि महामन्त्र — Invoking the Kādi Vidyā (Pañcadaśī)
+महेश्वरि महामन्त्रकूटत्रयकलेबरे।
+कादिविद्याक्षरश्रेणिमुशन्तस्त्वा हवामहे।।59।।
+@en: O Maheśvarī, whose subtle body is the three peaks (kūṭas) of the great Pañcadaśī mantra—longing for Thee, we invoke the sacred chain of syllables of the Kādi Vidyā!
+[app.: Echoes the Vedic āvāhana phrase 'uśantas tvā havāmahe' (Taittirīya / Ṛgveda) applied to the fifteen-syllabled Kādi Vidyā.]
+
+[2.23] मूलाधारादूर्ध्वमन्तः — Kuṇḍalinī Ascent & Eternal Peace
+मूलाधारादूर्ध्वमन्तश्चरन्तीं
+भित्त्वा ग्रन्थीन्मूर्ध्नि निर्यत्सुधार्द्राम्।
+पश्यन्तस्त्वां ये च तृप्तिं लभन्ते
+तेषां शान्तिः शाश्वती नेतरेषाम्।।60।।
+@en: Rising inwardly above the Mūlādhāra, piercing the psychic knots, drenched in nectar flowing from the crown—those who behold Thee and find fulfillment, theirs is eternal peace, and no others'!
+[app.: Quotes Kaṭha Upaniṣad 2.2.13 / Śvetāśvatara 6.13 ('teṣāṁ śāntiḥ śāśvatī netareṣām').]
+
+[2.24] मह्यं द्रुह्यन्ति ये मातः — Protecting Those Devoted to Meditation
+मह्यं द्रुह्यन्ति ये मातस्त्वद्ध्यानासक्तचेतसे।
+तानम्ब सायकैरेभिरव ब्रह्मद्विषो जहि।।61।।
+@en: O Mother, strike down with Thy arrows those who bear malice toward my mind absorbed in Thy meditation—crush those enemies of spiritual truth!
+[app.: Echoes Vedic invocations against inner/outer 'brahmadviṣaḥ'—enemies of sacred knowledge.]
+
+[2.25] त्वद्भक्तानामम्ब शान्तैषणानां — Power of a Brahmaniṣṭha's Glance
+त्वद्भक्तानामम्ब शान्तैषणानां
+ब्रह्मिष्ठानां दृष्टिपातेन पूतः।
+पापीयानप्यावृतः स्वर्वधूभिः
+शोकातिगो मोदते स्वर्गलोके।।62।।
+@en: Purified by a single glance from Thy desire-free devotees grounded in Brahman, even a grievous sinner passes beyond sorrow and rejoices in heaven!
+[app.: Quotes Kaṭha Upaniṣad 1.1.12 ('śokātigo modate svargaloke').]
+
+[2.26] सन्तु विद्या जगत्यस्मिन् — The Knowledge That Grants Immortality
+सन्तु विद्या जगत्यस्मिन्संसारभ्रमहेतवः।
+भजेऽहं त्वां यया विद्वान्विद्ययामृतमश्नुते।।63।।
+@en: Let other learnings thrive in the world that fuel the whirl of rebirth! I worship Thee alone—through which wisdom the knower tastes immortality!
+[app.: Direct quote of Īśāvāsya Upaniṣad 11 ('vidyayāmṛtam aśnute').]
+
+[2.27] विद्वन्मुख्यैर्विद्रुमाभं — Know That Consciousness Hidden in the Heart
+विद्वन्मुख्यैर्विद्रुमाभं विशाल-
+श्रोणीशिञ्जन्मेखलाकिङ्किणीकम्।
+चन्द्रोत्तंसं चिन्मयं वस्तु किंचि-
+द्विद्धि त्वमेतन्निहितं गुहायाम्।।64।।
+@en: Coral-hued, girdled with softly chiming bells, crowned with the crescent moon—know that supreme Reality of pure Consciousness beheld by foremost sages to be hidden within the cave of Thy heart!
+[app.: Quotes the Upaniṣadic formula 'nihitaṁ guhāyām' (Kaṭha / Taittirīya / Muṇḍaka).]
+
+[2.28] न विस्मरामि चिन्मूर्तिम् — Sanaka & Sages Call Her the Highest Goal
+न विस्मरामि चिन्मूर्तिमिक्षुकोदण्डशालिनीम्।
+मुनयः सनकप्रेष्ठास्तामाहुः परमां गतिम्।।65।।
+@en: Never do I forget that Form of pure Consciousness graced with the sugarcane bow! Sages led by Sanaka declare Her to be the supreme goal!
+[app.: Quotes Kaṭha Upaniṣad 2.3.10 ('tām āhuḥ paramāṁ gatim').]
+
+[2.29] चक्षुःप्रेङ्खत्प्रेम — Easily Invoked Mother Granting Peace
+चक्षुःप्रेङ्खत्प्रेमकारुण्यधारां
+हंसज्योत्स्नापूरहृष्यच्चकोराम्।
+यामाश्लिष्यन्मोदते देवदेवः
+सा नो देवी सुहवा शर्म यच्छतु।।66।।
+@en: Streaming love and compassion from dancing eyes, gladdening cakora birds with bright moon-smile, embraced in bliss by the Lord of Gods—may that easily-called Goddess bestow peace upon us!
+[app.: Echoes the Vedic benediction 'sā no devī suhavā śarma yacchatu'.]
+
+[2.30] मुञ्च वञ्चकतां चित्त — Hold Fast to the Mother's Feet
+मुञ्च वञ्चकतां चित्त पामरं चापि दैवतम्।
+गृहाण पदमम्बाया एतदालम्बनं परम्।।67।।
+@en: Cast off deceit, O my mind, and petty worldly props! Hold fast to the lotus feet of the Mother—this is the supreme support!
+[app.: Quotes Kaṭha Upaniṣad 1.2.17 ('etad ālambanaṁ param').]
+
+[2.31] का मे भीतिः का क्षतिः — Fearless in Praise of the Transcendent Queen
+का मे भीतिः का क्षतिः किं दुरापं
+कामेशाङ्कोत्तुङ्गपर्यङ्कसंस्थाम्।
+तत्त्वातीतामच्युतानन्ददात्रीं
+देवीमहं निःऋतिं वन्दमानः।।68।।
+@en: What fear is mine, what loss, what is unattainable—as I bow to the Goddess enthroned on Kāmeśvara's lap, beyond all categories, giver of unfailing bliss, removing all calamity!
+[app.: Preserves printed 'निःऋतिं' verbatim (traditionally invoking the Goddess who dissolves adversity/niḥ-ṛti).]
+
+[2.32] चिन्तामणिमयोत्तंस — Fearlessness Through a Single Bow
+चिन्तामणिमयोत्तंसकान्तिकञ्चुकितानने।
+ललिते त्वां सकृन्नत्वा न बिभेति कुतश्चन।।69।।
+@en: O Lalitā, whose face is robed in radiance from Thy crest of wish-fulfilling gems—bowing to Thee even once, one fears nothing from anywhere!
+[app.: Quotes Taittirīya Upaniṣad 2.9 ('na bibheti kutaścana').]
+
+[2.33] तारुण्योत्तुङ्गितकुचे — Warding Off Lust & Inner Enemies
+तारुण्योत्तुङ्गितकुचे लावण्योल्लासितेक्षणे।
+तवाज्ञयैव कामाद्या मास्मान्प्रापन्नरातयः।।70।।
+@en: O Thou with eyes radiant with beauty, by Thy command alone may inner enemies such as lust and anger never overtake us!
+[app.: Echoes the Atharvavedic/Yajurvedic prayer 'māsmān prāpann arātayaḥ'.]
+
+[2.34] आकर्णाकृष्टकामास्त्र — Cool Glance Quenching Worldly Fever
+आकर्णाकृष्टकामास्त्रसंजातं तापमम्ब मे।
+आचामतु कटाक्षस्ते पर्जन्यो वृष्टिमानिव।।71।।
+@en: O Mother, may Thy merciful sidelong glance cool and drink away the burning fever born of desire's arrow drawn to the ear—like a rain-filled monsoon cloud!
+[app.: Poetic Upamā incorporating the Vedic image 'parjanyo vṛṣṭimān iva' (like Parjanya bearing rain).]
+
+[2.35] कुर्वे गर्वेणापचारानपारान् — Bear Me Like a Mother Her Child
+कुर्वे गर्वेणापचारानपारा-
+न्यद्यप्यम्ब त्वत्पदाब्जं तथापि।
+मन्ये धन्ये देवि विद्यावलम्बं
+मातेव पुत्रं बिभृतास्वेनम्।।72।।
+@en: Even though in pride I commit boundless faults, O Mother, I still hold Thy lotus feet as my sole wisdom-refuge! Bear and cherish this child, O Blessed One, like a mother her son!
+[app.: Quotes the tender Vedic simile 'māteva putraṁ bibhṛtād enam' (Taittirīya / Yajurveda).]
+
+[2.36] यथोपास्तिक्षतिर्न स्यात् — Unbroken Upāsanā & Auspicious Life
+यथोपास्तिक्षतिर्न स्यात्तव चक्रस्य सुन्दरि।
+कृपया कुरु कल्याणि तथा मे स्वस्तिरायुषी।।73।।
+@en: O Sundarī, O Auspicious One, graciously grant me well-being and steady longevity so that my worship of Thy Śrīcakra may never be interrupted!
+[app.: Shows devotional pragmatism: longevity is sought strictly for unbroken Śrīcakra upāsanā.]
+
+[2.37] चक्रं सेवे तारकं — All Deities Abide Within the Śrīcakra
+चक्रं सेवे तारकं सर्वसिध्यै
+श्रीमन्मातः सिद्धयश्चाणिमाद्याः।
+नित्या मुद्रा शक्तयश्चाङ्गदेव्यो
+यस्मिन्देवा अधि विश्वे निषेदुः।।74।।
+@en: O Glorious Mother, for every perfection I serve Thy liberating Śrīcakra—wherein Aṇimādi siddhis, Nityās, Mudrās, Śaktis, Aṅga-devīs, and all the gods sit enthroned!
+[app.: Quotes Ṛgveda 1.164.39 ('yasmin devā adhi viśve niṣeduḥ')—equating the Śrīcakra with the imperishable Veda. Preserves printed 'सर्वसिध्यै'.]
+
+=== CHAPTER 3: Part III: Non-Dual Vision, Upāsanā & Phalaśruti (Verses 75–110) ===
+## तृतीयो भागः — अद्वैतदर्शन-उपासना-फलश्रुतिः (श्लोकाः ७५–११०)
+
+[3.1] सुकुमारे सुखाकारे — Be Gracious, O Ever-Compassionate Sarasvatī
+सुकुमारे सुखाकारे सुनेत्रे सूक्ष्ममध्यमे।
+सुप्रसन्ना भव शिवे सुमृडीका(?) सरस्वती।।75।।
+@en: O Delicate One, Form of Bliss, Fair-Eyed, Slender-Waisted Śivā—be exceedingly gracious, O ever-compassionate Sarasvatī!
+[app.: Echoes the Vedic epithet 'sumṛḍīkā sarasvatī' (compassionate Sarasvatī). Preserves printed 'सुमृडीका(?)' verbatim.]
+
+[3.2] विद्युद्वल्लकन्दलीं — Universal Sovereignty Through Her Meditation
+विद्युद्वल्लकन्दलीं कल्पयन्तीं
+मूर्तिं स्फूर्त्या पङ्कजं धारयन्तीम्।
+ध्यायन्हि त्वां जायते सार्वभौमो
+विश्वा आशाः पृतनाः संजयञ्जयन्।।76।।
+@en: Meditating on Thee—radiant like a cluster of lightning flashes, holding the lotus in Thy gleaming form—one becomes a sovereign conqueror prevailing over all quarters and opposing hosts!
+[app.: Quotes a Vedic victory formula ('viśvā āśāḥ pṛtanāḥ sañjayañ jayan', Atharvaveda/Yajurveda tradition).]
+
+[3.3] अविज्ञाय परां शक्तिम् — Warning Against Ignoring the Inner Self
+अविज्ञाय परां शक्तिमात्मभूतां महेश्वरीम्।
+अहो पतन्ति निरयेष्वेके चात्महनो जनाः।।77।।
+@en: Alas! Failing to know the Supreme Śakti, Maheśvarī, who is their very own Self, some 'slayers of the Self' fall into worlds of darkness!
+[app.: Directly recalls Īśāvāsya Upaniṣad 3 ('ye ke cātmahano janāḥ').]
+
+[3.4] सिन्दूराभैः सुन्दरैः — All Peoples Bow Before Her Devotee
+सिन्दूराभैः सुन्दरैरंशुबृन्दै-
+र्लाक्षालक्ष्म्यां मज्जयन्तीं जगन्ति।
+हेरम्बाम्ब त्वां हृदा लम्बते य-
+स्तस्मै विशः स्वयमेवानमन्ते।।78।।
+@en: O Mother of Gaṇapati, bathing all worlds in crimson radiance like vermilion and fresh lac—before whoever clings to Thee in his heart, all peoples bow of their own accord!
+[app.: Quotes the Vedic royal-ascendancy verse 'tasmai viśaḥ svayam evānamante' (RV 10.173 / Brāhmaṇa tradition). Preserves printed 'अंशुबृन्दैः'.]
+
+[3.5] तव तत्त्वं विमृशतां — There Is No Diversity Here Whatsoever
+तव तत्त्वं विमृशतां प्रत्यगद्वैतलक्षणम्।
+चिदानन्दघनादन्यन्नेह नानास्ति किंचन।।79।।
+@en: For those who contemplate Thy truth as the innermost non-dual Self, apart from the solid mass of Consciousness-Bliss there is no diversity here whatsoever!
+[app.: Quotes the celebrated Advaita mahāvākya 'neha nānāsti kiñcana' (Kaṭha 2.1.11; Bṛhadāraṇyaka 4.4.19).]
+
+[3.6] कण्ठात्कुण्डलिनीं नीत्वा — Freedom From Rebirth
+कण्ठात्कुण्डलिनीं नीत्वा सहस्रारं शिवे तव।
+न पुनर्जायते गर्भे सुमेधा अमृतोक्षितः।।80।।
+@en: O Śivā! Leading Kuṇḍalinī upward past the throat into the Sahasrāra, the wise seeker bathed in nectar is never born into a womb again!
+[app.: Unites Kuṇḍalinī yoga with the Upaniṣadic promise of apunarāvṛtti (no return to the womb).]
+
+[3.7] त्वत्पादुकानुसंधान — Action Cannot Bind the Realized Sage
+त्वत्पादुकानुसंधानप्राप्तसर्वात्मतादृशि।
+पूर्णाहंकृतिमत्यस्मिन्न कर्म लिप्यते नरे।।81।।
+@en: Unto the person who has attained the vision of all-as-Self through contemplation of Thy Śrī-Pādukā, abiding in full non-dual I-consciousness—action never clings!
+[app.: Direct quotation of Īśāvāsya Upaniṣad 2 ('na karma lipyate nare').]
+
+[3.8] तवानुग्रहनिर्भिन्न — Unknotting the Heart & Rising Beyond Disgust
+तवानुग्रहनिर्भिन्नहृदयग्रन्थिरद्रिजे।
+स्वात्मत्वेन जगन्मत्वा ततो न विजुगुप्सते।।82।।
+@en: O Daughter of the Mountain! When the knot of the heart is severed by Thy grace, seeing the whole universe as his own Self, the sage shrinks from nothing!
+[app.: Quotes Īśāvāsya Upaniṣad 6 ('tato na vijugupsate') and echoes Muṇḍaka's 'bhidyate hṛdaya-granthiḥ'.]
+
+[3.9] कदा वसुदलोपेते — Yearning to Invoke Her in the Śrīcakra
+कदा वसुदलोपेते त्रिकोणनवकान्विते।
+आवाहयामि चक्रे त्वां सूर्याभां श्रियमैश्वरीम्।।83।।
+@en: When shall I invoke Thee—sun-radiant Sovereign Śrī—into the sacred Śrīcakra graced with its eight petals and nine interlocking triangles?
+[app.: Captures the core geometry of the Śrīcakra (nine interlocking triangles — 4 Śiva, 5 Śakti — framed by the 8- and 16-petaled lotuses).]
+
+[3.10] ह्रीमित्येकं तावकं — Glory of the Hrīṁ Bīja
+ह्रीमित्येकं तावकं वाचकार्णं
+यज्जिह्वाग्रे देवि जागर्ति किंचित्।
+को वायं स्यात्कामकामस्त्रिलोक्यां
+सर्वेऽस्मै देवा बलिमावहन्ति।।84।।
+@en: O Goddess! Whoever has Thy single expressive seed-syllable 'HRĪṀ' awakened even slightly upon his tongue—whatever desire he holds in the three worlds, to him all the gods bring tribute!
+[app.: Quotes Taittirīya Upaniṣad 1.5.4 ('sarve 'smai devā balim āvahanti') praising the Śrīvidyā Māyā/Hṛllekhā bīja 'HRĪṀ'.]
+
+[3.11] नाकस्त्रीणां किन्नरीणां — The Saffron-Hued Pāśa
+नाकस्त्रीणां किन्नरीणां नृपाणा-
+मप्याकर्षी चेतसा चिन्तनीयम्।
+त्वत्पाणिस्थं कुङ्कुमाभं शिवे यं
+द्विष्मस्तस्मिन्प्रति मुञ्चामि पाशम्।।85।।
+@en: Capable of drawing celestial maidens, Kinnarīs, and kings, contemplated within the heart—O Śivā, I cast mentally Thy saffron-hued noose toward every inner foe we oppose!
+[app.: Echoes the Vedic formula 'yaṁ dviṣmas tasmin prati muñcāmi pāśam' (Yajurveda / Varuṇa-pāśa tradition).]
+
+[3.12] नूनं सिंहासनेश्वर्याः — Cosmic Law Obeying Her Command
+नूनं सिंहासनेश्वर्यास्तवाज्ञां शिरसा वहन्।
+भयेन पवमानोऽयं सर्वा दिशोऽनुविधावति।।86।।
+@en: Surely bearing upon his head the command of Thee, Sovereign Queen on the Lion-Throne, this wind blows swiftly across all quarters in reverent awe!
+[app.: Echoes Taittirīya Upaniṣad 2.8.1 ('bhīṣāsmād vātaḥ pavate') and Kaṭha 2.3.3.]
+
+[3.13] त्रिकलाढ्यां त्रिहृल्लेखां — Pañcadaśī Leads to Imperishable Sovereignty
+त्रिकलाढ्यां त्रिहृल्लेखां द्विहंसस्वरभूषिताम्।
+यो जपत्यम्ब ते विद्यां सोऽक्षरः परमः स्वराट्।।87।।
+@en: O Mother, whoever chants Thy Vidyā enriched with three kālas, three Hrīṁ bījas, and crowned by the twin haṁsa vowels—he becomes imperishable, the supreme self-luminous sovereign!
+[app.: Quotes Mahānārāyaṇa Upaniṣad ('so 'kṣaraḥ paramaḥ svarāṭ'). Encodes the Pañcadaśī mantra structure (three kūṭas, each closing with Hrīṁ).]
+
+[3.14] दारिद्रयाब्धौ देवि मग्नोऽपि — Asking Only of Thee, Like a Generous Cow
+दारिद्रयाब्धौ देवि मग्नोऽपि शश्व-
+द्वाचा याचे नाहमम्ब त्वदन्यम्।
+तस्मादस्मद्वाञ्छितं पूरयैत-
+दुषा सा नक्ता सुदुघेव धेनुः।।88।।
+@en: Though plunged in the ocean of poverty, O Mother, my voice begs none other than Thee! Fulfill therefore our wish night and day, like a generously yielding cow!
+[app.: Quotes the Vedic simile 'uṣāsānaktā sudugheva dhenuḥ' (dawn and night yielding abundance like a good milk-cow). Preserves printed 'दारिद्रयाब्धौ' and 'उषा सा नक्ता'.]
+
+[3.15] यो वा यद्यत्कामनाकृष्टचित्तः — Winning Every Desired World & Blessing
+यो वा यद्यत्कामनाकृष्टचित्तः
+स्तुत्वोपास्ते देवि ते चक्रविद्याम्।
+कल्याणानामालयः कालयोगा-
+त्तं तं लोकं जयते तांश्च कामान्।।89।।
+@en: Drawn by whatever wish, he who praises and worships Thy Śrīcakra-Vidyā becomes an abode of auspiciousness and in due time wins each desired world and wish!
+[app.: Quotes Muṇḍaka Upaniṣad 3.1.10 ('taṁ taṁ lokaṁ jayate tāṁś ca kāmān').]
+
+[3.16] साधकः सततं कुर्यात् — The Supreme Teaching of Oneness
+साधकः सततं कुर्यादैक्यं श्रीचक्रदेहयोः।
+तथा देव्यात्मनोरैक्यमेतावदनुशासनम्।।90।।
+@en: Let the seeker ever contemplate the oneness of the Śrīcakra and his own body, and the oneness of the Goddess and his own Self! This is the entire sacred teaching!
+[app.: Quotes Taittirīya Upaniṣad 1.11.4 ('etāvad anuśāsanam')—distilling the whole essence of Śrīvidyā-Advaita.]
+
+[3.17] हस्ताम्भोजप्रोल्लसच्चामराभ्यां — Fanned by Lakṣmī & Sarasvatī
+हस्ताम्भोजप्रोल्लसच्चामराभ्यां
+श्रीवाणीभ्यां पाश्र्वयोर्वीज्यमानाम्।
+श्रीसंम्राज्ञि त्वां सदालोकयेयं
+सदा सद्भिः सेव्यमानां निगूढाम्।।91।।
+@en: O Imperial Queen Śrī! May I ever behold Thee—fanned on either side with waving cāmaras by Lakṣmī and Sarasvatī, hidden yet ever worshipped by the wise!
+[app.: Preserves user printed orthography 'पाश्र्वयोर्वीज्यमानाम्' (standard: 'पार्श्वयोर्वीज्यमानाम्') and 'श्रीसंम्राज्ञि'.]
+
+[3.18] इष्टानिष्टप्राप्तिविच्छित्तिहेतुः — Beyond Sight and Speech
+इष्टानिष्टप्राप्तिविच्छित्तिहेतुः
+स्तोतुं वाचां क्लृप्तिरित्येव मन्ये।
+त्वद्रूपं हि स्वानुभूत्यैकवेद्यं
+न चक्षुषा गृह्यते नापि वाचा।।92।।
+@en: I know these words of praise serve only to draw blessing and ward off harm; for Thy true form is known solely by direct inner realization—grasped neither by the eye nor by speech!
+[app.: Direct quotation of Muṇḍaka Upaniṣad 3.1.8 ('na cakṣuṣā gṛhyate nāpi vācā').]
+
+[3.19] हरस्वरैश्चतुर्वर्ग — Chant Her Mantra & Drop Vain Speech
+हरस्वरैश्चतुर्वर्गपदं मन्त्रं सबिन्दुकम्।
+देव्या जपत विप्रेन्द्रा अन्या वाचो विमुञ्चथ।।93।।
+@en: O foremost seekers! Chant the Goddess's bindu-crowned mantra bestowing the four goals of life, and leave aside all other futile talk!
+[app.: Quotes Muṇḍaka Upaniṣad 2.2.5 ('anyā vāco vimuñcatha').]
+
+[3.20] यस्ते राकाचन्द्रबिम्बासनस्थां — Victory Over Disease, Age & Death
+यस्ते राकाचन्द्रबिम्बासनस्थां
+पीयूषाब्धिं कल्पयन्तीं मयूखैः।
+मूर्तिं भक्त्या ध्यायते हृत्सरोजे
+न तस्य रोगो न जरा न मृत्युः।।94।।
+@en: Whoever meditates devotedly in his heart-lotus on Thy form enthroned on the full-moon orb flooding space with nectar-rays—for him there is no disease, no old age, and no death!
+[app.: Quotes Śvetāśvatara Upaniṣad 2.12 ('na tasya rogo na jarā na mṛtyuḥ').]
+
+[3.21] तुभ्यं मातर्योऽञ्जलिं मूर्ध्नि — Kings Bow & Sages Extol Her Devotee
+तुभ्यं मातर्योऽञ्जलिं मूर्ध्नि धत्ते
+मौलिश्रेण्या भूभुजस्तं नमन्ति।
+यः स्तौति त्वामम्ब चिद्वल्लिवाचा
+तं धीरासः कवय उन्नयन्ति।।95।।
+@en: O Mother, before him who raises joined palms to Thee upon his crown, kings bow down with rows of diadems; and him who praises Thee with blooming wisdom-speech, wise seers lift to high honor!
+[app.: Echoes the Vedic praise of wise poets ('taṁ dhīrāsaḥ kavaya unnayanti').]
+
+[3.22] वैरिञ्चोघैर्विष्णुरुद्रेन्द्रबृन्दैः — Beyond Sun, Moon & Stars
+वैरिञ्चोघैर्विष्णुरुद्रेन्द्रबृन्दै-
+र्दुर्गाकालीभैरवीशक्तिसंघैः।
+यन्त्रेशि त्वं वर्तसे स्तूयमाना
+न तत्र सूर्यो भाति न चन्द्रतारकम्।।96।।
+@en: O Queen of the Yantra, praised by hosts of Brahmās, Viṣṇus, Rudras, Indras, Durgās, Kālīs, Bhairavīs, and Śaktis—there neither sun shines, nor moon, nor stars!
+[app.: Quotes the iconic light-beyond-light verse (Kaṭha 2.2.15; Muṇḍaka 2.2.10; Śvetāśvatara 6.14). Preserves printed 'बृन्दैः'.]
+
+[3.23] भूत्यै भवानि त्वां वन्दे — Gods Grow Prosperous Bowing to Thee
+भूत्यै भवानि त्वां वन्दे सुराः शतमखादयः।
+त्वामानम्य समृद्धाः स्युरायो धामानि दिव्यानि।।97।।
+@en: For supreme prosperity I bow to Thee, O Bhavānī! Bowing to Thee, Indra and the gods flourish and attain divine realms of light!
+[app.: Concludes the cosmic-lord homage with a Vedic benediction of radiant heavenly abodes.]
+
+[3.24] पुष्पवत्पुल्लताटङ्कां — Even the Gods Stand Under His Sway
+पुष्पवत्पुल्लताटङ्कां प्रातरादित्यपाटलाम्।
+यस्त्वामन्तः स्मरत्यम्ब तस्य देवा असन्वशे।।98।।
+@en: O Mother, rosy like the morning sun with flower-blooming ear-ornaments—whoever remembers Thee inwardly, even the gods stand obedient to his will!
+[app.: Echoes the Vedic statement 'tasya devā asan vaśe'. Preserves printed 'पुल्लताटङ्कां' (variant: 'फुल्लताटङ्कां').]
+
+[3.25] वश्ये विद्रुमसंकाशां — Meditation Colours for Attraction & Wisdom
+वश्ये विद्रुमसंकाशां विद्यायां विशदप्रभाम्।
+त्वामम्ब भावयेद्भूत्यै सुवर्णां हेममालिनीम्।।99।।
+@en: O Mother, let the seeker meditate on Thee coral-red for attraction, dazzling white for wisdom, and golden—garlanded with gold—for prosperity!
+[app.: Quotes Śrīsūkta 14 ('suvarṇāṁ hemamālinīm') integrating classic Śākta varṇa-dhyāna.]
+
+[3.26] वामाङ्कस्थामीशितुः — Vaṣaṭ Unto Thee, Never-Sating Vision
+वामाङ्कस्थामीशितुर्दीप्यमानां
+भूषाबृन्दैरिन्दुरेखावतंसाम्।
+यस्त्वां पश्यन्संततं नैव तृप्तः
+तस्मै च देवि वषडस्तु तुभ्यम्।।100।।
+@en: Shining upon the Lord's left lap, decked in ornaments and crowned with the crescent moon—whoever beholds Thee constantly is never sated! Vaṣaṭ (sacred oblation) unto that bliss and unto Thee, O Goddess!
+[app.: Completes the hundredth verse with the sacred Vedic offering exclamation 'vaṣaṭ astu tubhyam'! Preserves printed 'भूषाबृन्दैः'.]
+
+[3.27] नवनीपवनीवास — Asking Prosperity in My Lineage
+नवनीपवनीवासलालसोत्तरमानसे।
+श्रृङ्गारदेवते मातः श्रियं वासय मे कुले।।101।।
+@en: O Goddess of Beauty, whose heart delights in dwelling in fresh kadamba groves—cause auspicious Śrī to abide forever in my family!
+[app.: Quotes Śrīsūkta 11 ('śriyaṁ vāsaya me kule'). Preserves printed 'श्रृङ्गारदेवते'.]
+
+[3.28] भक्त्याभक्त्या वापि — Fulfillment of Every Righteous Wish
+भक्त्याभक्त्या वापि पद्यावसान-
+श्रुत्या स्तुत्या चैतया स्तौति यस्त्वाम्।
+तस्य क्षिप्रं त्वत्प्रसादेन मातः
+सत्याः सन्तु यजमानस्य कामाः।।102।।
+@en: Whether with devotion or faint devotion, whoever praises Thee with this hymn crowned with Vedic lines at every stanza's end—may that worshipper's wishes swiftly come true by Thy grace!
+[app.: Quotes the classic Yajurvedic benediction 'satyāḥ santu yajamānasya kāmāḥ' closing ritual recitations.]
+
+[3.29] बालिशेन मया प्रोक्तमपि — Gladdening the Primal Couple
+बालिशेन मया प्रोक्तमपि वात्सल्यशालिनोः।
+आनन्दमादिदंपत्योरिमा वर्धन्तु वाङ्गिरः।।103।।
+@en: Though uttered by a childlike mind such as mine, may these humble words increase the joy of the tender-hearted Primal Couple (Śiva and Śakti)!
+[app.: Humble poet's offering evoking the parental tenderness (vātsalya) of Śiva and Śakti. Preserves printed 'वाङ्गिरः'.]
+
+[3.30] माधुरीसौरभावास — Reciting for All Noble Goals
+माधुरीसौरभावासचापसायकधारिणीम्।
+देवीं ध्यायन्पठेदेतत्सर्वकामार्थसिद्धये।।104।।
+@en: Meditating on the Goddess holding the fragrant bow and flower-arrows, abode of sweetness, one should recite this hymn for the fulfillment of all noble wishes!
+[app.: Direct phalaśruti instruction connecting dhyāna of Tripurasundarī with recitation.]
+
+[3.31] स्तोत्रमेतत्प्रजपतस्तव — Even Death Flees in Fear
+स्तोत्रमेतत्प्रजपतस्तव त्रिपुरसुन्दरि।
+अनुद्वीक्ष्य भयाद्दूरं मृत्युर्धावति पञ्चमः।।105।।
+@en: O Tripurasundarī! From the devotee who recites this hymn of Thine, Death runs far away in terror without even daring to look back!
+[app.: Quotes Kaṭha Upaniṣad 2.3.3 ('mṛtyur dhāvati pañcamaḥ').]
+
+[3.32] यः पठति स्तुतिमेतां — Learning, Wealth, Fame & Radiance
+यः पठति स्तुतिमेतां-
+विद्यावन्तं तमम्ब धनवन्तम्।
+कुरु देवि यशस्वन्तं
+वर्चस्वन्तं मनुष्येषु।।106।।
+@en: O Mother Goddess! Whoever recites this hymn—make him rich in wisdom, prosperous in wealth, renowned in fame, and radiant with spiritual lustre among humankind!
+[app.: Graceful Āryā blessing echoing the Vedic ideal of brahma-varcas.]
+
+[3.33] ये शृण्वन्ति स्तुतिमिमां — Blessing Those Who Listen Without Envy
+ये शृण्वन्ति स्तुतिमिमां तव देव्यनसूयकाः।
+तेभ्यो देहि श्रियं विद्यामुद्वर्च उत्तनूबलम्।।107।।
+@en: Unto those who listen to this hymn of Thine without envy, O Goddess, bestow prosperity, wisdom, shining radiance, and bodily strength!
+[app.: Preserves the authentic Vedic cadence 'ud varca ut tanūbalam' granting vigour and splendour to listeners.]
+
+[3.34] त्वामेवाहं स्तौमि नित्यं — Dwelling in the Pure Heart-Lotus of Virāj
+त्वामेवाहं स्तौमि नित्यं प्रणौमि
+श्रीविद्येशां वच्मि संचिन्तयामि।
+अध्यास्ते या विश्वमाता विराजो
+हृत्पुण्डरीकं विरजं विशुद्धम्।।108।।
+@en: Thee alone I praise ever, bow to, speak of, and contemplate—Sovereign Lady of Śrīvidyā, Universal Mother, who abides in the spotless, pure heart-lotus!
+[app.: Quotes Kaivalya Upaniṣad 1.6 ('hṛt-puṇḍarīkaṁ virajaṁ viśuddham').]
+
+[3.35] शंकरेण रचितं स्तवोत्तमं — Attribution to Śrī Śaṅkarācārya
+शंकरेण रचितं स्तवोत्तमं
+यः पठेज्जगति भक्तिमान्नरः।
+तस्य सिद्धिरतुला भवेद्ध्रुवा
+सुन्दरी च सततं प्रसीदति।।109।।
+@en: Whosoever in this world reads with devotion this finest hymn composed by Śaṅkara attains unfailing, peerless perfection, and Mother Sundarī is forever pleased with him!
+[app.: Explicit traditional attribution colophon stanza naming Śaṅkara ('śaṅkareṇa racitaṁ stavottamam').]
+
+[3.36] यत्रैव यत्रैव मनो मदीयं — Everywhere Thy Form & Thy Feet
+यत्रैव यत्रैव मनो मदीयं
+तत्रैव तत्रैव तव स्वरूपम्।
+यत्रैव यत्रैव शिरो मदीयं
+तत्रैव तत्रैव पदद्वयं ते।।110।।
+@en: Wherever, wherever my mind may wander—there, there alone is Thy true Form! Wherever, wherever my head bows down—there, there alone is Thy pair of lotus feet!
+[app.: Immortal closing Upajāti stanza crowning the entire 110-verse Tripurasundarīvedapādastotram with effortless non-dual surrender.]
+
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ श्रीत्रिपुरसुन्दरीवेदपादस्तोत्रं सम्पूर्णम् ॥
