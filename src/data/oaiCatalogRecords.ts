@@ -1624,6 +1624,604 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "type": "Text"
   },
   {
+    "id": "acyutastakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:acyutastakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Acyutāṣṭakam",
+    "originalScriptTitle": "अच्युताष्टकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Acyutāṣṭakam (8 verses + phalaśruti) is a beloved Vaiṣṇava-Advaita hymn in musical Sragviṇī metre traditionally attributed to Śrīmad Ādi Śaṅkarācārya. Harmonizes Kṛṣṇa, Rāma, Viṣṇu, and Nārāyaṇa as the one Imperishable Self (v. 3), invokes protection toward Draupadī, Daṇḍakāraṇya, and Vṛndāvana (vv. 4–6), contemplates His lightning-robed, flute-lovely form (vv. 7–8), and promises that loving daily recitation draws Hari swiftly near (v. 9). [1 chapter, 9 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Acyuta / Kṛṣṇa / Rāma / Viṣṇu (Hindu Deity)",
+      "Bhakti & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Aṣṭakam",
+      "advaita",
+      "9 Classical Sragviṇī Ślokas",
+      "Sanskrit",
+      "Sragviṇī",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/acyutastakam/1/1",
+      "VT-ADV-8871",
+      "ark:/82340/vt.adv.acyutastakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "bhagavanmanasapuja",
+    "oaiIdentifier": "oai:vedantatattvam.com:bhagavanmanasapuja",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Bhagavanmānasapūjā",
+    "originalScriptTitle": "भगवन्मानसपूजा",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Bhagavanmānasapūjā (10 verses in Śikhariṇī metre) is a luminous contemplative worship hymn traditionally attributed to Śrīmad Ādi Śaṅkarācārya. Guides the devotee through every classical upacāra offered mentally to Śrī Kṛṣṇa inside the heart-lotus—welcoming Him from the Milk Ocean (v. 2), bathing Him in Gaṅgā and Yamunā (v. 3), offering yellow silk, sacred thread, musk-sandal, and lotus-tulasī garland (v. 4), incense, lamp, and camphor hand-wash (v. 5), a six-tasted feast shared with His cowherd friends (v. 6), tāmbūla, fruits, and jeweled ārati (v. 7), a bilva-tulasī puṣpāñjali and four circumambulations (v. 8), eight-limb prostration and chidra-pūraṇa prayer (v. 9), and closing contemplation of rain-cloud-dark Kṛṣṇa (v. 10). [1 chapter, 10 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Kṛṣṇa / Hari Mānasapūjā (Hindu Deity)",
+      "Bhakti & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Mānasapūjā",
+      "advaita",
+      "10 Classical Śikhariṇī Ślokas",
+      "Sanskrit",
+      "Śikhariṇī",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/bhagavanmanasapuja/1/1",
+      "VT-ADV-8872",
+      "ark:/82340/vt.adv.bhagavanmanasapuja"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "govindastakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:govindastakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Govindāṣṭakam",
+    "originalScriptTitle": "गोविन्दाष्टकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Govindāṣṭakam (8 verses + phalaśruti) is a dazzling Advaita-bhakti hymn traditionally attributed to Śrīmad Ādi Śaṅkarācārya. Weaving Taittirīya Upaniṣad's 'satyaṁ jñānam anantam' with the līlās of Śrī Kṛṣṇa, each stanza pairs non-dual paradoxes with Vṛndāvana devotion—courtyard crawling (v. 1), fourteen worlds in His mouth (v. 2), butter and Kaivalya (v. 3), Govardhana (v. 4), Rāsa non-duality (v. 5), sattā-mātra Being (v. 6), dancing on Kāliya (v. 7), and Vṛndāvana bliss (v. 8)—culminating in realizing Govinda as the immortal Bliss within (v. 9). [1 chapter, 9 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Govinda / Kṛṣṇa (Hindu Deity)",
+      "Bhakti & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Aṣṭakam",
+      "advaita",
+      "9 Classical Ślokas",
+      "Sanskrit",
+      "Classical Rhythmic Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/govindastakam/1/1",
+      "VT-ADV-8873",
+      "ark:/82340/vt.adv.govindastakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "hanumatpancaratnam",
+    "oaiIdentifier": "oai:vedantatattvam.com:hanumatpancaratnam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Hanumatpañcaratnam",
+    "originalScriptTitle": "हनुमत्पञ्चरत्नम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Hanumatpañcaratnam (5 verses + phalaśruti) is a sparkling five-jewel hymn in musical Āryā metre traditionally attributed to Śrīmad Ādi Śaṅkarācārya. Portrays Śrī Hanumān as the desire-free paragon of Rāma-bhakti thrilled with tears of joy (v. 1), the living Sañjīvanī and blessing of Añjanā (v. 2), swifter than desire's arrow and sole refuge (v. 3), the reliever of Sītā's grief who shattered Rāvaṇa's pride (v. 4), and the ripened harvest of the Wind-god's penance (v. 5), crowning recitation with unwavering devotion to Śrī Rāma (v. 6). [1 chapter, 6 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Hanumān / Rāma-bhakti (Hindu Deity)",
+      "Bhakti & Vairāgya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Pañcaratnam",
+      "advaita",
+      "6 Classical Āryā Ślokas",
+      "Sanskrit",
+      "Āryā",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/hanumatpancaratnam/1/1",
+      "VT-ADV-8874",
+      "ark:/82340/vt.adv.hanumatpancaratnam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "haristuti",
+    "oaiIdentifier": "oai:vedantatattvam.com:haristuti",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Haristutiḥ (Harimīḍe Stotram)",
+    "originalScriptTitle": "हरिस्तुतिः",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Haristutiḥ (Harimīḍe Stotram, 43 verses) is one of Śrīmad Ādi Śaṅkarācārya's grandest philosophical hymns. Each stanza ends with the refrain 'taṁ saṁsāra-dhvānta-vināśaṁ harim īḍe' ('I praise that Hari, destroyer of saṁsāra's darkness'). Distills the Upaniṣads and Bhagavad Gītā across two parts—objectless Awareness, praṇava-dhyāna, anvaya/vyatireka inquiry, Antaryāmin, Māṇḍūkya states, Taittirīya Bhṛgu-vallī (vv. 1–22), Chāndogya 'Tat Tvam Asi', Madhu-Brāhmaṇa, Kena, 'Neti Neti', Gārgī's Akṣara, and merging into the One Self (vv. 23–43). [2 chapters, 43 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Hari / Viṣṇu as Parabrahman",
+      "Upaniṣadic Mahāvākyas & Advaita-Bhakti",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Vedānta-Stuti",
+      "advaita",
+      "43 Classical Ślokas",
+      "Sanskrit",
+      "Classical Rhythmic Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/haristuti/1/1",
+      "VT-ADV-8875",
+      "ark:/82340/vt.adv.haristuti"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "krsnastakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:krsnastakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Kṛṣṇāṣṭakam",
+    "originalScriptTitle": "कृष्णाष्टकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Kṛṣṇāṣṭakam (opening 'śriyāśliṣṭo viṣṇuḥ', 8 verses in Śikhariṇī metre) is a devotional-philosophical hymn traditionally attributed to Śrīmad Ādi Śaṅkarācārya. Every stanza ends with the refrain 'śaraṇyo lokeśo mama bhavatu kṛṣṇo 'kṣi-viṣayaḥ', uniting Advaita Vedānta's Witness (dhiyāṁ sākṣī), Janmādi-kāraṇa, Antaryāmin, and yogic contemplation with warm devotion to Śrī Kṛṣṇa, friend of Vraja and Arjuna and unborn restorer of dharma. [1 chapter, 8 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Kṛṣṇa / Viṣṇu as Parabrahman",
+      "Antaryāmin & Advaita-Bhakti",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Aṣṭakam",
+      "advaita",
+      "8 Classical Ślokas",
+      "Sanskrit",
+      "Śikhariṇī Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/krsnastakam/1/1",
+      "VT-ADV-8876",
+      "ark:/82340/vt.adv.krsnastakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "lakshminrsimhakarunarasastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:lakshminrsimhakarunarasastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Lakṣmīnṛsiṁhakaruṇārasastotram",
+    "originalScriptTitle": "लक्ष्मीनृसिंहकरुणारसस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Lakṣmīnṛsiṁhakaruṇārasastotram (also known as the Karāvalambastotram, 17 verses in Vasantatilakā metre) is a deeply moving hymn attributed to Śrīmad Ādi Śaṅkarācārya. Sixteen verses close with 'lakṣmīnṛsiṁha mama dehi karāvalambam', tracing vivid saṁsāra allegories, loss of viveka, four-armed dhyāna, and the Bhāgavata lineage, culminating in a phalaśruti promising the undivided Reality (akhaṇḍa-rūpam). [1 chapter, 17 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Lakṣmīnṛsiṁha & Karuṇā-Rasa Bhakti",
+      "Śaraṇāgati & Viveka",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Karāvalambastotram",
+      "advaita",
+      "17 Classical Ślokas",
+      "Sanskrit",
+      "Vasantatilakā Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/lakshminrsimhakarunarasastotram/1/1",
+      "VT-ADV-8877",
+      "ark:/82340/vt.adv.lakshminrsimhakarunarasastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "lakshminrsimhapancaratnam",
+    "oaiIdentifier": "oai:vedantatattvam.com:lakshminrsimhapancaratnam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Lakṣmīnṛsiṁha Pañcaratnam",
+    "originalScriptTitle": "लक्ष्मीनृसिंहपञ्चरत्नम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Lakṣmīnṛsiṁha Pañcaratnam (5 verses) is a razor-sharp Advaita-bhakti gem attributed to Śrīmad Ādi Śaṅkarācārya. Addressing the mind as a honey-bee ('ceto-bhṛṅga'), each stanza weaves pratibimba-vāda, shell-silver illusion (śukti-rajata), the scentless śālmali blossom, transient pleasures (gandhaphalī), and the dream-like unreality of the waking world into a call to drink the nectar of Lakṣmīnarasiṁha's lotus feet. [1 chapter, 5 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Lakṣmīnṛsiṁha & Pratibimba-Vāda",
+      "Viveka, Vairāgya & Śukti-Rajata",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Pañcaratnam",
+      "advaita",
+      "5 Classical Ślokas",
+      "Sanskrit",
+      "Refrain Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/lakshminrsimhapancaratnam/1/1",
+      "VT-ADV-8878",
+      "ark:/82340/vt.adv.lakshminrsimhapancaratnam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "mohamudgara",
+    "oaiIdentifier": "oai:vedantatattvam.com:mohamudgara",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Mohamudgaraḥ (Bhaja Govindam)",
+    "originalScriptTitle": "मोहमुद्गरः",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Mohamudgaraḥ ('Hammer Against Delusion'), universally cherished as Bhaja Govindam (31 rhymed verses), is Ādi Śaṅkarācārya's celebrated call to spiritual awakening—shattering shallow pedantry, craving, and outward pretension while lighting the ladder of satsaṅga to jīvanmukti, Self-inquiry ('ko 'ham'), equal vision of the one Viṣṇu in all beings, daily sādhana, and beholding the Lord within one's own heart. [1 chapter, 31 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Bhaja Govindam & Viveka-Vairāgya",
+      "Satsaṅga, Jīvanmukti & Ātma-Vicāra",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Prakaraṇa-Gītam",
+      "advaita",
+      "31 Classical Ślokas",
+      "Sanskrit",
+      "Pajjhaṭikā Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/mohamudgara/1/1",
+      "VT-ADV-8879",
+      "ark:/82340/vt.adv.mohamudgara"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "pandurangastakam",
+    "oaiIdentifier": "oai:vedantatattvam.com:pandurangastakam",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Pāṇḍuraṅgāṣṭakam",
+    "originalScriptTitle": "पाण्डुरङ्गाष्टकम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Pāṇḍuraṅgāṣṭakam (9 verses in Bhujaṅgaprayāta metre: 8 + phalaśruti) is a radiant hymn traditionally attributed to Śrīmad Ādi Śaṅkarācārya adoring Pāṇḍuraṅga / Viṭṭhala of Paṇḍharpūr as 'parabrahma-liṅgam'—standing on Puṇḍarīka's brick beside the Bhīmā river, holding His hips to assure devotees that saṁsāra is only waist-deep, playing the cowherd's flute, and shining as the One Kaivalya and Turīya. [1 chapter, 9 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Pāṇḍuraṅga / Viṭṭhala as Parabrahman",
+      "Advaita-Bhakti & Turīya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Aṣṭakam",
+      "advaita",
+      "9 Classical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/pandurangastakam/1/1",
+      "VT-ADV-8880",
+      "ark:/82340/vt.adv.pandurangastakam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "visnupadadikesantastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:visnupadadikesantastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Viṣṇupādādikeśāntastotram",
+    "originalScriptTitle": "विष्णुपादादिकेशान्तस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Viṣṇupādādikeśāntastotram (52 opulent Sragdharā verses in 2 parts) is a monumental head-to-toe contemplation attributed to Śrīmad Ādi Śaṅkarācārya—moving from Viṣṇu's five weapons, Garuḍa, Ādiśeṣa, and Lakṣmī (vv. 1–9), upward from the lotus feet through the navel-lotus and ocean-like abdomen (vv. 10–26), across chest, Kaustubha, Vaijayantī, arms, smile, eyes, the crystal Śivaliṅga-like ūrdhvapuṇḍra (v. 43), crown, and Daśāvatāras (vv. 27–49), to Nirguṇa Brahman beyond speech (v. 50) and entry into Supreme Bliss (vv. 51–52). [2 chapters, 52 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Viṣṇu Pādādikeśānta Dhyāna",
+      "Hari-Hara Unity & Nirguṇa Brahman",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Pādādikeśānta",
+      "advaita",
+      "52 Classical Ślokas",
+      "Sanskrit",
+      "Sragdharā Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/visnupadadikesantastotram/1/1",
+      "VT-ADV-8881",
+      "ark:/82340/vt.adv.visnupadadikesantastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "ramabhujangaprayatastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:ramabhujangaprayatastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Śrī Rāmabhujaṅgaprayātastotram",
+    "originalScriptTitle": "श्रीरामभुजङ्गप्रयातस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Rāmabhujaṅgaprayātastotram (29 verses in Bhujaṅgaprayāta metre) is a vibrant hymn attributed to Śrīmad Ādi Śaṅkarācārya adoring Śrī Rāma as pure Saccidānanda and the Tāraka-Brahman whispered by Śiva in Kāśī, depicting Him instructing Hanumān with the Cinmudrā, honoring His epic valor and the nectar of His name, and closing with an eightfold 'prasīda' prayer culminating in non-dual realization ('sa eva svayaṁ rāmacandraḥ'). [1 chapter, 29 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Śrī Rāma as Tāraka-Brahman",
+      "Cinmudrā-Guru & Ananya-Bhakti",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Bhujaṅgaprayāta",
+      "advaita",
+      "29 Classical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/ramabhujangaprayatastotram/1/1",
+      "VT-ADV-8882",
+      "ark:/82340/vt.adv.ramabhujangaprayatastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "visnubhujangaprayatastotram",
+    "oaiIdentifier": "oai:vedantatattvam.com:visnubhujangaprayatastotram",
+    "datestamp": "2026-12-18T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Śrī Viṣṇubhujaṅgaprayātastotram",
+    "originalScriptTitle": "श्रीविष्णुभुजङ्गप्रयातस्तोत्रम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Viṣṇubhujaṅgaprayātastotram (14 verses in Bhujaṅgaprayāta metre) is a deeply moving hymn attributed to Śrīmad Ādi Śaṅkarācārya—moving from Turīya Brahman beyond space and time (vv. 1–2) and Aṣṭākṣara lotus contemplation (vv. 3–8) through honoring the 'Householder of the three worlds' with Śrī and Bhū (v. 9) to heartfelt final-hour surrender, eight sacred names, and union with Acyuta (vv. 10–14). [1 chapter, 14 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Viṣṇu as Turīya Brahman",
+      "Aṣṭākṣara Lotus Dhyāna & Śaraṇāgati",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Bhujaṅgaprayāta",
+      "advaita",
+      "14 Classical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta Metre",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/visnubhujangaprayatastotram/1/1",
+      "VT-ADV-8883",
+      "ark:/82340/vt.adv.visnubhujangaprayatastotram"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
     "id": "advaitanubhuti",
     "oaiIdentifier": "oai:vedantatattvam.com:advaitanubhuti",
     "datestamp": "2026-12-08T00:00:00Z",

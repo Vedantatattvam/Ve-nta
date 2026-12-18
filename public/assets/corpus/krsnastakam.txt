@@ -1,0 +1,73 @@
+# Kṛṣṇāṣṭakam
+# Title: Kṛṣṇāṣṭakam (कृष्णाष्टकम् — श्रीमच्छङ्करभगवत्पूज्यपादविरचितम्)
+# Author: Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)
+# Date: 8th Century CE
+# Tradition: Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)
+# Edition: Vedāntatattvam Critical Digital Corpus (id:krsnastakam)
+
+=== CHAPTER 1: Kṛṣṇāṣṭakam — Complete Hymn (Verses 1–8) ===
+## कृष्णाष्टकम् — सम्पूर्णम् (श्लोकाः १–८)
+
+[1.1] श्रियाश्लिष्टो विष्णुः — Viṣṇu Embraced by Śrī, Witness of the Intellect
+श्रियाश्लिष्टो विष्णुः स्थिरचरगुरूर्वेदविषयो
+धियां साक्षी शुद्धो हरिरसुरहन्ताब्जनयनः।
+गदी शङ्खी चक्त्री विमलवनमाली स्थिररूचिः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।1।।
+@en: May that Kṛṣṇa—Viṣṇu embraced by Śrī, preceptor of the moving and unmoving universe, sole purport of the Vedas, pure Witness of all intellects, Hari the slayer of demons, lotus-eyed, bearing mace, conch, and discus, adorned with the spotless forest garland, of unfading radiance, the refuge and Lord of all worlds—appear before my very eyes!
+[app.: Set in the stately Śikhariṇī metre, this opening invocation unites Advaita 'dhiyāṁ sākṣī' (Witness of the intellect) and 'veda-viṣayaḥ' (sole import of the Vedas) with classical four-armed Viṣṇu iconography. Preserves printed orthography 'स्थिरचरगुरूर्वेदविषयो', 'चक्त्री', and 'स्थिररूचिः' (standard: 'स्थिरचरगुरुर्वेदविषयो', 'चक्री', 'स्थिररुचिः').]
+
+[1.2] यतः सर्वं जातम् — Origin, Sustainer & Dissolver of the Cosmos
+यतः सर्वं जातं वियदनिलमुख्यं जगदिदं
+स्थितौ निःशेषं योऽवति निजसुखांशेन मधुहा।
+लये सर्वं स्वस्मिन्हरति कलया यस्तु स विभुः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।2।।
+@en: May that all-pervading Kṛṣṇa—from whom this entire universe beginning with space and wind has emerged; who, as slayer of Madhu, sustains it completely during its continuance by a mere fraction of His own bliss; and who at dissolution withdraws all back into Himself by a single ray of His power—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Directly echoes Taittirīya Upaniṣad 3.1.1 and Brahma Sūtra 1.1.2 ('janmādy asya yataḥ'), highlighting that cosmic sustenance is effortlessly accomplished through a fraction ('aṁśa') of the Lord's intrinsic bliss ('nija-sukha').]
+
+[1.3] असूनायम्यादौ — Beheld by Yogins in the Absorbed Heart
+असूनायम्यादौ यमनियममुख्यैः सुकरणै-
+र्निरूद्धयेदं चित्तं हृदि विलयमानीय सकलम्।
+यमीड्यं पश्यन्ति प्रवरमतयो मायिनमसौ
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।3।।
+@en: May that Kṛṣṇa—the adorable Master of māyā whom sages of exalted intellect behold after first restraining the vital breaths through noble disciplines beginning with yama and niyama, stilling the entire mind, and dissolving it wholly into the heart—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Summarizes the path of rāja-yoga culminating in 'hṛdi vilayam'—dissolution of the mind in the heart—to behold the wondrous Lord ('māyinam', cf. Śvetāśvatara Upaniṣad 4.10). Preserves printed 'निरूद्धयेदं' (standard: 'निरुध्येदं' / 'निरुद्ध्येदं').]
+
+[1.4] पृथिव्यां तिष्ठन्यः — The Inner Controller (Antaryāmin)
+पृथिव्यां तिष्ठन्यो यमयति महीं वेद न धरा
+यमित्यादौ वेदो वदति जगतामीशममलम्।
+नियन्तारं ध्येयं मुनिसुरनृणां मोक्षदमसौ
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।4।।
+@en: May that Kṛṣṇa—whom the Veda proclaims in passages beginning 'Dwelling within the earth, He governs the earth from within, yet the earth knows Him not' as the spotless Sovereign of the worlds, the Inner Controller, fit object of meditation, and Bestower of liberation upon sages, gods, and humans—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Paraphrases the celebrated Antaryāmi-Brāhmaṇa of Bṛhadāraṇyaka Upaniṣad 3.7.3 verbatim, identifying Śrī Kṛṣṇa as the universal Inner Controller ('niyantāram') and giver of mokṣa.]
+
+[1.5] महेन्द्रादिर्देवः — Source of Indra's Might & Humbler of Pride
+महेन्द्रादिर्देवो जयति दितिजान्यस्य बलतो
+न कस्य स्वातन्त्र्यं क्वचिदपि कृतौ यत्कृतिमृते।
+बलारातेर्गर्वं परिहरति योऽसौ विजयिनः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।5।।
+@en: May that Kṛṣṇa—by whose power Indra and the other gods conquer the demons; without whose agency no one possesses independence in any action whatsoever; and who humbles the pride of victorious Indra (slayer of Bala)—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Alludes both to Kena Upaniṣad's teaching that the gods win only by Brahman's power (Kena 3.1–12) and to Kṛṣṇa's humbling of Indra's pride in the Govardhana-līlā. 'Balārātiḥ' is a classic epithet of Indra, slayer of the asura Bala.]
+
+[1.6] विना यस्य ध्यानम् — Transcending Birth, Death & Delusion
+विना यस्य ध्यानं व्रजति पशुतां सूकरमुखां
+विना यर्य ज्ञानं जनिमृतिभयं याति जनता।
+विना यर्य स्मृत्या कृमिशतजनिं याति स विभुः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।6।।
+@en: May that all-pervading Kṛṣṇa—without meditation upon whom beings sink into lowly animal births such as that of swine; without knowledge of whom humankind suffers the dread of birth and death; and without remembrance of whom one wanders through a hundred births as worms—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Underscores the threefold discipline of remembrance (smṛti), meditation (dhyāna), and liberating knowledge (jñāna) as the sole escape from transmigration. Preserves printed 'यर्य' in pādas 2 and 3 (standard critical reading: 'यस्य').]
+
+[1.7] नरातङ्कोट्टङ्कः — Friend of Arjuna & Playmate of Vraja
+नरातङ्कोट्टङ्कः शरणशरणो भ्रान्तिहरणो
+घनश्यामो वामो व्रजशिशुवयस्योऽर्जुनसखः।
+स्वयंभूर्भूतानां जनक उचिताचारसुखदः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।7।।
+@en: May that Kṛṣṇa—cleaver of human dread, refuge of all who seek refuge, remover of delusion, dark as a rain-cloud, enchantingly lovely, childhood playmate of the youths of Vraja and bosom friend of Arjuna, self-existent progenitor of all beings, and bestower of joy through righteous conduct—the refuge and Lord of all worlds, appear before my very eyes!
+[app.: Pairs intimate pastoral and epic warmth ('vraja-śiśu-vayasyaḥ', 'arjuna-sakhaḥ') with supreme metaphysical titles ('svayaṁbhūḥ', 'bhūtānāṁ janakaḥ', 'bhrānti-haraṇaḥ'). 'Uṭṭaṅka' evokes a chisel splitting away the stone of mortal terror.]
+
+[1.8] यदा धर्मग्लानिर्भवति — Restorer of Dharma, Sung by the Vedas
+यदा धर्मग्लानिर्भवति जगतां क्षोभकरणी
+तदा लोकस्वामी प्रकटितवपुः सेतुधृदजः।
+सतां धाता स्वच्छो निगमगणगीतो व्रजपतिः
+शरण्यो लोकेशो मम भवतु कृष्णोऽक्षिविषयः।।8।।
+@en: May that Kṛṣṇa—who, whenever dharma declines causing turmoil across the worlds, though unborn, manifests His divine form as Lord of the universe to uphold cosmic order; the spotless supporter of the virtuous, sung by all the hosts of the Vedas, Lord of Vraja, refuge and Sovereign of the worlds—appear before my very eyes!
+[app.: Directly echoes Bhagavad Gītā 4.7 ('yadā yadā hi dharmasya glānir bhavati') and the Upaniṣadic metaphor of the cosmic embankment ('setu-dhṛt', cf. Chāndogya 8.4.1 / Bṛhadāraṇyaka 4.4.22). Completes the classic eight-verse aṣṭakam.]

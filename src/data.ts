@@ -46,6 +46,19 @@ import { TRIPURASUNDARYASTAKAM_GRANTHA } from "./tripurasundaryastakamData";
 import { TRIPURASUNDARIMANASAPUJASTOTRAM_GRANTHA } from "./tripurasundarimanasapujastotramData";
 import { TRIPURASUNDARIVEDAPADASTOTRAM_GRANTHA } from "./tripurasundarivedapadastotramData";
 import { ANANDALAHARI_GRANTHA } from "./anandalahariData";
+import { ACYUTASTAKAM_GRANTHA } from "./acyutastakamData";
+import { BHAGAVANMANASAPUJA_GRANTHA } from "./bhagavanmanasapujaData";
+import { GOVINDASTAKAM_GRANTHA } from "./govindastakamData";
+import { HANUMATPANCARATNAM_GRANTHA } from "./hanumatpancaratnamData";
+import { HARISTUTI_GRANTHA } from "./haristutiData";
+import { KRSNASTAKAM_GRANTHA } from "./krsnastakamData";
+import { LAKSHMINRSIMHAKARUNARASA_GRANTHA } from "./lakshminrsimhakarunarasastotramData";
+import { LAKSHMINRSIMHAPANCARATNAM_GRANTHA } from "./lakshminrsimhapancaratnamData";
+import { MOHAMUDGARA_GRANTHA } from "./mohamudgaraData";
+import { PANDURANGASTAKAM_GRANTHA } from "./pandurangastakamData";
+import { VISNUPADADIKESANTA_GRANTHA } from "./visnupadadikesantastotramData";
+import { RAMABHUJANGAPRAYATA_GRANTHA } from "./ramabhujangaprayatastotramData";
+import { VISNUBHUJANGAPRAYATA_GRANTHA } from "./visnubhujangaprayatastotramData";
 import { DAKSINAMURTI_UPASAKANAM_GRANTHA } from "./daksinamurtistotramData";
 import { TATTVABODHA_GRANTHA } from "./tattvabodhaData";
 import { TATTVOPADESA_GRANTHA } from "./tattvopadesaData";
@@ -200,6 +213,19 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   TRIPURASUNDARIMANASAPUJASTOTRAM_GRANTHA,
   TRIPURASUNDARIVEDAPADASTOTRAM_GRANTHA,
   ANANDALAHARI_GRANTHA,
+  ACYUTASTAKAM_GRANTHA,
+  BHAGAVANMANASAPUJA_GRANTHA,
+  GOVINDASTAKAM_GRANTHA,
+  HANUMATPANCARATNAM_GRANTHA,
+  HARISTUTI_GRANTHA,
+  KRSNASTAKAM_GRANTHA,
+  LAKSHMINRSIMHAKARUNARASA_GRANTHA,
+  LAKSHMINRSIMHAPANCARATNAM_GRANTHA,
+  MOHAMUDGARA_GRANTHA,
+  PANDURANGASTAKAM_GRANTHA,
+  VISNUPADADIKESANTA_GRANTHA,
+  RAMABHUJANGAPRAYATA_GRANTHA,
+  VISNUBHUJANGAPRAYATA_GRANTHA,
   DAKSINAMURTI_UPASAKANAM_GRANTHA,
   NIRVANASATKAM_GRANTHA,
   NAISKARMYASIDDHI_GRANTHA,
