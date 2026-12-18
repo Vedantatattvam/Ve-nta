@@ -53,6 +53,8 @@ const GRANTHA_NAMES: Record<string, string> = {
   nirvanamanjari: "Nirvāṇamañjarī",
   nirvanasatkam: "Nirvāṇaṣaṭkam",
   subrahmanyabhujangam: "Subrahmaṇyabhujaṅgam",
+  ganesabhujangam: "Gaṇeśabhujaṅgam",
+  bhavanibhujangam: "Bhavānībhujaṅgam",
   "daksinamurti-upasakanam": "Śrī Dakṣiṇāmūrtistotram (Upāsakānām)",
   advaitanubhuti: "Advaitānubhūtiḥ",
   anatmasrivigarhana: "Anātmaśrīvigarhaṇaprakaraṇam",

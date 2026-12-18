@@ -712,6 +712,8 @@ export default function MappingUtility({
         "nirvanamanjari",
         "nirvanasatkam",
         "subrahmanyabhujangam",
+        "ganesabhujangam",
+        "bhavanibhujangam",
         "daksinamurti-upasakanam",
       ]),
     []

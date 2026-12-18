@@ -938,6 +938,26 @@ const ADVAITA_TREE: TraditionTreeNode = buildUniformTraditionTree({
       nodeKind: "stotra",
       granthaId: "subrahmanyabhujangam",
     },
+    {
+      id: "adv-ganesabhujangam",
+      sanskritTitle: "गणेशभुजङ्गम्",
+      iastTitle: "Gaṇeśabhujaṅgam",
+      author: "Ādi Śaṅkarācārya",
+      century: "8th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "stotra",
+      granthaId: "ganesabhujangam",
+    },
+    {
+      id: "adv-bhavanibhujangam",
+      sanskritTitle: "भवानीभुजङ्गम्",
+      iastTitle: "Bhavānībhujaṅgam",
+      author: "Ādi Śaṅkarācārya",
+      century: "8th Century CE",
+      paramparaId: "advaita",
+      nodeKind: "stotra",
+      granthaId: "bhavanibhujangam",
+    },
   ],
   otherPrakaranas: [
     {

@@ -32,6 +32,8 @@ import { DHANYASTAKAM_GRANTHA } from "./dhanyastakamData";
 import { NIRGUNAMANASAPUJA_GRANTHA } from "./nirgunamanasapujaData";
 import { NIRVANAMANJARI_GRANTHA } from "./nirvanamanjariData";
 import { SUBRAHMANYABHUJANGAM_GRANTHA } from "./subrahmanyabhujangamData";
+import { GANESABHUJANGAM_GRANTHA } from "./ganesabhujangamData";
+import { BHAVANIBHUJANGAM_GRANTHA } from "./bhavanibhujangamData";
 import { DAKSINAMURTI_UPASAKANAM_GRANTHA } from "./daksinamurtistotramData";
 import { TATTVABODHA_GRANTHA } from "./tattvabodhaData";
 import { TATTVOPADESA_GRANTHA } from "./tattvopadesaData";
@@ -172,6 +174,8 @@ export const PRESEEDED_GRANTHAS: TextEntry[] = [
   NIRGUNAMANASAPUJA_GRANTHA,
   NIRVANAMANJARI_GRANTHA,
   SUBRAHMANYABHUJANGAM_GRANTHA,
+  GANESABHUJANGAM_GRANTHA,
+  BHAVANIBHUJANGAM_GRANTHA,
   DAKSINAMURTI_UPASAKANAM_GRANTHA,
   NIRVANASATKAM_GRANTHA,
   NAISKARMYASIDDHI_GRANTHA,

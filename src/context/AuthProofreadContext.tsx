@@ -12,6 +12,7 @@ import {
   collection,
   doc,
   getDoc,
+  getDocs,
   setDoc,
   updateDoc,
   deleteDoc,
@@ -647,6 +648,7 @@ export function AuthProofreadProvider({
       }
       setProfileReadyUid(currentUser.uid);
     } catch (error) {
+      if ((error as { code?: string })?.code === "unavailable") return;
       handleFirestoreError(error, OperationType.WRITE, userPath);
     }
   }, []);
@@ -729,10 +731,85 @@ export function AuthProofreadProvider({
     return () => unsubRole();
   }, [authReady, user, callerLowerEmail]);
 
-  // 2. Public listeners: Approved Corrections, Human-Reviewed /reviews & /publicReviewers
+  // 2. Public data: one-time getDocs for readers (avoids boot WebChannel listen storms/errors),
+  //    plus live onSnapshot sync when signed in as staff.
   useEffect(() => {
-    const path = "approvedCorrections";
-    const correctionsQuery = query(collection(db, path), limit(500));
+    const correctionsPath = "approvedCorrections";
+    const reviewsPath = "reviews";
+    const pubRevPath = "publicReviewers";
+
+    const correctionsQuery = query(collection(db, correctionsPath), limit(500));
+    const reviewsQuery = query(collection(db, reviewsPath), limit(1000));
+    const pubRevQuery = query(collection(db, pubRevPath), limit(300));
+
+    let cancelled = false;
+
+    const loadPublicOnce = async () => {
+      try {
+        const snap = await getDocs(correctionsQuery);
+        if (!cancelled) {
+          setApprovedCorrections(
+            snap.docs.map((d) => ({
+              id: d.id,
+              ...(d.data() as Omit<ApprovedCorrectionRecord, "id">),
+            }))
+          );
+        }
+      } catch (error: any) {
+        if (error?.code !== "unavailable" && error?.code !== "permission-denied") {
+          handleFirestoreError(error, OperationType.LIST, correctionsPath);
+        }
+      }
+
+      try {
+        const snap = await getDocs(reviewsQuery);
+        if (!cancelled) {
+          setApprovedReviews(
+            snap.docs.map((d) => ({
+              id: d.id,
+              ...(d.data() as Omit<ReviewRecord, "id">),
+            }))
+          );
+        }
+      } catch (error: any) {
+        if (error?.code !== "unavailable" && error?.code !== "permission-denied") {
+          handleFirestoreError(error, OperationType.LIST, reviewsPath);
+        }
+      }
+
+      try {
+        const snap = await getDocs(pubRevQuery);
+        if (!cancelled) {
+          setPublicReviewers(
+            snap.docs.map((d) => ({
+              ...(d.data() as PublicReviewerCreditRecord),
+              id: d.id,
+            }))
+          );
+        }
+      } catch (error: any) {
+        if (error?.code !== "unavailable" && error?.code !== "permission-denied") {
+          handleFirestoreError(error, OperationType.LIST, pubRevPath);
+        }
+      }
+    };
+
+    if (!authReady) {
+      return;
+    }
+
+    if (!user || !isStaff) {
+      void loadPublicOnce();
+      const onOnline = () => {
+        void loadPublicOnce();
+      };
+      window.addEventListener("online", onOnline);
+      return () => {
+        cancelled = true;
+        window.removeEventListener("online", onOnline);
+      };
+    }
+
     const unsub = onSnapshot(
       correctionsQuery,
       (snapshot) => {
@@ -744,12 +821,10 @@ export function AuthProofreadProvider({
       },
       (error) => {
         if (error?.code === "unavailable") return;
-        handleFirestoreError(error, OperationType.LIST, path);
+        handleFirestoreError(error, OperationType.LIST, correctionsPath);
       }
     );
 
-    const reviewsPath = "reviews";
-    const reviewsQuery = query(collection(db, reviewsPath), limit(1000));
     const unsubReviews = onSnapshot(
       reviewsQuery,
       (snapshot) => {
@@ -765,8 +840,6 @@ export function AuthProofreadProvider({
       }
     );
 
-    const pubRevPath = "publicReviewers";
-    const pubRevQuery = query(collection(db, pubRevPath), limit(300));
     const unsubPubReviewers = onSnapshot(
       pubRevQuery,
       (snapshot) => {
@@ -783,11 +856,12 @@ export function AuthProofreadProvider({
     );
 
     return () => {
+      cancelled = true;
       unsub();
       unsubReviews();
       unsubPubReviewers();
     };
-  }, []);
+  }, [authReady, user, isStaff]);
 
   // 3. Authenticated listener: User Profile, Reading History & Personal Submissions
   useEffect(() => {
@@ -809,6 +883,7 @@ export function AuthProofreadProvider({
         }
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.GET, userDocPath);
       }
     );
@@ -829,6 +904,7 @@ export function AuthProofreadProvider({
         setReadingHistory(items);
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.LIST, historyPath);
       }
     );
@@ -853,6 +929,7 @@ export function AuthProofreadProvider({
         setMySubmissions(items);
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.LIST, subsPath);
       }
     );
@@ -964,7 +1041,7 @@ export function AuthProofreadProvider({
     );
 
     const unsubUsers = onSnapshot(
-      query(collection(db, "users"), orderBy("createdAt", "desc")),
+      query(collection(db, "users"), orderBy("createdAt", "desc"), limit(500)),
       (snapshot) => {
         const items: UserProfileRecord[] = snapshot.docs.map((d) => ({
           ...(d.data() as UserProfileRecord),
@@ -973,12 +1050,13 @@ export function AuthProofreadProvider({
         setAllUsers(items);
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.LIST, "users");
       }
     );
 
     const unsubAllSubs = onSnapshot(
-      query(collection(db, "proofreadSubmissions"), orderBy("createdAt", "desc")),
+      query(collection(db, "proofreadSubmissions"), orderBy("createdAt", "desc"), limit(500)),
       (snapshot) => {
         const items: ProofreadSubmissionRecord[] = snapshot.docs.map((d) => ({
           id: d.id,
@@ -987,6 +1065,7 @@ export function AuthProofreadProvider({
         setAllSubmissions(items);
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.LIST, "proofreadSubmissions");
       }
     );
@@ -1004,6 +1083,7 @@ export function AuthProofreadProvider({
         }
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.GET, "appSettings/driveSync");
       }
     );
@@ -1021,12 +1101,13 @@ export function AuthProofreadProvider({
         }
       },
       (error) => {
+        if (error?.code === "unavailable") return;
         handleFirestoreError(error, OperationType.GET, "appSettings/catalogDriveSync");
       }
     );
 
     const unsubAllCorrections = onSnapshot(
-      query(collection(db, "corrections"), orderBy("createdAt", "desc")),
+      query(collection(db, "corrections"), orderBy("createdAt", "desc"), limit(500)),
       (snapshot) => {
         const items: CorrectionRecord[] = snapshot.docs.map((d) => ({
           id: d.id,

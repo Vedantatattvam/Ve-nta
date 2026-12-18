@@ -344,6 +344,8 @@ export default function SimpleTextReader({
       "nirvanamanjari",
       "nirvanasatkam",
       "subrahmanyabhujangam",
+      "ganesabhujangam",
+      "bhavanibhujangam",
       "daksinamurti-upasakanam",
     ];
     const postSankaraPrakaranaIds = [

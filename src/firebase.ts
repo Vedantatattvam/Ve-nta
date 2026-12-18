@@ -28,7 +28,7 @@ function createFirestoreInstance(): Firestore {
   const databaseId = configWithOptionalDb.firestoreDatabaseId;
   try {
     const multiTabSettings = {
-      experimentalForceLongPolling: true,
+      experimentalAutoDetectLongPolling: true,
       localCache: persistentLocalCache({
         tabManager: persistentMultipleTabManager(),
       }),
@@ -39,7 +39,7 @@ function createFirestoreInstance(): Firestore {
   } catch {
     try {
       const singleTabSettings = {
-        experimentalForceLongPolling: true,
+        experimentalAutoDetectLongPolling: true,
         localCache: persistentLocalCache(),
       };
       return databaseId

@@ -987,6 +987,97 @@ export const OAI_RECORDS: OaiCatalogRecord[] = [
     "type": "Text"
   },
   {
+    "id": "ganesabhujangam",
+    "oaiIdentifier": "oai:vedantatattvam.com:ganesabhujangam",
+    "datestamp": "2026-12-16T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Gaṇeśabhujaṅgam",
+    "originalScriptTitle": "गणेशभुजङ्गम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Gaṇeśabhujaṅgam is a classic nine-verse hymn in sweeping Bhujaṅgaprayāta metre attributed to Śrīmad Ādi Śaṅkarācārya. Beginning with vibrant contemplative portraits of Gaṇādhīśa dancing to waist-bell chimes, delighting in vīṇā harmony, shining in dawn-crimson splendor, and crowned with the crescent moon (vv. 1–5), it progresses into yogic realization of Kalā and Bindu (v. 6), culminates in direct Nirguṇa Advaita recognition of Ekākṣara, Nirvikalpa, form-free Oṁkāra Brahman (vv. 7–8), and closes with a dawn phalaśruti promising perfection of speech and all noble aims (v. 9). [1 chapter, 9 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Gaṇeśa (Hindu deity)",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Bhujaṅgaprayāta",
+      "advaita",
+      "9 Classical Metrical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/ganesabhujangam/1/1",
+      "VT-ADV-8857",
+      "ark:/82340/vt.adv.ganesabhujangam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
+    "id": "bhavanibhujangam",
+    "oaiIdentifier": "oai:vedantatattvam.com:bhavanibhujangam",
+    "datestamp": "2026-12-17T00:00:00Z",
+    "setSpecs": [
+      "advaita"
+    ],
+    "title": "Bhavānībhujaṅgam",
+    "originalScriptTitle": "भवानीभुजङ्गम्",
+    "creator": "Śrīmad Ādi Śaṅkarācārya (श्रीमच्छङ्करभगवत्पूज्यपादः)",
+    "contributor": "Dr. Saibal Acharya & Vedāntatattvam Editorial Board (Editor)",
+    "publisher": "Vedāntatattvam Digital Archive; Vedāntatattvam Digital Research Library (India)",
+    "date": "2026",
+    "created": "8th Century CE",
+    "description": "Śrī Bhavānībhujaṅgam is a luminous seventeen-stanza hymn in Bhujaṅgaprayāta metre attributed to Śrīmad Ādi Śaṅkarācārya. Opening with Kuṇḍalinī-Śrīvidyā contemplation within the suṣumnā and six cakras (vv. 1–2), unfolding a tender foot-to-crown (pādādi-keśānta) meditation upon the Mother's form (vv. 3–9), rising to Her subtle vāṅmaya radiance in the heart and Śrīcakra adoration on Śiva's lap (vv. 10–11), it proclaims pure Advaita Vivartavāda ('tvad-anyo na kaścit prapañco 'sti') and total surrender (vv. 12–15), and concludes with dual phalaśruti stanzas promising Her eternal Vedic state and fearlessness through joyful chanting of 'Bhavānī' (vv. 16–17). [1 chapter, 17 digitized units.]",
+    "subjects": [
+      "Advaita Vedānta (Kevalādvaita — Śaṅkara Paramparā)",
+      "Bhavānī / Tripurasundarī (Hindu Devī)",
+      "Śrīvidyā & Advaita Samanvaya",
+      "Vedanta",
+      "Hindu hymns, Sanskrit",
+      "Stotra / Bhujaṅgaprayāta",
+      "advaita",
+      "17 Classical Metrical Ślokas",
+      "Sanskrit",
+      "Bhujaṅgaprayāta",
+      "DDC 181.482",
+      "UDC 233-534"
+    ],
+    "source": "Vedāntatattvam Digital Archive",
+    "languages": [
+      "sa"
+    ],
+    "rights": "Public Domain Classical Text (CC0 1.0) / Editorial Apparatus CC BY-SA 4.0",
+    "coverage": "India (South Asia)",
+    "identifiers": [
+      "https://www.vedantatattvam.com/text/bhavanibhujangam/1/1",
+      "VT-ADV-8858",
+      "ark:/82340/vt.adv.bhavanibhujangam"
+    ],
+    "formats": [
+      "text/html",
+      "text/plain; charset=UTF-8"
+    ],
+    "type": "Text"
+  },
+  {
     "id": "advaitanubhuti",
     "oaiIdentifier": "oai:vedantatattvam.com:advaitanubhuti",
     "datestamp": "2026-12-08T00:00:00Z",

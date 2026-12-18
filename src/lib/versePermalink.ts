@@ -110,6 +110,8 @@ const SHORT_WORK_TITLES: Record<string, string> = {
   nirvanamanjari: "Nirvāṇamañjarī",
   nirvanasatkam: "Nirvāṇaṣaṭkam",
   subrahmanyabhujangam: "Subrahmaṇyabhujaṅgam",
+  ganesabhujangam: "Gaṇeśabhujaṅgam",
+  bhavanibhujangam: "Bhavānībhujaṅgam",
   "daksinamurti-upasakanam": "Śrī Dakṣiṇāmūrtistotram",
   naiskarmyasiddhi: "Naiṣkarmyasiddhiḥ",
   vedantasara: "Vedāntasāraḥ",
